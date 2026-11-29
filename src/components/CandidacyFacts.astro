@@ -1,8 +1,10 @@
 ---
 import type { OfficialCandidacy } from '../lib/official-facts';
 import SourceLink from './SourceLink.astro';
-interface Props { candidacy: OfficialCandidacy; }
-const { candidacy } = Astro.props;
+import ElectionResult from './ElectionResult.astro';
+import type { Source, CandidacyResult } from '../lib/schemas';
+interface Props { candidacy: OfficialCandidacy; sources: Source[]; result?: CandidacyResult | undefined; }
+const { candidacy, sources, result } = Astro.props;
 ---
 <article class="candidacy" data-candidacy data-election-id={candidacy.electionId} data-ballot-number={candidacy.ballotNumber}>
   <h3>{candidacy.election}</h3>
@@ -15,4 +17,5 @@ const { candidacy } = Astro.props;
     {candidacy.affiliation && <div><dt>Navrhujúci subjekt / postavenie</dt><dd>{candidacy.affiliation}</dd></div>}
   </dl>
   <SourceLink recordId={candidacy.id} sourceIds={candidacy.sources.map((source) => source.id)} sources={candidacy.sources} />
+  {result && <ElectionResult result={result} sources={sources} />}
 </article>

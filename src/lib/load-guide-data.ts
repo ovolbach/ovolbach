@@ -3,6 +3,7 @@ import { join, resolve } from 'node:path';
 import { z } from 'zod';
 import { isoDate, type ElectionId, type GuideData } from './schemas';
 import { financeSourceIds, partyFinanceSourceIds } from './campaign-finance';
+import { electionResult } from './election-results';
 
 const DATA_ROOT = resolve(process.cwd(), 'src/data');
 const ELECTIONS_ROOT = join(DATA_ROOT, 'elections');
@@ -173,7 +174,7 @@ export function assembleElectionContext(cycle: GuideData, config: ElectionContex
       ...candidate.sourceIds,
       ...(candidate.images ?? []).flatMap((image) => [image.licenseSourceId, ...(image.permissionSourceId ? [image.permissionSourceId] : [])]),
     ]),
-    ...candidacies.flatMap((candidacy) => candidacy.sourceIds),
+    ...candidacies.flatMap((candidacy) => [...candidacy.sourceIds, ...(electionResult(config.year, config.regionSlug, candidacy.id)?.sourceIds ?? [])]),
     ...claims.flatMap((claim) => claim.sourceIds),
     ...researchCoverage.flatMap((coverage) => coverage.sourceIds),
     ...campaignFinance.flatMap(financeSourceIds),

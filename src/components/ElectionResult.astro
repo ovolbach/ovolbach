@@ -1,0 +1,16 @@
+---
+import type { CandidacyResult, Source } from '../lib/schemas';
+import SourceLink from './SourceLink.astro';
+interface Props { result: CandidacyResult; sources: Source[]; compact?: boolean; }
+const { result, sources, compact = false } = Astro.props;
+const labels = {
+  elected: 'Zvolený',
+  not_elected: 'Nezvolený',
+  substitute: 'Náhradník',
+  withdrawn: 'Kandidát sa vzdal alebo bol odvolaný',
+};
+---
+<div class="election-result" data-election-result>
+  <p><strong>Výsledok volieb 24. 10. 2026: {labels[result.status]}</strong>{result.votes !== undefined && <> · {result.votes.toLocaleString('sk-SK')} hlasov</>}{!compact && result.percentage !== undefined && <> · {result.percentage.replace('.', ',')} %</>}</p>
+  <SourceLink recordId={`result-${result.id}`} sourceIds={result.sourceIds} sources={sources} />
+</div>

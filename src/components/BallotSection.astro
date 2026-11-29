@@ -1,5 +1,6 @@
 ---
 import CandidateCard from './CandidateCard.astro';
+import { electionResult } from '../lib/election-results';
 import { getBallotSelectionLimit, type BallotView } from '../lib/selectors';
 import SourceLink from './SourceLink.astro';
 import type { Source } from '../lib/schemas';
@@ -28,7 +29,7 @@ const limit = getBallotSelectionLimit(ballot);
   </p>
   {ballot.candidates.length > 0 ? (
     <div class="candidate-list">
-      {ballot.candidates.map((record) => <CandidateCard record={record} sources={sources} basePath={context.basePath}
+      {ballot.candidates.map((record) => <CandidateCard record={record} sources={sources} basePath={context.basePath} result={electionResult(context.year, context.regionSlug, record.candidacy.id)}
         profilePath={candidateProfilePath(context, record.id)} headingLevel={candidateHeadingLevel} />)}
     </div>
   ) : <p>V oficiálnom zozname nie je žiadny kandidát.</p>}

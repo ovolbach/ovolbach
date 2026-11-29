@@ -1,4 +1,5 @@
 ---
+import { electionResult } from '../../../../lib/election-results';
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import ClaimSection from '../../../../components/ClaimSection.astro';
 import SourceLink from '../../../../components/SourceLink.astro';
@@ -67,7 +68,7 @@ const hasIndependentCandidacy = profile.candidacies.some((candidacy) => candidac
 
     <section aria-labelledby="candidate-candidacies">
       <h2 id="candidate-candidacies">Oficiálne kandidátne údaje</h2>
-      {candidacies.map((candidacy) => <CandidacyFacts candidacy={candidacy} />)}
+      {candidacies.map((candidacy) => <CandidacyFacts candidacy={candidacy} sources={data.sources} result={electionResult(context.year, context.regionSlug, candidacy.id)} />)}
     </section>
 
     <ElectionHistoryTotals totals={electionHistory} sources={data.sources} recordId={`${candidateId}-election-history`} />

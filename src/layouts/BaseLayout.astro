@@ -98,7 +98,7 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
     data-compare-candidate-ids={regional ? JSON.stringify(context.data.candidates.map((candidate) => candidate.id)) : undefined}>
     <a class="skip-link" href="#main-content">Preskočiť na obsah</a>
     <SiteHeader context={context} />
-    <p class="shell snapshot-date" data-snapshot-date data-pagefind-ignore>Údaje overené k <time datetime={shownSnapshotDate}>{shownSnapshotDate}</time>.</p>
+    <p class="shell snapshot-date" data-snapshot-date data-pagefind-ignore>Predvolebný výskum overený k <time datetime={shownSnapshotDate}>{shownSnapshotDate}</time>.</p>
     <Search context={context} />
     <main id="main-content" tabindex="-1" data-pagefind-body={indexable ? '' : undefined}>
       {breadcrumbs.length > 1 && (

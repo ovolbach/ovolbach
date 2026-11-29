@@ -1,20 +1,22 @@
 ---
 import type { BallotCandidate } from '../lib/selectors';
-import type { Source } from '../lib/schemas';
+import type { Source, CandidacyResult } from '../lib/schemas';
 import { affiliationLabel } from '../lib/official-facts';
 import { resolveRecordSources } from '../lib/source-links';
 import SourceLink from './SourceLink.astro';
 import ComparisonSelection from './ComparisonSelection.astro';
+import ElectionResult from './ElectionResult.astro';
 
 interface Props {
   record: BallotCandidate;
   sources: Source[];
   basePath: string;
   profilePath: string;
+  result?: CandidacyResult | undefined;
   headingLevel?: 'h3' | 'h4';
 }
 
-const { record, sources, basePath, profilePath } = Astro.props;
+const { record, sources, basePath, profilePath, result } = Astro.props;
 const Heading = Astro.props.headingLevel ?? 'h4';
 const linkedSources = resolveRecordSources([record, record.candidacy], sources);
 ---
@@ -28,5 +30,6 @@ const linkedSources = resolveRecordSources([record, record.candidacy], sources);
     {affiliationLabel(record.candidacy) && <div><dt>Navrhujúci subjekt / postavenie</dt><dd>{affiliationLabel(record.candidacy)}</dd></div>}
   </dl>
   <SourceLink recordId={record.candidacy.id} sourceIds={linkedSources.map((source) => source.id)} sources={linkedSources} />
+  {result && <ElectionResult result={result} sources={sources} compact />}
   <ComparisonSelection candidateId={record.id} candidateName={record.displayName} basePath={basePath} />
 </article>

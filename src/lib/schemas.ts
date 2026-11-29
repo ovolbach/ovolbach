@@ -50,6 +50,15 @@ export interface CandidateImage {
   permissionSourceId?: string;
 }
 
+export interface CandidacyResult {
+  id: string;
+  status: 'elected' | 'not_elected' | 'substitute' | 'withdrawn';
+  votes?: number | undefined;
+  percentage?: string | undefined;
+  sourceIds: string[];
+  checkedAt: string;
+}
+
 export interface Candidacy {
   id: string;
   candidateId: string;
