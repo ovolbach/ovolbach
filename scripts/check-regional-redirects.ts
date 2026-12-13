@@ -27,6 +27,12 @@ try {
   assert.equal(legacyCities.length, legacyCitySlugs.size, 'Missing a historically published city');
   const historicalChairs = new Set(['candidate-85', 'candidate-86', 'candidate-87', 'candidate-88', 'candidate-89', 'candidate-90', 'candidate-91']);
   const profileRoutes = publishedProfileRoutes(contexts);
+  const publishedPaths = new Set(profileRoutes.map((route) => route.path));
+  const canonicalByIdentity = new Map(
+    profileRoutes.map(({ context, candidateId, path }) => [
+      [context.year, context.regionSlug, candidateId].join('/'), path,
+    ]),
+  );
   const config = await readFile('deploy/nginx/default.conf', 'utf8');
   const site = path.resolve('dist');
   const socket = createServer();
@@ -73,6 +79,15 @@ try {
       redirects.push({ old: pattern!.split('(?:/index')[0]!.slice(1), target: target! });
     }
   }
+  const archiveAliases = [...config.matchAll(/^    ~\^([/\w-]+)\S+\s+(\/\S+); # published-profile: ([/\w-]+)$/gm)];
+  assert.equal(archiveAliases.length, 132, 'Missing a published profile URL from the December migration');
+  assert.equal(new Set(archiveAliases.map(([, old]) => old)).size, archiveAliases.length, 'Duplicate published profile alias');
+  for (const [, old, target, identity] of archiveAliases) {
+    assert(old && target && identity, 'Invalid archived profile redirect');
+    assert.equal(target, canonicalByIdentity.get(identity), old);
+    assert(!publishedPaths.has(`${old}/`), `${old}: alias must not generate a competing canonical page`);
+    redirects.push({ old, target });
+  }
   const query = '?kandidat=candidate-89&kandidat=candidate-90&x=%2Findex.html';
   let checks = 0;
   for (const redirect of redirects) {
@@ -93,7 +108,6 @@ try {
   const joinedProfiles = JSON.parse(await readFile('research/kosice-region1-three-existing-identities-2026.json', 'utf8')) as {
     persons: Array<{ aliasPath: string; sharedCandidateBefore: { id: string } }>;
   };
-  const publishedPaths = new Set(profileRoutes.map((route) => route.path));
   for (const person of joinedProfiles.persons) {
     assert(!publishedPaths.has(person.aliasPath), `${person.aliasPath}: alias must not generate a competing canonical page`);
     const canonicalPath = profileRoutes.find(({ candidateId, context }) => context.year === 2026
@@ -117,7 +131,7 @@ try {
     assert.equal(canonicalTags.length, 1, `${canonicalPath}: expected one canonical link`);
     assert(canonicalTags[0]!.includes(`href="https://ovolbach.sk${canonicalPath}"`), `${canonicalPath}: canonical href mismatch`);
   }
-  for (const route of ['/martin/2026/kandidat/not-a-candidate/', '/zilinsky-kraj/2026/kandidat/not-a-candidate/', '/neexistuje/2026/kandidat/anna-belousovova/']) {
+  for (const route of ['/martin/2026/kandidat/not-a-candidate/', '/zilinsky-kraj/2026/kandidat/not-a-candidate/', '/neexistuje/2026/kandidat/anna-belousovova/', '/banska-bystrica/2026/kandidat/bbsk-not-a-candidate/']) {
     assert.equal((await get(route)).status, 404, route);
   }
   const formerDistricts = districtsForPublishedCities(contexts);
