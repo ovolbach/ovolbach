@@ -14,7 +14,7 @@ export function createComparisonPayload(data: GuideData) {
       not_applicable: coverageTitle('not_applicable'),
     } satisfies Record<ResearchCoverage['status'], string>,
     candidates: data.candidates.map((candidate) => ({
-      candidate: { id: candidate.id, displayName: candidate.displayName, slug: candidate.slug },
+      candidate: { id: candidate.id, displayName: candidate.displayName },
       rows: getComparisonRows(data, [candidate.id])
         .filter((row) => row.category === 'basic' || row.cells[0]?.researchCoverage !== undefined)
         .map((row) => ({

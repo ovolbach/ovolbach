@@ -32,8 +32,10 @@ it('keeps bounded, unique titles across every planned 2026 profile route', async
   expect(metadata.size).toBe(routes.length);
   expect(new Set([...metadata.values()].map(entry => entry.title)).size).toBe(routes.length);
   expect([...metadata.values()].filter(entry => entry.title.length > 60)).toEqual([]);
-  const sameNames = [...metadata].filter(([path]) => /milan-duracka.*(?:mayor-0-1|city-council-2-4)\/$/u.test(path)).map(([, entry]) => entry);
-  expect(sameNames).toHaveLength(2);
+  const sameNames = routes.filter(({ path }) => /^\/banovce-nad-bebravou\/2026\/kandidat\/milan-duracka-[1-3]\/$/u.test(path))
+    .map(({ path }) => metadata.get(path)!);
+  expect(sameNames).toHaveLength(3);
   expect(sameNames.map(entry => entry.title).join(' ')).toContain('primátor');
   expect(sameNames.map(entry => entry.title).join(' ')).toContain('MsZ');
+  expect(sameNames.map(entry => entry.title).join(' ')).toContain('Ing. Milan ĎURAČKA');
 }, 30_000);

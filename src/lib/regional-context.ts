@@ -2,8 +2,10 @@ import { listPublishedElectionContexts, type ElectionContext } from './load-guid
 import type { District, GuideData } from './schemas';
 import type { AdministrativeDistrict } from './administrative-districts';
 import regionalDistrictMap2026 from '../../research/administrative-districts-2026-regional-map.json' with { type: 'json' };
-// Captures published profile routes from commit f055252 and pins subsequent shared identities.
-import canonicalProfilePaths from '../data/profile-canonical-paths.json' with { type: 'json' };
+// Published paths are assigned once per identity, including numeric disambiguators.
+import registeredProfilePaths from '../data/profile-canonical-paths.json' with { type: 'json' };
+
+const canonicalProfilePaths: Readonly<Record<string, string>> = registeredProfilePaths;
 
 export interface RegionalElectionContext {
   kind: 'regional';
@@ -128,7 +130,7 @@ export function assembleRegionalContext(contexts: ElectionContext[]): RegionalEl
     snapshotDate, basePath: `/${first.regionSlug}/${first.year}/`,
     citySlugs: [...new Set(published.map((context) => context.citySlug))].sort(),
     comparisonCandidateIds: merged.candidates.filter((candidate) => candidateIds.has(candidate.id) ||
-      (canonicalProfilePaths as Record<string, string>)[`${first.year}/${first.regionSlug}/${candidate.id}`]?.startsWith(`/${first.regionSlug}/${first.year}/`))
+      canonicalProfilePaths[`${first.year}/${first.regionSlug}/${candidate.id}`]?.startsWith(`/${first.regionSlug}/${first.year}/`))
       .map((candidate) => candidate.id),
     data: {
       candidates: merged.candidates.filter((row) => candidateIds.has(row.id)), candidacies,
@@ -159,7 +161,7 @@ export async function listPublishedRegionalContexts(): Promise<RegionalElectionC
 export function candidateProfilePath(context: ProfilePageContext, candidateId: string): string {
   const candidate = context.data.candidates.find((row) => row.id === candidateId);
   if (!candidate) throw new Error(`Unknown candidate: ${candidateId}`);
-  const registeredPath = (canonicalProfilePaths as Record<string, string>)[`${context.year}/${context.regionSlug}/${candidateId}`];
+  const registeredPath = canonicalProfilePaths[`${context.year}/${context.regionSlug}/${candidateId}`];
   if (registeredPath) return registeredPath;
   const regional = context.data.candidacies.some((row) => row.candidateId === candidateId && row.electionId === 'region-chair');
   const base = regional ? `/${context.regionSlug}/${context.year}/` : context.basePath;
@@ -221,6 +223,8 @@ export function publishedProfileRoutes(contexts: ElectionContext[]) {
   const regions = regionalContexts(published);
   const result = [] as Array<{ context: ProfilePageContext; candidateId: string; slug: string; path: string; routeSlug: string }>;
   for (const identity of identities.values()) {
+    const slug = /\/kandidat\/([a-z0-9]+(?:-[a-z0-9]+)*)\/$/u.exec(identity.path)?.[1];
+    if (!slug) throw new Error(`Invalid canonical profile path: ${identity.path}`);
     const region = regions.find((row) => identity.path.startsWith(row.basePath) && row.year === identity.contexts[0]!.year);
     if (region) {
       // An explicitly registered regional URL can also own a shared council profile.
@@ -231,16 +235,16 @@ export function publishedProfileRoutes(contexts: ElectionContext[]) {
       const profileContext = merged ? { ...region, data: merged.data } : region;
       const candidate = profileContext.data.candidates.find((row) => row.id === identity.candidateId);
       if (!candidate) throw new Error(`Missing regional profile: ${identity.candidateId}`);
-      if (`${region.basePath}kandidat/${candidate.slug}/` !== identity.path) throw new Error(`Invalid canonical profile path: ${identity.path}`);
-      result.push({ context: profileContext, candidateId: candidate.id, slug: candidate.slug, path: identity.path, routeSlug: region.regionSlug });
+      if (`${region.basePath}kandidat/${slug}/` !== identity.path) throw new Error(`Invalid canonical profile path: ${identity.path}`);
+      result.push({ context: profileContext, candidateId: candidate.id, slug, path: identity.path, routeSlug: region.regionSlug });
       continue;
     }
     const owner = identity.contexts.find((context) => identity.path.startsWith(context.basePath));
     if (!owner) throw new Error(`Missing canonical profile city: ${identity.path}`);
     const candidate = owner.data.candidates.find((row) => row.id === identity.candidateId)!;
-    if (`${owner.basePath}kandidat/${candidate.slug}/` !== identity.path) throw new Error(`Invalid canonical profile path: ${identity.path}`);
+    if (`${owner.basePath}kandidat/${slug}/` !== identity.path) throw new Error(`Invalid canonical profile path: ${identity.path}`);
     result.push({ context: mergeCandidateContexts(owner, identity.contexts, candidate.id), candidateId: candidate.id,
-      slug: candidate.slug, path: identity.path, routeSlug: owner.citySlug });
+      slug, path: identity.path, routeSlug: owner.citySlug });
   }
   if (new Set(result.map((route) => route.path)).size !== result.length) throw new Error('Duplicate profile route');
   return result;

@@ -90,13 +90,14 @@ try {
     assert(response.body.includes(`href="https://ovolbach.sk${route}"`), `${route}: canonical missing`);
   }
   const joinedProfiles = JSON.parse(await readFile('research/kosice-region1-three-existing-identities-2026.json', 'utf8')) as {
-    persons: Array<{ aliasPath: string; canonicalPath: string; sharedCandidateBefore: { id: string } }>;
+    persons: Array<{ aliasPath: string; sharedCandidateBefore: { id: string } }>;
   };
   const publishedPaths = new Set(profileRoutes.map((route) => route.path));
   for (const person of joinedProfiles.persons) {
     assert(!publishedPaths.has(person.aliasPath), `${person.aliasPath}: alias must not generate a competing canonical page`);
-    const isPublished = publishedPaths.has(person.canonicalPath);
-    if (!isPublished) {
+    const canonicalPath = profileRoutes.find(({ candidateId, context }) => context.year === 2026
+      && context.regionSlug === 'kosicky-kraj' && candidateId === person.sharedCandidateBefore.id)?.path;
+    if (!canonicalPath) {
       assert.equal((await get(person.aliasPath)).status, 404, `${person.aliasPath}: unpublished alias must not expose a profile`);
       continue;
     }
@@ -104,16 +105,16 @@ try {
       const uri = `${person.aliasPath.slice(0, -1)}${suffix}${query}`;
       const response = await get(uri, host);
       assert.equal(response.status, 301, `${host}${uri}`);
-      assert.equal(response.location, `${host.startsWith('www.') ? 'https://ovolbach.sk' : ''}${person.canonicalPath}${query}`, `${host}${uri}`);
+      assert.equal(response.location, `${host.startsWith('www.') ? 'https://ovolbach.sk' : ''}${canonicalPath}${query}`, `${host}${uri}`);
       checks++;
     }
-    const target = await get(person.canonicalPath);
-    assert.equal(target.status, 200, person.canonicalPath);
-    assert(target.body.includes(`data-candidate-id="${person.sharedCandidateBefore.id}"`), `${person.canonicalPath}: candidate identity missing`);
+    const target = await get(canonicalPath);
+    assert.equal(target.status, 200, canonicalPath);
+    assert(target.body.includes(`data-candidate-id="${person.sharedCandidateBefore.id}"`), `${canonicalPath}: candidate identity missing`);
     const canonicalTags = [...target.body.matchAll(/<link\b[^>]*>/giu)].map((match) => match[0])
       .filter((tag) => /(?:^|\s)rel\s*=\s*["']canonical["']/iu.test(tag));
-    assert.equal(canonicalTags.length, 1, `${person.canonicalPath}: expected one canonical link`);
-    assert(canonicalTags[0]!.includes(`href="https://ovolbach.sk${person.canonicalPath}"`), `${person.canonicalPath}: canonical href mismatch`);
+    assert.equal(canonicalTags.length, 1, `${canonicalPath}: expected one canonical link`);
+    assert(canonicalTags[0]!.includes(`href="https://ovolbach.sk${canonicalPath}"`), `${canonicalPath}: canonical href mismatch`);
   }
   for (const route of ['/martin/2026/kandidat/not-a-candidate/', '/zilinsky-kraj/2026/kandidat/not-a-candidate/', '/neexistuje/2026/kandidat/anna-belousovova/']) {
     assert.equal((await get(route)).status, 404, route);

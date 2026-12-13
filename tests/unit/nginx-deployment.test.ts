@@ -111,9 +111,9 @@ describe.skipIf(!nginxBin)('deployed nginx routing', () => {
   it('redirects merged candidate aliases only when the canonical page exists', async () => {
     const base = `http://127.0.0.1:${port}`;
     const aliases: Array<[string, string]> = [
-      ['/kosicky-kraj/2026/kandidat/marek-komora-draft-ksk-region-council-1-15/', '/kosicky-kraj/2026/kandidat/marek-komora-draft-ksk-kosice-stare-mesto-marek-komora/'],
-      ['/kosicky-kraj/2026/kandidat/juraj-mazak-draft-ksk-region-council-1-24/', '/kosicky-kraj/2026/kandidat/juraj-mazak-draft-ksk-kosice-sidlisko-tahanovce-juraj-mazak/'],
-      ['/kosicky-kraj/2026/kandidat/jozef-pribula-draft-ksk-region-council-1-31/', '/kosicky-kraj/2026/kandidat/jozef-pribula-draft-ksk-kosice-stare-mesto-jozef-pribula/'],
+      ['/kosicky-kraj/2026/kandidat/marek-komora-draft-ksk-region-council-1-15/', '/kosicky-kraj/2026/kandidat/marek-komora/'],
+      ['/kosicky-kraj/2026/kandidat/juraj-mazak-draft-ksk-region-council-1-24/', '/kosicky-kraj/2026/kandidat/juraj-mazak/'],
+      ['/kosicky-kraj/2026/kandidat/jozef-pribula-draft-ksk-region-council-1-31/', '/kosicky-kraj/2026/kandidat/jozef-pribula/'],
     ];
     for (const [oldPath, target] of aliases) {
       const missing = await fetch(`${base}${oldPath}`, { redirect: 'manual' });

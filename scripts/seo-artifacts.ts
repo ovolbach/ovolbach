@@ -10,13 +10,13 @@ function fail(file: string, message: string): void {
   errors.push(`${file}: ${message}`);
 }
 
-async function htmlFiles(dir: string): Promise<string[]> {
+async function outputFiles(dir: string): Promise<string[]> {
   const entries = await readdir(dir, { withFileTypes: true });
-  const nested = await Promise.all(entries.map(async (entry) => {
+  const nested = await Promise.all(entries.map((entry) => {
     const path = join(dir, entry.name);
-    return entry.isDirectory() ? htmlFiles(path) : path.endsWith('.html') ? [path] : [];
+    return entry.isDirectory() ? outputFiles(path) : [path];
   }));
-  return nested.flat().sort();
+  return nested.flat();
 }
 
 function attribute(tag: string, name: string): string | undefined {
@@ -46,7 +46,12 @@ function routeFor(file: string): string {
 
 async function main(): Promise<void> {
   if (process.argv[2] && process.argv[2] !== '--check') throw new Error(`Unknown mode: ${process.argv[2]}`);
-  const files = await htmlFiles(outputDir);
+  const output = await outputFiles(outputDir);
+  const files = output.filter((file) => file.endsWith('.html')).sort();
+  const routes = new Set(files.map(routeFor));
+  const assets = new Set(output.map((file) => `/${relative(outputDir, file).split(sep).join('/')}`));
+  const linksChecked = new Set<string>();
+  const candidateLinks = new Set<string>();
   const titles = new Map<string, string>();
   const descriptions = new Map<string, string>();
   const canonicals: string[] = [];
@@ -57,6 +62,20 @@ async function main(): Promise<void> {
     const route = routeFor(file);
     const html = await readFile(file, 'utf8');
     const label = relative(outputDir, file).split(sep).join('/');
+    for (const tag of tags(html, 'a')) {
+      const href = attribute(tag, 'href');
+      if (!href || href.startsWith('#')) continue;
+      const target = new URL(href, `${origin}${route}`);
+      if (target.origin !== origin) continue;
+      const pathname = target.pathname;
+      linksChecked.add(pathname);
+      if (pathname.includes('/kandidat/')) {
+        candidateLinks.add(pathname);
+        if (!routes.has(pathname)) fail(label, `missing candidate page ${pathname}`);
+      } else if (!routes.has(pathname) && !assets.has(pathname)) {
+        fail(label, `missing internal link target ${pathname}`);
+      }
+    }
     const title = html.match(/<title>([^<]*)<\/title>/iu)?.[1];
     const description = meta(html, 'name', 'description');
     const h1Count = [...html.matchAll(/<h1\b/giu)].length;
@@ -152,7 +171,7 @@ async function main(): Promise<void> {
   const sitemap = await readFile(sitemapPath, 'utf8').catch(() => '');
   const found = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/gu)].map((match) => match[1]);
   if (found.length !== urls.length || found.some((url, index) => url !== urls[index])) throw new Error('sitemap.xml does not match indexable canonical HTML pages');
-  console.log(`SEO audit passed: ${urls.length} canonical indexable pages, ${comparisonPageCount} noindex comparison tool(s), 1 noindex 404`);
+  console.log(`SEO audit passed: ${urls.length} canonical indexable pages, ${comparisonPageCount} noindex comparison tool(s), 1 noindex 404, ${linksChecked.size} internal link targets (${candidateLinks.size} candidate profiles)`);
 }
 
 main().catch((error: unknown) => {
