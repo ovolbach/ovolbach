@@ -63,6 +63,8 @@ test('mobile comparison exposes semantic candidate and field labels without desk
 test('voting guide states four ballots and official selection limits', async ({ page }) => {
   await page.goto(`${BASE}ako-volit/`);
 
+  await expect(page.locator('[data-archived-election]')).toContainText('voľby sa uskutočnili 24. 10. 2026');
+  await expect(page.locator('[data-guide-ballot-info]')).toContainText('voliči dostali');
   await expect(page.getByText('4 hlasovacie lístky', { exact: true })).toBeVisible();
   await expect(page.locator('[data-guide-ballot-info]').getByRole('link', { name: 'Zdroj' }).first()).toBeVisible();
   await expect(page.getByText('1 hlas pre primátora mesta Liptovský Mikuláš')).toBeVisible();

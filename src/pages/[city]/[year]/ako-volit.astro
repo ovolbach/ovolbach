@@ -2,6 +2,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import SourceLink from '../../../components/SourceLink.astro';
 import { pollingGroupsForContext } from '../../../lib/polling-groups';
+import { isElectionPast } from '../../../lib/election-time';
 import { listPublishedElectionContexts, type ElectionContext } from '../../../lib/load-guide-data';
 
 export async function getStaticPaths() {
@@ -17,6 +18,8 @@ const regionalDistrict = data.districts.find((item) => item.id === context.regio
 const cityDistricts = data.districts.filter((item) => item.kind === 'city').sort((a, b) => a.number - b.number);
 const cityCouncil = election('city-council');
 const mayor = election('mayor');
+const archived = isElectionPast(mayor.electionDate);
+const electionDateLabel = new Intl.DateTimeFormat('sk-SK', { timeZone: 'UTC', day: 'numeric', month: 'numeric', year: 'numeric' }).format(new Date(`${mayor.electionDate}T12:00:00Z`));
 const regionChair = election('region-chair');
 const regionCouncil = election('region-council');
 const ballotCount = data.elections.length;
@@ -27,7 +30,8 @@ const { cityWide: cityWidePolling, groups: pollingGroups } = pollingGroupsForCon
 <BaseLayout title={`Ako voliť | ${context.cityName} ${context.year} | ovolbach.sk`} description={`Praktický prehľad hlasovacích lístkov v meste ${context.cityName} v roku ${context.year}.`} context={context} breadcrumbs={[{ label: 'Mestá, kraje a roky', href: '/' }, { label: `${context.cityName} ${context.year}`, href: context.basePath }, { label: 'Ako voliť', href: `${context.basePath}ako-volit/` }]}>
   <article class="voting-guide">
     <h1>Ako voliť</h1>
-    <p data-guide-ballot-info>V týchto súbežných voľbách dostanete <strong>{ballotCount} hlasovacie lístky</strong>.<SourceLink recordId="guide-ballot-info" sourceIds={ballotSummarySourceIds} sources={data.sources} /></p>
+    {archived && <p data-archived-election>Archív: voľby sa uskutočnili {electionDateLabel}. Nasledujúce informácie opisujú hlasovanie v týchto voľbách.</p>}
+    <p data-guide-ballot-info>{archived ? 'V týchto súbežných voľbách voliči dostali ' : 'V týchto súbežných voľbách dostanete '}<strong>{ballotCount} hlasovacie lístky</strong>.<SourceLink recordId="guide-ballot-info" sourceIds={ballotSummarySourceIds} sources={data.sources} /></p>
     <ol>
       <li data-guide-ballot>
         <h2>{mayor.title.sk}</h2>
@@ -47,14 +51,14 @@ const { cityWide: cityWidePolling, groups: pollingGroups } = pollingGroupsForCon
       </li>
       <li data-guide-ballot>
         <h2>{regionCouncil.title.sk}</h2>
-        <p>Vo volebnom obvode č. {regionalDistrict.number} môžete označiť najviac {regionalDistrict.seats} kandidátov.</p>
+        <p>Vo volebnom obvode č. {regionalDistrict.number} {archived ? 'mohli voliči označiť' : 'môžete označiť'} najviac {regionalDistrict.seats} kandidátov.</p>
         <SourceLink recordId="guide-region-council" sourceIds={[...regionCouncil.sourceIds, ...regionalDistrict.sourceIds]} sources={data.sources} />
       </li>
     </ol>
     <p>Oficiálne materiály vedú voľbu primátora mesta {context.cityName} a osobitné mestské volebné obvody pre voľby do mestského zastupiteľstva.<SourceLink recordId="guide-city-structure" sourceIds={[...mayor.sourceIds, ...cityDistricts.flatMap((district) => district.sourceIds)]} sources={data.sources} /></p>
     <section aria-labelledby="polling-places">
       <h2 id="polling-places">Volebné miestnosti</h2>
-      <p>Vyhľadajte svoju ulicu alebo mestskú časť v rozpise okrskov.</p>
+      <p>{archived ? 'Rozpis volebných okrskov a miestností pre tieto voľby.' : 'Vyhľadajte svoju ulicu alebo mestskú časť v rozpise okrskov.'}</p>
       {cityWidePolling && <p data-polling-limitation>
         Priradenie okrskov k mestským volebným obvodom nebolo potvrdené. Úplný mestský rozpis uvádzame podľa ulíc a územia.
         {context.citySlug === 'martin' ? ' Pre voličov s trvalým pobytom iba na mesto Martin je pripojené osobitné oficiálne oznámenie. Overené 3. 10. 2026.' : ' Overené 14. 10. 2026.'}
