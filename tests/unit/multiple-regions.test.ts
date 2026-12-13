@@ -3,7 +3,7 @@ import { listPublishedElectionContexts, loadElectionContext } from '../../src/li
 import { assembleRegionalContext, candidateProfilePath, publishedProfileRoutes, regionalContexts } from '../../src/lib/regional-context';
 import { getRegionalChairBallot } from '../../src/lib/selectors';
 
-const zilina = (await listPublishedElectionContexts()).filter((row) => row.regionSlug === 'zilinsky-kraj' && row.year === 2026);
+const zilina = (await listPublishedElectionContexts()).filter((row) => row.regionSlug === 'zilinsky-kraj' && row.year === 2026 && !row.partialResearch);
 const presov = await Promise.all(['poprad', 'presov'].map(async (citySlug) => ({
   ...await loadElectionContext({ citySlug, year: 2026 }), status: 'published' as const,
 })));

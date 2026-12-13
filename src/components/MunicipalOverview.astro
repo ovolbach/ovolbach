@@ -1,22 +1,26 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import CitywideElectionLinks from './CitywideElectionLinks.astro';
 import BallotSection from './BallotSection.astro';
 import DistrictSelector from './DistrictSelector.astro';
 import SourceLink from './SourceLink.astro';
 import ComparisonSelection from './ComparisonSelection.astro';
 import type { ElectionContext } from '../lib/load-guide-data';
-import { getBallotsForDistrict } from '../lib/selectors';
+import { getBallotsForDistrict, getRegionalCouncilBallots } from '../lib/selectors';
 import { getCityDistrictUrlMappings } from '../lib/district-url';
 
-interface Props { context: ElectionContext; }
-const { context } = Astro.props;
+interface Props { context: ElectionContext; parent?: ElectionContext | undefined; }
+const { context, parent } = Astro.props;
 const data = context.data;
 const districtMappings = getCityDistrictUrlMappings(data.districts);
 const districtsById = new Map(data.districts.map((district) => [district.id, district]));
 const commonBallots = getBallotsForDistrict(data, districtMappings[0]!.internalId, context.regionalDistrictId)
   .filter((ballot) => ballot.election.id !== 'city-council');
 const mayorBallots = commonBallots.filter((ballot) => ballot.election.id === 'mayor');
-const regionalBallots = commonBallots.filter((ballot) => ballot.election.id !== 'mayor');
+const regionalBallots = [
+  ...commonBallots.filter((ballot) => ballot.election.id === 'region-chair'),
+  ...getRegionalCouncilBallots(data, districtMappings[0]!.internalId, context.municipalityRegionalDistrictIds ?? [context.regionalDistrictId]),
+];
 ---
 
 <BaseLayout
@@ -31,7 +35,7 @@ const regionalBallots = commonBallots.filter((ballot) => ballot.election.id !== 
   <DistrictSelector mappings={districtMappings} action={context.basePath} />
   <ComparisonSelection basePath={context.basePath} />
   {mayorBallots.length > 0 && <section>
-    <h2>Celomestský hlasovací lístok</h2>
+    <h2>{context.cityPartName ? 'Hlasovací lístok pre starostu mestskej časti' : 'Celomestský hlasovací lístok'}</h2>
     {mayorBallots.map((ballot) => (
       <BallotSection ballot={ballot} sources={data.sources} headingLevel="h3" context={context} />
     ))}
@@ -51,6 +55,7 @@ const regionalBallots = commonBallots.filter((ballot) => ballot.election.id !== 
       </section>
     })}
   </div>
+  <CitywideElectionLinks context={context} parent={parent} />
   {regionalBallots.length > 0 && <section>
     <h2>Krajské hlasovacie lístky</h2>
     {regionalBallots.map((ballot) => (

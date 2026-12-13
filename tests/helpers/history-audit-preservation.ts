@@ -2,13 +2,25 @@ import { readFileSync } from 'node:fs';
 
 type Row = { id: string; candidateId?: string; [key: string]: unknown };
 export type AuditedChange = { path: string; id: string; beforeIndex: number | null; before: Row | null; after: Row | null };
+const national = JSON.parse(readFileSync(new URL('../../research/2026-national-publication-approvals.json', import.meta.url), 'utf8')).changesToPreviousPublication;
 const audit = JSON.parse(readFileSync(new URL('../../research/four-cities-history-2000-recheck.json', import.meta.url), 'utf8'));
 
-export function restoreAuditedRecords<T extends { id: string; candidateId?: string }>(path: string, records: T[], changes: AuditedChange[] = audit.recordChanges): T[] {
+export function restoreAuditedRecords<T extends { id: string; candidateId?: string }>(
+  path: string, records: T[], changes?: AuditedChange[],
+): T[] {
+  if (changes) return restoreRecords(path, records, changes);
+  const previous = restoreRecords(path, records, national.records);
+  return restoreRecords(path, previous, historicChanges);
+}
+
+const historicChanges: AuditedChange[] = audit.recordChanges
+  .map((change: AuditedChange) => ({ ...change, path: `src/data/${change.path}` }));
+
+function restoreRecords<T extends { id: string; candidateId?: string }>(path: string, records: T[], changes: AuditedChange[]): T[] {
   const candidateIds = new Set(records.map((row) => row.candidateId).filter((id) => typeof id === 'string'));
   const applicable = changes.filter((change) => {
     const candidateId = (change.after ?? change.before)?.candidateId;
-    return `src/data/${change.path}` === path && (candidateId === undefined || candidateIds.has(candidateId));
+    return change.path === path && (candidateId === undefined || candidateIds.has(candidateId));
   });
   for (const change of applicable) {
     const current = records.find((row) => row.id === change.id);
@@ -28,12 +40,18 @@ export function restoreAuditedRecords<T extends { id: string; candidateId?: stri
 }
 
 export function restoreAuditedFile(path: string, raw: string): string {
+  const nationalConfig = national.configs.find((row: { path: string }) => row.path === path);
+  if (nationalConfig) {
+    const config = JSON.parse(raw);
+    if (config.snapshotDate !== nationalConfig.after) throw new Error(`${path}: unaudited snapshot date`);
+    raw = JSON.stringify({ ...config, snapshotDate: nationalConfig.before }, null, 2) + '\n';
+  }
   const configChange = (audit.configChanges ?? []).find((row: { path: string }) => `src/data/${row.path}` === path);
   if (configChange) {
     if (JSON.stringify(JSON.parse(raw)) !== JSON.stringify(configChange.after)) throw new Error(`${path}: unaudited config value`);
     if (JSON.stringify(JSON.parse(configChange.beforeRaw)) !== JSON.stringify(configChange.before)) throw new Error(`${path}: inconsistent original bytes`);
     return configChange.beforeRaw;
   }
-  const applicable = audit.recordChanges.some((row: AuditedChange) => `src/data/${row.path}` === path);
+  const applicable = [...historicChanges, ...national.records].some((row: AuditedChange) => row.path === path);
   return applicable ? JSON.stringify(restoreAuditedRecords(path, JSON.parse(raw)), null, 2) + '\n' : raw;
 }

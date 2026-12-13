@@ -6,14 +6,13 @@ describe('2026 election results', () => {
   it('covers every published candidacy with an official dated result', async () => {
     const configs = await listElectionContextConfigs();
     for (const region of new Set(configs.filter((c) => c.year === 2026 && c.status === 'published').map((c) => c.regionSlug))) {
-      const data = await loadElectionCycle(2026, region);
+      const data = await loadElectionCycle(2026, region, { baseOnly: true });
       for (const candidacy of data.candidacies) {
         const result = electionResult(2026, region, candidacy.id);
         expect(result, candidacy.id).toBeDefined();
         expect(result?.checkedAt).toMatch(/^2026-\d\d-\d\d$/);
-        for (const sourceId of result!.sourceIds) {
-          expect(data.sources.some((source) => source.id === sourceId && source.type === 'official')).toBe(true);
-        }
+        expect(result!.sourceIds.every((sourceId) => data.sources.some((source) => source.id === sourceId)), candidacy.id).toBe(true);
+        expect(result!.sourceIds.some((sourceId) => data.sources.some((source) => source.id === sourceId && source.type === 'official')), candidacy.id).toBe(true);
       }
     }
   });

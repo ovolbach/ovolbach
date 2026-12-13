@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { getFinanceDuties, reportDeadline } from '../../src/lib/campaign-finance';
+import { getFinanceDuties, reportAvailabilityText, reportDeadline } from '../../src/lib/campaign-finance';
 import { loadGuideData } from '../../src/lib/load-guide-data';
 import { validateDataset } from '../../src/lib/validate-dataset';
 import { makeGuideData } from '../fixtures/guide-data';
@@ -32,6 +32,11 @@ describe('campaign finance legal duties', () => {
     expect(getFinanceDuties({ ...facts, headCandidacies: [{ ...head, population: 5000 }], otherCandidacies: 'exhaustive', ownExpenses: 'yes' })).toEqual({ account: 'not_required', report: 'not_required' });
     expect(getFinanceDuties({ ...facts, headCandidacies: [{ ...head, population: 5001 }], ownExpenses: 'yes' }).account).toBe('required');
     expect(getFinanceDuties({ ...facts, headCandidacies: [{ ...head, population: 5000 }, { office: 'region-chair', locality: 'ŽSK', independent: false, sourceIds: ['source-1'] }], ownExpenses: 'yes' })).toEqual({ account: 'required', report: 'required' });
+  });
+  it('anchors report availability to the actual verification date on both sides of the deadline', () => {
+    expect(reportAvailabilityText('2026-10-03', '2026-11-23')).toBe('K dátumu overenia 2026-10-03 lehota ešte neuplynula; odkaz na správu nebol overený.');
+    expect(reportAvailabilityText('2026-11-23', '2026-11-23')).toBe('K dátumu overenia 2026-11-23 lehota ešte neuplynula; odkaz na správu nebol overený.');
+    expect(reportAvailabilityText('2026-11-24', '2026-11-23')).toBe('Odkaz na správu nemáme overený k 2026-11-24.');
   });
   it('calculates thirty calendar days after the election across month and year boundaries', () => {
     expect(reportDeadline('2026-10-24')).toBe('2026-11-23');
@@ -82,7 +87,7 @@ describe('finance release data', () => {
     const row = data.campaignFinance[0]!;
     expect(validateDataset({ ...data, campaignFinance: [{ ...row, partyIds: [] }, ...data.campaignFinance.slice(1)] }, 'release').map((issue) => issue.code)).toContain('missing_finance_nomination');
     const context = await loadElectionContext({ citySlug: 'liptovsky-mikulas', year: 2026 });
-    expect(() => assembleElectionContext({ ...data, campaignFinance: [{ ...row, checkedAt: '2026-10-16' }, ...data.campaignFinance.slice(1)] }, context)).toThrow('Finance verification exceeds snapshot');
+    expect(() => assembleElectionContext({ ...data, campaignFinance: [{ ...row, checkedAt: '2026-12-14' }, ...data.campaignFinance.slice(1)] }, context)).toThrow('Finance verification exceeds snapshot');
   });
   it('keeps account evidence and legal exemption independent, allowing voluntary council accounts', () => {
     const data = makeGuideData();

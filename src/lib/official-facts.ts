@@ -3,7 +3,7 @@ import { getCandidateProfile } from './selectors';
 import { resolveRecordSources } from './source-links';
 
 export function affiliationLabel(candidacy: Candidacy): string {
-  return [candidacy.independent ? 'Nezávislý kandidát' : '', ...candidacy.affiliations].filter(Boolean).join('; ');
+  return [candidacy.independent ? (candidacy.independentLabel ?? 'Nezávislý kandidát') : '', ...candidacy.affiliations].filter(Boolean).join('; ');
 }
 
 export function getOfficialCandidacies(data: GuideData, candidateId: string) {

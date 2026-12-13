@@ -1,6 +1,6 @@
 # O voľbách
 
-[ovolbach.sk](https://ovolbach.sk) je otvorený, zdrojovaný a politicky neutrálny volebný sprievodca. Dátové sady pokrývajú komunálne a krajské voľby 2026 v Banskej Bystrici, Dolnom Kubíne, Liptovskom Mikuláši, Martine, Nitre, Poprade, Prešove, Ružomberku, Trenčíne, Trnave a Žiline. Jeden web môže publikovať ďalšie mestá aj roky; staršie roky zostávajú v archíve.
+[ovolbach.sk](https://ovolbach.sk) je otvorený, zdrojovaný a politicky neutrálny volebný sprievodca. Vydanie pre rok 2026 pokrýva 71 sídel všetkých 79 okresov, 39 mestských častí Bratislavy a Košíc a všetkých osem krajov. Pre každý zverejnený kontext sprístupňuje úradné kandidatúry a výsledky. Staršie roky zostávajú v archíve.
 
 Web nehodnotí kandidátov a neposkytuje volebné odporúčania. Verejné tvrdenia oddeľuje podľa typu, pripája k nim zdroje a uvádza dátum kontroly. Otázky, opravy a žiadosti o odstránenie údajov posielajte na [info@ovolbach.sk](mailto:info@ovolbach.sk).
 
@@ -88,7 +88,9 @@ Najdôležitejšie dátové súbory cyklu:
 | `campaign-finance.json` | právne povinnosti, účty a hranice overenia financovania každého kandidáta |
 | `campaign-finance-parties.json` | spoločné záznamy účtov a správ nominujúcich politických strán |
 
-Schémy, väzby a redakčné obmedzenia sú definované v `src/lib/schemas.ts` a `src/lib/validate-dataset.ts`. Publikovať možno iba kontext s ôsmimi záznamami pokrytia na kandidáta a bez stavu `pending`. Pri zmene dát zachovajte väzby na zdroje a presnú atribúciu citácií.
+Schémy, väzby a redakčné obmedzenia sú definované v `src/lib/schemas.ts` a `src/lib/validate-dataset.ts`. Úplne spracované kontexty majú osem záznamov pokrytia na osobu. Pri kontextoch s `partialResearch: true` sa vydáva overená kategória `basic` a osobitne schválené doplnky. Ich schválenia a kontrolné súčty zdrojových záznamov sú v [audite vydania](research/2026-national-publication-approvals.json). Do verejných dát patria iba overené záznamy. Pri zmene dát zachovajte väzby na zdroje a presnú atribúciu citácií.
+
+`npm run report:coverage` kontroluje verejný rozsah. Voľby `-- --include-drafts --summary` vykážu aj nezverejnené kategórie ako čakajúcu redakčnú prácu.
 
 Financovanie má samostatný záznam na osobu a cyklus; nemení osem výskumných kategórií. Povinnosť osobitného účtu závisí od kandidatúry, počtu obyvateľov a vlastného financovania. Verejná správa má samostatnú povinnosť: nulové výdavky samy osebe neoslobodzujú nezávislého kandidáta na predsedu kraja alebo na starostu či primátora obce nad 5 000 obyvateľov. Stranícky kandidát vedúci vlastnú kampaň podlieha § 6 ods. 17. Pred oslobodením treba overiť ďalšie kandidatúry mimo miestneho katalógu. Pri neúplnom overení zostáva podmienka výslovná.
 

@@ -39,7 +39,7 @@ describe('other candidates in the same elections', () => {
       expect(group.candidates.some((candidate) => candidate.candidateId === 'candidate-1')).toBe(false);
       expect(new Set(group.candidates.map((candidate) => candidate.candidateId)).size).toBe(group.candidates.length);
       const numbers = group.candidates.map((candidate) => candidate.ballotNumber);
-      expect(numbers).toEqual([...numbers].sort((a, b) => a - b));
+      expect(numbers).toEqual([...numbers].sort((a, b) => (a ?? Infinity) - (b ?? Infinity)));
     }
   });
 

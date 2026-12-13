@@ -44,7 +44,10 @@ test('finance distinguishes personal and coalition accounts and shows the source
   await expect(finance.locator('[data-party-account]')).toHaveCount(2);
   await expect(finance).toContainText('Domov národná strana');
   await expect(finance).toContainText('23. 11. 2026');
-  await expect(finance).toContainText('Lehota ešte neuplynula');
+  await expect(finance.locator('[data-finance-report-duty]')).toContainText('K dátumu overenia 2026-10-03 lehota ešte neuplynula; odkaz na správu nebol overený.');
+  const partyReports = finance.locator('.campaign-finance__parties li p').filter({ hasText: 'Správa strany:' });
+  await expect(partyReports).toHaveCount(3);
+  for (const report of await partyReports.all()) await expect(report).toContainText(/K dátumu overenia \d{4}-\d{2}-\d{2} lehota ešte neuplynula; odkaz na správu nebol overený\./);
   await expect(finance).toContainText('181/2014');
   await expect(finance).toContainText('§ 6 ods. 8');
   await expect(finance).toContainText('2026-10-03');
@@ -57,6 +60,9 @@ test('council duties remain explicit and the rechecked chair account is linked',
   await page.goto(profileFor('anna-belousovova'));
   await expect(page.locator('[data-campaign-finance] [data-personal-account]')).toHaveAttribute('href', 'https://ib.fio.sk/ib/transparent?a=2603546837');
   await expect(page.locator('[data-campaign-finance]')).toContainText('2026-10-04');
+  const republika = page.locator('.campaign-finance__parties li').filter({ has: page.getByText('Republika', { exact: true }) });
+  await expect(republika).toHaveCount(1);
+  await expect(republika).toContainText('K dátumu overenia 2026-10-03 lehota ešte neuplynula; odkaz na správu nebol overený.');
 });
 test('every profile includes finance without contacting bank or party sites', async ({ page, baseURL }) => {
   const externalRequests: string[] = [];

@@ -88,7 +88,7 @@ describe('four-city historical election recheck since 2000', () => {
     const cities = ['presov', 'poprad', 'martin', 'dolny-kubin', 'zilina', 'ruzomberok', 'liptovsky-mikulas'];
     const configs = (await listElectionContextConfigs()).filter((row) => cities.includes(row.citySlug));
     expect(configs).toHaveLength(7);
-    expect(configs.map((row) => row.snapshotDate)).toEqual(cities.map(() => '2026-10-15'));
+    expect(configs.map((row) => row.snapshotDate)).toEqual(cities.map(() => '2026-12-13'));
   });
   it('preserves the formally withdrawn 2010 Tomič candidacy without counting a participation', async () => {
     const { data } = await loadElectionContext({ citySlug: 'presov', year: 2026 });

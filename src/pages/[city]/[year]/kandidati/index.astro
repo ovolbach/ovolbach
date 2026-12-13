@@ -1,24 +1,37 @@
 ---
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import BallotSection from '../../../../components/BallotSection.astro';
+import CitywideElectionLinks from '../../../../components/CitywideElectionLinks.astro';
 import SourceLink from '../../../../components/SourceLink.astro';
 import ComparisonSelection from '../../../../components/ComparisonSelection.astro';
 import DistrictSelector from '../../../../components/DistrictSelector.astro';
 import { listPublishedElectionContexts, type ElectionContext } from '../../../../lib/load-guide-data';
-import { getBallotsForDistrict } from '../../../../lib/selectors';
+import { getBallotsForDistrict, getRegionalCouncilBallots } from '../../../../lib/selectors';
 import { getCityDistrictUrlMappings } from '../../../../lib/district-url';
 
 export async function getStaticPaths() {
-  return (await listPublishedElectionContexts()).map((context) => ({
-    params: { city: context.citySlug, year: String(context.year) }, props: { context },
+  const cities = await listPublishedElectionContexts();
+  return cities.map((context) => ({
+    params: { city: context.citySlug, year: String(context.year) }, props: { context,
+      parent: context.parentCitySlug ? cities.find((city) => city.citySlug === context.parentCitySlug
+        && city.regionSlug === context.regionSlug && city.year === context.year) : undefined },
   }));
 }
 
 const context = Astro.props.context as ElectionContext;
+const parent = Astro.props.parent as ElectionContext | undefined;
 const data = context.data;
 const districtMappings = getCityDistrictUrlMappings(data.districts);
 const districtsById = new Map(data.districts.map((district) => [district.id, district]));
-const commonBallots = getBallotsForDistrict(data, districtMappings[0]!.internalId, context.regionalDistrictId).filter((ballot) => ballot.election.id !== 'city-council');
+const regionalDistrictIds = context.regionalDistrictIds ?? [context.regionalDistrictId];
+const municipalityRegionalDistrictIds = context.municipalityRegionalDistrictIds ?? [context.regionalDistrictId];
+const municipalityRegionalDistricts = municipalityRegionalDistrictIds.map((id) => districtsById.get(id)!);
+const regionalBallots = getRegionalCouncilBallots(data, districtMappings[0]!.internalId, regionalDistrictIds);
+const commonBallots = [
+  ...getBallotsForDistrict(data, districtMappings[0]!.internalId, context.regionalDistrictId)
+    .filter((ballot) => ballot.election.id === 'mayor' || ballot.election.id === 'region-chair'),
+  ...regionalBallots,
+];
 ---
 
 <BaseLayout title={`Kandidáti | ${context.cityName} ${context.year} | ovolbach.sk`} description={`Oficiálne zoznamy kandidátov vo voľbách v meste ${context.cityName}.`} context={context} pageKind="collection" breadcrumbs={[{ label: 'Mestá, kraje a roky', href: '/' }, { label: `${context.cityName} ${context.year}`, href: context.basePath }, { label: 'Kandidáti', href: `${context.basePath}kandidati/` }]}>
@@ -32,10 +45,22 @@ const commonBallots = getBallotsForDistrict(data, districtMappings[0]!.internalI
     <button type="submit">Zobraziť voľby</button>
   </form>
   <DistrictSelector mappings={districtMappings} action={`${context.basePath}kandidati/`} />
+  {regionalBallots.length > municipalityRegionalDistrictIds.length && <p>
+    Prehľad obsahuje aj krajské volebné obvody mimo tejto samosprávy. Pre {context.cityName} platia: {municipalityRegionalDistricts.map((district) => district.name).join(', ')}.
+  </p>}
+  {regionalBallots.length > 1 && <form class="election-selector" data-regional-district-form>
+    <label for="regional-district">Krajský volebný obvod</label>
+    <select id="regional-district" name="krajsky-obvod" data-regional-district-select>
+      <option value="">Všetky krajské obvody</option>
+      {regionalBallots.map((ballot) => <option value={`region-${ballot.district!.number}`}>{ballot.district!.name}</option>)}
+    </select>
+    <button type="submit">Zobraziť obvod</button>
+  </form>}
   <ComparisonSelection basePath={context.basePath} />
+  <CitywideElectionLinks context={context} parent={parent} />
   <div class="candidate-catalogue">
     {commonBallots.map((ballot) => (
-      <div data-catalogue-election={ballot.election.id}>
+      <div data-catalogue-election={ballot.election.id} data-regional-district={ballot.district?.kind === 'region' ? `region-${ballot.district.number}` : undefined}>
         <BallotSection ballot={ballot} sources={data.sources} headingLevel="h2" context={context} />
       </div>
     ))}

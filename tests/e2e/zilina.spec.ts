@@ -8,7 +8,7 @@ const { data } = context;
 
 test('Žilina is discoverable and its ballots use its own districts and seat limits', async ({ page }) => {
   await page.goto('/');
-  await page.getByRole('link', { name: /Žilina.*2026/ }).click();
+  await page.getByRole('link', { name: 'Žilina — 2026', exact: true }).click();
   await expect(page).toHaveURL(/\/zilina\/2026\/$/);
   await page.goto(`${BASE}?obvod=district-6`);
   const district = page.locator('[data-district="2026-za-city-6"]');

@@ -106,8 +106,13 @@ test('regional comparison selects seven chair candidates without a city', async 
   await page.locator('[data-compare-candidate="candidate-90"]').check();
   await expect(page.locator('[data-comparison-output]')).toContainText('Martin KAPITULÍK');
   await expect(page.locator('[data-comparison-output]')).toContainText('Adam LUČANSKÝ');
-  await expect(page.locator('[data-comparison-output] [data-candidacy]')).toHaveCount(4);
-  await expect(page.locator('[data-comparison-output] [data-candidacy] h3')).toHaveText(Array(4).fill('Voľby predsedu Žilinského samosprávneho kraja'));
+  const expectedBallots = ['candidacy-104', 'candidacy-105', 'candidacy-candidate-89-city-council', 'candidacy-candidate-89-region-council', 'mt-region-council-6-28'].sort();
+  for (const layout of ['[data-comparison-table]', '[data-comparison-mobile]']) {
+    const ballots = page.locator(`${layout} [data-candidacy]`);
+    await expect(ballots).toHaveCount(5);
+    expect((await ballots.evaluateAll((rows) => rows.map((row) => row.getAttribute('data-candidacy')))).sort()).toEqual(expectedBallots);
+    await expect(ballots.locator('h3').filter({ hasText: 'Voľby predsedu Žilinského samosprávneho kraja' })).toHaveCount(2);
+  }
   await page.reload();
   await expect(page.locator('[data-compare-candidate="candidate-89"]')).toBeChecked();
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex,follow');

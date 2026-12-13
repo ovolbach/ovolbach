@@ -3,9 +3,11 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { SITE_TITLE } from '../config/site';
 import { listPublishedElectionContexts } from '../lib/load-guide-data';
 import { groupCityCatalogue } from '../lib/regional-context';
+import { districtPath, districtsForPublishedCities } from '../lib/administrative-districts';
 
 const contexts = await listPublishedElectionContexts();
 const regions = groupCityCatalogue(contexts);
+const districts = districtsForPublishedCities(contexts);
 const snapshotDate = contexts.map((context) => context.snapshotDate).sort().at(-1)!;
 ---
 
@@ -15,9 +17,17 @@ const snapshotDate = contexts.map((context) => context.snapshotDate).sort().at(-
   {regions.map((region) => (
     <section class="region-year-catalogue" aria-labelledby={`region-${region.regionSlug}-${region.year}`}>
       <h2 id={`region-${region.regionSlug}-${region.year}`}><a href={region.basePath}>{region.regionName} — {region.year}</a></h2>
+      {districts.some(({ city }) => city.regionSlug === region.regionSlug && city.year === region.year) && <>
+      <h3>Okresy</h3>
+      <ul class="district-year-catalogue">
+        {districts.filter(({ city }) => city.regionSlug === region.regionSlug && city.year === region.year)
+          .sort((a, b) => a.district.name.localeCompare(b.district.name, 'sk'))
+          .map(({ district, city }) => <li><a href={districtPath(district, city.year)}>Okres {district.name} — {city.year}</a></li>)}
+      </ul>
+      </>}
       <h3>Mestá</h3>
       <ul class="city-year-catalogue">
-        {region.cities.map((city) => <li><a href={city.basePath}>{city.cityName} — {city.year}</a></li>)}
+        {region.cities.filter((city) => !city.parentCitySlug).map((city) => <li><a href={city.basePath}>{city.cityName} — {city.year}</a></li>)}
       </ul>
     </section>
   ))}

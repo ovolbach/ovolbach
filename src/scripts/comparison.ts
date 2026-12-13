@@ -40,7 +40,7 @@ function officialFacts(candidacy: OfficialCandidacy): HTMLElement {
   article.append(element('h3', candidacy.election));
   const list = element('dl');
   const fields = [
-    ['Číslo na hlasovacom lístku', String(candidacy.ballotNumber)],
+    ['Číslo na hlasovacom lístku', candidacy.ballotNumber?.toString()],
     ['Vek', `${candidacy.ageAtElection} rokov`],
     ['Povolanie', candidacy.occupationOfficial],
     ['Volebný obvod', candidacy.district],
@@ -78,7 +78,8 @@ function content(target: HTMLElement, row: Row, labels: ComparisonPayload['cover
     target.append(article);
   });
   if (row.claims.length || row.candidacies.length) return;
-  const status = row.coverage?.status ?? 'pending';
+  const status = row.coverage?.status;
+  if (!status || status === 'pending') return;
   const paragraph = element('p', labels[status]);
   paragraph.className = 'coverage-status';
   paragraph.dataset.coverageStatus = status;
@@ -115,7 +116,8 @@ function table(selection: CandidateData[], payload: ComparisonPayload): HTMLElem
   head.append(header);
   result.append(head);
   const body = element('tbody');
-  payload.categories.forEach((category, index) => {
+  payload.categories.forEach((category) => {
+    if (!selection.some((entry) => entry.rows.some((row) => row.category === category.id))) return;
     const tr = element('tr');
     tr.dataset.comparisonRow = '';
     const th = element('th', category.title);
@@ -124,7 +126,8 @@ function table(selection: CandidateData[], payload: ComparisonPayload): HTMLElem
     selection.forEach((entry) => {
       const td = element('td');
       td.dataset.candidate = entry.candidate.displayName;
-      content(td, entry.rows[index]!, payload.coverageLabels);
+      const row = entry.rows.find((row) => row.category === category.id);
+      if (row) content(td, row, payload.coverageLabels);
       tr.append(td);
     });
     body.append(tr);
@@ -137,7 +140,8 @@ function mobileCards(selection: CandidateData[], payload: ComparisonPayload): HT
   const section = element('section');
   section.className = 'comparison-mobile';
   section.dataset.comparisonMobile = '';
-  payload.categories.forEach((category, index) => {
+  payload.categories.forEach((category) => {
+    if (!selection.some((entry) => entry.rows.some((row) => row.category === category.id))) return;
     const card = element('section');
     card.className = 'comparison-card';
     card.dataset.comparisonRow = '';
@@ -145,7 +149,9 @@ function mobileCards(selection: CandidateData[], payload: ComparisonPayload): HT
     selection.forEach((entry) => {
       const dl = element('dl');
       const value = element('dd');
-      content(value, entry.rows[index]!, payload.coverageLabels);
+      const row = entry.rows.find((row) => row.category === category.id);
+      if (!row) return;
+      content(value, row, payload.coverageLabels);
       dl.append(element('dt', 'Kandidát'), element('dd', entry.candidate.displayName), element('dt', category.title), value);
       card.append(dl);
     });

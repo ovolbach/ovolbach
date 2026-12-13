@@ -3,7 +3,7 @@ import { resolveSourceLinks } from './source-links';
 
 const exactMethodologyExplanation = 'Web nehodnotí ani neodporúča kandidátov. Nepoužíva skóre, poradia, víťazov, odznaky, sentiment ani odporúčania; zobrazuje len oddeliteľné zdrojované údaje v rovnakých kategóriách.';
 
-const prohibitedLabel = /(?<![\p{L}\p{N}_])(?:best[\p{L}\p{N}_]*|worst[\p{L}\p{N}_]*|najlep[\p{L}\p{N}_]*|najhor[\p{L}\p{N}_]*|\u043b\u0443\u0447\u0448[\p{L}\p{N}_]*|\u0445\u0443\u0434\u0448[\p{L}\p{N}_]*|winner|winning|winners|víťaz[\p{L}\p{N}_]*|\u043f\u043e\u0431\u0435\u0434\u0438\u0442\u0435\u043b[\p{L}\p{N}_]*|summary|summaries|súhrn[\p{L}\p{N}_]*|zhrnut[\p{L}\p{N}_]*|\u0438\u0442\u043e\u0433[\p{L}\p{N}_]*|\u0440\u0435\u0437\u044e\u043c\u0435[\p{L}\p{N}_]*|recommend[\p{L}\p{N}_]*|odporúč[\p{L}\p{N}_]*|odporuc[\p{L}\p{N}_]*|\u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434[\p{L}\p{N}_]*|score[\p{L}\p{N}_]*|skóre|skore|rating[\p{L}\p{N}_]*|rank[\p{L}\p{N}_]*|poradie|rebríč[\p{L}\p{N}_]*|rebric[\p{L}\p{N}_]*|\u0440\u0435\u0439\u0442\u0438\u043d\u0433[\p{L}\p{N}_]*|\u043e\u0446\u0435\u043d\u043a[\p{L}\p{N}_]*|biograph[\p{L}\p{N}_]*|biografia[\p{L}\p{N}_]*|životopis[\p{L}\p{N}_]*|profile summary|profilov[ýy] súhrn|kandidátsk[yiý] súhrn)(?![\p{L}\p{N}_])/iu;
+const prohibitedLabel = /(?<![\p{L}\p{N}_])(?:best(?!ro(?![\p{L}\p{N}_]))[\p{L}\p{N}_]*|worst[\p{L}\p{N}_]*|najlep[\p{L}\p{N}_]*|najhor[\p{L}\p{N}_]*|\u043b\u0443\u0447\u0448[\p{L}\p{N}_]*|\u0445\u0443\u0434\u0448[\p{L}\p{N}_]*|winner|winning|winners|víťaz(?!ková(?![\p{L}\p{N}_]))[\p{L}\p{N}_]*|\u043f\u043e\u0431\u0435\u0434\u0438\u0442\u0435\u043b[\p{L}\p{N}_]*|summary|summaries|súhrn[\p{L}\p{N}_]*|zhrnut[\p{L}\p{N}_]*|\u0438\u0442\u043e\u0433[\p{L}\p{N}_]*|\u0440\u0435\u0437\u044e\u043c\u0435[\p{L}\p{N}_]*|recommend[\p{L}\p{N}_]*|odporúč[\p{L}\p{N}_]*|odporuc[\p{L}\p{N}_]*|\u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434[\p{L}\p{N}_]*|score[\p{L}\p{N}_]*|skóre|skore|rating[\p{L}\p{N}_]*|rank[\p{L}\p{N}_]*|poradie|rebríč[\p{L}\p{N}_]*|rebric[\p{L}\p{N}_]*|\u0440\u0435\u0439\u0442\u0438\u043d\u0433[\p{L}\p{N}_]*|\u043e\u0446\u0435\u043d\u043a[\p{L}\p{N}_]*|biograph[\p{L}\p{N}_]*|biografia[\p{L}\p{N}_]*|životopis[\p{L}\p{N}_]*|profile summary|profilov[ýy] súhrn|kandidátsk[yiý] súhrn)(?![\p{L}\p{N}_])/iu;
 function decodeEscapes(value: string): string {
   return value
     .replace(/\\u\{([\da-f]+)\}/giu, (_, code) => String.fromCodePoint(Number.parseInt(code, 16)))
@@ -198,7 +198,10 @@ export function findStaticSiteIssues(path: string, value: string, allowedImageUr
   const outputText = normalizedPath.startsWith('dist/') && normalizedPath.endsWith('.html')
     ? visibleHtmlText(editorialText)
     : sourceEditorialText(normalizedPath, editorialText);
-  if (!normalizedPath.startsWith('dist/pagefind/') && prohibitedLabel.test(normalizeStaticText(outputText))) issues.add('prohibited public label');
+  // The official Partizánske constituency notice lists this street between these two neighbours.
+  // Keep the exception contextual so labels such as ‘víťazná kandidátka’ remain prohibited.
+  const labelText = normalizeStaticText(outputText).replaceAll('športovcov, víťazná, železničná', 'športovcov, železničná');
+  if (!normalizedPath.startsWith('dist/pagefind/') && prohibitedLabel.test(labelText)) issues.add('prohibited public label');
   if (/(?:lang|hreflang)\s*=\s*["']ru\b|[\u0400-\u04ff]/u.test(value)) issues.add('Russian locale or UI');
 
   return [...issues].sort();

@@ -133,6 +133,18 @@ describe('buildCoverageReport', () => {
     ]);
   });
 
+  it('rejects duplicate category records only for candidates selected by the report', () => {
+    const other: Candidate = { ...baseCandidate, id: 'other', displayName: 'Other Candidate' };
+    const otherCoverage = coverage(other.id);
+    const data = makeGuideData({
+      candidates: [baseCandidate, other],
+      candidacies: [baseCandidacy, { ...baseCandidacy, id: 'other-ballot', candidateId: other.id, electionId: 'city-council' }],
+      researchCoverage: [...coverage(baseCandidate.id), ...otherCoverage, { ...otherCoverage[0]!, id: 'duplicate-other-basic' }],
+    });
+    expect(buildCoverageReport(data, { electionId: 'mayor' }).releaseReady).toBe(true);
+    expect(() => buildCoverageReport(data)).toThrow('Duplicate coverage records for candidate other, category basic');
+  });
+
   it('sorts rows by family name, given name, then id and marks completed coverage ready', () => {
     const adam: Candidate = { ...baseCandidate, id: 'a', givenName: 'Adam', familyName: 'Novak', displayName: 'Adam Novak' };
     const bea: Candidate = { ...baseCandidate, id: 'b', givenName: 'Bea', familyName: 'Novak', displayName: 'Bea Novak' };

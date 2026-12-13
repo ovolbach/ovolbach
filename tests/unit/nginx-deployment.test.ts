@@ -13,12 +13,13 @@ const nginxBin = process.env.NGINX_BIN;
 describe.skipIf(!nginxBin)('deployed nginx routing', () => {
   let prefix: string;
   let configPath: string;
+  let siteDir: string;
   let port: number;
   let serverProcess: ReturnType<typeof spawn>;
 
   beforeAll(async () => {
     prefix = await mkdtemp(path.join(tmpdir(), 'volbylm-nginx-test-'));
-    const siteDir = path.join(prefix, 'site');
+    siteDir = path.join(prefix, 'site');
     await mkdir(path.join(prefix, 'logs'));
     await mkdir(path.join(prefix, 'temp'));
     await mkdir(path.join(siteDir, 'foo'), { recursive: true });
@@ -105,6 +106,50 @@ describe.skipIf(!nginxBin)('deployed nginx routing', () => {
     });
     expect(response.status).toBe(301);
     expect(response.location).toBe('https://ovolbach.sk/foo/?x=1');
+  });
+
+  it('redirects merged candidate aliases only when the canonical page exists', async () => {
+    const base = `http://127.0.0.1:${port}`;
+    const aliases: Array<[string, string]> = [
+      ['/kosicky-kraj/2026/kandidat/marek-komora-draft-ksk-region-council-1-15/', '/kosicky-kraj/2026/kandidat/marek-komora-draft-ksk-kosice-stare-mesto-marek-komora/'],
+      ['/kosicky-kraj/2026/kandidat/juraj-mazak-draft-ksk-region-council-1-24/', '/kosicky-kraj/2026/kandidat/juraj-mazak-draft-ksk-kosice-sidlisko-tahanovce-juraj-mazak/'],
+      ['/kosicky-kraj/2026/kandidat/jozef-pribula-draft-ksk-region-council-1-31/', '/kosicky-kraj/2026/kandidat/jozef-pribula-draft-ksk-kosice-stare-mesto-jozef-pribula/'],
+    ];
+    for (const [oldPath, target] of aliases) {
+      const missing = await fetch(`${base}${oldPath}`, { redirect: 'manual' });
+      expect(missing.status, oldPath).toBe(404);
+      await mkdir(path.join(siteDir, oldPath), { recursive: true });
+      await writeFile(path.join(siteDir, oldPath, 'index.html'), 'existing old profile');
+      expect((await fetch(`${base}${oldPath}`, { redirect: 'manual' })).status).toBe(200);
+      const wwwBefore = await new Promise<{ status: number | undefined; location: string | undefined }>((resolve, reject) => {
+        const client = request({ hostname: '127.0.0.1', port, path: `${oldPath}?x=1`, headers: { Host: 'www.ovolbach.sk' } }, (response) => {
+          response.resume(); resolve({ status: response.statusCode, location: response.headers.location });
+        });
+        client.on('error', reject); client.end();
+      });
+      expect(wwwBefore.status).toBe(301);
+      expect(wwwBefore.location).toBe(`https://ovolbach.sk${oldPath}?x=1`);
+      await mkdir(path.join(siteDir, target), { recursive: true });
+      await writeFile(path.join(siteDir, target, 'index.html'), 'canonical profile');
+      for (const route of [oldPath.slice(0, -1), oldPath, `${oldPath}index.html`]) {
+        const response = await fetch(`${base}${route}?x=%2Findex.html`, { redirect: 'manual' });
+        expect(response.status, route).toBe(301);
+        expect(response.headers.get('location')).toBe(`${target}?x=%2Findex.html`);
+      }
+      const final = await fetch(`${base}${target}`, { redirect: 'manual' });
+      expect(final.status).toBe(200);
+      const www = await new Promise<{ status: number | undefined; location: string | undefined }>((resolve, reject) => {
+        const client = request({ hostname: '127.0.0.1', port, path: `${oldPath}index.html?x=1`, headers: { Host: 'www.ovolbach.sk' } }, (response) => {
+          response.resume(); resolve({ status: response.statusCode, location: response.headers.location });
+        });
+        client.on('error', reject); client.end();
+      });
+      expect(www.status).toBe(301);
+      expect(www.location).toBe(`https://ovolbach.sk${target}?x=1`);
+    }
+    const similar = await fetch(`${base}/kosicky-kraj/2026/kandidat/marek-komora-draft-ksk-region-council-1-150/`, { redirect: 'manual' });
+    expect(similar.status).toBe(404);
+    expect((await fetch(`${base}/foo/`, { redirect: 'manual' })).status).toBe(200);
   });
 
   it('sends historical election URLs directly to their current pages', async () => {

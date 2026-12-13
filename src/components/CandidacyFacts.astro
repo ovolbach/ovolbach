@@ -10,7 +10,7 @@ const { candidacy, sources, result } = Astro.props;
   <h3>{candidacy.election}</h3>
   <dl>
     {candidacy.displayNameOfficial && <div><dt>Meno na kandidátnej listine</dt><dd>{candidacy.displayNameOfficial}</dd></div>}
-    <div><dt>Číslo na hlasovacom lístku</dt><dd>{candidacy.ballotNumber}</dd></div>
+    {candidacy.ballotNumber !== undefined && <div><dt>Číslo na hlasovacom lístku</dt><dd>{candidacy.ballotNumber}</dd></div>}
     <div><dt>Vek</dt><dd>{candidacy.ageAtElection} rokov</dd></div>
     <div><dt>Povolanie</dt><dd>{candidacy.occupationOfficial}</dd></div>
     {candidacy.district && <div><dt>Volebný obvod</dt><dd>{candidacy.district}</dd></div>}

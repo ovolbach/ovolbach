@@ -14,14 +14,15 @@ test('main catalogue opens the published regional overview alongside the cities'
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Mestá, kraje a roky');
   const group = page.locator('.region-year-catalogue').filter({ has: page.locator(`h2 a[href="${REGION}"]`) });
   await expect(group.locator('h2')).toHaveText('Žilinský samosprávny kraj — 2026');
+  await expect(group.getByRole('heading', { level: 3, name: 'Okresy', exact: true })).toBeVisible();
   await expect(group.getByRole('heading', { level: 3, name: 'Mestá', exact: true })).toBeVisible();
-  await expect(group.locator('.city-year-catalogue a')).toHaveCount(5);
+  await expect(group.locator('.city-year-catalogue a')).toHaveCount(11);
   await page.getByRole('main').locator(`a[href="${REGION}"]`).click();
   await expect(page).toHaveURL(REGION);
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Žilinský samosprávny kraj – voľby 2026');
 });
 
-test('overview has seven sourced chair cards and five districts that open the council filter', async ({ page }) => {
+test('overview has seven sourced chair cards and eleven districts that open the council filter', async ({ page }) => {
   expect((await page.goto(REGION))?.status()).toBe(200);
   const cards = page.locator('#kandidati [data-candidate-card]');
   await expect(cards).toHaveCount(7);
@@ -34,8 +35,7 @@ test('overview has seven sourced chair cards and five districts that open the co
   }
   const districts = page.locator('[data-regional-district]');
   expect(await districts.evaluateAll((rows) => rows.map((row) => row.getAttribute('data-regional-district'))))
-    .toEqual(DISTRICTS.map(([id]) => id));
-  await expect(page.getByText('Na webe sú zatiaľ spracované tieto volebné obvody:', { exact: true })).toBeVisible();
+    .toEqual(Array.from({ length: 11 }, (_, i) => `2026-zsk-region-${i + 1}`));
   for (const [id, city] of DISTRICTS) {
     const district = page.locator(`[data-regional-district="${id}"]`);
     expect(await district.locator('[data-source-id]').count()).toBeGreaterThan(0);
@@ -131,7 +131,7 @@ test('regional candidates, districts and profile links work without JavaScript',
     const page = await context.newPage();
     expect((await page.goto(REGION))?.status()).toBe(200);
     await expect(page.locator('#kandidati [data-candidate-card]')).toHaveCount(7);
-    await expect(page.locator('[data-regional-district]')).toHaveCount(5);
+    await expect(page.locator('[data-regional-district]')).toHaveCount(11);
     await page.locator('[data-candidate-id="candidate-89"] h3 a').click();
     await expect(page.locator('[data-candidacy]')).toHaveCount(3);
     await page.getByRole('navigation', { name: 'Hlavná navigácia' }).getByRole('link', { name: 'Prehľad', exact: true }).click();

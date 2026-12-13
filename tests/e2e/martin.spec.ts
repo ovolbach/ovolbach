@@ -8,7 +8,7 @@ const { data } = context;
 
 test('Martin is discoverable and exposes all four official ballots and its district limits', async ({ page }) => {
   await page.goto('/');
-  await page.getByRole('link', { name: /Martin.*2026/ }).click();
+  await page.getByRole('link', { name: 'Martin — 2026', exact: true }).click();
   await expect(page).toHaveURL(/\/martin\/2026\/$/);
   for (const [number, limit] of [[1, 8], [2, 5], [3, 5], [4, 7]]) {
     await page.goto(`${BASE}?obvod=district-${number}`);

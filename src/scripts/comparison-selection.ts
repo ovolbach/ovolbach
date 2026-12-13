@@ -14,7 +14,7 @@ function refreshComparisonSelection() {
     choice.disabled = !!invalid || (!choice.checked && ids.length >= 4);
   });
   document.querySelectorAll<HTMLElement>('[data-compare-selection-status]').forEach((status) => {
-    status.textContent = invalid ? 'Výber kandidátov je neplatný. Vymažte výber a vyberte kandidátov predsedu kraja.'
+    status.textContent = invalid ? 'Výber kandidátov je neplatný. Vymažte výber a vyberte kandidátov znova.'
       : `Vybraní kandidáti: ${ids.length}. Vyberte 2 až 4 kandidátov na porovnanie.`;
   });
   for (const [selector, path] of [['[data-compare-link]', `${basePath}porovnat/`], ['[data-compare-catalogue]', cataloguePath]] as const) {

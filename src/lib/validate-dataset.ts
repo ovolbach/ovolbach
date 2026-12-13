@@ -51,7 +51,7 @@ function checkSourceIds(records: Array<{ id: string; sourceIds: string[] }>, sou
   }
 }
 
-export function validateDataset(data: GuideData, mode: 'draft' | 'release'): ValidationIssue[] {
+export function validateDataset(data: GuideData, mode: 'draft' | 'release' | 'public'): ValidationIssue[] {
   const issues: ValidationIssue[] = [];
   const validated = {} as GuideData;
 
@@ -182,7 +182,7 @@ export function validateDataset(data: GuideData, mode: 'draft' | 'release'): Val
   }
   for (const coverage of validated.researchCoverage) {
     if (!candidateIds.has(coverage.candidateId)) push(issues, 'unknown_candidate', coverage.id, coverage.candidateId);
-    if (mode === 'release' && coverage.status === 'pending') push(issues, 'pending_research', coverage.id);
+    if (mode !== 'draft' && coverage.status === 'pending') push(issues, 'pending_research', coverage.id);
   }
 
   const ballots = new Map<string, string>();
@@ -205,6 +205,10 @@ export function validateDataset(data: GuideData, mode: 'draft' | 'release'): Val
       push(issues, 'unexpected_district', candidacy.id, candidacy.districtId);
     }
 
+    if (candidacy.ballotNumber === undefined) {
+      if (mode !== 'public') push(issues, 'missing_ballot_number', candidacy.id);
+      continue;
+    }
     const ballotKey = `${candidacy.contestId}:${candidacy.districtId ?? ''}:${candidacy.ballotNumber}`;
     if (ballots.has(ballotKey)) push(issues, 'duplicate_ballot_number', candidacy.id, ballots.get(ballotKey));
     else ballots.set(ballotKey, candidacy.id);
@@ -220,7 +224,12 @@ export function validateDataset(data: GuideData, mode: 'draft' | 'release'): Val
   }
   for (const candidate of validated.candidates) {
     for (const category of categories) {
-      if (!coverageKeys.has(`${candidate.id}:${category}`)) push(issues, 'missing_research_coverage', candidate.id, category);
+      if (mode === 'public' && category !== 'basic') continue;
+      const key = `${candidate.id}:${category}`;
+      if (!coverageKeys.has(key)) push(issues, 'missing_research_coverage', candidate.id, category);
+      else if (mode === 'public' && coverageByKey.get(key)?.status !== 'found') {
+        push(issues, 'unverified_public_basic', candidate.id, category);
+      }
     }
   }
 
@@ -230,8 +239,8 @@ export function validateDataset(data: GuideData, mode: 'draft' | 'release'): Val
     const key = `${claim.candidateId}:${claim.category}`;
     claimKeys.add(key);
     const coverage = coverageByKey.get(key);
-    if (coverage && coverage.status !== 'found') {
-      push(issues, 'claim_conflicts_with_coverage', claim.id, coverage.id);
+    if ((!coverage && mode === 'public') || (coverage && coverage.status !== 'found')) {
+      push(issues, 'claim_conflicts_with_coverage', claim.id, coverage?.id);
     }
   }
   for (const coverage of validated.researchCoverage) {

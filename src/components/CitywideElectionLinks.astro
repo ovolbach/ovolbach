@@ -1,0 +1,19 @@
+---
+import type { ElectionContext } from '../lib/load-guide-data';
+import { citywideElectionLinks } from '../lib/metropolitan-electoral-districts';
+import SourceLink from './SourceLink.astro';
+
+interface Props { context: ElectionContext; parent?: ElectionContext | undefined; }
+const { context, parent } = Astro.props;
+const links = citywideElectionLinks(context, parent);
+---
+
+{links && parent && <section aria-labelledby="citywide-elections">
+  <h2 id="citywide-elections">Celomestské voľby</h2>
+  <p>Okrem volieb v mestskej časti sa volí aj primátor a mestské zastupiteľstvo.</p>
+  <ul>
+    <li><a href={links.mayorHref}>Kandidáti na primátora mesta {parent.cityName}</a></li>
+    {links.council.map((ballot) => <li><a href={ballot.href}>Kandidáti do mestského zastupiteľstva — obvod č. {ballot.number}</a></li>)}
+  </ul>
+  <SourceLink recordId="citywide-district" sourceIds={[`metropolitan-city-districts-${parent.citySlug}-2026`]} sources={parent.data.sources} />
+</section>}

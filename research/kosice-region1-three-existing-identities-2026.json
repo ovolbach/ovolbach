@@ -1,0 +1,1333 @@
+{
+  "checkedAt": "2026-12-11",
+  "state": "identity_linked_other_research_pending",
+  "method": "Three previously established local and citywide identities were matched to their county ballots by exact name, age, geographic context and occupation or professional field. Original ballot titles, nominations, occupations, results and sources are retained separately.",
+  "sources": [
+    {
+      "id": "draft-kosice-stare-mesto-council-2026",
+      "sha256": "cf65d84863cfd9334e94e6a1521be6253a5edc35f8419bdbdc7e5d96a097650e"
+    },
+    {
+      "id": "draft-kosice-sidlisko-tahanovce-council-2026",
+      "sha256": "459c6bf2e3c440df2662875bc767d629e970feb57c2e04738752093e12fa7d87"
+    },
+    {
+      "id": "draft-kosice-city-council-3-roster-2026",
+      "sha256": "f2d4fbacd18724b4c61a0f1946dda51608aadb01deb901866b78be2a04d608a5"
+    },
+    {
+      "id": "draft-kosice-city-council-4-roster-2026",
+      "sha256": "d4aacf8c9298a8c53c182d0e230dd5df049e83044dea789b0c7398b5a81ba2c2"
+    },
+    {
+      "id": "draft-ksk-council-1-roster-2026",
+      "sha256": "64986d572018f22caaace2c4822b36011c3b0d752e90055e1dc09e3902f02525"
+    },
+    {
+      "receipt": "national-2026-ministry-roster-reconciliation.json",
+      "archives": {
+        "municipal": {
+          "url": "https://www.volbysr.sk/oso/files/OSO2026_SK_csv.zip",
+          "sha256": "85f96834885989cf2baed6942618decbf51de80e90e4bb6bfd6883a5d11702e2",
+          "checkedAt": "2026-12-08"
+        },
+        "regional": {
+          "url": "https://www.volbysr.sk/osk/files/OSK2026_SK_csv.zip",
+          "sha256": "f6d0c01ff503f8cd38ceff4d77f83ed53f7efb0846cfc5875498d9f881de7ab8",
+          "checkedAt": "2026-12-08"
+        }
+      }
+    }
+  ],
+  "persons": [
+    {
+      "personId": "kosice-stare-mesto-marek-komora",
+      "ownerCitySlug": "kosice-stare-mesto",
+      "countyKey": "OSK2026_SK_tab0b.csv:kosicky-kraj:801::15",
+      "officialIndexKeys": [
+        "OSO2026_SK_tab0bd.csv:kosicky-kraj:598186:1:11",
+        "OSO2026_SK_tab0bx.csv:kosicky-kraj:599981:4:16",
+        "OSK2026_SK_tab0b.csv:kosicky-kraj:801::15"
+      ],
+      "nationalEntries": [
+        {
+          "key": "OSO2026_SK_tab0bd.csv:kosicky-kraj:598186:1:11",
+          "regionSlug": "kosicky-kraj",
+          "kind": "municipal-council",
+          "table": "OSO2026_SK_tab0bd.csv",
+          "localityCode": "598186",
+          "locality": "Košice - Staré Mesto",
+          "district": "1",
+          "ballotNumber": "11",
+          "givenName": "Marek",
+          "familyName": "Komora",
+          "age": "53",
+          "occupation": "manažér logistiky",
+          "profileLinkState": "unresolved",
+          "officialTitle": "Mgr.",
+          "nominatingSubject": "SMER - SD, HLAS - sociálna demokracia, SNS, REPUBLIKA, PRAVDA",
+          "registrationNote": ""
+        },
+        {
+          "key": "OSO2026_SK_tab0bx.csv:kosicky-kraj:599981:4:16",
+          "regionSlug": "kosicky-kraj",
+          "kind": "citywide-council",
+          "table": "OSO2026_SK_tab0bx.csv",
+          "localityCode": "599981",
+          "locality": "Košice",
+          "district": "4",
+          "ballotNumber": "16",
+          "givenName": "Marek",
+          "familyName": "Komora",
+          "age": "53",
+          "occupation": "manažér logistiky",
+          "profileLinkState": "unresolved",
+          "officialTitle": "Mgr.",
+          "nominatingSubject": "SMER - SD, HLAS - sociálna demokracia, SNS, REPUBLIKA, PRAVDA",
+          "registrationNote": ""
+        },
+        {
+          "key": "OSK2026_SK_tab0b.csv:kosicky-kraj:801::15",
+          "regionSlug": "kosicky-kraj",
+          "kind": "regional-council",
+          "table": "OSK2026_SK_tab0b.csv",
+          "localityCode": "801",
+          "locality": "Volebný obvod č. 1",
+          "district": "",
+          "ballotNumber": "15",
+          "givenName": "Marek",
+          "familyName": "Komora",
+          "age": "53",
+          "occupation": "logistik",
+          "profileLinkState": "unresolved",
+          "residenceMunicipality": "Košice - Staré Mesto",
+          "officialTitle": "Mgr.",
+          "nominatingSubject": "PRAVDA",
+          "registrationNote": ""
+        }
+      ],
+      "nationwideRows": [
+        {
+          "source": "municipalCouncil",
+          "rowNumber": 33416,
+          "givenName": "Marek",
+          "familyName": "Komora",
+          "age": "53",
+          "occupation": "manažér logistiky",
+          "municipalityOrResidence": "Košice",
+          "district": "Košice",
+          "electoralDistrict": "4",
+          "region": "",
+          "ballotNumber": "16",
+          "nominatingSubject": "Smer - sociálna demokracia; Hlas - sociálna demokracia; Slovenská národná strana; Republika; Právo na pravdu"
+        },
+        {
+          "source": "municipalCouncil",
+          "rowNumber": 34058,
+          "givenName": "Marek",
+          "familyName": "Komora",
+          "age": "53",
+          "occupation": "manažér logistiky",
+          "municipalityOrResidence": "Košice - Staré Mesto",
+          "district": "Košice I",
+          "electoralDistrict": "1",
+          "region": "",
+          "ballotNumber": "11",
+          "nominatingSubject": "Smer - sociálna demokracia; Hlas - sociálna demokracia; Slovenská národná strana; Republika; Právo na pravdu"
+        },
+        {
+          "source": "municipalCouncil",
+          "rowNumber": 35467,
+          "givenName": "Marek",
+          "familyName": "Komora",
+          "age": "52",
+          "occupation": "operátor výroby",
+          "municipalityOrResidence": "Poproč",
+          "district": "Košice okolie",
+          "electoralDistrict": "1",
+          "region": "",
+          "ballotNumber": "10",
+          "nominatingSubject": "Nezávislý kandidát"
+        },
+        {
+          "source": "regionalCouncil",
+          "rowNumber": 2125,
+          "givenName": "Marek",
+          "familyName": "Komora",
+          "age": "53",
+          "occupation": "logistik",
+          "municipalityOrResidence": "Košice - Staré Mesto",
+          "district": "1",
+          "electoralDistrict": "1",
+          "region": "Košický samosprávny kraj",
+          "ballotNumber": "15",
+          "nominatingSubject": "Právo na pravdu"
+        }
+      ],
+      "sharedCandidateBefore": {
+        "id": "draft-ksk-kosice-stare-mesto-marek-komora",
+        "slug": "marek-komora-draft-ksk-kosice-stare-mesto-marek-komora",
+        "displayName": "Marek KOMORA, Mgr.",
+        "givenName": "Marek",
+        "familyName": "KOMORA",
+        "sourceIds": [
+          "draft-kosice-city-council-4-roster-2026",
+          "finance-national-councillors-2026"
+        ]
+      },
+      "countyCandidateBefore": {
+        "id": "draft-ksk-region-council-1-15",
+        "slug": "marek-komora-draft-ksk-region-council-1-15",
+        "displayName": "Mgr. Marek KOMORA",
+        "givenName": "Marek",
+        "familyName": "KOMORA",
+        "sourceIds": [
+          "draft-ksk-council-1-roster-2026",
+          "finance-national-regional-councillors-2026"
+        ],
+        "titlesBefore": "Mgr."
+      },
+      "sharedCoverageBefore": [
+        {
+          "id": "coverage-draft-ksk-kosice-stare-mesto-marek-komora-basic",
+          "candidateId": "draft-ksk-kosice-stare-mesto-marek-komora",
+          "category": "basic",
+          "status": "found",
+          "sourceIds": [
+            "draft-kosice-stare-mesto-council-2026",
+            "finance-national-councillors-2026",
+            "draft-kosice-city-council-4-roster-2026"
+          ],
+          "checkedAt": "2026-12-09"
+        },
+        {
+          "id": "coverage-draft-ksk-kosice-stare-mesto-marek-komora-employment_business",
+          "candidateId": "draft-ksk-kosice-stare-mesto-marek-komora",
+          "category": "employment_business",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-kosice-stare-mesto-marek-komora-public_office",
+          "candidateId": "draft-ksk-kosice-stare-mesto-marek-komora",
+          "category": "public_office",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-kosice-stare-mesto-marek-komora-previous_elections",
+          "candidateId": "draft-ksk-kosice-stare-mesto-marek-komora",
+          "category": "previous_elections",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-kosice-stare-mesto-marek-komora-programme_statements",
+          "candidateId": "draft-ksk-kosice-stare-mesto-marek-komora",
+          "category": "programme_statements",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-kosice-stare-mesto-marek-komora-asset_declarations",
+          "candidateId": "draft-ksk-kosice-stare-mesto-marek-komora",
+          "category": "asset_declarations",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-kosice-stare-mesto-marek-komora-media",
+          "candidateId": "draft-ksk-kosice-stare-mesto-marek-komora",
+          "category": "media",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-kosice-stare-mesto-marek-komora-controversies",
+          "candidateId": "draft-ksk-kosice-stare-mesto-marek-komora",
+          "category": "controversies",
+          "status": "pending",
+          "sourceIds": []
+        }
+      ],
+      "countyCoverageBefore": [
+        {
+          "id": "coverage-draft-ksk-region-council-1-15-basic",
+          "candidateId": "draft-ksk-region-council-1-15",
+          "category": "basic",
+          "status": "found",
+          "sourceIds": [
+            "draft-ksk-council-1-roster-2026",
+            "finance-national-regional-councillors-2026"
+          ],
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "id": "coverage-draft-ksk-region-council-1-15-employment_business",
+          "candidateId": "draft-ksk-region-council-1-15",
+          "category": "employment_business",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-region-council-1-15-public_office",
+          "candidateId": "draft-ksk-region-council-1-15",
+          "category": "public_office",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-region-council-1-15-previous_elections",
+          "candidateId": "draft-ksk-region-council-1-15",
+          "category": "previous_elections",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-region-council-1-15-programme_statements",
+          "candidateId": "draft-ksk-region-council-1-15",
+          "category": "programme_statements",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-region-council-1-15-asset_declarations",
+          "candidateId": "draft-ksk-region-council-1-15",
+          "category": "asset_declarations",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-region-council-1-15-media",
+          "candidateId": "draft-ksk-region-council-1-15",
+          "category": "media",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-region-council-1-15-controversies",
+          "candidateId": "draft-ksk-region-council-1-15",
+          "category": "controversies",
+          "status": "pending",
+          "sourceIds": []
+        }
+      ],
+      "ballotsBefore": [
+        {
+          "id": "draft-ksk-stare-mesto-city-council-1-11",
+          "candidateId": "draft-ksk-kosice-stare-mesto-marek-komora",
+          "electionId": "city-council",
+          "contestId": "2026-kosice-stare-mesto-city-council",
+          "ballotNumber": 11,
+          "ageAtElection": 53,
+          "occupationOfficial": "manažér logistiky",
+          "displayNameOfficial": "Marek KOMORA, Mgr.",
+          "affiliations": [
+            "Smer - sociálna demokracia",
+            "Hlas - sociálna demokracia",
+            "Slovenská národná strana",
+            "Republika",
+            "Právo na pravdu"
+          ],
+          "independent": false,
+          "sourceIds": [
+            "draft-kosice-stare-mesto-council-2026",
+            "finance-national-councillors-2026"
+          ],
+          "districtId": "2026-kosice-stare-mesto-city-1"
+        },
+        {
+          "id": "draft-ksk-city-council-4-16",
+          "candidateId": "draft-ksk-kosice-stare-mesto-marek-komora",
+          "electionId": "city-council",
+          "contestId": "2026-kosice-city-council",
+          "ballotNumber": 16,
+          "ageAtElection": 53,
+          "occupationOfficial": "manažér logistiky",
+          "displayNameOfficial": "Marek KOMORA, Mgr.",
+          "affiliations": [
+            "Smer - sociálna demokracia",
+            "Hlas - sociálna demokracia",
+            "Slovenská národná strana",
+            "Republika",
+            "Právo na pravdu"
+          ],
+          "independent": false,
+          "sourceIds": [
+            "draft-kosice-city-council-4-roster-2026",
+            "finance-national-councillors-2026"
+          ],
+          "districtId": "2026-kosice-city-4"
+        },
+        {
+          "id": "draft-ksk-region-council-1-15",
+          "candidateId": "draft-ksk-region-council-1-15",
+          "electionId": "region-council",
+          "contestId": "2026-ksk-region-council",
+          "ballotNumber": 15,
+          "ageAtElection": 53,
+          "occupationOfficial": "logistik",
+          "displayNameOfficial": "Mgr. Marek KOMORA",
+          "affiliations": [
+            "Právo na pravdu"
+          ],
+          "independent": false,
+          "sourceIds": [
+            "draft-ksk-council-1-roster-2026",
+            "finance-national-regional-councillors-2026"
+          ],
+          "districtId": "2026-ksk-region-1"
+        }
+      ],
+      "countyBallotBefore": {
+        "id": "draft-ksk-region-council-1-15",
+        "candidateId": "draft-ksk-region-council-1-15",
+        "electionId": "region-council",
+        "contestId": "2026-ksk-region-council",
+        "ballotNumber": 15,
+        "ageAtElection": 53,
+        "occupationOfficial": "logistik",
+        "displayNameOfficial": "Mgr. Marek KOMORA",
+        "affiliations": [
+          "Právo na pravdu"
+        ],
+        "independent": false,
+        "sourceIds": [
+          "draft-ksk-council-1-roster-2026",
+          "finance-national-regional-councillors-2026"
+        ],
+        "districtId": "2026-ksk-region-1"
+      },
+      "resultsBefore": [
+        {
+          "id": "draft-ksk-stare-mesto-city-council-1-11",
+          "status": "substitute",
+          "sourceIds": [
+            "results-2026-city-council"
+          ],
+          "checkedAt": "2026-12-09",
+          "votes": 306,
+          "percentage": "3.64"
+        },
+        {
+          "id": "draft-ksk-city-council-4-16",
+          "status": "substitute",
+          "sourceIds": [
+            "results-2026-citywide-council"
+          ],
+          "checkedAt": "2026-12-09",
+          "votes": 402,
+          "percentage": "1.53"
+        },
+        {
+          "id": "draft-ksk-region-council-1-15",
+          "status": "votes_only",
+          "sourceIds": [
+            "results-2026-region-council"
+          ],
+          "checkedAt": "2026-12-09",
+          "votes": 385,
+          "percentage": "0.49"
+        }
+      ],
+      "countyWorkBefore": {
+        "candidacyKey": "OSK2026_SK_tab0b.csv:kosicky-kraj:801::15",
+        "scope": "unresolved_candidacy",
+        "identityStatus": "pending",
+        "coverage": {
+          "basic": "found",
+          "employment_business": "pending",
+          "public_office": "pending",
+          "previous_elections": "pending",
+          "programme_statements": "pending",
+          "asset_declarations": "pending",
+          "media": "pending",
+          "controversies": "pending"
+        },
+        "basicReceipt": "kosicky-region1-12-ballot-basic-2026.json"
+      },
+      "countyProvenanceBefore": {
+        "candidacyKey": "OSK2026_SK_tab0b.csv:kosicky-kraj:801::15",
+        "draftCandidateId": "draft-ksk-region-council-1-15",
+        "draftCandidacyId": "draft-ksk-region-council-1-15",
+        "identityStatus": "pending",
+        "identityReceipt": null,
+        "registrationNote": ""
+      },
+      "candidateSourceIdsAfter": [
+        "draft-kosice-city-council-4-roster-2026",
+        "finance-national-councillors-2026",
+        "draft-ksk-council-1-roster-2026",
+        "finance-national-regional-councillors-2026"
+      ],
+      "coverageSourceIdsAfter": [
+        "draft-kosice-stare-mesto-council-2026",
+        "finance-national-councillors-2026",
+        "draft-kosice-city-council-4-roster-2026",
+        "draft-ksk-council-1-roster-2026",
+        "finance-national-regional-councillors-2026"
+      ],
+      "canonicalPath": "/kosicky-kraj/2026/kandidat/marek-komora-draft-ksk-kosice-stare-mesto-marek-komora/",
+      "aliasPath": "/kosicky-kraj/2026/kandidat/marek-komora-draft-ksk-region-council-1-15/"
+    },
+    {
+      "personId": "kosice-sidlisko-tahanovce-juraj-mazak",
+      "ownerCitySlug": "kosice-sidlisko-tahanovce",
+      "countyKey": "OSK2026_SK_tab0b.csv:kosicky-kraj:801::24",
+      "officialIndexKeys": [
+        "OSO2026_SK_tab0bd.csv:kosicky-kraj:599875:1:19",
+        "OSO2026_SK_tab0bx.csv:kosicky-kraj:599981:3:11",
+        "OSK2026_SK_tab0b.csv:kosicky-kraj:801::24"
+      ],
+      "nationalEntries": [
+        {
+          "key": "OSO2026_SK_tab0bd.csv:kosicky-kraj:599875:1:19",
+          "regionSlug": "kosicky-kraj",
+          "kind": "municipal-council",
+          "table": "OSO2026_SK_tab0bd.csv",
+          "localityCode": "599875",
+          "locality": "Košice - Sídlisko Ťahanovce",
+          "district": "1",
+          "ballotNumber": "19",
+          "givenName": "Juraj",
+          "familyName": "Mazák",
+          "age": "39",
+          "occupation": "riaditeľ školy, podnikateľ",
+          "profileLinkState": "unresolved",
+          "officialTitle": "Ing. Ing. Paed. IGIP",
+          "nominatingSubject": "Demokrati Slovenska",
+          "registrationNote": ""
+        },
+        {
+          "key": "OSO2026_SK_tab0bx.csv:kosicky-kraj:599981:3:11",
+          "regionSlug": "kosicky-kraj",
+          "kind": "citywide-council",
+          "table": "OSO2026_SK_tab0bx.csv",
+          "localityCode": "599981",
+          "locality": "Košice",
+          "district": "3",
+          "ballotNumber": "11",
+          "givenName": "Juraj",
+          "familyName": "Mazák",
+          "age": "39",
+          "occupation": "riaditeľ školy, podnikateľ",
+          "profileLinkState": "unresolved",
+          "officialTitle": "Ing. Ing. Paed. IGIP",
+          "nominatingSubject": "Demokrati Slovenska",
+          "registrationNote": ""
+        },
+        {
+          "key": "OSK2026_SK_tab0b.csv:kosicky-kraj:801::24",
+          "regionSlug": "kosicky-kraj",
+          "kind": "regional-council",
+          "table": "OSK2026_SK_tab0b.csv",
+          "localityCode": "801",
+          "locality": "Volebný obvod č. 1",
+          "district": "",
+          "ballotNumber": "24",
+          "givenName": "Juraj",
+          "familyName": "Mazák",
+          "age": "39",
+          "occupation": "riaditeľ základnej školy, podnikateľ",
+          "profileLinkState": "unresolved",
+          "residenceMunicipality": "Košice - Sídlisko Ťahanovce",
+          "officialTitle": "Ing. Ing. Paed. IGIP",
+          "nominatingSubject": "Demokrati Slovenska",
+          "registrationNote": ""
+        }
+      ],
+      "nationwideRows": [
+        {
+          "source": "municipalCouncil",
+          "rowNumber": 33392,
+          "givenName": "Juraj",
+          "familyName": "Mazák",
+          "age": "39",
+          "occupation": "riaditeľ školy, podnikateľ",
+          "municipalityOrResidence": "Košice",
+          "district": "Košice",
+          "electoralDistrict": "3",
+          "region": "",
+          "ballotNumber": "11",
+          "nominatingSubject": "Demokrati Slovenska"
+        },
+        {
+          "source": "municipalCouncil",
+          "rowNumber": 34035,
+          "givenName": "Juraj",
+          "familyName": "Mazák",
+          "age": "39",
+          "occupation": "riaditeľ školy, podnikateľ",
+          "municipalityOrResidence": "Košice - Sídlisko Ťahanovce",
+          "district": "Košice I",
+          "electoralDistrict": "1",
+          "region": "",
+          "ballotNumber": "19",
+          "nominatingSubject": "Demokrati Slovenska"
+        },
+        {
+          "source": "regionalCouncil",
+          "rowNumber": 2134,
+          "givenName": "Juraj",
+          "familyName": "Mazák",
+          "age": "39",
+          "occupation": "riaditeľ základnej školy, podnikateľ",
+          "municipalityOrResidence": "Košice - Sídlisko Ťahanovce",
+          "district": "1",
+          "electoralDistrict": "1",
+          "region": "Košický samosprávny kraj",
+          "ballotNumber": "24",
+          "nominatingSubject": "Demokrati Slovenska"
+        }
+      ],
+      "sharedCandidateBefore": {
+        "id": "draft-ksk-kosice-sidlisko-tahanovce-juraj-mazak",
+        "slug": "juraj-mazak-draft-ksk-kosice-sidlisko-tahanovce-juraj-mazak",
+        "displayName": "Juraj MAZÁK, Ing., Ing. Paed. IGIP",
+        "givenName": "Juraj",
+        "familyName": "MAZÁK",
+        "sourceIds": [
+          "draft-kosice-city-council-3-roster-2026",
+          "finance-national-councillors-2026"
+        ]
+      },
+      "countyCandidateBefore": {
+        "id": "draft-ksk-region-council-1-24",
+        "slug": "juraj-mazak-draft-ksk-region-council-1-24",
+        "displayName": "Ing. Juraj MAZÁK, Ing. Paed. IGIP",
+        "givenName": "Juraj",
+        "familyName": "MAZÁK",
+        "sourceIds": [
+          "draft-ksk-council-1-roster-2026",
+          "finance-national-regional-councillors-2026"
+        ],
+        "titlesBefore": "Ing.",
+        "titlesAfter": "Ing. Paed. IGIP"
+      },
+      "sharedCoverageBefore": [
+        {
+          "id": "coverage-draft-ksk-kosice-sidlisko-tahanovce-juraj-mazak-basic",
+          "candidateId": "draft-ksk-kosice-sidlisko-tahanovce-juraj-mazak",
+          "category": "basic",
+          "status": "found",
+          "sourceIds": [
+            "draft-kosice-sidlisko-tahanovce-council-2026",
+            "finance-national-councillors-2026",
+            "draft-kosice-city-council-3-roster-2026"
+          ],
+          "checkedAt": "2026-12-09"
+        },
+        {
+          "id": "coverage-draft-ksk-kosice-sidlisko-tahanovce-juraj-mazak-employment_business",
+          "candidateId": "draft-ksk-kosice-sidlisko-tahanovce-juraj-mazak",
+          "category": "employment_business",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-kosice-sidlisko-tahanovce-juraj-mazak-public_office",
+          "candidateId": "draft-ksk-kosice-sidlisko-tahanovce-juraj-mazak",
+          "category": "public_office",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-kosice-sidlisko-tahanovce-juraj-mazak-previous_elections",
+          "candidateId": "draft-ksk-kosice-sidlisko-tahanovce-juraj-mazak",
+          "category": "previous_elections",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-kosice-sidlisko-tahanovce-juraj-mazak-programme_statements",
+          "candidateId": "draft-ksk-kosice-sidlisko-tahanovce-juraj-mazak",
+          "category": "programme_statements",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-kosice-sidlisko-tahanovce-juraj-mazak-asset_declarations",
+          "candidateId": "draft-ksk-kosice-sidlisko-tahanovce-juraj-mazak",
+          "category": "asset_declarations",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-kosice-sidlisko-tahanovce-juraj-mazak-media",
+          "candidateId": "draft-ksk-kosice-sidlisko-tahanovce-juraj-mazak",
+          "category": "media",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-kosice-sidlisko-tahanovce-juraj-mazak-controversies",
+          "candidateId": "draft-ksk-kosice-sidlisko-tahanovce-juraj-mazak",
+          "category": "controversies",
+          "status": "pending",
+          "sourceIds": []
+        }
+      ],
+      "countyCoverageBefore": [
+        {
+          "id": "coverage-draft-ksk-region-council-1-24-basic",
+          "candidateId": "draft-ksk-region-council-1-24",
+          "category": "basic",
+          "status": "found",
+          "sourceIds": [
+            "draft-ksk-council-1-roster-2026",
+            "finance-national-regional-councillors-2026"
+          ],
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "id": "coverage-draft-ksk-region-council-1-24-employment_business",
+          "candidateId": "draft-ksk-region-council-1-24",
+          "category": "employment_business",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-region-council-1-24-public_office",
+          "candidateId": "draft-ksk-region-council-1-24",
+          "category": "public_office",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-region-council-1-24-previous_elections",
+          "candidateId": "draft-ksk-region-council-1-24",
+          "category": "previous_elections",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-region-council-1-24-programme_statements",
+          "candidateId": "draft-ksk-region-council-1-24",
+          "category": "programme_statements",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-region-council-1-24-asset_declarations",
+          "candidateId": "draft-ksk-region-council-1-24",
+          "category": "asset_declarations",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-region-council-1-24-media",
+          "candidateId": "draft-ksk-region-council-1-24",
+          "category": "media",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-region-council-1-24-controversies",
+          "candidateId": "draft-ksk-region-council-1-24",
+          "category": "controversies",
+          "status": "pending",
+          "sourceIds": []
+        }
+      ],
+      "ballotsBefore": [
+        {
+          "id": "draft-ksk-sidlisko-tahanovce-city-council-1-19",
+          "candidateId": "draft-ksk-kosice-sidlisko-tahanovce-juraj-mazak",
+          "electionId": "city-council",
+          "contestId": "2026-kosice-sidlisko-tahanovce-city-council",
+          "ballotNumber": 19,
+          "ageAtElection": 39,
+          "occupationOfficial": "riaditeľ školy, podnikateľ",
+          "displayNameOfficial": "Juraj MAZÁK, Ing., Ing. Paed. IGIP",
+          "affiliations": [
+            "Demokrati Slovenska"
+          ],
+          "independent": false,
+          "sourceIds": [
+            "draft-kosice-sidlisko-tahanovce-council-2026",
+            "finance-national-councillors-2026"
+          ],
+          "districtId": "2026-kosice-sidlisko-tahanovce-city-1"
+        },
+        {
+          "id": "draft-ksk-city-council-3-11",
+          "candidateId": "draft-ksk-kosice-sidlisko-tahanovce-juraj-mazak",
+          "electionId": "city-council",
+          "contestId": "2026-kosice-city-council",
+          "ballotNumber": 11,
+          "ageAtElection": 39,
+          "occupationOfficial": "riaditeľ školy, podnikateľ",
+          "displayNameOfficial": "Juraj MAZÁK, Ing., Ing. Paed. IGIP",
+          "affiliations": [
+            "Demokrati Slovenska"
+          ],
+          "independent": false,
+          "sourceIds": [
+            "draft-kosice-city-council-3-roster-2026",
+            "finance-national-councillors-2026"
+          ],
+          "districtId": "2026-kosice-city-3"
+        },
+        {
+          "id": "draft-ksk-region-council-1-24",
+          "candidateId": "draft-ksk-region-council-1-24",
+          "electionId": "region-council",
+          "contestId": "2026-ksk-region-council",
+          "ballotNumber": 24,
+          "ageAtElection": 39,
+          "occupationOfficial": "riaditeľ základnej školy, podnikateľ",
+          "displayNameOfficial": "Ing. Juraj MAZÁK, Ing. Paed. IGIP",
+          "affiliations": [
+            "Demokrati Slovenska"
+          ],
+          "independent": false,
+          "sourceIds": [
+            "draft-ksk-council-1-roster-2026",
+            "finance-national-regional-councillors-2026"
+          ],
+          "districtId": "2026-ksk-region-1"
+        }
+      ],
+      "countyBallotBefore": {
+        "id": "draft-ksk-region-council-1-24",
+        "candidateId": "draft-ksk-region-council-1-24",
+        "electionId": "region-council",
+        "contestId": "2026-ksk-region-council",
+        "ballotNumber": 24,
+        "ageAtElection": 39,
+        "occupationOfficial": "riaditeľ základnej školy, podnikateľ",
+        "displayNameOfficial": "Ing. Juraj MAZÁK, Ing. Paed. IGIP",
+        "affiliations": [
+          "Demokrati Slovenska"
+        ],
+        "independent": false,
+        "sourceIds": [
+          "draft-ksk-council-1-roster-2026",
+          "finance-national-regional-councillors-2026"
+        ],
+        "districtId": "2026-ksk-region-1"
+      },
+      "resultsBefore": [
+        {
+          "id": "draft-ksk-sidlisko-tahanovce-city-council-1-19",
+          "status": "elected",
+          "sourceIds": [
+            "results-2026-city-council"
+          ],
+          "checkedAt": "2026-12-09",
+          "votes": 1216,
+          "percentage": "3.66"
+        },
+        {
+          "id": "draft-ksk-city-council-3-11",
+          "status": "substitute",
+          "sourceIds": [
+            "results-2026-citywide-council"
+          ],
+          "checkedAt": "2026-12-09",
+          "votes": 737,
+          "percentage": "4.31"
+        },
+        {
+          "id": "draft-ksk-region-council-1-24",
+          "status": "votes_only",
+          "sourceIds": [
+            "results-2026-region-council"
+          ],
+          "checkedAt": "2026-12-09",
+          "votes": 1230,
+          "percentage": "1.58"
+        }
+      ],
+      "countyWorkBefore": {
+        "candidacyKey": "OSK2026_SK_tab0b.csv:kosicky-kraj:801::24",
+        "scope": "unresolved_candidacy",
+        "identityStatus": "pending",
+        "coverage": {
+          "basic": "found",
+          "employment_business": "pending",
+          "public_office": "pending",
+          "previous_elections": "pending",
+          "programme_statements": "pending",
+          "asset_declarations": "pending",
+          "media": "pending",
+          "controversies": "pending"
+        },
+        "basicReceipt": "kosicky-region1-12-ballot-basic-2026.json"
+      },
+      "countyProvenanceBefore": {
+        "candidacyKey": "OSK2026_SK_tab0b.csv:kosicky-kraj:801::24",
+        "draftCandidateId": "draft-ksk-region-council-1-24",
+        "draftCandidacyId": "draft-ksk-region-council-1-24",
+        "identityStatus": "pending",
+        "identityReceipt": null,
+        "registrationNote": ""
+      },
+      "candidateSourceIdsAfter": [
+        "draft-kosice-city-council-3-roster-2026",
+        "finance-national-councillors-2026",
+        "draft-ksk-council-1-roster-2026",
+        "finance-national-regional-councillors-2026"
+      ],
+      "coverageSourceIdsAfter": [
+        "draft-kosice-sidlisko-tahanovce-council-2026",
+        "finance-national-councillors-2026",
+        "draft-kosice-city-council-3-roster-2026",
+        "draft-ksk-council-1-roster-2026",
+        "finance-national-regional-councillors-2026"
+      ],
+      "canonicalPath": "/kosicky-kraj/2026/kandidat/juraj-mazak-draft-ksk-kosice-sidlisko-tahanovce-juraj-mazak/",
+      "aliasPath": "/kosicky-kraj/2026/kandidat/juraj-mazak-draft-ksk-region-council-1-24/"
+    },
+    {
+      "personId": "kosice-stare-mesto-jozef-pribula",
+      "ownerCitySlug": "kosice-stare-mesto",
+      "countyKey": "OSK2026_SK_tab0b.csv:kosicky-kraj:801::31",
+      "officialIndexKeys": [
+        "OSO2026_SK_tab0bd.csv:kosicky-kraj:598186:2:14",
+        "OSO2026_SK_tab0bx.csv:kosicky-kraj:599981:4:24",
+        "OSK2026_SK_tab0b.csv:kosicky-kraj:801::31"
+      ],
+      "nationalEntries": [
+        {
+          "key": "OSO2026_SK_tab0bd.csv:kosicky-kraj:598186:2:14",
+          "regionSlug": "kosicky-kraj",
+          "kind": "municipal-council",
+          "table": "OSO2026_SK_tab0bd.csv",
+          "localityCode": "598186",
+          "locality": "Košice - Staré Mesto",
+          "district": "2",
+          "ballotNumber": "14",
+          "givenName": "Jozef",
+          "familyName": "Pribula",
+          "age": "48",
+          "occupation": "lekár",
+          "profileLinkState": "unresolved",
+          "officialTitle": "MUDr. PhD., MBA",
+          "nominatingSubject": "SMER - SD, HLAS - sociálna demokracia, SNS, REPUBLIKA, PRAVDA",
+          "registrationNote": ""
+        },
+        {
+          "key": "OSO2026_SK_tab0bx.csv:kosicky-kraj:599981:4:24",
+          "regionSlug": "kosicky-kraj",
+          "kind": "citywide-council",
+          "table": "OSO2026_SK_tab0bx.csv",
+          "localityCode": "599981",
+          "locality": "Košice",
+          "district": "4",
+          "ballotNumber": "24",
+          "givenName": "Jozef",
+          "familyName": "Pribula",
+          "age": "48",
+          "occupation": "lekár",
+          "profileLinkState": "unresolved",
+          "officialTitle": "MUDr. PhD., MBA",
+          "nominatingSubject": "SMER - SD, HLAS - sociálna demokracia, SNS, REPUBLIKA, PRAVDA",
+          "registrationNote": ""
+        },
+        {
+          "key": "OSK2026_SK_tab0b.csv:kosicky-kraj:801::31",
+          "regionSlug": "kosicky-kraj",
+          "kind": "regional-council",
+          "table": "OSK2026_SK_tab0b.csv",
+          "localityCode": "801",
+          "locality": "Volebný obvod č. 1",
+          "district": "",
+          "ballotNumber": "31",
+          "givenName": "Jozef",
+          "familyName": "Pribula",
+          "age": "48",
+          "occupation": "lekár",
+          "profileLinkState": "unresolved",
+          "residenceMunicipality": "Košice - Staré Mesto",
+          "officialTitle": "MUDr. PhD., MBA",
+          "nominatingSubject": "SMER - SD",
+          "registrationNote": ""
+        }
+      ],
+      "nationwideRows": [
+        {
+          "source": "municipalCouncil",
+          "rowNumber": 28933,
+          "givenName": "Jozef",
+          "familyName": "Pribula",
+          "age": "50",
+          "occupation": "SZČO",
+          "municipalityOrResidence": "Janov",
+          "district": "Prešov",
+          "electoralDistrict": "1",
+          "region": "",
+          "ballotNumber": "5",
+          "nominatingSubject": "Kdh - kresťanskodemokratické hnutie"
+        },
+        {
+          "source": "municipalCouncil",
+          "rowNumber": 33424,
+          "givenName": "Jozef",
+          "familyName": "Pribula",
+          "age": "48",
+          "occupation": "lekár",
+          "municipalityOrResidence": "Košice",
+          "district": "Košice",
+          "electoralDistrict": "4",
+          "region": "",
+          "ballotNumber": "24",
+          "nominatingSubject": "Smer - sociálna demokracia; Hlas - sociálna demokracia; Slovenská národná strana; Republika; Právo na pravdu"
+        },
+        {
+          "source": "municipalCouncil",
+          "rowNumber": 34082,
+          "givenName": "Jozef",
+          "familyName": "Pribula",
+          "age": "48",
+          "occupation": "lekár",
+          "municipalityOrResidence": "Košice - Staré Mesto",
+          "district": "Košice I",
+          "electoralDistrict": "2",
+          "region": "",
+          "ballotNumber": "14",
+          "nominatingSubject": "Smer - sociálna demokracia; Hlas - sociálna demokracia; Slovenská národná strana; Republika; Právo na pravdu"
+        },
+        {
+          "source": "regionalCouncil",
+          "rowNumber": 2141,
+          "givenName": "Jozef",
+          "familyName": "Pribula",
+          "age": "48",
+          "occupation": "lekár",
+          "municipalityOrResidence": "Košice - Staré Mesto",
+          "district": "1",
+          "electoralDistrict": "1",
+          "region": "Košický samosprávny kraj",
+          "ballotNumber": "31",
+          "nominatingSubject": "Smer - sociálna demokracia"
+        }
+      ],
+      "sharedCandidateBefore": {
+        "id": "draft-ksk-kosice-stare-mesto-jozef-pribula",
+        "slug": "jozef-pribula-draft-ksk-kosice-stare-mesto-jozef-pribula",
+        "displayName": "Jozef PRIBULA, MUDr., PhD., MBA",
+        "givenName": "Jozef",
+        "familyName": "PRIBULA",
+        "sourceIds": [
+          "draft-kosice-city-council-4-roster-2026",
+          "finance-national-councillors-2026"
+        ]
+      },
+      "countyCandidateBefore": {
+        "id": "draft-ksk-region-council-1-31",
+        "slug": "jozef-pribula-draft-ksk-region-council-1-31",
+        "displayName": "MUDr. Jozef PRIBULA, PhD., MBA",
+        "givenName": "Jozef",
+        "familyName": "PRIBULA",
+        "sourceIds": [
+          "draft-ksk-council-1-roster-2026",
+          "finance-national-regional-councillors-2026"
+        ],
+        "titlesBefore": "MUDr.",
+        "titlesAfter": "PhD., MBA"
+      },
+      "sharedCoverageBefore": [
+        {
+          "id": "coverage-draft-ksk-kosice-stare-mesto-jozef-pribula-basic",
+          "candidateId": "draft-ksk-kosice-stare-mesto-jozef-pribula",
+          "category": "basic",
+          "status": "found",
+          "sourceIds": [
+            "draft-kosice-stare-mesto-council-2026",
+            "finance-national-councillors-2026",
+            "draft-kosice-city-council-4-roster-2026"
+          ],
+          "checkedAt": "2026-12-09"
+        },
+        {
+          "id": "coverage-draft-ksk-kosice-stare-mesto-jozef-pribula-employment_business",
+          "candidateId": "draft-ksk-kosice-stare-mesto-jozef-pribula",
+          "category": "employment_business",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-kosice-stare-mesto-jozef-pribula-public_office",
+          "candidateId": "draft-ksk-kosice-stare-mesto-jozef-pribula",
+          "category": "public_office",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-kosice-stare-mesto-jozef-pribula-previous_elections",
+          "candidateId": "draft-ksk-kosice-stare-mesto-jozef-pribula",
+          "category": "previous_elections",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-kosice-stare-mesto-jozef-pribula-programme_statements",
+          "candidateId": "draft-ksk-kosice-stare-mesto-jozef-pribula",
+          "category": "programme_statements",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-kosice-stare-mesto-jozef-pribula-asset_declarations",
+          "candidateId": "draft-ksk-kosice-stare-mesto-jozef-pribula",
+          "category": "asset_declarations",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-kosice-stare-mesto-jozef-pribula-media",
+          "candidateId": "draft-ksk-kosice-stare-mesto-jozef-pribula",
+          "category": "media",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-kosice-stare-mesto-jozef-pribula-controversies",
+          "candidateId": "draft-ksk-kosice-stare-mesto-jozef-pribula",
+          "category": "controversies",
+          "status": "pending",
+          "sourceIds": []
+        }
+      ],
+      "countyCoverageBefore": [
+        {
+          "id": "coverage-draft-ksk-region-council-1-31-basic",
+          "candidateId": "draft-ksk-region-council-1-31",
+          "category": "basic",
+          "status": "found",
+          "sourceIds": [
+            "draft-ksk-council-1-roster-2026",
+            "finance-national-regional-councillors-2026"
+          ],
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "id": "coverage-draft-ksk-region-council-1-31-employment_business",
+          "candidateId": "draft-ksk-region-council-1-31",
+          "category": "employment_business",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-region-council-1-31-public_office",
+          "candidateId": "draft-ksk-region-council-1-31",
+          "category": "public_office",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-region-council-1-31-previous_elections",
+          "candidateId": "draft-ksk-region-council-1-31",
+          "category": "previous_elections",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-region-council-1-31-programme_statements",
+          "candidateId": "draft-ksk-region-council-1-31",
+          "category": "programme_statements",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-region-council-1-31-asset_declarations",
+          "candidateId": "draft-ksk-region-council-1-31",
+          "category": "asset_declarations",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-region-council-1-31-media",
+          "candidateId": "draft-ksk-region-council-1-31",
+          "category": "media",
+          "status": "pending",
+          "sourceIds": []
+        },
+        {
+          "id": "coverage-draft-ksk-region-council-1-31-controversies",
+          "candidateId": "draft-ksk-region-council-1-31",
+          "category": "controversies",
+          "status": "pending",
+          "sourceIds": []
+        }
+      ],
+      "ballotsBefore": [
+        {
+          "id": "draft-ksk-stare-mesto-city-council-2-14",
+          "candidateId": "draft-ksk-kosice-stare-mesto-jozef-pribula",
+          "electionId": "city-council",
+          "contestId": "2026-kosice-stare-mesto-city-council",
+          "ballotNumber": 14,
+          "ageAtElection": 48,
+          "occupationOfficial": "lekár",
+          "displayNameOfficial": "Jozef PRIBULA, MUDr., PhD., MBA",
+          "affiliations": [
+            "Smer - sociálna demokracia",
+            "Hlas - sociálna demokracia",
+            "Slovenská národná strana",
+            "Republika",
+            "Právo na pravdu"
+          ],
+          "independent": false,
+          "sourceIds": [
+            "draft-kosice-stare-mesto-council-2026",
+            "finance-national-councillors-2026"
+          ],
+          "districtId": "2026-kosice-stare-mesto-city-2"
+        },
+        {
+          "id": "draft-ksk-city-council-4-24",
+          "candidateId": "draft-ksk-kosice-stare-mesto-jozef-pribula",
+          "electionId": "city-council",
+          "contestId": "2026-kosice-city-council",
+          "ballotNumber": 24,
+          "ageAtElection": 48,
+          "occupationOfficial": "lekár",
+          "displayNameOfficial": "Jozef PRIBULA, MUDr., PhD., MBA",
+          "affiliations": [
+            "Smer - sociálna demokracia",
+            "Hlas - sociálna demokracia",
+            "Slovenská národná strana",
+            "Republika",
+            "Právo na pravdu"
+          ],
+          "independent": false,
+          "sourceIds": [
+            "draft-kosice-city-council-4-roster-2026",
+            "finance-national-councillors-2026"
+          ],
+          "districtId": "2026-kosice-city-4"
+        },
+        {
+          "id": "draft-ksk-region-council-1-31",
+          "candidateId": "draft-ksk-region-council-1-31",
+          "electionId": "region-council",
+          "contestId": "2026-ksk-region-council",
+          "ballotNumber": 31,
+          "ageAtElection": 48,
+          "occupationOfficial": "lekár",
+          "displayNameOfficial": "MUDr. Jozef PRIBULA, PhD., MBA",
+          "affiliations": [
+            "Smer - sociálna demokracia"
+          ],
+          "independent": false,
+          "sourceIds": [
+            "draft-ksk-council-1-roster-2026",
+            "finance-national-regional-councillors-2026"
+          ],
+          "districtId": "2026-ksk-region-1"
+        }
+      ],
+      "countyBallotBefore": {
+        "id": "draft-ksk-region-council-1-31",
+        "candidateId": "draft-ksk-region-council-1-31",
+        "electionId": "region-council",
+        "contestId": "2026-ksk-region-council",
+        "ballotNumber": 31,
+        "ageAtElection": 48,
+        "occupationOfficial": "lekár",
+        "displayNameOfficial": "MUDr. Jozef PRIBULA, PhD., MBA",
+        "affiliations": [
+          "Smer - sociálna demokracia"
+        ],
+        "independent": false,
+        "sourceIds": [
+          "draft-ksk-council-1-roster-2026",
+          "finance-national-regional-councillors-2026"
+        ],
+        "districtId": "2026-ksk-region-1"
+      },
+      "resultsBefore": [
+        {
+          "id": "draft-ksk-stare-mesto-city-council-2-14",
+          "status": "substitute",
+          "sourceIds": [
+            "results-2026-city-council"
+          ],
+          "checkedAt": "2026-12-09",
+          "votes": 227,
+          "percentage": "3.42"
+        },
+        {
+          "id": "draft-ksk-city-council-4-24",
+          "status": "substitute",
+          "sourceIds": [
+            "results-2026-citywide-council"
+          ],
+          "checkedAt": "2026-12-09",
+          "votes": 538,
+          "percentage": "2.05"
+        },
+        {
+          "id": "draft-ksk-region-council-1-31",
+          "status": "votes_only",
+          "sourceIds": [
+            "results-2026-region-council"
+          ],
+          "checkedAt": "2026-12-09",
+          "votes": 1284,
+          "percentage": "1.65"
+        }
+      ],
+      "countyWorkBefore": {
+        "candidacyKey": "OSK2026_SK_tab0b.csv:kosicky-kraj:801::31",
+        "scope": "unresolved_candidacy",
+        "identityStatus": "pending",
+        "coverage": {
+          "basic": "found",
+          "employment_business": "pending",
+          "public_office": "pending",
+          "previous_elections": "pending",
+          "programme_statements": "pending",
+          "asset_declarations": "pending",
+          "media": "pending",
+          "controversies": "pending"
+        },
+        "basicReceipt": "kosicky-region1-12-ballot-basic-2026.json"
+      },
+      "countyProvenanceBefore": {
+        "candidacyKey": "OSK2026_SK_tab0b.csv:kosicky-kraj:801::31",
+        "draftCandidateId": "draft-ksk-region-council-1-31",
+        "draftCandidacyId": "draft-ksk-region-council-1-31",
+        "identityStatus": "pending",
+        "identityReceipt": null,
+        "registrationNote": ""
+      },
+      "candidateSourceIdsAfter": [
+        "draft-kosice-city-council-4-roster-2026",
+        "finance-national-councillors-2026",
+        "draft-ksk-council-1-roster-2026",
+        "finance-national-regional-councillors-2026"
+      ],
+      "coverageSourceIdsAfter": [
+        "draft-kosice-stare-mesto-council-2026",
+        "finance-national-councillors-2026",
+        "draft-kosice-city-council-4-roster-2026",
+        "draft-ksk-council-1-roster-2026",
+        "finance-national-regional-councillors-2026"
+      ],
+      "canonicalPath": "/kosicky-kraj/2026/kandidat/jozef-pribula-draft-ksk-kosice-stare-mesto-jozef-pribula/",
+      "aliasPath": "/kosicky-kraj/2026/kandidat/jozef-pribula-draft-ksk-region-council-1-31/"
+    }
+  ],
+  "preImportReview": {
+    "checkedAt": "2026-12-11",
+    "kind": "independent_read_only_review",
+    "finding": "All nine ballots were independently checked against official lists and the national register; age and occupations or professional fields agree, geographic context is compatible, X notes are blank, and namesakes in Poproč and Janov are excluded."
+  },
+  "limitations": [
+    "County list and city district 3 list were inaccessible in the fresh web viewer; previously downloaded official originals were reviewed by SHA256. Check accessible official sources and later corrections before release.",
+    "Other categories and finance remain pending. A ballot occupation is not asserted as a current role."
+  ],
+  "notes": [
+    "Mazák county occupation specifies a primary school; both original occupation forms are retained.",
+    "County and municipal nominations may differ and remain attached to their individual ballots.",
+    "The three original county canonical mappings remain archived in the path registry; nginx redirects those paths only when the consolidated profile exists."
+  ],
+  "postImportReview": {
+    "checkedAt": "2026-12-11",
+    "kind": "independent_read_only_review",
+    "finding": "The three identity joins and all nine ballots and results were independently compared with official sources and the pre-import archive. Candidate and coverage source unions, worklist, provenance, all six preserved paths and the conditional nginx aliases were checked; other candidate records, results, claims, finance and progress are unchanged. The earlier regional receipt preserves its initial limitations and links this follow-up. Later corrections and direct access to two sources remain unverified."
+  }
+}

@@ -4,17 +4,29 @@ import SourceLink from '../../../components/SourceLink.astro';
 import { pollingGroupsForContext } from '../../../lib/polling-groups';
 import { isElectionPast } from '../../../lib/election-time';
 import { listPublishedElectionContexts, type ElectionContext } from '../../../lib/load-guide-data';
+import { guideBallotCount } from '../../../lib/voting-guide';
 
 export async function getStaticPaths() {
-  return (await listPublishedElectionContexts()).map((context) => ({
-    params: { city: context.citySlug, year: String(context.year) }, props: { context },
+  const contexts = await listPublishedElectionContexts();
+  return contexts.map((context) => ({
+    params: { city: context.citySlug, year: String(context.year) },
+    props: {
+      context,
+      parent: context.parentCitySlug ? contexts.find((city) => city.citySlug === context.parentCitySlug
+        && city.regionSlug === context.regionSlug && city.year === context.year) : undefined,
+      cityParts: contexts.filter((part) => part.parentCitySlug === context.citySlug
+        && part.regionSlug === context.regionSlug && part.year === context.year),
+    },
   }));
 }
 
 const context = Astro.props.context as ElectionContext;
 const data = context.data;
+const parent = Astro.props.parent as ElectionContext | undefined;
+const cityParts = Astro.props.cityParts as ElectionContext[];
 const election = (id: string) => data.elections.find((item) => item.id === id)!;
-const regionalDistrict = data.districts.find((item) => item.id === context.regionalDistrictId)!;
+const regionalDistricts = (context.municipalityRegionalDistrictIds ?? [context.regionalDistrictId])
+  .map((id) => data.districts.find((item) => item.id === id)!);
 const cityDistricts = data.districts.filter((item) => item.kind === 'city').sort((a, b) => a.number - b.number);
 const cityCouncil = election('city-council');
 const mayor = election('mayor');
@@ -22,28 +34,57 @@ const archived = isElectionPast(mayor.electionDate);
 const electionDateLabel = new Intl.DateTimeFormat('sk-SK', { timeZone: 'UTC', day: 'numeric', month: 'numeric', year: 'numeric' }).format(new Date(`${mayor.electionDate}T12:00:00Z`));
 const regionChair = election('region-chair');
 const regionCouncil = election('region-council');
-const ballotCount = data.elections.length;
-const ballotSummarySourceIds = [...new Set(data.elections.flatMap((item) => item.sourceIds))];
+const ballotCount = guideBallotCount(context, parent, cityParts);
+const metropolitanSource = ballotCount === 6 ? data.sources.find((source) => source.id === 'metropolitan-ballots-2026') : undefined;
+if (ballotCount === 6 && !metropolitanSource) throw new Error('Missing metropolitan voting instructions');
+const guideSources = data.sources;
+const ballotSummarySourceIds = [...new Set([...data.elections.flatMap((item) => item.sourceIds), ...(metropolitanSource ? [metropolitanSource.id] : [])])];
+const citywideMayor = parent?.data.elections.find((item) => item.id === 'mayor');
+const citywideCouncil = parent?.data.elections.find((item) => item.id === 'city-council');
 const { cityWide: cityWidePolling, groups: pollingGroups } = pollingGroupsForContext(context);
 ---
 
-<BaseLayout title={`Ako voliť | ${context.cityName} ${context.year} | ovolbach.sk`} description={`Praktický prehľad hlasovacích lístkov v meste ${context.cityName} v roku ${context.year}.`} context={context} breadcrumbs={[{ label: 'Mestá, kraje a roky', href: '/' }, { label: `${context.cityName} ${context.year}`, href: context.basePath }, { label: 'Ako voliť', href: `${context.basePath}ako-volit/` }]}>
+<BaseLayout title={`Ako voliť | ${context.cityName} ${context.year} | ovolbach.sk`} description={`Praktický prehľad hlasovacích lístkov ${context.cityPartName ? `v mestskej časti ${context.cityName}` : `v meste ${context.cityName}`} v roku ${context.year}.`} context={context} breadcrumbs={[{ label: 'Mestá, kraje a roky', href: '/' }, { label: `${context.cityName} ${context.year}`, href: context.basePath }, { label: 'Ako voliť', href: `${context.basePath}ako-volit/` }]}>
   <article class="voting-guide">
     <h1>Ako voliť</h1>
     {archived && <p data-archived-election>Archív: voľby sa uskutočnili {electionDateLabel}. Nasledujúce informácie opisujú hlasovanie v týchto voľbách.</p>}
-    <p data-guide-ballot-info>{archived ? 'V týchto súbežných voľbách voliči dostali ' : 'V týchto súbežných voľbách dostanete '}<strong>{ballotCount} hlasovacie lístky</strong>.<SourceLink recordId="guide-ballot-info" sourceIds={ballotSummarySourceIds} sources={data.sources} /></p>
+    <p data-guide-ballot-info>{archived ? 'V týchto súbežných voľbách voliči dostali ' : 'V týchto súbežných voľbách dostanete '}<strong>{ballotCount} hlasovacie lístky</strong>.<SourceLink recordId="guide-ballot-info" sourceIds={ballotSummarySourceIds} sources={guideSources} /></p>
     <ol>
       <li data-guide-ballot>
         <h2>{mayor.title.sk}</h2>
-        <p>{mayor.maxSelections} hlas pre primátora mesta {context.cityName}.</p>
+        <p>{mayor.maxSelections} hlas pre {context.cityPartName ? `starostu mestskej časti ${context.cityPartName}` : `primátora mesta ${context.cityName}`}.</p>
         <SourceLink recordId="guide-mayor" sourceIds={mayor.sourceIds} sources={data.sources} />
       </li>
       <li data-guide-ballot>
         <h2>{cityCouncil.title.sk}</h2>
-        <p>Počet hlasov: podľa počtu mandátov vo vašom mestskom volebnom obvode.</p>
-        <p>Mestské obvody majú {cityDistricts.map((district) => `${district.number}.: ${district.seats}`).join(', ')} mandátov.</p>
+        <p>Počet hlasov: podľa počtu mandátov vo vašom {context.cityPartName ? 'miestnom' : 'mestskom'} volebnom obvode.</p>
+        <p>{context.cityPartName ? 'Miestne' : 'Mestské'} obvody majú {cityDistricts.map((district) => `${district.number}.: ${district.seats}`).join(', ')} mandátov.</p>
         <SourceLink recordId="guide-city-council" sourceIds={cityDistricts.flatMap((district) => district.sourceIds)} sources={data.sources} />
       </li>
+      {parent && citywideMayor && citywideCouncil && <>
+        <li data-guide-ballot>
+          <h2>{citywideMayor.title.sk}</h2>
+          <p>Jeden hlas pre primátora mesta {parent.cityName}.</p>
+          <SourceLink recordId="guide-citywide-mayor" sourceIds={citywideMayor.sourceIds} sources={parent.data.sources} />
+        </li>
+        <li data-guide-ballot>
+          <h2>{citywideCouncil.title.sk}</h2>
+          <p>Počet hlasov závisí od mestského volebného obvodu. <a href={parent.basePath}>Prehľad mesta {parent.cityName}</a>.</p>
+          <SourceLink recordId="guide-citywide-council" sourceIds={citywideCouncil.sourceIds} sources={parent.data.sources} />
+        </li>
+      </>}
+      {!context.cityPartName && metropolitanSource && <>
+        <li data-guide-ballot>
+          <h2>Voľby starostu mestskej časti</h2>
+          <p>Jeden hlas pre starostu vlastnej mestskej časti.</p>
+          <SourceLink recordId="guide-city-part-mayor" sourceIds={[metropolitanSource.id]} sources={guideSources} />
+        </li>
+        <li data-guide-ballot>
+          <h2>Voľby do miestneho zastupiteľstva</h2>
+          <p>Počet hlasov závisí od miestneho volebného obvodu.</p>
+          <SourceLink recordId="guide-city-part-council" sourceIds={[metropolitanSource.id]} sources={guideSources} />
+        </li>
+      </>}
       <li data-guide-ballot>
         <h2>{regionChair.title.sk}</h2>
         <p>{regionChair.maxSelections} hlas pre predsedu samosprávneho kraja ({context.regionName}).</p>
@@ -51,17 +92,19 @@ const { cityWide: cityWidePolling, groups: pollingGroups } = pollingGroupsForCon
       </li>
       <li data-guide-ballot>
         <h2>{regionCouncil.title.sk}</h2>
-        <p>Vo volebnom obvode č. {regionalDistrict.number} {archived ? 'mohli voliči označiť' : 'môžete označiť'} najviac {regionalDistrict.seats} kandidátov.</p>
-        <SourceLink recordId="guide-region-council" sourceIds={[...regionCouncil.sourceIds, ...regionalDistrict.sourceIds]} sources={data.sources} />
+        {regionalDistricts.map((district) => <p>Vo volebnom obvode č. {district.number} {archived ? 'mohli voliči označiť' : 'môžete označiť'} najviac {district.seats} kandidátov.
+          <SourceLink recordId={`guide-region-council-${district.id}`} sourceIds={[...regionCouncil.sourceIds, ...district.sourceIds]} sources={data.sources} />
+        </p>)}
       </li>
     </ol>
-    <p>Oficiálne materiály vedú voľbu primátora mesta {context.cityName} a osobitné mestské volebné obvody pre voľby do mestského zastupiteľstva.<SourceLink recordId="guide-city-structure" sourceIds={[...mayor.sourceIds, ...cityDistricts.flatMap((district) => district.sourceIds)]} sources={data.sources} /></p>
+    <p>Oficiálne materiály vedú voľbu {context.cityPartName ? `starostu mestskej časti ${context.cityPartName} a osobitné miestne volebné obvody pre voľby do miestneho zastupiteľstva` : `primátora mesta ${context.cityName} a osobitné mestské volebné obvody pre voľby do mestského zastupiteľstva`}.<SourceLink recordId="guide-city-structure" sourceIds={[...mayor.sourceIds, ...cityDistricts.flatMap((district) => district.sourceIds)]} sources={data.sources} /></p>
     <section aria-labelledby="polling-places">
       <h2 id="polling-places">Volebné miestnosti</h2>
       <p>{archived ? 'Rozpis volebných okrskov a miestností pre tieto voľby.' : 'Vyhľadajte svoju ulicu alebo mestskú časť v rozpise okrskov.'}</p>
       {cityWidePolling && <p data-polling-limitation>
-        Priradenie okrskov k mestským volebným obvodom nebolo potvrdené. Úplný mestský rozpis uvádzame podľa ulíc a územia.
-        {context.citySlug === 'martin' ? ' Pre voličov s trvalým pobytom iba na mesto Martin je pripojené osobitné oficiálne oznámenie. Overené 3. 10. 2026.' : ' Overené 14. 10. 2026.'}
+        {context.citySlug === 'martin'
+          ? 'Priradenie okrskov k mestským volebným obvodom nebolo potvrdené. Úplný mestský rozpis uvádzame podľa ulíc a územia. Pre voličov s trvalým pobytom iba na mesto Martin je pripojené osobitné oficiálne oznámenie. Overené 3. 10. 2026.'
+          : 'Priradenie okrskov k mestským volebným obvodom nebolo potvrdené. Úplný mestský rozpis uvádzame podľa ulíc a územia. Overené 14. 10. 2026.'}
         <SourceLink recordId={`${context.citySlug}-polling-limitation`} sourceIds={pollingGroups[0]!.sourceIds} sources={data.sources} />
       </p>}
       <nav aria-label={cityWidePolling ? 'Rozpis volebných okrskov' : 'Volebné miestnosti podľa obvodu'}>

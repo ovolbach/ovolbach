@@ -1,0 +1,1122 @@
+{
+  "checkedAt": "2026-12-08",
+  "sources": [
+    "OSO2026_SK_tab02d.csv",
+    "OSK2026_SK_tab0b.csv",
+    "OSK2026_SK_tab0db.csv",
+    "OSK2026_SK_tab0dc.csv"
+  ],
+  "note": "Regional electoral districts overlapping each administrative district, including municipalities outside district seats. Shared electoral districts appear in each applicable administrative district. Candidacy counts are ballot entries, not distinct people.",
+  "districts": [
+    {
+      "districtId": "bratislava-i",
+      "regionSlug": "bratislavsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "101",
+          "name": "Volebný obvod č. 1",
+          "seats": 4,
+          "candidacies": 25
+        }
+      ]
+    },
+    {
+      "districtId": "bratislava-ii",
+      "regionSlug": "bratislavsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "102",
+          "name": "Volebný obvod č. 2",
+          "seats": 6,
+          "candidacies": 38
+        },
+        {
+          "code": "103",
+          "name": "Volebný obvod č. 3",
+          "seats": 2,
+          "candidacies": 12
+        },
+        {
+          "code": "104",
+          "name": "Volebný obvod č. 4",
+          "seats": 2,
+          "candidacies": 13
+        }
+      ]
+    },
+    {
+      "districtId": "bratislava-iii",
+      "regionSlug": "bratislavsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "105",
+          "name": "Volebný obvod č. 5",
+          "seats": 3,
+          "candidacies": 16
+        },
+        {
+          "code": "106",
+          "name": "Volebný obvod č. 6",
+          "seats": 2,
+          "candidacies": 8
+        }
+      ]
+    },
+    {
+      "districtId": "bratislava-iv",
+      "regionSlug": "bratislavsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "107",
+          "name": "Volebný obvod č. 7",
+          "seats": 3,
+          "candidacies": 11
+        },
+        {
+          "code": "108",
+          "name": "Volebný obvod č. 8",
+          "seats": 1,
+          "candidacies": 5
+        },
+        {
+          "code": "109",
+          "name": "Volebný obvod č. 9",
+          "seats": 3,
+          "candidacies": 16
+        },
+        {
+          "code": "110",
+          "name": "Volebný obvod č. 10",
+          "seats": 1,
+          "candidacies": 4
+        }
+      ]
+    },
+    {
+      "districtId": "bratislava-v",
+      "regionSlug": "bratislavsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "111",
+          "name": "Volebný obvod č. 11",
+          "seats": 9,
+          "candidacies": 44
+        }
+      ]
+    },
+    {
+      "districtId": "malacky",
+      "regionSlug": "bratislavsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "112",
+          "name": "Volebný obvod č. 12",
+          "seats": 2,
+          "candidacies": 9
+        },
+        {
+          "code": "113",
+          "name": "Volebný obvod č. 13",
+          "seats": 1,
+          "candidacies": 1
+        },
+        {
+          "code": "114",
+          "name": "Volebný obvod č. 14",
+          "seats": 1,
+          "candidacies": 4
+        },
+        {
+          "code": "115",
+          "name": "Volebný obvod č. 15",
+          "seats": 1,
+          "candidacies": 4
+        },
+        {
+          "code": "116",
+          "name": "Volebný obvod č. 16",
+          "seats": 1,
+          "candidacies": 9
+        }
+      ]
+    },
+    {
+      "districtId": "pezinok",
+      "regionSlug": "bratislavsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "117",
+          "name": "Volebný obvod č. 17",
+          "seats": 2,
+          "candidacies": 11
+        },
+        {
+          "code": "118",
+          "name": "Volebný obvod č. 18",
+          "seats": 1,
+          "candidacies": 2
+        },
+        {
+          "code": "119",
+          "name": "Volebný obvod č. 19",
+          "seats": 1,
+          "candidacies": 3
+        },
+        {
+          "code": "120",
+          "name": "Volebný obvod č. 20",
+          "seats": 1,
+          "candidacies": 3
+        }
+      ]
+    },
+    {
+      "districtId": "senec",
+      "regionSlug": "bratislavsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "121",
+          "name": "Volebný obvod č. 21",
+          "seats": 2,
+          "candidacies": 9
+        },
+        {
+          "code": "122",
+          "name": "Volebný obvod č. 22",
+          "seats": 2,
+          "candidacies": 8
+        },
+        {
+          "code": "123",
+          "name": "Volebný obvod č. 23",
+          "seats": 2,
+          "candidacies": 10
+        },
+        {
+          "code": "124",
+          "name": "Volebný obvod č. 24",
+          "seats": 3,
+          "candidacies": 12
+        }
+      ]
+    },
+    {
+      "districtId": "trnava",
+      "regionSlug": "trnavsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "207",
+          "name": "Volebný obvod č. 7",
+          "seats": 9,
+          "candidacies": 50
+        }
+      ]
+    },
+    {
+      "districtId": "dunajska-streda",
+      "regionSlug": "trnavsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "201",
+          "name": "Volebný obvod č. 1",
+          "seats": 9,
+          "candidacies": 33
+        }
+      ]
+    },
+    {
+      "districtId": "galanta",
+      "regionSlug": "trnavsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "202",
+          "name": "Volebný obvod č. 2",
+          "seats": 7,
+          "candidacies": 39
+        }
+      ]
+    },
+    {
+      "districtId": "hlohovec",
+      "regionSlug": "trnavsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "203",
+          "name": "Volebný obvod č. 3",
+          "seats": 3,
+          "candidacies": 17
+        }
+      ]
+    },
+    {
+      "districtId": "piestany",
+      "regionSlug": "trnavsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "204",
+          "name": "Volebný obvod č. 4",
+          "seats": 5,
+          "candidacies": 36
+        }
+      ]
+    },
+    {
+      "districtId": "senica",
+      "regionSlug": "trnavsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "205",
+          "name": "Volebný obvod č. 5",
+          "seats": 5,
+          "candidacies": 23
+        }
+      ]
+    },
+    {
+      "districtId": "skalica",
+      "regionSlug": "trnavsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "206",
+          "name": "Volebný obvod č. 6",
+          "seats": 4,
+          "candidacies": 16
+        }
+      ]
+    },
+    {
+      "districtId": "trencin",
+      "regionSlug": "trenciansky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "301",
+          "name": "Volebný obvod č. 1",
+          "seats": 3,
+          "candidacies": 15
+        },
+        {
+          "code": "309",
+          "name": "Volebný obvod č. 9",
+          "seats": 9,
+          "candidacies": 52
+        }
+      ]
+    },
+    {
+      "districtId": "banovce-nad-bebravou",
+      "regionSlug": "trenciansky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "301",
+          "name": "Volebný obvod č. 1",
+          "seats": 3,
+          "candidacies": 15
+        }
+      ]
+    },
+    {
+      "districtId": "ilava",
+      "regionSlug": "trenciansky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "302",
+          "name": "Volebný obvod č. 2",
+          "seats": 4,
+          "candidacies": 20
+        }
+      ]
+    },
+    {
+      "districtId": "myjava",
+      "regionSlug": "trenciansky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "303",
+          "name": "Volebný obvod č. 3",
+          "seats": 2,
+          "candidacies": 12
+        }
+      ]
+    },
+    {
+      "districtId": "nove-mesto-nad-vahom",
+      "regionSlug": "trenciansky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "304",
+          "name": "Volebný obvod č. 4",
+          "seats": 5,
+          "candidacies": 22
+        }
+      ]
+    },
+    {
+      "districtId": "partizanske",
+      "regionSlug": "trenciansky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "305",
+          "name": "Volebný obvod č. 5",
+          "seats": 3,
+          "candidacies": 10
+        }
+      ]
+    },
+    {
+      "districtId": "povazska-bystrica",
+      "regionSlug": "trenciansky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "306",
+          "name": "Volebný obvod č. 6",
+          "seats": 5,
+          "candidacies": 19
+        }
+      ]
+    },
+    {
+      "districtId": "prievidza",
+      "regionSlug": "trenciansky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "307",
+          "name": "Volebný obvod č. 7",
+          "seats": 10,
+          "candidacies": 64
+        }
+      ]
+    },
+    {
+      "districtId": "puchov",
+      "regionSlug": "trenciansky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "308",
+          "name": "Volebný obvod č. 8",
+          "seats": 3,
+          "candidacies": 22
+        }
+      ]
+    },
+    {
+      "districtId": "nitra",
+      "regionSlug": "nitriansky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "403",
+          "name": "Volebný obvod č. 3",
+          "seats": 13,
+          "candidacies": 89
+        }
+      ]
+    },
+    {
+      "districtId": "komarno",
+      "regionSlug": "nitriansky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "401",
+          "name": "Volebný obvod č. 1",
+          "seats": 8,
+          "candidacies": 39
+        }
+      ]
+    },
+    {
+      "districtId": "levice",
+      "regionSlug": "nitriansky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "402",
+          "name": "Volebný obvod č. 2",
+          "seats": 9,
+          "candidacies": 56
+        }
+      ]
+    },
+    {
+      "districtId": "nove-zamky",
+      "regionSlug": "nitriansky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "404",
+          "name": "Volebný obvod č. 4",
+          "seats": 8,
+          "candidacies": 52
+        },
+        {
+          "code": "406",
+          "name": "Volebný obvod č. 6",
+          "seats": 3,
+          "candidacies": 6
+        }
+      ]
+    },
+    {
+      "districtId": "sala",
+      "regionSlug": "nitriansky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "405",
+          "name": "Volebný obvod č. 5",
+          "seats": 4,
+          "candidacies": 15
+        }
+      ]
+    },
+    {
+      "districtId": "topolcany",
+      "regionSlug": "nitriansky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "407",
+          "name": "Volebný obvod č. 7",
+          "seats": 6,
+          "candidacies": 45
+        }
+      ]
+    },
+    {
+      "districtId": "zlate-moravce",
+      "regionSlug": "nitriansky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "408",
+          "name": "Volebný obvod č. 8",
+          "seats": 3,
+          "candidacies": 21
+        }
+      ]
+    },
+    {
+      "districtId": "zilina",
+      "regionSlug": "zilinsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "511",
+          "name": "Volebný obvod č. 11",
+          "seats": 12,
+          "candidacies": 83
+        }
+      ]
+    },
+    {
+      "districtId": "bytca",
+      "regionSlug": "zilinsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "501",
+          "name": "Volebný obvod č. 1",
+          "seats": 3,
+          "candidacies": 17
+        }
+      ]
+    },
+    {
+      "districtId": "cadca",
+      "regionSlug": "zilinsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "502",
+          "name": "Volebný obvod č. 2",
+          "seats": 7,
+          "candidacies": 29
+        }
+      ]
+    },
+    {
+      "districtId": "dolny-kubin",
+      "regionSlug": "zilinsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "503",
+          "name": "Volebný obvod č. 3",
+          "seats": 3,
+          "candidacies": 20
+        }
+      ]
+    },
+    {
+      "districtId": "kysucke-nove-mesto",
+      "regionSlug": "zilinsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "504",
+          "name": "Volebný obvod č. 4",
+          "seats": 3,
+          "candidacies": 20
+        }
+      ]
+    },
+    {
+      "districtId": "liptovsky-mikulas",
+      "regionSlug": "zilinsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "505",
+          "name": "Volebný obvod č. 5",
+          "seats": 6,
+          "candidacies": 30
+        }
+      ]
+    },
+    {
+      "districtId": "martin",
+      "regionSlug": "zilinsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "506",
+          "name": "Volebný obvod č. 6",
+          "seats": 8,
+          "candidacies": 45
+        }
+      ]
+    },
+    {
+      "districtId": "namestovo",
+      "regionSlug": "zilinsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "507",
+          "name": "Volebný obvod č. 7",
+          "seats": 5,
+          "candidacies": 19
+        }
+      ]
+    },
+    {
+      "districtId": "ruzomberok",
+      "regionSlug": "zilinsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "508",
+          "name": "Volebný obvod č. 8",
+          "seats": 5,
+          "candidacies": 27
+        }
+      ]
+    },
+    {
+      "districtId": "turcianske-teplice",
+      "regionSlug": "zilinsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "506",
+          "name": "Volebný obvod č. 6",
+          "seats": 8,
+          "candidacies": 45
+        },
+        {
+          "code": "509",
+          "name": "Volebný obvod č. 9",
+          "seats": 1,
+          "candidacies": 4
+        }
+      ]
+    },
+    {
+      "districtId": "tvrdosin",
+      "regionSlug": "zilinsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "510",
+          "name": "Volebný obvod č. 10",
+          "seats": 3,
+          "candidacies": 17
+        }
+      ]
+    },
+    {
+      "districtId": "banska-bystrica",
+      "regionSlug": "banskobystricky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "601",
+          "name": "Volebný obvod č. 1",
+          "seats": 8,
+          "candidacies": 59
+        }
+      ]
+    },
+    {
+      "districtId": "banska-stiavnica",
+      "regionSlug": "banskobystricky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "602",
+          "name": "Volebný obvod č. 2",
+          "seats": 1,
+          "candidacies": 6
+        },
+        {
+          "code": "605",
+          "name": "Volebný obvod č. 5",
+          "seats": 2,
+          "candidacies": 10
+        },
+        {
+          "code": "611",
+          "name": "Volebný obvod č. 11",
+          "seats": 5,
+          "candidacies": 25
+        },
+        {
+          "code": "613",
+          "name": "Volebný obvod č. 13",
+          "seats": 4,
+          "candidacies": 24
+        }
+      ]
+    },
+    {
+      "districtId": "brezno",
+      "regionSlug": "banskobystricky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "603",
+          "name": "Volebný obvod č. 3",
+          "seats": 5,
+          "candidacies": 25
+        }
+      ]
+    },
+    {
+      "districtId": "detva",
+      "regionSlug": "banskobystricky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "604",
+          "name": "Volebný obvod č. 4",
+          "seats": 3,
+          "candidacies": 18
+        }
+      ]
+    },
+    {
+      "districtId": "krupina",
+      "regionSlug": "banskobystricky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "605",
+          "name": "Volebný obvod č. 5",
+          "seats": 2,
+          "candidacies": 10
+        }
+      ]
+    },
+    {
+      "districtId": "lucenec",
+      "regionSlug": "banskobystricky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "606",
+          "name": "Volebný obvod č. 6",
+          "seats": 5,
+          "candidacies": 29
+        },
+        {
+          "code": "607",
+          "name": "Volebný obvod č. 7",
+          "seats": 2,
+          "candidacies": 11
+        }
+      ]
+    },
+    {
+      "districtId": "poltar",
+      "regionSlug": "banskobystricky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "607",
+          "name": "Volebný obvod č. 7",
+          "seats": 2,
+          "candidacies": 11
+        }
+      ]
+    },
+    {
+      "districtId": "revuca",
+      "regionSlug": "banskobystricky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "608",
+          "name": "Volebný obvod č. 8",
+          "seats": 3,
+          "candidacies": 11
+        }
+      ]
+    },
+    {
+      "districtId": "rimavska-sobota",
+      "regionSlug": "banskobystricky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "607",
+          "name": "Volebný obvod č. 7",
+          "seats": 2,
+          "candidacies": 11
+        },
+        {
+          "code": "609",
+          "name": "Volebný obvod č. 9",
+          "seats": 6,
+          "candidacies": 30
+        }
+      ]
+    },
+    {
+      "districtId": "velky-krtis",
+      "regionSlug": "banskobystricky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "610",
+          "name": "Volebný obvod č. 10",
+          "seats": 3,
+          "candidacies": 17
+        }
+      ]
+    },
+    {
+      "districtId": "zvolen",
+      "regionSlug": "banskobystricky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "604",
+          "name": "Volebný obvod č. 4",
+          "seats": 3,
+          "candidacies": 18
+        },
+        {
+          "code": "611",
+          "name": "Volebný obvod č. 11",
+          "seats": 5,
+          "candidacies": 25
+        }
+      ]
+    },
+    {
+      "districtId": "zarnovica",
+      "regionSlug": "banskobystricky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "612",
+          "name": "Volebný obvod č. 12",
+          "seats": 2,
+          "candidacies": 7
+        }
+      ]
+    },
+    {
+      "districtId": "ziar-nad-hronom",
+      "regionSlug": "banskobystricky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "613",
+          "name": "Volebný obvod č. 13",
+          "seats": 4,
+          "candidacies": 24
+        }
+      ]
+    },
+    {
+      "districtId": "presov",
+      "regionSlug": "presovsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "707",
+          "name": "Volebný obvod č. 7",
+          "seats": 15,
+          "candidacies": 114
+        }
+      ]
+    },
+    {
+      "districtId": "bardejov",
+      "regionSlug": "presovsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "701",
+          "name": "Volebný obvod č. 1",
+          "seats": 6,
+          "candidacies": 49
+        }
+      ]
+    },
+    {
+      "districtId": "humenne",
+      "regionSlug": "presovsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "702",
+          "name": "Volebný obvod č. 2",
+          "seats": 5,
+          "candidacies": 39
+        }
+      ]
+    },
+    {
+      "districtId": "kezmarok",
+      "regionSlug": "presovsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "703",
+          "name": "Volebný obvod č. 3",
+          "seats": 6,
+          "candidacies": 44
+        }
+      ]
+    },
+    {
+      "districtId": "levoca",
+      "regionSlug": "presovsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "704",
+          "name": "Volebný obvod č. 4",
+          "seats": 3,
+          "candidacies": 13
+        }
+      ]
+    },
+    {
+      "districtId": "medzilaborce",
+      "regionSlug": "presovsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "705",
+          "name": "Volebný obvod č. 5",
+          "seats": 1,
+          "candidacies": 11
+        }
+      ]
+    },
+    {
+      "districtId": "poprad",
+      "regionSlug": "presovsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "706",
+          "name": "Volebný obvod č. 6",
+          "seats": 8,
+          "candidacies": 49
+        }
+      ]
+    },
+    {
+      "districtId": "sabinov",
+      "regionSlug": "presovsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "708",
+          "name": "Volebný obvod č. 8",
+          "seats": 5,
+          "candidacies": 28
+        }
+      ]
+    },
+    {
+      "districtId": "snina",
+      "regionSlug": "presovsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "709",
+          "name": "Volebný obvod č. 9",
+          "seats": 3,
+          "candidacies": 21
+        }
+      ]
+    },
+    {
+      "districtId": "stara-lubovna",
+      "regionSlug": "presovsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "710",
+          "name": "Volebný obvod č. 10",
+          "seats": 4,
+          "candidacies": 21
+        }
+      ]
+    },
+    {
+      "districtId": "stropkov",
+      "regionSlug": "presovsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "711",
+          "name": "Volebný obvod č. 11",
+          "seats": 2,
+          "candidacies": 16
+        }
+      ]
+    },
+    {
+      "districtId": "svidnik",
+      "regionSlug": "presovsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "712",
+          "name": "Volebný obvod č. 12",
+          "seats": 3,
+          "candidacies": 24
+        }
+      ]
+    },
+    {
+      "districtId": "vranov-nad-toplou",
+      "regionSlug": "presovsky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "713",
+          "name": "Volebný obvod č. 13",
+          "seats": 6,
+          "candidacies": 45
+        }
+      ]
+    },
+    {
+      "districtId": "kosice-i",
+      "regionSlug": "kosicky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "801",
+          "name": "Volebný obvod č. 1",
+          "seats": 5,
+          "candidacies": 41
+        }
+      ]
+    },
+    {
+      "districtId": "kosice-ii",
+      "regionSlug": "kosicky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "802",
+          "name": "Volebný obvod č. 2",
+          "seats": 6,
+          "candidacies": 42
+        }
+      ]
+    },
+    {
+      "districtId": "kosice-iii",
+      "regionSlug": "kosicky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "803",
+          "name": "Volebný obvod č. 3",
+          "seats": 2,
+          "candidacies": 12
+        }
+      ]
+    },
+    {
+      "districtId": "kosice-iv",
+      "regionSlug": "kosicky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "804",
+          "name": "Volebný obvod č. 4",
+          "seats": 4,
+          "candidacies": 27
+        }
+      ]
+    },
+    {
+      "districtId": "kosice-okolie",
+      "regionSlug": "kosicky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "805",
+          "name": "Volebný obvod č. 5",
+          "seats": 10,
+          "candidacies": 60
+        },
+        {
+          "code": "806",
+          "name": "Volebný obvod č. 6",
+          "seats": 3,
+          "candidacies": 14
+        }
+      ]
+    },
+    {
+      "districtId": "gelnica",
+      "regionSlug": "kosicky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "806",
+          "name": "Volebný obvod č. 6",
+          "seats": 3,
+          "candidacies": 14
+        }
+      ]
+    },
+    {
+      "districtId": "michalovce",
+      "regionSlug": "kosicky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "807",
+          "name": "Volebný obvod č. 7",
+          "seats": 8,
+          "candidacies": 59
+        },
+        {
+          "code": "809",
+          "name": "Volebný obvod č. 9",
+          "seats": 2,
+          "candidacies": 12
+        }
+      ]
+    },
+    {
+      "districtId": "roznava",
+      "regionSlug": "kosicky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "808",
+          "name": "Volebný obvod č. 8",
+          "seats": 4,
+          "candidacies": 34
+        }
+      ]
+    },
+    {
+      "districtId": "sobrance",
+      "regionSlug": "kosicky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "809",
+          "name": "Volebný obvod č. 9",
+          "seats": 2,
+          "candidacies": 12
+        }
+      ]
+    },
+    {
+      "districtId": "spisska-nova-ves",
+      "regionSlug": "kosicky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "810",
+          "name": "Volebný obvod č. 10",
+          "seats": 7,
+          "candidacies": 25
+        }
+      ]
+    },
+    {
+      "districtId": "trebisov",
+      "regionSlug": "kosicky-kraj",
+      "regionalElectoralDistricts": [
+        {
+          "code": "811",
+          "name": "Volebný obvod č. 11",
+          "seats": 8,
+          "candidacies": 39
+        }
+      ]
+    }
+  ]
+}

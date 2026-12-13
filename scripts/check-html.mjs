@@ -32,9 +32,25 @@ async function checkerCommand(files) {
     const data = Buffer.from(await response.arrayBuffer());
     if (data.length < 1_000_000) throw new Error('Nu Checker download is unexpectedly small');
     await writeFile(archive, data);
-    const extracted = spawnSync('tar', ['-xf', archive, '-C', cache], { encoding: 'utf8' });
-    if (extracted.status !== 0 || !existsSync(bundledJava)) {
-      throw new Error(`Nu Checker extraction failed: ${extracted.error ?? extracted.stderr}`);
+    // GNU tar cannot extract ZIP archives; try ZIP-aware tools before the
+    // platform tar implementation (which supports ZIP on Windows/macOS).
+    const extractors = [
+      ['unzip', ['-o', '-q', archive, '-d', cache]],
+      ['busybox', ['unzip', '-o', '-q', archive, '-d', cache]],
+      ['tar', ['-xf', archive, '-C', cache]],
+    ];
+    const failures = [];
+    let extractionSucceeded = false;
+    for (const [command, args] of extractors) {
+      const extracted = spawnSync(command, args, { encoding: 'utf8' });
+      if (extracted.status === 0 && existsSync(bundledJava)) {
+        extractionSucceeded = true;
+        break;
+      }
+      failures.push(`${command}: ${extracted.error ?? extracted.stderr ?? `exit ${extracted.status}`}`);
+    }
+    if (!extractionSucceeded) {
+      throw new Error(`Nu Checker extraction failed: ${failures.join('; ')}`);
     }
   }
   return { command: bundledJava, args: ['-m', 'vnu/nu.validator.client.SimpleCommandLineValidator', ...options] };

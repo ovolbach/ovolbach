@@ -20,26 +20,31 @@ test('event sections show the original reported event next to the response', asy
   await expect(section).toContainText('odvolať');
 });
 
-test('homepage nests the eleven cities under six regions in Slovak order', async ({ page }) => {
+test('homepage lists the 71 district seats under eight regions in Slovak order', async ({ page }) => {
   await page.goto('/');
   await expect(page.getByRole('heading', { level: 1 })).toHaveCount(1);
   const groups = page.locator('main .region-year-catalogue');
-  await expect(groups).toHaveCount(6);
-  await expect(groups.locator('h2')).toHaveText(['Banskobystrický samosprávny kraj — 2026', 'Nitriansky samosprávny kraj — 2026', 'Prešovský samosprávny kraj — 2026', 'Trenčiansky samosprávny kraj — 2026', 'Trnavský samosprávny kraj — 2026', 'Žilinský samosprávny kraj — 2026']);
-  await expect(groups.locator('h3')).toHaveText(Array(6).fill('Mestá'));
-  await expect(groups.locator('.city-year-catalogue a')).toHaveCount(11);
-  await expect(groups.filter({ has: page.locator('h2 a[href="/presovsky-kraj/2026/"]') }).locator('.city-year-catalogue a')).toHaveText(['Poprad — 2026', 'Prešov — 2026']);
-  await expect(groups.last().locator('.city-year-catalogue a')).toHaveCount(5);
+  await expect(groups).toHaveCount(8);
+  await expect(groups.locator('h2')).toHaveText(['Banskobystrický samosprávny kraj — 2026', 'Bratislavský samosprávny kraj — 2026', 'Košický samosprávny kraj — 2026', 'Nitriansky samosprávny kraj — 2026', 'Prešovský samosprávny kraj — 2026', 'Trenčiansky samosprávny kraj — 2026', 'Trnavský samosprávny kraj — 2026', 'Žilinský samosprávny kraj — 2026']);
+  await expect(groups.locator('h3')).toHaveText(Array(8).fill(['Okresy', 'Mestá']).flat());
+  await expect(groups.locator('.city-year-catalogue a')).toHaveCount(71)
+  await expect(groups.locator('.district-year-catalogue a')).toHaveCount(79);
+  const presov = groups.filter({ has: page.locator('h2 a[href="/presovsky-kraj/2026/"]') });
+  await expect(presov.locator('.city-year-catalogue a')).toHaveCount(13);
+  await expect(presov.locator('.city-year-catalogue a[href="/poprad/2026/"]')).toHaveText('Poprad — 2026');
+  await expect(presov.locator('.city-year-catalogue a[href="/presov/2026/"]')).toHaveText('Prešov — 2026');
+  await expect(presov.locator('.district-year-catalogue a')).toHaveCount(13);
+  await expect(groups.last().locator('.city-year-catalogue a')).toHaveCount(11);
 });
 
-test('PSK overview keeps all eleven registered chairs in order and links only the two studied districts', async ({ page }) => {
+test('PSK overview keeps all eleven registered chairs in order and links all regional districts', async ({ page }) => {
   expect((await page.goto(REGION))?.status()).toBe(200);
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Prešovský samosprávny kraj – voľby 2026');
   const cards = page.locator('#kandidati [data-candidate-card]');
   await expect(cards).toHaveCount(11);
   await expect(cards.locator('[data-ballot-number]')).toHaveText(Array.from({ length: 11 }, (_, i) => String(i + 1)));
   await expect(cards.locator('h3 a').first()).toHaveAttribute('href', `${REGION}kandidat/drahomir-cureja/`);
-  await expect(page.locator('[data-regional-district]')).toHaveCount(2);
+  await expect(page.locator('[data-regional-district]')).toHaveCount(13);
   await expect(page.locator('[data-candidacy-update]')).toHaveCount(1);
   await expect(page.locator('[data-candidacy-update]')).toContainText('6. októbra 2026');
   await expect(page.locator('[data-regional-district="2026-psk-region-6"] a').first())

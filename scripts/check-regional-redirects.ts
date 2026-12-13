@@ -7,7 +7,7 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { promisify } from 'node:util';
 import { listPublishedElectionContexts } from '../src/lib/load-guide-data';
-import { assembleRegionalContext, candidateProfilePath, regionalContexts } from '../src/lib/regional-context';
+import { candidateProfilePath, publishedProfileRoutes } from '../src/lib/regional-context';
 
 // Run the production nginx configuration against the actual build, without
 // changing the system nginx installation or listening on a public interface.
@@ -20,9 +20,12 @@ let configPath: string | undefined;
 
 try {
   const contexts = await listPublishedElectionContexts();
-  const legacyCities = contexts.filter((context) => context.regionSlug === 'zilinsky-kraj' && context.year === 2026);
-  const region = assembleRegionalContext(legacyCities);
-  const regions = regionalContexts(contexts);
+  const legacyCitySlugs = new Set(['dolny-kubin', 'liptovsky-mikulas', 'martin', 'ruzomberok', 'zilina']);
+  const legacyCities = contexts.filter((context) => context.regionSlug === 'zilinsky-kraj' && context.year === 2026
+    && legacyCitySlugs.has(context.citySlug));
+  assert.equal(legacyCities.length, legacyCitySlugs.size, 'Missing a historically published city');
+  const historicalChairs = new Set(['candidate-85', 'candidate-86', 'candidate-87', 'candidate-88', 'candidate-89', 'candidate-90', 'candidate-91']);
+  const profileRoutes = publishedProfileRoutes(contexts);
   const config = await readFile('deploy/nginx/default.conf', 'utf8');
   const site = path.resolve('dist');
   const socket = createServer();
@@ -56,9 +59,13 @@ try {
   }
   assert(ready, 'nginx did not start');
 
-  const redirects = legacyCities.flatMap((context) => region.data.candidates.map((candidate) => ({
-    old: `${context.basePath}kandidat/${candidate.slug}`, target: candidateProfilePath(region, candidate.id),
-  })));
+  const redirects = legacyCities.flatMap((context) => {
+    const chairs = context.data.candidates.filter((candidate) => historicalChairs.has(candidate.id));
+    assert.equal(chairs.length, historicalChairs.size, `${context.basePath}: missing a legacy chair profile`);
+    return chairs.map((candidate) => ({
+      old: `${context.basePath}kandidat/${candidate.slug}`, target: candidateProfilePath(context, candidate.id),
+    }));
+  });
   const entries = [...config.matchAll(/^\s*~(\S+)\s+(\/zilinsky-kraj\/2026\/kandidat\/\S+);\s*#\s*candidate-\d+\s*$/gm)];
   for (const [, pattern, target] of entries) {
     if (pattern!.startsWith('^/kandidat/') || pattern!.startsWith('^/liptovsky-mikulas/2026/kandidat/')) {
@@ -76,17 +83,42 @@ try {
       checks++;
     }
   }
-  for (const currentRegion of regions) for (const candidate of currentRegion.data.candidates) {
-    const route = candidateProfilePath(currentRegion, candidate.id);
+  for (const { path: route, candidateId } of profileRoutes) {
     const response = await get(`${route}${query}`);
     assert.equal(response.status, 200, route);
-    assert(response.body.includes(`data-candidate-id="${candidate.id}"`), `${route}: candidate identity missing`);
+    assert(response.body.includes(`data-candidate-id="${candidateId}"`), `${route}: candidate identity missing`);
     assert(response.body.includes(`href="https://ovolbach.sk${route}"`), `${route}: canonical missing`);
+  }
+  const joinedProfiles = JSON.parse(await readFile('research/kosice-region1-three-existing-identities-2026.json', 'utf8')) as {
+    persons: Array<{ aliasPath: string; canonicalPath: string; sharedCandidateBefore: { id: string } }>;
+  };
+  const publishedPaths = new Set(profileRoutes.map((route) => route.path));
+  for (const person of joinedProfiles.persons) {
+    assert(!publishedPaths.has(person.aliasPath), `${person.aliasPath}: alias must not generate a competing canonical page`);
+    const isPublished = publishedPaths.has(person.canonicalPath);
+    if (!isPublished) {
+      assert.equal((await get(person.aliasPath)).status, 404, `${person.aliasPath}: unpublished alias must not expose a profile`);
+      continue;
+    }
+    for (const suffix of ['', '/', '/index.html']) for (const host of ['ovolbach.sk', 'www.ovolbach.sk']) {
+      const uri = `${person.aliasPath.slice(0, -1)}${suffix}${query}`;
+      const response = await get(uri, host);
+      assert.equal(response.status, 301, `${host}${uri}`);
+      assert.equal(response.location, `${host.startsWith('www.') ? 'https://ovolbach.sk' : ''}${person.canonicalPath}${query}`, `${host}${uri}`);
+      checks++;
+    }
+    const target = await get(person.canonicalPath);
+    assert.equal(target.status, 200, person.canonicalPath);
+    assert(target.body.includes(`data-candidate-id="${person.sharedCandidateBefore.id}"`), `${person.canonicalPath}: candidate identity missing`);
+    const canonicalTags = [...target.body.matchAll(/<link\b[^>]*>/giu)].map((match) => match[0])
+      .filter((tag) => /(?:^|\s)rel\s*=\s*["']canonical["']/iu.test(tag));
+    assert.equal(canonicalTags.length, 1, `${person.canonicalPath}: expected one canonical link`);
+    assert(canonicalTags[0]!.includes(`href="https://ovolbach.sk${person.canonicalPath}"`), `${person.canonicalPath}: canonical href mismatch`);
   }
   for (const route of ['/martin/2026/kandidat/not-a-candidate/', '/zilinsky-kraj/2026/kandidat/not-a-candidate/', '/neexistuje/2026/kandidat/anna-belousovova/']) {
     assert.equal((await get(route)).status, 404, route);
   }
-  console.log(`nginx: ${checks} redirects checked (${redirects.length} old routes), ${regions.reduce((sum, item) => sum + item.data.candidates.length, 0)} final profiles return 200, unknown routes return 404`);
+  console.log(`nginx: ${checks} redirects checked (${redirects.length} old routes), ${profileRoutes.length} final profiles return 200, unknown routes return 404`);
 } finally {
   if (server && configPath) {
     await execFileAsync(nginxBin, ['-s', 'quit', '-p', `${prefix}/`, '-c', configPath]).catch(() => server?.kill());

@@ -21,6 +21,29 @@ export interface LinkCheckDependencies {
 
 const MANUAL_REVIEW_STATUSES = new Set([401, 403, 405, 429]);
 
+// Some sites return HTTP 200 with an access interstitial instead
+// of the requested document. A ranged response may still be incomplete, so the
+// absence of this marker is not proof that the underlying document is available.
+async function isAccessInterstitial(response: Response): Promise<boolean> {
+  if (response.status !== 200 || !response.headers?.get('content-type')?.toLowerCase().includes('text/html') || !response.body) return false;
+  const reader = response.body.getReader();
+  const decoder = new TextDecoder();
+  let text = '';
+  let bytes = 0;
+  try {
+    while (bytes < 8192) {
+      const chunk = await reader.read();
+      if (chunk.done) break;
+      bytes += chunk.value.byteLength;
+      text += decoder.decode(chunk.value.subarray(0, Math.max(0, 8192 - (bytes - chunk.value.byteLength))), { stream: true });
+    }
+  } finally {
+    void reader.cancel().catch(() => undefined);
+  }
+  return text.includes('Toto opatření nám pomáhá chránit web před nadměrným automatizovaným přístupem')
+    || /<title\b[^>]*>\s*bot detection\s*<\/title\s*>/i.test(text);
+}
+
 function sourceGroups(sources: readonly Pick<Source, 'id' | 'url'>[]): Array<{ url: string; sourceIds: string[] }> {
   const groups = new Map<string, string[]>();
   for (const source of sources) {
@@ -62,7 +85,7 @@ export async function checkExternalLinks(
           signal: controller.signal,
         });
         const status = response.status;
-        const needsManualReview = MANUAL_REVIEW_STATUSES.has(status);
+        const needsManualReview = MANUAL_REVIEW_STATUSES.has(status) || await isAccessInterstitial(response);
         return {
           url,
           finalUrl: response.url || url,

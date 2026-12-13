@@ -5,7 +5,7 @@ import { regionalCandidacyUpdates } from '../../src/lib/regional-context';
 
 describe('independently reviewed PSK identity and event boundaries', () => {
   it('preserves verified business roles while excluding the documented same-name and same-age mismatches', async () => {
-    const data = await loadElectionCycle(2026, 'presovsky-kraj');
+    const data = await loadElectionCycle(2026, 'presovsky-kraj', { baseOnly: true });
     const text = (id: string) => data.claims.filter((row) => row.candidateId === id && row.category === 'employment_business')
       .map((row) => row.text.sk).join('\n');
     expect(text('psk-jozef-kralik')).toContain('KRALIK.Partners');
@@ -17,7 +17,7 @@ describe('independently reviewed PSK identity and event boundaries', () => {
     expect(text('psk-jan-stanko')).not.toContain('konateľa');
   });
   it('keeps reported withdrawals distinct from the commission’s dated formal receipt', async () => {
-    const data = await loadElectionCycle(2026, 'presovsky-kraj');
+    const data = await loadElectionCycle(2026, 'presovsky-kraj', { baseOnly: true });
     expect(data.candidacies.filter((row) => row.electionId === 'region-chair')).toHaveLength(11);
     expect(data.claims.filter((row) => row.candidateId === 'psk-judita-lassakova' && row.kind === 'official_outcome'))
       .toContainEqual(expect.objectContaining({ period: '2026-10-06', sourceIds: ['psk-withdrawal-2026'] }));
@@ -27,14 +27,14 @@ describe('independently reviewed PSK identity and event boundaries', () => {
     }
   });
   it('retains the official end of a bankruptcy separately from its earlier procedural notice', async () => {
-    const data = await loadElectionCycle(2026, 'presovsky-kraj');
+    const data = await loadElectionCycle(2026, 'presovsky-kraj', { baseOnly: true });
     const events = data.claims.filter((row) => row.candidateId === 'psk-zoltan-kaso' && row.category === 'controversies');
     expect(events).toContainEqual(expect.objectContaining({ kind: 'official_outcome', period: '2024-09-16',
       text: { sk: expect.stringContaining('zrušení konkurzu') } }));
     expect(events).toContainEqual(expect.objectContaining({ kind: 'official_outcome', period: '2023-05-18' }));
   });
   it('gives every historical result its structured office and complete outcome', async () => {
-    const data = await loadElectionCycle(2026, 'presovsky-kraj');
+    const data = await loadElectionCycle(2026, 'presovsky-kraj', { baseOnly: true });
     for (const claim of data.claims.filter((row) => row.kind === 'election_result')) {
       expect(claim.election, claim.id).toBeDefined();
     }
@@ -44,7 +44,7 @@ describe('independently reviewed PSK identity and event boundaries', () => {
     });
   });
   it('counts each confirmed election once and preserves official council substitute statuses', async () => {
-    const data = await loadElectionCycle(2026, 'presovsky-kraj');
+    const data = await loadElectionCycle(2026, 'presovsky-kraj', { baseOnly: true });
     for (const [candidateId, wins] of [['psk-milan-mazurek', 1], ['psk-jan-stanko', 0]] as const) {
       const claims = data.claims.filter((row) => row.candidateId === candidateId && row.period?.startsWith('2022') && row.election?.office === 'regional_council');
       expect(claims, candidateId).toHaveLength(1);
@@ -56,7 +56,7 @@ describe('independently reviewed PSK identity and event boundaries', () => {
     });
   });
   it('preserves the official X withdrawal-or-recall status rather than counting it as participation', async () => {
-    const data = await loadElectionCycle(2026, 'presovsky-kraj');
+    const data = await loadElectionCycle(2026, 'presovsky-kraj', { baseOnly: true });
     for (const id of ['psk-marian-saraka', 'psk-ivan-zaborsky']) {
       const claims = data.claims.filter((row) => row.candidateId === id && row.period === '2022' && row.election?.office === 'mayor');
       expect(claims).toHaveLength(1);
@@ -66,7 +66,7 @@ describe('independently reviewed PSK identity and event boundaries', () => {
     }
   });
   it('surfaces dated formal registration changes separately from reported announcements and other years', async () => {
-    const data = await loadElectionCycle(2026, 'presovsky-kraj');
+    const data = await loadElectionCycle(2026, 'presovsky-kraj', { baseOnly: true });
     expect(regionalCandidacyUpdates({ year: 2026, data }).map((row) => row.id))
       .toEqual(['claim-psk-judita-lassakova-withdrawal-2026']);
     expect(regionalCandidacyUpdates({ year: 2025, data })).toEqual([]);

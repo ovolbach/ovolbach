@@ -5,18 +5,14 @@ import ComparisonSelection from './ComparisonSelection.astro';
 import SourceLink from './SourceLink.astro';
 import type { ElectionContext } from '../lib/load-guide-data';
 import type { RegionalElectionContext } from '../lib/regional-context';
-import { regionalCandidacyUpdates } from '../lib/regional-context';
+import { publishedRegionalDistricts, regionalCandidacyUpdates } from '../lib/regional-context';
 import { getRegionalChairBallot } from '../lib/selectors';
 
 interface Props { context: RegionalElectionContext; cityContexts: ElectionContext[]; }
 const { context, cityContexts } = Astro.props;
 const ballot = getRegionalChairBallot(context.data);
 const updates = regionalCandidacyUpdates(context);
-const districts = cityContexts.map((city) => {
-  const district = city.data.districts.find((row) => row.id === city.regionalDistrictId && row.kind === 'region');
-  if (!district) throw new Error(`Missing regional district: ${city.regionalDistrictId}`);
-  return { city, district };
-}).sort((left, right) => left.district.number - right.district.number);
+const districts = publishedRegionalDistricts(cityContexts);
 const sourceIds = [...new Set(context.data.elections.filter((election) => election.level === 'region')
   .flatMap((election) => election.sourceIds))];
 const heading = `${context.regionName} – voľby ${context.year}`;
@@ -49,7 +45,7 @@ const heading = `${context.regionName} – voľby ${context.year}`;
     <p>Na webe sú zatiaľ spracované tieto volebné obvody:</p>
     <ul>
       {districts.map(({ city, district }) => <li data-regional-district={district.id}>
-        <a href={`${city.basePath}kandidati/?volby=region-council`}>{city.cityName}: {district.name}</a>
+        <a href={`${city.basePath}kandidati/?volby=region-council${(city.regionalDistrictIds?.length ?? 1) > 1 ? `&krajsky-obvod=region-${district.number}` : ''}`}>{city.cityName}: {district.name}</a>
         <SourceLink recordId={district.id} sourceIds={district.sourceIds} sources={city.data.sources} />
       </li>)}
     </ul>

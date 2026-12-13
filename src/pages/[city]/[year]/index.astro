@@ -8,7 +8,9 @@ export async function getStaticPaths() {
   const cities = await listPublishedElectionContexts();
   return [
     ...cities.map((context) => ({
-      params: { city: context.citySlug, year: String(context.year) }, props: { context },
+      params: { city: context.citySlug, year: String(context.year) }, props: { context,
+        parent: context.parentCitySlug ? cities.find((city) => city.citySlug === context.parentCitySlug
+          && city.regionSlug === context.regionSlug && city.year === context.year) : undefined },
     })),
     ...regionalContexts(cities).map((context) => ({
       params: { city: context.regionSlug, year: String(context.year) },
@@ -17,10 +19,10 @@ export async function getStaticPaths() {
   ];
 }
 
-interface Props { context: ProfilePageContext; cityContexts?: ElectionContext[]; }
-const { context, cityContexts = [] } = Astro.props;
+interface Props { context: ProfilePageContext; cityContexts?: ElectionContext[]; parent?: ElectionContext; }
+const { context, cityContexts = [], parent } = Astro.props;
 ---
 
 {isRegionalContext(context)
   ? <RegionalOverview context={context} cityContexts={cityContexts} />
-  : <MunicipalOverview context={context} />}
+  : <MunicipalOverview context={context} parent={parent} />}

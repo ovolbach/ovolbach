@@ -2,7 +2,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { loadElectionCycle } from '../../src/lib/load-guide-data';
 
-const data = await loadElectionCycle(2026, 'presovsky-kraj');
+const data = await loadElectionCycle(2026, 'presovsky-kraj', { baseOnly: true });
 const path = 'research/presov-poprad-2026-account-events-recheck.json';
 
 describe('traceable PSK account and event recheck', () => {

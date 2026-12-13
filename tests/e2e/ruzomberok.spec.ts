@@ -9,7 +9,7 @@ const { data } = context;
 
 test('Ružomberok is discoverable and its ballots use its own districts and seat limits', async ({ page }) => {
   await page.goto('/');
-  await page.getByRole('link', { name: /Ružomberok.*2026/ }).click();
+  await page.getByRole('link', { name: 'Ružomberok — 2026', exact: true }).click();
   await expect(page).toHaveURL(/\/ruzomberok\/2026\/$/);
   await page.goto(`${BASE}?obvod=district-5`);
   const district = page.locator('[data-district="2026-rk-city-5"]');

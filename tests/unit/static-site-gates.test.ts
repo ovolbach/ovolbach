@@ -13,11 +13,18 @@ async function scanFixture(name: string) {
 }
 
 describe('static site security and editorial gates', () => {
-  it.each(['Marcel Skorec', 'ttsk-marcel-skorec', 'Trnava – Modranka', 'oneskorenom predložení oznámenia'])('does not mistake a word fragment in %s for an editorial label', (text) => {
+  it.each(['Marcel Skorec', 'ttsk-marcel-skorec', 'Robert BESTRO', 'Stella VÍŤAZKOVÁ', 'Trnava – Modranka', 'oneskorenom predložení oznámenia'])('does not mistake a word fragment in %s for an editorial label', (text) => {
     expect(findStaticSiteIssues('dist/example/index.html', `<p>${text}</p>`)).not.toContain('prohibited public label');
   });
 
-  it.each(['Skóre kandidáta', 'SKORE', 'Ranking kandidátov', 'Najlepší kandidát', 'Odporúčanie pre voličov'])('retains the prohibition for the complete label %s', (text) => {
+  it('accepts the verified Partizánske street list while still rejecting winner labels', () => {
+    const streets = 'Športovcov, Víťazná, Železničná';
+    expect(findStaticSiteIssues('dist/example/index.html', `<p>${streets}</p>`)).not.toContain('prohibited public label');
+    expect(findStaticSiteIssues('src/example.json', JSON.stringify({ areas: [streets] }))).not.toContain('prohibited public label');
+    expect(findStaticSiteIssues('dist/example/index.html', '<p>Víťazná kandidátka</p>')).toContain('prohibited public label');
+  });
+
+  it.each(['Skóre kandidáta', 'SKORE', 'best', 'bestCandidate', 'víťaz kandidát', 'víťazný kandidát', 'Ranking kandidátov', 'Najlepší kandidát', 'Odporúčanie pre voličov'])('retains the prohibition for the complete label %s', (text) => {
     expect(findStaticSiteIssues('dist/example/index.html', `<p>${text}</p>`)).toContain('prohibited public label');
   });
 

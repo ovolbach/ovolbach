@@ -24,7 +24,7 @@ interface Props {
 
 const { title, description, context, snapshotDate, pageKind = 'webpage', breadcrumbs = [], personName, indexable = true, robotsDirective = 'noindex' } = Astro.props;
 const regional = context && isRegionalContext(context);
-const citySlugs = context ? (isRegionalContext(context) ? context.citySlugs : [context.citySlug]) : [];
+const citySlugs = context ? (isRegionalContext(context) ? context.citySlugs : context.profileCitySlugs ?? [context.citySlug]) : [];
 const shownSnapshotDate = context?.snapshotDate ?? snapshotDate ?? (await listElectionContextConfigs())
   .filter((item) => item.status === 'published').map((item) => item.snapshotDate).sort().at(-1);
 if (!shownSnapshotDate) throw new Error('No published snapshot date');
@@ -95,10 +95,10 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
   </head>
   <body data-context-base={context?.basePath ?? ''}
     data-compare-catalogue={regional ? `${context.basePath}#kandidati` : undefined}
-    data-compare-candidate-ids={regional ? JSON.stringify(context.data.candidates.map((candidate) => candidate.id)) : undefined}>
+    data-compare-candidate-ids={regional ? JSON.stringify(context.comparisonCandidateIds) : undefined}>
     <a class="skip-link" href="#main-content">Preskočiť na obsah</a>
     <SiteHeader context={context} />
-    <p class="shell snapshot-date" data-snapshot-date data-pagefind-ignore>Predvolebný výskum overený k <time datetime={shownSnapshotDate}>{shownSnapshotDate}</time>.</p>
+    <p class="shell snapshot-date" data-snapshot-date data-pagefind-ignore>Stav výskumu k <time datetime={shownSnapshotDate}>{shownSnapshotDate}</time>.</p>
     <Search context={context} />
     <main id="main-content" tabindex="-1" data-pagefind-body={indexable ? '' : undefined}>
       {breadcrumbs.length > 1 && (

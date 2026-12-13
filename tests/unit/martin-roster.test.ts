@@ -32,7 +32,7 @@ describe('Martin official 2026 electorate and research', () => {
   it('publishes all four contests from the official 2026 city and regional lists', async () => {
     const configs = await listElectionContextConfigs();
     expect(configs.find((config) => config.citySlug === 'martin')).toMatchObject({
-      cityName: 'Martin', status: 'published', snapshotDate: '2026-10-15', regionalDistrictId: '2026-zsk-region-6',
+      cityName: 'Martin', status: 'published', snapshotDate: '2026-12-13', regionalDistrictId: '2026-zsk-region-6',
     });
     expect((await listPublishedElectionContexts()).some((context) => context.basePath === '/martin/2026/')).toBe(true);
     const { data } = await loadCity();

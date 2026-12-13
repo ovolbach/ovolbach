@@ -3,9 +3,9 @@ import { restoreAuditedRecords } from '../helpers/history-audit-preservation';
 
 const before = [{ id: 'a', value: 1 }, { id: 'b', value: 2 }, { id: 'c', value: 3 }];
 const changes = [
-  { path: 'example.json', id: 'b', beforeIndex: 1, before: before[1]!, after: { id: 'b', value: 20 } },
-  { path: 'example.json', id: 'c', beforeIndex: 2, before: before[2]!, after: null },
-  { path: 'example.json', id: 'd', beforeIndex: null, before: null, after: { id: 'd', value: 4 } },
+  { path: "src/data/example.json", id: 'b', beforeIndex: 1, before: before[1]!, after: { id: 'b', value: 20 } },
+  { path: "src/data/example.json", id: 'c', beforeIndex: 2, before: before[2]!, after: null },
+  { path: "src/data/example.json", id: 'd', beforeIndex: null, before: null, after: { id: 'd', value: 4 } },
 ];
 
 it('restores only exact audited additions, corrections and removals in their original order', () => {

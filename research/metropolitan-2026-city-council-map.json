@@ -1,0 +1,273 @@
+{
+  "checkedAt": "2026-12-08",
+  "year": 2026,
+  "sources": {
+    "bratislava": {
+      "url": "https://zastupitelstvo.bratislava.sk/uznesenia/uznesenie-1315-2026/",
+      "title": "Uznesenie 1315/2026",
+      "sha256": "b7880e1227d5b8d5c4515083ba66e8572aae9df72e5a6e893c8db665252663f3",
+      "checkedAt": "2026-12-08"
+    },
+    "kosice": {
+      "url": "https://www.kosice.sk/clanok/mestske-zastupitelstvo-schvalilo-nove-volebne-obvody-pre-51-buducich-poslancov",
+      "title": "Mestské zastupiteľstvo schválilo nové volebné obvody pre 51 budúcich poslancov",
+      "sha256": "eaa076fffcd8c65a7d099f832e14469c3b88067489ff0f31c6b09817013ac9c8",
+      "checkedAt": "2026-12-08"
+    },
+    "kosiceRoster": {
+      "url": "https://www.kosice.sk/clanok/komunalne-volby-2026-zoznam-zaregistrovanych-kandidatov-pre-volby-poslancov-mestskeho-zastupitelstva",
+      "title": "Komunálne voľby 2026 – zoznam zaregistrovaných kandidátov pre voľby poslancov mestského zastupiteľstva",
+      "sha256": "b5d51cd9d9fd36aaa4956aa6c48a91ac99c2254337a8d224c02b79b223665c26",
+      "checkedAt": "2026-12-08"
+    }
+  },
+  "method": "Direct official city decisions and official Košice ballot list. City council electoral districts are distinct from regional council electoral districts. A city council district is included in each administrative district containing any part of its territory.",
+  "districts": [
+    {
+      "citySlug": "bratislava",
+      "number": 1,
+      "seats": 5,
+      "cityParts": [
+        "Staré Mesto"
+      ],
+      "sourceId": "metropolitan-city-districts-bratislava-2026"
+    },
+    {
+      "citySlug": "bratislava",
+      "number": 2,
+      "seats": 2,
+      "cityParts": [
+        "Podunajské Biskupice"
+      ],
+      "sourceId": "metropolitan-city-districts-bratislava-2026"
+    },
+    {
+      "citySlug": "bratislava",
+      "number": 3,
+      "seats": 8,
+      "cityParts": [
+        "Ružinov"
+      ],
+      "sourceId": "metropolitan-city-districts-bratislava-2026"
+    },
+    {
+      "citySlug": "bratislava",
+      "number": 4,
+      "seats": 2,
+      "cityParts": [
+        "Vrakuňa"
+      ],
+      "sourceId": "metropolitan-city-districts-bratislava-2026"
+    },
+    {
+      "citySlug": "bratislava",
+      "number": 5,
+      "seats": 4,
+      "cityParts": [
+        "Nové Mesto"
+      ],
+      "sourceId": "metropolitan-city-districts-bratislava-2026"
+    },
+    {
+      "citySlug": "bratislava",
+      "number": 6,
+      "seats": 3,
+      "cityParts": [
+        "Rača",
+        "Vajnory"
+      ],
+      "sourceId": "metropolitan-city-districts-bratislava-2026"
+    },
+    {
+      "citySlug": "bratislava",
+      "number": 7,
+      "seats": 2,
+      "cityParts": [
+        "Devínska Nová Ves",
+        "Devín"
+      ],
+      "sourceId": "metropolitan-city-districts-bratislava-2026"
+    },
+    {
+      "citySlug": "bratislava",
+      "number": 8,
+      "seats": 5,
+      "cityParts": [
+        "Dúbravka",
+        "Lamač",
+        "Záhorská Bystrica"
+      ],
+      "sourceId": "metropolitan-city-districts-bratislava-2026"
+    },
+    {
+      "citySlug": "bratislava",
+      "number": 9,
+      "seats": 3,
+      "cityParts": [
+        "Karlova Ves"
+      ],
+      "sourceId": "metropolitan-city-districts-bratislava-2026"
+    },
+    {
+      "citySlug": "bratislava",
+      "number": 10,
+      "seats": 10,
+      "cityParts": [
+        "Petržalka"
+      ],
+      "sourceId": "metropolitan-city-districts-bratislava-2026"
+    },
+    {
+      "citySlug": "bratislava",
+      "number": 11,
+      "seats": 1,
+      "cityParts": [
+        "Jarovce",
+        "Rusovce",
+        "Čunovo"
+      ],
+      "sourceId": "metropolitan-city-districts-bratislava-2026"
+    },
+    {
+      "citySlug": "kosice",
+      "number": 1,
+      "seats": 4,
+      "cityParts": [
+        "Sever"
+      ],
+      "sourceId": "metropolitan-city-districts-kosice-2026"
+    },
+    {
+      "citySlug": "kosice",
+      "number": 2,
+      "seats": 1,
+      "cityParts": [
+        "Kavečany",
+        "Ťahanovce",
+        "Džungľa",
+        "Sever"
+      ],
+      "sourceId": "metropolitan-city-districts-kosice-2026",
+      "note": "Vymedzená časť územia mestskej časti Sever je bez obyvateľov.",
+      "voterCityParts": [
+        "Kavečany",
+        "Ťahanovce",
+        "Džungľa"
+      ]
+    },
+    {
+      "citySlug": "kosice",
+      "number": 3,
+      "seats": 4,
+      "cityParts": [
+        "Sídlisko Ťahanovce"
+      ],
+      "sourceId": "metropolitan-city-districts-kosice-2026"
+    },
+    {
+      "citySlug": "kosice",
+      "number": 4,
+      "seats": 5,
+      "cityParts": [
+        "Staré Mesto"
+      ],
+      "sourceId": "metropolitan-city-districts-kosice-2026"
+    },
+    {
+      "citySlug": "kosice",
+      "number": 5,
+      "seats": 8,
+      "cityParts": [
+        "Západ"
+      ],
+      "sourceId": "metropolitan-city-districts-kosice-2026"
+    },
+    {
+      "citySlug": "kosice",
+      "number": 6,
+      "seats": 5,
+      "cityParts": [
+        "Sídlisko KVP"
+      ],
+      "sourceId": "metropolitan-city-districts-kosice-2026"
+    },
+    {
+      "citySlug": "kosice",
+      "number": 7,
+      "seats": 2,
+      "cityParts": [
+        "Luník IX",
+        "Myslava"
+      ],
+      "sourceId": "metropolitan-city-districts-kosice-2026"
+    },
+    {
+      "citySlug": "kosice",
+      "number": 8,
+      "seats": 1,
+      "cityParts": [
+        "Pereš",
+        "Lorinčík",
+        "Poľov"
+      ],
+      "sourceId": "metropolitan-city-districts-kosice-2026"
+    },
+    {
+      "citySlug": "kosice",
+      "number": 9,
+      "seats": 1,
+      "cityParts": [
+        "Šaca"
+      ],
+      "sourceId": "metropolitan-city-districts-kosice-2026"
+    },
+    {
+      "citySlug": "kosice",
+      "number": 10,
+      "seats": 1,
+      "cityParts": [
+        "Barca",
+        "Šebastovce"
+      ],
+      "sourceId": "metropolitan-city-districts-kosice-2026"
+    },
+    {
+      "citySlug": "kosice",
+      "number": 11,
+      "seats": 5,
+      "cityParts": [
+        "Juh"
+      ],
+      "sourceId": "metropolitan-city-districts-kosice-2026"
+    },
+    {
+      "citySlug": "kosice",
+      "number": 12,
+      "seats": 5,
+      "cityParts": [
+        "Nad jazerom"
+      ],
+      "sourceId": "metropolitan-city-districts-kosice-2026"
+    },
+    {
+      "citySlug": "kosice",
+      "number": 13,
+      "seats": 3,
+      "cityParts": [
+        "Krásna",
+        "Vyšné Opátske",
+        "Košická Nová Ves"
+      ],
+      "sourceId": "metropolitan-city-districts-kosice-2026"
+    },
+    {
+      "citySlug": "kosice",
+      "number": 14,
+      "seats": 6,
+      "cityParts": [
+        "Dargovských hrdinov"
+      ],
+      "sourceId": "metropolitan-city-districts-kosice-2026"
+    }
+  ]
+}

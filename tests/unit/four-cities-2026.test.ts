@@ -58,8 +58,8 @@ describe('four new cities: complete 2026 research', () => {
       ageAtElection: row.ageAtElection, occupationOfficial: row.occupationOfficial,
       affiliations: row.affiliations, independent: row.independent,
     }));
-    const ordered = <T extends { electionId: string; districtNumber: number | null | undefined; ballotNumber: number }>(rows: T[]) =>
-      rows.sort((a, b) => a.electionId.localeCompare(b.electionId) || (a.districtNumber ?? 0) - (b.districtNumber ?? 0) || a.ballotNumber - b.ballotNumber);
+    const ordered = <T extends { electionId: string; districtNumber: number | null | undefined; ballotNumber?: number | undefined }>(rows: T[]) =>
+      rows.sort((a, b) => a.electionId.localeCompare(b.electionId) || (a.districtNumber ?? 0) - (b.districtNumber ?? 0) || (a.ballotNumber ?? Infinity) - (b.ballotNumber ?? Infinity));
     expect(ordered(ballotRows)).toEqual(ordered([...fixture.rows]));
     const districts = (rows: { kind: string; number: number; seats: number }[]) => rows.sort((a, b) => a.kind.localeCompare(b.kind) || a.number - b.number);
     expect(districts(data.districts.map(({ kind, number, seats }) => ({ kind, number, seats }))))

@@ -3,7 +3,7 @@ import { loadElectionCycle } from '../../src/lib/load-guide-data';
 import { campaignFinanceSchema } from '../../src/lib/schemas';
 
 const regions = ['trnavsky-kraj', 'trenciansky-kraj', 'nitriansky-kraj', 'banskobystricky-kraj'];
-const cycles = await Promise.all(regions.map((region) => loadElectionCycle(2026, region)));
+const cycles = await Promise.all(regions.map((region) => loadElectionCycle(2026, region, { baseOnly: true })));
 const registers = [
   ['mayor', 'finance-national-mayors-2026'], ['city-council', 'finance-national-councillors-2026'],
   ['region-chair', 'finance-national-chairs-2026'], ['region-council', 'finance-national-regional-councillors-2026'],

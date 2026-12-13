@@ -15,7 +15,9 @@ export function createComparisonPayload(data: GuideData) {
     } satisfies Record<ResearchCoverage['status'], string>,
     candidates: data.candidates.map((candidate) => ({
       candidate: { id: candidate.id, displayName: candidate.displayName, slug: candidate.slug },
-      rows: getComparisonRows(data, [candidate.id]).map((row) => ({
+      rows: getComparisonRows(data, [candidate.id])
+        .filter((row) => row.category === 'basic' || row.cells[0]?.researchCoverage !== undefined)
+        .map((row) => ({
         category: row.category,
         candidacies: row.category === 'basic' ? getOfficialCandidacies(data, candidate.id) : [],
         claims: row.cells[0]!.claims.map((claim) => ({

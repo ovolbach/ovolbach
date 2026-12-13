@@ -7,7 +7,7 @@ import { candidateProfilePath } from '../../src/lib/regional-context';
 
 const { candidates } = await loadGuideData();
 const contexts = (await listPublishedElectionContexts())
-  .filter((context) => context.regionSlug === 'zilinsky-kraj' && context.year === 2026);
+  .filter((context) => context.regionSlug === 'zilinsky-kraj' && context.year === 2026 && !context.partialResearch);
 const lm = contexts.find((context) => context.citySlug === 'liptovsky-mikulas')!;
 
 const basePath = '/liptovsky-mikulas/2026';

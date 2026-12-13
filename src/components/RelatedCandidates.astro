@@ -20,8 +20,8 @@ const { groups } = Astro.props;
         <ul class="related-candidates__list">
           {group.candidates.map((candidate) => (
             <li data-related-candidate={candidate.candidateId} data-ballot-number={candidate.ballotNumber}>
-              <span class="related-candidates__number" aria-hidden="true">{candidate.ballotNumber}.</span>
-              <a href={candidate.href} aria-label={`${candidate.displayName}, číslo na hlasovacom lístku ${candidate.ballotNumber}`}>
+              {candidate.ballotNumber !== undefined && <span class="related-candidates__number" aria-hidden="true">{candidate.ballotNumber}.</span>}
+              <a href={candidate.href} aria-label={candidate.ballotNumber === undefined ? undefined : `${candidate.displayName}, číslo na hlasovacom lístku ${candidate.ballotNumber}`}>
                 {candidate.displayName}
               </a>
             </li>

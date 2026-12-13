@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import * as dataLoader from '../../src/lib/load-guide-data';
 import type { GuideData } from '../../src/lib/schemas';
-import { getBallotSelectionLimit, getBallotsForDistrict } from '../../src/lib/selectors';
+import { getBallotSelectionLimit, getBallotsForDistrict, getRegionalCouncilBallots } from '../../src/lib/selectors';
 import { baseCandidate, baseCandidacy, baseClaim, baseElection, baseSource, makeGuideData } from '../fixtures/guide-data';
 
 const assembly = (dataLoader as unknown as {
@@ -9,6 +9,7 @@ const assembly = (dataLoader as unknown as {
     basePath: string;
     data: GuideData;
     regionalDistrictId: string;
+    municipalityRegionalDistrictIds?: string[];
   };
 }).assembleElectionContext;
 
@@ -73,11 +74,12 @@ describe('election context', () => {
       listPublishedElectionContexts?: () => Promise<Array<{ citySlug: string; year: number; basePath: string; data: GuideData }>>;
     };
     const published = await loader.listPublishedElectionContexts?.();
-    expect(published?.map((context) => context.basePath).sort()).toEqual([
+    expect(published).toHaveLength(110);
+    expect(published?.map((context) => context.basePath)).toEqual(expect.arrayContaining([
       '/banska-bystrica/2026/', '/dolny-kubin/2026/', '/liptovsky-mikulas/2026/', '/martin/2026/',
       '/nitra/2026/', '/poprad/2026/', '/presov/2026/', '/ruzomberok/2026/',
       '/trencin/2026/', '/trnava/2026/', '/zilina/2026/',
-    ]);
+    ]));
     const originalCity = published?.find((context) => context.citySlug === 'liptovsky-mikulas');
     expect(originalCity?.data.candidates).toHaveLength(91);
     expect(originalCity?.data.candidacies).toHaveLength(109);
@@ -95,6 +97,69 @@ describe('election context', () => {
     expect(context?.data.candidates.map((item) => item.id)).toEqual(['rk', 'chair', 'zsk8']);
     expect(context?.data.candidacies.map((item) => item.id)).toEqual(['rk-mayor', 'rk-council', 'region-chair', 'region-8']);
     expect(context?.data.claims.map((item) => item.id)).toEqual(['rk-claim']);
+  });
+
+  it('loads all assigned regional constituencies for one municipal context', () => {
+    const context = assembly?.(cycle, {
+      ...config, regionalDistrictIds: ['2026-zsk-region-8', '2026-zsk-region-5'],
+      municipalityRegionalDistrictIds: ['2026-zsk-region-8'],
+    });
+    expect(context?.data.districts.filter((item) => item.kind === 'region').map((item) => item.id))
+      .toEqual(['2026-zsk-region-8', '2026-zsk-region-5']);
+    expect(context?.data.candidacies.filter((item) => item.electionId === 'region-council').map((item) => item.id))
+      .toEqual(['region-5', 'region-8']);
+    expect(context?.municipalityRegionalDistrictIds).toEqual(['2026-zsk-region-8']);
+    expect(() => assembly?.(cycle, { ...config, regionalDistrictIds: ['2026-zsk-region-8', '2026-zsk-region-5'] }))
+      .toThrow('Municipality regional districts required');
+    expect(() => assembly?.(cycle, { ...config, regionalDistrictIds: ['2026-zsk-region-8', '2026-zsk-region-5'],
+      municipalityRegionalDistrictIds: ['not-assigned'] })).toThrow('Municipality regional district is not assigned');
+    expect(() => assembly?.(cycle, { ...config, regionalDistrictIds: ['2026-zsk-region-8', 'unknown'] }))
+      .toThrow('Unknown regional district: unknown');
+    expect(() => assembly?.(cycle, { ...config, regionalDistrictIds: ['2026-zsk-region-8', '2026-zsk-region-8'] }))
+      .toThrow('Duplicate regional district');
+  });
+
+  it('checks the municipality vote against the official municipality-to-region map', () => {
+    expect(() => assembly?.(cycle, { ...config, regionalDistrictId: '2026-zsk-region-5',
+      regionalDistrictIds: ['2026-zsk-region-5', '2026-zsk-region-8'], municipalityRegionalDistrictIds: ['2026-zsk-region-5'] }))
+      .toThrow('Municipality regional districts do not match official map: ruzomberok/2026');
+  });
+
+  it('rejects regional constituencies with the same public number', () => {
+    const conflicting = { ...cycle, districts: cycle.districts.map((district) =>
+      district.id === '2026-zsk-region-5' ? { ...district, number: 8 } : district) };
+    expect(() => assembly?.(conflicting, {
+      ...config, regionalDistrictIds: ['2026-zsk-region-8', '2026-zsk-region-5'],
+      municipalityRegionalDistrictIds: ['2026-zsk-region-8'],
+    })).toThrow('Duplicate regional district number: 8');
+  });
+
+  it('shows each regional constituency as its own ballot', () => {
+    const context = assembly?.(cycle, {
+      ...config, regionalDistrictIds: ['2026-zsk-region-8', '2026-zsk-region-5'],
+      municipalityRegionalDistrictIds: ['2026-zsk-region-8'],
+    });
+    const ballots = getRegionalCouncilBallots(context!.data, '2026-rk-city-1', ['2026-zsk-region-8', '2026-zsk-region-5']);
+    expect(ballots.map((ballot) => ballot.district?.id)).toEqual(['2026-zsk-region-8', '2026-zsk-region-5']);
+    expect(ballots.map((ballot) => ballot.candidates.map((candidate) => candidate.id))).toEqual([['zsk8'], ['zsk5']]);
+    expect(ballots.map(getBallotSelectionLimit)).toEqual([5, 6]);
+  });
+
+  it('accepts a manifest with multiple regional constituencies and rejects ambiguous configuration', () => {
+    const manifest = {
+      cityName: config.cityName, status: config.status, snapshotDate: config.snapshotDate,
+      cityDistrictIds: config.cityDistrictIds,
+      regionalDistrictIds: ['2026-zsk-region-8', '2026-zsk-region-5'],
+      municipalityRegionalDistrictIds: ['2026-zsk-region-8'],
+      contestIds: { mayor: config.contestIds.mayor, 'city-council': config.contestIds['city-council'] },
+    };
+    expect(dataLoader.municipalManifestSchema.safeParse(manifest).success).toBe(true);
+    const { municipalityRegionalDistrictIds, ...withoutMunicipality } = manifest;
+    expect(municipalityRegionalDistrictIds).toEqual(['2026-zsk-region-8']);
+    expect(dataLoader.municipalManifestSchema.safeParse(withoutMunicipality).success).toBe(false);
+    expect(dataLoader.municipalManifestSchema.safeParse({ ...manifest, municipalityRegionalDistrictIds: ['wrong'] }).success).toBe(false);
+    expect(dataLoader.municipalManifestSchema.safeParse({ ...manifest, regionalDistrictId: '2026-zsk-region-8' }).success).toBe(false);
+    expect(dataLoader.municipalManifestSchema.safeParse({ ...manifest, regionalDistrictIds: ['a', 'a'] }).success).toBe(false);
   });
 
   it('derives both council ballot limits from their own districts in Ružomberok', () => {
@@ -124,6 +189,38 @@ describe('election context', () => {
       contestIds: { mayor: config.contestIds.mayor, 'city-council': config.contestIds['city-council'] },
     };
     expect(dataLoader.municipalManifestSchema.safeParse(manifest).success).toBe(false);
+  });
+
+  it('accepts a city-part manifest only with both parent city and city-part name', () => {
+    const manifest = {
+      cityName: 'Bratislava – Lamač', status: 'draft', snapshotDate: '2026-12-08',
+      cityDistrictIds: ['local-1'], regionalDistrictId: 'region-1',
+      contestIds: { mayor: 'part-mayor', 'city-council': 'part-council' },
+    };
+    expect(dataLoader.municipalManifestSchema.safeParse({ ...manifest, parentCitySlug: 'bratislava', cityPartName: 'Lamač' }).success).toBe(true);
+    expect(dataLoader.municipalManifestSchema.safeParse({ ...manifest, parentCitySlug: 'bratislava' }).success).toBe(false);
+    expect(dataLoader.municipalManifestSchema.safeParse({ ...manifest, cityPartName: 'Lamač' }).success).toBe(false);
+  });
+
+  it('validates city parts against the official district and a published parent city', () => {
+    const capital = { ...config, citySlug: 'bratislava', cityName: 'Bratislava', regionSlug: 'bratislavsky-kraj', status: 'published' as const };
+    const part = { ...capital, citySlug: 'bratislava-lamac', cityName: 'Bratislava – Lamač', parentCitySlug: 'bratislava', cityPartName: 'Lamač' };
+    expect(() => dataLoader.assertValidCityParts([capital, part])).not.toThrow();
+    expect(() => dataLoader.assertValidCityParts([part])).toThrow('Missing published parent city: bratislava');
+    expect(() => dataLoader.assertValidCityParts([capital, { ...part, cityPartName: 'Neexistuje' }])).toThrow('Unknown city part');
+    expect(() => dataLoader.assertValidCityParts([capital, part, { ...part, citySlug: 'bratislava-lamac-duplicate' }])).toThrow('Duplicate city part');
+  });
+
+  it('keeps the official metropolitan voting source in city-part source registers', async () => {
+    const source = (await dataLoader.loadGlobalSources()).find((row) => row.id === 'metropolitan-ballots-2026')!;
+    const metropolitanCycle = { ...cycle, sources: [...cycle.sources, source], districts: cycle.districts.map((district) =>
+      district.id === config.regionalDistrictId ? { ...district, number: 10 } : district) };
+    const part = assembly?.(metropolitanCycle, {
+      ...config, citySlug: 'bratislava-lamac', cityName: 'Bratislava – Lamač', regionSlug: 'bratislavsky-kraj',
+      parentCitySlug: 'bratislava', cityPartName: 'Lamač',
+    });
+    expect(part?.data.sources.some((row) => row.id === source.id)).toBe(true);
+    expect(assembly?.({ ...cycle, sources: [...cycle.sources, source] }, config)?.data.sources.some((row) => row.id === source.id)).toBe(false);
   });
 
   it('shares the regional chair without adding another city or district council roster', () => {

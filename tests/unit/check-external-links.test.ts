@@ -106,6 +106,22 @@ describe('checkExternalLinks', () => {
     expect(result.every((link) => link.needsManualReview)).toBe(true);
   });
 
+  it('flags an HTTP 200 municipal access interstitial for manual review', async () => {
+    const result = await checkExternalLinks(sources(['https://example.test/municipal-document']), async () => new Response(
+      'Pro zobrazení požadované stránky prosím klikněte zde. Toto opatření nám pomáhá chránit web před nadměrným automatizovaným přístupem.',
+      { status: 200, headers: { 'content-type': 'text/html; charset=utf-8' } },
+    ));
+    expect(result[0]).toMatchObject({ status: 200, reachable: true, needsManualReview: true });
+  });
+
+  it('flags the parliament site bot-detection page even when it returns HTTP 200', async () => {
+    const result = await checkExternalLinks(sources(['https://example.test/declaration']), async () => new Response(
+      '<html><head><title>Bot Detection</title></head><body>Please verify access</body></html>',
+      { status: 200, headers: { 'content-type': 'text/html; charset=utf-8' } },
+    ));
+    expect(result[0]).toMatchObject({ status: 200, reachable: true, needsManualReview: true });
+  });
+
   it('reports 404 without retrying or mutating source records', async () => {
     const input = Object.freeze(sources(['https://example.test/missing']));
     let calls = 0;

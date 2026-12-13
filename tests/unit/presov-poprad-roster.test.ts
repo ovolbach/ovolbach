@@ -9,7 +9,7 @@ import history2017 from '../fixtures/presov-poprad-history-2017.json';
 
 describe('Poprad and Prešov election manifests', () => {
   it('matches every official registration, including compound names and surname diacritics', async () => {
-    const data = await loadElectionCycle(2026, 'presovsky-kraj');
+    const data = await loadElectionCycle(2026, 'presovsky-kraj', { baseOnly: true });
     expect(data.candidacies).toHaveLength(402);
     expect(data.candidates).toHaveLength(320);
     for (const row of officialRoster) {
@@ -62,7 +62,7 @@ describe('Poprad and Prešov election manifests', () => {
     expect(stations[43].address).toBe('Zariadenie pre seniorov (Seniorpark), Kvetnica 424/24');
   });
   it('publishes the complete official 2022 outcomes after municipality and age identity checks', async () => {
-    const data = await loadElectionCycle(2026, 'presovsky-kraj');
+    const data = await loadElectionCycle(2026, 'presovsky-kraj', { baseOnly: true });
     for (const row of officialHistory) {
       const claim = data.claims.find((item) => item.id === `claim-${row.candidateId}-${row.kind}-${row.districtNumber ?? 'all'}-result-2022`);
       expect(claim, row.candidateId).toMatchObject({ candidateId: row.candidateId, text: { sk: row.text },
@@ -70,7 +70,7 @@ describe('Poprad and Prešov election manifests', () => {
     }
   });
   it('retains the independently matched 2017 council results and substitute statuses', async () => {
-    const data = await loadElectionCycle(2026, 'presovsky-kraj');
+    const data = await loadElectionCycle(2026, 'presovsky-kraj', { baseOnly: true });
     for (const row of history2017) {
       expect(data.claims.find((item) => item.id === `claim-${row.candidateId}-regional_council-${row.districtNumber}-result-2017`), row.candidateId)
         .toMatchObject({ candidateId: row.candidateId, kind: 'election_result', text: { sk: row.text }, period: '2017',

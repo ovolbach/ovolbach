@@ -24,7 +24,7 @@ const linkedSources = resolveRecordSources([record, record.candidacy], sources);
 <article class="candidate-card" data-candidate-card data-candidate-id={record.id}>
   <Heading><a href={profilePath}>{record.candidacy.displayNameOfficial ?? record.displayName}</a></Heading>
   <dl>
-    <div><dt>Číslo na hlasovacom lístku</dt><dd data-ballot-number>{record.candidacy.ballotNumber}</dd></div>
+    {record.candidacy.ballotNumber !== undefined && <div><dt>Číslo na hlasovacom lístku</dt><dd data-ballot-number>{record.candidacy.ballotNumber}</dd></div>}
     <div><dt>Vek</dt><dd>{record.candidacy.ageAtElection} rokov</dd></div>
     <div><dt>Povolanie</dt><dd>{record.candidacy.occupationOfficial}</dd></div>
     {affiliationLabel(record.candidacy) && <div><dt>Navrhujúci subjekt / postavenie</dt><dd>{affiliationLabel(record.candidacy)}</dd></div>}

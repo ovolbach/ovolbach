@@ -1,0 +1,54 @@
+[
+  {
+    "id": "mayor",
+    "contestId": "2026-kosice-mayor",
+    "title": {
+      "sk": "Voľby primátora mesta Košice"
+    },
+    "level": "city",
+    "maxSelections": 1,
+    "electionDate": "2026-10-24",
+    "sourceIds": [
+      "draft-kosice-city-mayor-roster-2026"
+    ]
+  },
+  {
+    "id": "city-council",
+    "contestId": "2026-kosice-city-council",
+    "title": {
+      "sk": "Voľby do Mestského zastupiteľstva v Košiciach"
+    },
+    "level": "city",
+    "maxSelections": "district_seats",
+    "electionDate": "2026-10-24",
+    "sourceIds": [
+      "metropolitan-city-districts-kosice-2026"
+    ]
+  },
+  {
+    "id": "region-chair",
+    "contestId": "2026-ksk-region-chair",
+    "title": {
+      "sk": "Voľby predsedu Košického samosprávneho kraja"
+    },
+    "level": "region",
+    "maxSelections": 1,
+    "electionDate": "2026-10-24",
+    "sourceIds": [
+      "draft-ksk-chair-roster-2026"
+    ]
+  },
+  {
+    "id": "region-council",
+    "contestId": "2026-ksk-region-council",
+    "title": {
+      "sk": "Voľby do zastupiteľstva Košického samosprávneho kraja"
+    },
+    "level": "region",
+    "maxSelections": "district_seats",
+    "electionDate": "2026-10-24",
+    "sourceIds": [
+      "finance-national-regional-councillors-2026"
+    ]
+  }
+]

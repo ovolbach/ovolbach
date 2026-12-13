@@ -20,7 +20,7 @@ const changedClaims: Claim[] = JSON.parse(readFileSync(
   new URL('../../research/four-cities-2026-recheck/history-proposals.json', import.meta.url), 'utf8')).claimUpserts.concat(
   JSON.parse(readFileSync(new URL('../../research/four-cities-2026-recheck/history-delta-002-reviewed-additions.json', import.meta.url), 'utf8')).claimUpserts);
 const cycles = await Promise.all(['trnavsky-kraj', 'trenciansky-kraj', 'nitriansky-kraj', 'banskobystricky-kraj']
-  .map((region) => loadElectionCycle(2026, region)));
+  .map((region) => loadElectionCycle(2026, region, { baseOnly: true })));
 const claims = cycles.flatMap((cycle) => cycle.claims);
 const claimById = new Map(claims.map((claim) => [claim.id, claim]));
 const sourceIds = new Set((await loadGlobalSources()).map((source) => source.id));

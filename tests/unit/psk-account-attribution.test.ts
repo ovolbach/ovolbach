@@ -4,7 +4,7 @@ import { loadElectionCycle } from '../../src/lib/load-guide-data';
 import { financeSourceIds, getFinanceDuties } from '../../src/lib/campaign-finance';
 import { validateDataset } from '../../src/lib/validate-dataset';
 
-const data = await loadElectionCycle(2026, 'presovsky-kraj');
+const data = await loadElectionCycle(2026, 'presovsky-kraj', { baseOnly: true });
 const record = data.campaignFinance.find((row) => row.candidateId === 'psk-marian-geci')!;
 const nationalRegisters = [
   ['mayor', 'finance-national-mayors-2026'],

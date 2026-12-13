@@ -11,7 +11,7 @@ export interface RelatedCandidateGroup {
   title: string;
   districtId?: string;
   districtName?: string;
-  candidates: Array<{ candidateId: string; displayName: string; ballotNumber: number; href: string }>;
+  candidates: Array<{ candidateId: string; displayName: string; ballotNumber?: number | undefined; href: string }>;
   sources: Source[];
 }
 
@@ -43,7 +43,7 @@ export function getRelatedCandidateGroups(
     const peers = city.data.candidacies
       .filter((row) => row.candidateId !== candidateId && row.electionId === own.electionId
         && row.contestId === own.contestId && row.districtId === own.districtId)
-      .toSorted((left, right) => left.ballotNumber - right.ballotNumber || left.id.localeCompare(right.id, 'sk'));
+      .toSorted((left, right) => (left.ballotNumber ?? Infinity) - (right.ballotNumber ?? Infinity) || left.id.localeCompare(right.id, 'sk'));
     if (peers.length === 0) continue;
     const election = city.data.elections.find((row) => row.contestId === own.contestId && row.id === own.electionId);
     if (!election) throw new Error(`${own.id}: unknown election ${own.contestId}`);

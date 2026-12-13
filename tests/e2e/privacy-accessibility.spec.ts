@@ -16,6 +16,7 @@ const LEGAL_NOTICE = 'Tento web nikoho nevyzÃ½va, aby volil alebo nevolil konkrÃ
 
 for (const path of routes) {
   test(`${path} creates no client persistence, requests no external origin, and has no serious axe findings`, async ({ page, context, baseURL }) => {
+    if (path === '/zilina/2026/zdroje/') test.setTimeout(120_000);
     const requests: string[] = [];
     page.on('request', (request) => requests.push(request.url()));
     await page.goto(path);

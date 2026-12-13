@@ -4,7 +4,7 @@ import { financeDutyText, getFinanceDuties } from '../../src/lib/campaign-financ
 
 describe('PSK finance review', () => {
   it('accounts for every person and every nominating party without equating nomination with campaign spending', async () => {
-    const data = await loadElectionCycle(2026, 'presovsky-kraj');
+    const data = await loadElectionCycle(2026, 'presovsky-kraj', { baseOnly: true });
     expect(data.campaignFinance).toHaveLength(320);
     expect(new Set(data.campaignFinance.map((row) => row.candidateId)))
       .toEqual(new Set(data.candidates.map((row) => row.id)));
@@ -17,7 +17,7 @@ describe('PSK finance review', () => {
       .toEqual(new Set(data.candidacies.flatMap((row) => row.affiliations.map((name) => name.toLowerCase()))));
   });
   it('uses official 2026 populations and retains conditional duties when spending is unestablished', async () => {
-    const data = await loadElectionCycle(2026, 'presovsky-kraj');
+    const data = await loadElectionCycle(2026, 'presovsky-kraj', { baseOnly: true });
     for (const [candidateId, population] of [['psk-anton-danko', 47582], ['psk-frantisek-olha', 82217], ['psk-milan-jambor', 7648], ['psk-ingrida-gorcovska', 7064]] as const) {
       const record = data.campaignFinance.find((row) => row.candidateId === candidateId)!;
       expect(record, candidateId).toBeDefined();
@@ -26,7 +26,7 @@ describe('PSK finance review', () => {
     }
   });
   it('does not treat an unlisted account as evidence that a chair has no account obligation', async () => {
-    const data = await loadElectionCycle(2026, 'presovsky-kraj');
+    const data = await loadElectionCycle(2026, 'presovsky-kraj', { baseOnly: true });
     const record = data.campaignFinance.find((row) => row.candidateId === 'psk-drahomir-cureja')!;
     expect(record).toBeDefined();
     expect(record.account.status).toBe('not_listed');
@@ -35,7 +35,7 @@ describe('PSK finance review', () => {
     expect(getFinanceDuties(record).report).toBe('required');
   });
   it('keeps bank-backed expenses separate from attribution through campaign sites and complete national registers', async () => {
-    const data = await loadElectionCycle(2026, 'presovsky-kraj');
+    const data = await loadElectionCycle(2026, 'presovsky-kraj', { baseOnly: true });
     for (const [candidateId, url] of [
       ['psk-jozef-kralik', 'https://ib.fio.sk/ib/transparent?a=2303443369'],
       ['psk-frantisek-olha', 'https://ib.fio.sk/ib/transparent?a=2901493956'],
@@ -55,7 +55,7 @@ describe('PSK finance review', () => {
     }
   });
   it('explains conditional duties when an external mayor candidacy has no verified population', async () => {
-    const data = await loadElectionCycle(2026, 'presovsky-kraj');
+    const data = await loadElectionCycle(2026, 'presovsky-kraj', { baseOnly: true });
     const record = data.campaignFinance.find((row) => row.candidateId === 'psk-gabriel-jamnicky')!;
     expect(record.otherCandidacies).toBe('not_exhaustive');
     expect(getFinanceDuties(record)).toEqual({ account: 'conditional', report: 'conditional' });
@@ -66,7 +66,7 @@ describe('PSK finance review', () => {
     expect(text.report).not.toContain('sa nevzťahuje');
   });
   it('includes parties from confirmed external mayor nominations even when the population is unresolved', async () => {
-    const data = await loadElectionCycle(2026, 'presovsky-kraj');
+    const data = await loadElectionCycle(2026, 'presovsky-kraj', { baseOnly: true });
     for (const [candidateId, partyId, municipality] of [
       ['psk-ingrid-dolezalova', 'psk-party-obcianska-konzervativna-strana', 'Lada'],
       ['psk-ingrida-gorcovska', 'psk-party-sloboda-a-solidarita', 'Veľký Šariš'],
@@ -79,7 +79,7 @@ describe('PSK finance review', () => {
     }
   });
   it('keeps the readable bank pages’ actual titles rather than inventing owner-specific document titles', async () => {
-    const data = await loadElectionCycle(2026, 'presovsky-kraj');
+    const data = await loadElectionCycle(2026, 'presovsky-kraj', { baseOnly: true });
     for (const account of ['2303443369', '2901493956']) {
       expect(data.sources.find((row) => row.url === `https://ib.fio.sk/ib/transparent?a=${account}`)?.title)
         .toBe('Internetové bankovníctvo | Fio banka');

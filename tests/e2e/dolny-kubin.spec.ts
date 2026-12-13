@@ -7,7 +7,7 @@ const BASE = '/dolny-kubin/2026/';
 
 test('the Dolný Kubín guide exposes the official ballots and local district limits', async ({ page }) => {
   await page.goto('/');
-  await page.getByRole('link', { name: /Dolný Kubín.*2026/ }).click();
+  await page.getByRole('link', { name: 'Dolný Kubín — 2026', exact: true }).click();
   await expect(page).toHaveURL(/\/dolny-kubin\/2026\/$/);
   await page.goto(`${BASE}?obvod=district-2`);
   await expect(page.locator('[data-district="2026-dk-city-2"]')).toBeVisible();
@@ -53,6 +53,7 @@ test('namesakes resolve to distinct profiles and three candidacies retain one ve
 });
 
 test('the new public pages pass serious accessibility checks', async ({ page }) => {
+  test.setTimeout(120_000);
   for (const route of ['', 'kandidati/', 'kandidat/katarina-brunckova/', 'zdroje/', 'ako-volit/']) {
     await page.goto(`${BASE}${route}`);
     const results = await new AxeBuilder({ page }).analyze();

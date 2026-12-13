@@ -61,7 +61,7 @@ export interface ComparisonRow {
 }
 
 function byBallotNumber(left: Candidacy, right: Candidacy): number {
-  const ballotNumber = left.ballotNumber - right.ballotNumber;
+  const ballotNumber = (left.ballotNumber ?? Infinity) - (right.ballotNumber ?? Infinity) || 0;
   if (ballotNumber !== 0) return ballotNumber;
   return left.id.localeCompare(right.id, 'sk');
 }
@@ -147,6 +147,15 @@ export function getBallotsForDistrict(data: GuideData, districtId: string, regio
       }));
 
     return { election, candidates, ...(ballotDistrictId ? { district: data.districts.find((item) => item.id === ballotDistrictId)! } : {}) };
+  });
+}
+
+export function getRegionalCouncilBallots(data: GuideData, cityDistrictId: string, regionalDistrictIds: readonly string[]): BallotView[] {
+  return regionalDistrictIds.map((regionalDistrictId) => {
+    const ballots = getBallotsForDistrict(data, cityDistrictId, regionalDistrictId);
+    const ballot = ballots.find((item) => item.election.id === 'region-council');
+    if (!ballot) throw new Error('Missing regional council ballot');
+    return ballot;
   });
 }
 

@@ -1,0 +1,948 @@
+{
+  "checkedAt": "2026-12-08",
+  "year": 2026,
+  "state": "official_membership",
+  "source": {
+    "url": "https://www.volbysr.sk/osk/files/OSK2026_SK_csv.zip",
+    "archiveSha256": "f6d0c01ff503f8cd38ceff4d77f83ed53f7efb0846cfc5875498d9f881de7ab8",
+    "table": "OSK2026_SK_tab0dc.csv",
+    "tableSha256": "328011bf91b9010f5f1a2a9ca342a4301602ce77c01f9d9ca9b3c190058dda84"
+  },
+  "method": "Use the official municipality-to-regional-electoral-constituency table for 69 ordinary district-seat municipalities and all 39 metropolitan city parts. Parent-city coverage is the union of its city parts. This does not assign the other municipalities in the administrative district to the seat city.",
+  "areas": [
+    {
+      "regionSlug": "bratislavsky-kraj",
+      "municipalityName": "Bratislava - Staré Mesto",
+      "parentCitySlug": "bratislava",
+      "cityPartName": "Staré Mesto",
+      "regionalDistrictCodes": [
+        "101"
+      ]
+    },
+    {
+      "regionSlug": "bratislavsky-kraj",
+      "municipalityName": "Bratislava - Podunajské Biskupice",
+      "parentCitySlug": "bratislava",
+      "cityPartName": "Podunajské Biskupice",
+      "regionalDistrictCodes": [
+        "104"
+      ]
+    },
+    {
+      "regionSlug": "bratislavsky-kraj",
+      "municipalityName": "Bratislava - Ružinov",
+      "parentCitySlug": "bratislava",
+      "cityPartName": "Ružinov",
+      "regionalDistrictCodes": [
+        "102"
+      ]
+    },
+    {
+      "regionSlug": "bratislavsky-kraj",
+      "municipalityName": "Bratislava - Vrakuňa",
+      "parentCitySlug": "bratislava",
+      "cityPartName": "Vrakuňa",
+      "regionalDistrictCodes": [
+        "103"
+      ]
+    },
+    {
+      "regionSlug": "bratislavsky-kraj",
+      "municipalityName": "Bratislava - Nové Mesto",
+      "parentCitySlug": "bratislava",
+      "cityPartName": "Nové Mesto",
+      "regionalDistrictCodes": [
+        "105"
+      ]
+    },
+    {
+      "regionSlug": "bratislavsky-kraj",
+      "municipalityName": "Bratislava - Rača",
+      "parentCitySlug": "bratislava",
+      "cityPartName": "Rača",
+      "regionalDistrictCodes": [
+        "106"
+      ]
+    },
+    {
+      "regionSlug": "bratislavsky-kraj",
+      "municipalityName": "Bratislava - Vajnory",
+      "parentCitySlug": "bratislava",
+      "cityPartName": "Vajnory",
+      "regionalDistrictCodes": [
+        "106"
+      ]
+    },
+    {
+      "regionSlug": "bratislavsky-kraj",
+      "municipalityName": "Bratislava - Devín",
+      "parentCitySlug": "bratislava",
+      "cityPartName": "Devín",
+      "regionalDistrictCodes": [
+        "108"
+      ]
+    },
+    {
+      "regionSlug": "bratislavsky-kraj",
+      "municipalityName": "Bratislava - Devínska Nová Ves",
+      "parentCitySlug": "bratislava",
+      "cityPartName": "Devínska Nová Ves",
+      "regionalDistrictCodes": [
+        "108"
+      ]
+    },
+    {
+      "regionSlug": "bratislavsky-kraj",
+      "municipalityName": "Bratislava - Dúbravka",
+      "parentCitySlug": "bratislava",
+      "cityPartName": "Dúbravka",
+      "regionalDistrictCodes": [
+        "109"
+      ]
+    },
+    {
+      "regionSlug": "bratislavsky-kraj",
+      "municipalityName": "Bratislava - Karlova Ves",
+      "parentCitySlug": "bratislava",
+      "cityPartName": "Karlova Ves",
+      "regionalDistrictCodes": [
+        "107"
+      ]
+    },
+    {
+      "regionSlug": "bratislavsky-kraj",
+      "municipalityName": "Bratislava - Lamač",
+      "parentCitySlug": "bratislava",
+      "cityPartName": "Lamač",
+      "regionalDistrictCodes": [
+        "110"
+      ]
+    },
+    {
+      "regionSlug": "bratislavsky-kraj",
+      "municipalityName": "Bratislava - Záhorská Bystrica",
+      "parentCitySlug": "bratislava",
+      "cityPartName": "Záhorská Bystrica",
+      "regionalDistrictCodes": [
+        "110"
+      ]
+    },
+    {
+      "regionSlug": "bratislavsky-kraj",
+      "municipalityName": "Bratislava - Čunovo",
+      "parentCitySlug": "bratislava",
+      "cityPartName": "Čunovo",
+      "regionalDistrictCodes": [
+        "111"
+      ]
+    },
+    {
+      "regionSlug": "bratislavsky-kraj",
+      "municipalityName": "Bratislava - Jarovce",
+      "parentCitySlug": "bratislava",
+      "cityPartName": "Jarovce",
+      "regionalDistrictCodes": [
+        "111"
+      ]
+    },
+    {
+      "regionSlug": "bratislavsky-kraj",
+      "municipalityName": "Bratislava - Petržalka",
+      "parentCitySlug": "bratislava",
+      "cityPartName": "Petržalka",
+      "regionalDistrictCodes": [
+        "111"
+      ]
+    },
+    {
+      "regionSlug": "bratislavsky-kraj",
+      "municipalityName": "Bratislava - Rusovce",
+      "parentCitySlug": "bratislava",
+      "cityPartName": "Rusovce",
+      "regionalDistrictCodes": [
+        "111"
+      ]
+    },
+    {
+      "regionSlug": "bratislavsky-kraj",
+      "municipalityName": "Malacky",
+      "seatSlug": "malacky",
+      "regionalDistrictCodes": [
+        "112"
+      ]
+    },
+    {
+      "regionSlug": "bratislavsky-kraj",
+      "municipalityName": "Pezinok",
+      "seatSlug": "pezinok",
+      "regionalDistrictCodes": [
+        "117"
+      ]
+    },
+    {
+      "regionSlug": "bratislavsky-kraj",
+      "municipalityName": "Senec",
+      "seatSlug": "senec",
+      "regionalDistrictCodes": [
+        "121"
+      ]
+    },
+    {
+      "regionSlug": "trnavsky-kraj",
+      "municipalityName": "Trnava",
+      "seatSlug": "trnava",
+      "regionalDistrictCodes": [
+        "207"
+      ]
+    },
+    {
+      "regionSlug": "trnavsky-kraj",
+      "municipalityName": "Dunajská Streda",
+      "seatSlug": "dunajska-streda",
+      "regionalDistrictCodes": [
+        "201"
+      ]
+    },
+    {
+      "regionSlug": "trnavsky-kraj",
+      "municipalityName": "Galanta",
+      "seatSlug": "galanta",
+      "regionalDistrictCodes": [
+        "202"
+      ]
+    },
+    {
+      "regionSlug": "trnavsky-kraj",
+      "municipalityName": "Hlohovec",
+      "seatSlug": "hlohovec",
+      "regionalDistrictCodes": [
+        "203"
+      ]
+    },
+    {
+      "regionSlug": "trnavsky-kraj",
+      "municipalityName": "Piešťany",
+      "seatSlug": "piestany",
+      "regionalDistrictCodes": [
+        "204"
+      ]
+    },
+    {
+      "regionSlug": "trnavsky-kraj",
+      "municipalityName": "Senica",
+      "seatSlug": "senica",
+      "regionalDistrictCodes": [
+        "205"
+      ]
+    },
+    {
+      "regionSlug": "trnavsky-kraj",
+      "municipalityName": "Skalica",
+      "seatSlug": "skalica",
+      "regionalDistrictCodes": [
+        "206"
+      ]
+    },
+    {
+      "regionSlug": "trenciansky-kraj",
+      "municipalityName": "Trenčín",
+      "seatSlug": "trencin",
+      "regionalDistrictCodes": [
+        "309"
+      ]
+    },
+    {
+      "regionSlug": "trenciansky-kraj",
+      "municipalityName": "Bánovce nad Bebravou",
+      "seatSlug": "banovce-nad-bebravou",
+      "regionalDistrictCodes": [
+        "301"
+      ]
+    },
+    {
+      "regionSlug": "trenciansky-kraj",
+      "municipalityName": "Ilava",
+      "seatSlug": "ilava",
+      "regionalDistrictCodes": [
+        "302"
+      ]
+    },
+    {
+      "regionSlug": "trenciansky-kraj",
+      "municipalityName": "Myjava",
+      "seatSlug": "myjava",
+      "regionalDistrictCodes": [
+        "303"
+      ]
+    },
+    {
+      "regionSlug": "trenciansky-kraj",
+      "municipalityName": "Nové Mesto nad Váhom",
+      "seatSlug": "nove-mesto-nad-vahom",
+      "regionalDistrictCodes": [
+        "304"
+      ]
+    },
+    {
+      "regionSlug": "trenciansky-kraj",
+      "municipalityName": "Partizánske",
+      "seatSlug": "partizanske",
+      "regionalDistrictCodes": [
+        "305"
+      ]
+    },
+    {
+      "regionSlug": "trenciansky-kraj",
+      "municipalityName": "Považská Bystrica",
+      "seatSlug": "povazska-bystrica",
+      "regionalDistrictCodes": [
+        "306"
+      ]
+    },
+    {
+      "regionSlug": "trenciansky-kraj",
+      "municipalityName": "Prievidza",
+      "seatSlug": "prievidza",
+      "regionalDistrictCodes": [
+        "307"
+      ]
+    },
+    {
+      "regionSlug": "trenciansky-kraj",
+      "municipalityName": "Púchov",
+      "seatSlug": "puchov",
+      "regionalDistrictCodes": [
+        "308"
+      ]
+    },
+    {
+      "regionSlug": "nitriansky-kraj",
+      "municipalityName": "Nitra",
+      "seatSlug": "nitra",
+      "regionalDistrictCodes": [
+        "403"
+      ]
+    },
+    {
+      "regionSlug": "nitriansky-kraj",
+      "municipalityName": "Komárno",
+      "seatSlug": "komarno",
+      "regionalDistrictCodes": [
+        "401"
+      ]
+    },
+    {
+      "regionSlug": "nitriansky-kraj",
+      "municipalityName": "Levice",
+      "seatSlug": "levice",
+      "regionalDistrictCodes": [
+        "402"
+      ]
+    },
+    {
+      "regionSlug": "nitriansky-kraj",
+      "municipalityName": "Nové Zámky",
+      "seatSlug": "nove-zamky",
+      "regionalDistrictCodes": [
+        "404"
+      ]
+    },
+    {
+      "regionSlug": "nitriansky-kraj",
+      "municipalityName": "Šaľa",
+      "seatSlug": "sala",
+      "regionalDistrictCodes": [
+        "405"
+      ]
+    },
+    {
+      "regionSlug": "nitriansky-kraj",
+      "municipalityName": "Topoľčany",
+      "seatSlug": "topolcany",
+      "regionalDistrictCodes": [
+        "407"
+      ]
+    },
+    {
+      "regionSlug": "nitriansky-kraj",
+      "municipalityName": "Zlaté Moravce",
+      "seatSlug": "zlate-moravce",
+      "regionalDistrictCodes": [
+        "408"
+      ]
+    },
+    {
+      "regionSlug": "zilinsky-kraj",
+      "municipalityName": "Žilina",
+      "seatSlug": "zilina",
+      "regionalDistrictCodes": [
+        "511"
+      ]
+    },
+    {
+      "regionSlug": "zilinsky-kraj",
+      "municipalityName": "Bytča",
+      "seatSlug": "bytca",
+      "regionalDistrictCodes": [
+        "501"
+      ]
+    },
+    {
+      "regionSlug": "zilinsky-kraj",
+      "municipalityName": "Čadca",
+      "seatSlug": "cadca",
+      "regionalDistrictCodes": [
+        "502"
+      ]
+    },
+    {
+      "regionSlug": "zilinsky-kraj",
+      "municipalityName": "Dolný Kubín",
+      "seatSlug": "dolny-kubin",
+      "regionalDistrictCodes": [
+        "503"
+      ]
+    },
+    {
+      "regionSlug": "zilinsky-kraj",
+      "municipalityName": "Kysucké Nové Mesto",
+      "seatSlug": "kysucke-nove-mesto",
+      "regionalDistrictCodes": [
+        "504"
+      ]
+    },
+    {
+      "regionSlug": "zilinsky-kraj",
+      "municipalityName": "Liptovský Mikuláš",
+      "seatSlug": "liptovsky-mikulas",
+      "regionalDistrictCodes": [
+        "505"
+      ]
+    },
+    {
+      "regionSlug": "zilinsky-kraj",
+      "municipalityName": "Martin",
+      "seatSlug": "martin",
+      "regionalDistrictCodes": [
+        "506"
+      ]
+    },
+    {
+      "regionSlug": "zilinsky-kraj",
+      "municipalityName": "Námestovo",
+      "seatSlug": "namestovo",
+      "regionalDistrictCodes": [
+        "507"
+      ]
+    },
+    {
+      "regionSlug": "zilinsky-kraj",
+      "municipalityName": "Ružomberok",
+      "seatSlug": "ruzomberok",
+      "regionalDistrictCodes": [
+        "508"
+      ]
+    },
+    {
+      "regionSlug": "zilinsky-kraj",
+      "municipalityName": "Turčianske Teplice",
+      "seatSlug": "turcianske-teplice",
+      "regionalDistrictCodes": [
+        "509"
+      ]
+    },
+    {
+      "regionSlug": "zilinsky-kraj",
+      "municipalityName": "Tvrdošín",
+      "seatSlug": "tvrdosin",
+      "regionalDistrictCodes": [
+        "510"
+      ]
+    },
+    {
+      "regionSlug": "banskobystricky-kraj",
+      "municipalityName": "Banská Bystrica",
+      "seatSlug": "banska-bystrica",
+      "regionalDistrictCodes": [
+        "601"
+      ]
+    },
+    {
+      "regionSlug": "banskobystricky-kraj",
+      "municipalityName": "Banská Štiavnica",
+      "seatSlug": "banska-stiavnica",
+      "regionalDistrictCodes": [
+        "602"
+      ]
+    },
+    {
+      "regionSlug": "banskobystricky-kraj",
+      "municipalityName": "Brezno",
+      "seatSlug": "brezno",
+      "regionalDistrictCodes": [
+        "603"
+      ]
+    },
+    {
+      "regionSlug": "banskobystricky-kraj",
+      "municipalityName": "Detva",
+      "seatSlug": "detva",
+      "regionalDistrictCodes": [
+        "604"
+      ]
+    },
+    {
+      "regionSlug": "banskobystricky-kraj",
+      "municipalityName": "Krupina",
+      "seatSlug": "krupina",
+      "regionalDistrictCodes": [
+        "605"
+      ]
+    },
+    {
+      "regionSlug": "banskobystricky-kraj",
+      "municipalityName": "Lučenec",
+      "seatSlug": "lucenec",
+      "regionalDistrictCodes": [
+        "606"
+      ]
+    },
+    {
+      "regionSlug": "banskobystricky-kraj",
+      "municipalityName": "Poltár",
+      "seatSlug": "poltar",
+      "regionalDistrictCodes": [
+        "607"
+      ]
+    },
+    {
+      "regionSlug": "banskobystricky-kraj",
+      "municipalityName": "Revúca",
+      "seatSlug": "revuca",
+      "regionalDistrictCodes": [
+        "608"
+      ]
+    },
+    {
+      "regionSlug": "banskobystricky-kraj",
+      "municipalityName": "Rimavská Sobota",
+      "seatSlug": "rimavska-sobota",
+      "regionalDistrictCodes": [
+        "609"
+      ]
+    },
+    {
+      "regionSlug": "banskobystricky-kraj",
+      "municipalityName": "Veľký Krtíš",
+      "seatSlug": "velky-krtis",
+      "regionalDistrictCodes": [
+        "610"
+      ]
+    },
+    {
+      "regionSlug": "banskobystricky-kraj",
+      "municipalityName": "Zvolen",
+      "seatSlug": "zvolen",
+      "regionalDistrictCodes": [
+        "611"
+      ]
+    },
+    {
+      "regionSlug": "banskobystricky-kraj",
+      "municipalityName": "Žarnovica",
+      "seatSlug": "zarnovica",
+      "regionalDistrictCodes": [
+        "612"
+      ]
+    },
+    {
+      "regionSlug": "banskobystricky-kraj",
+      "municipalityName": "Žiar nad Hronom",
+      "seatSlug": "ziar-nad-hronom",
+      "regionalDistrictCodes": [
+        "613"
+      ]
+    },
+    {
+      "regionSlug": "presovsky-kraj",
+      "municipalityName": "Prešov",
+      "seatSlug": "presov",
+      "regionalDistrictCodes": [
+        "707"
+      ]
+    },
+    {
+      "regionSlug": "presovsky-kraj",
+      "municipalityName": "Bardejov",
+      "seatSlug": "bardejov",
+      "regionalDistrictCodes": [
+        "701"
+      ]
+    },
+    {
+      "regionSlug": "presovsky-kraj",
+      "municipalityName": "Humenné",
+      "seatSlug": "humenne",
+      "regionalDistrictCodes": [
+        "702"
+      ]
+    },
+    {
+      "regionSlug": "presovsky-kraj",
+      "municipalityName": "Kežmarok",
+      "seatSlug": "kezmarok",
+      "regionalDistrictCodes": [
+        "703"
+      ]
+    },
+    {
+      "regionSlug": "presovsky-kraj",
+      "municipalityName": "Levoča",
+      "seatSlug": "levoca",
+      "regionalDistrictCodes": [
+        "704"
+      ]
+    },
+    {
+      "regionSlug": "presovsky-kraj",
+      "municipalityName": "Medzilaborce",
+      "seatSlug": "medzilaborce",
+      "regionalDistrictCodes": [
+        "705"
+      ]
+    },
+    {
+      "regionSlug": "presovsky-kraj",
+      "municipalityName": "Poprad",
+      "seatSlug": "poprad",
+      "regionalDistrictCodes": [
+        "706"
+      ]
+    },
+    {
+      "regionSlug": "presovsky-kraj",
+      "municipalityName": "Sabinov",
+      "seatSlug": "sabinov",
+      "regionalDistrictCodes": [
+        "708"
+      ]
+    },
+    {
+      "regionSlug": "presovsky-kraj",
+      "municipalityName": "Snina",
+      "seatSlug": "snina",
+      "regionalDistrictCodes": [
+        "709"
+      ]
+    },
+    {
+      "regionSlug": "presovsky-kraj",
+      "municipalityName": "Stará Ľubovňa",
+      "seatSlug": "stara-lubovna",
+      "regionalDistrictCodes": [
+        "710"
+      ]
+    },
+    {
+      "regionSlug": "presovsky-kraj",
+      "municipalityName": "Stropkov",
+      "seatSlug": "stropkov",
+      "regionalDistrictCodes": [
+        "711"
+      ]
+    },
+    {
+      "regionSlug": "presovsky-kraj",
+      "municipalityName": "Svidník",
+      "seatSlug": "svidnik",
+      "regionalDistrictCodes": [
+        "712"
+      ]
+    },
+    {
+      "regionSlug": "presovsky-kraj",
+      "municipalityName": "Vranov nad Topľou",
+      "seatSlug": "vranov-nad-toplou",
+      "regionalDistrictCodes": [
+        "713"
+      ]
+    },
+    {
+      "regionSlug": "kosicky-kraj",
+      "municipalityName": "Košice - Džungľa",
+      "parentCitySlug": "kosice",
+      "cityPartName": "Džungľa",
+      "regionalDistrictCodes": [
+        "801"
+      ]
+    },
+    {
+      "regionSlug": "kosicky-kraj",
+      "municipalityName": "Košice - Kavečany",
+      "parentCitySlug": "kosice",
+      "cityPartName": "Kavečany",
+      "regionalDistrictCodes": [
+        "801"
+      ]
+    },
+    {
+      "regionSlug": "kosicky-kraj",
+      "municipalityName": "Košice - Sever",
+      "parentCitySlug": "kosice",
+      "cityPartName": "Sever",
+      "regionalDistrictCodes": [
+        "801"
+      ]
+    },
+    {
+      "regionSlug": "kosicky-kraj",
+      "municipalityName": "Košice - Sídlisko Ťahanovce",
+      "parentCitySlug": "kosice",
+      "cityPartName": "Sídlisko Ťahanovce",
+      "regionalDistrictCodes": [
+        "801"
+      ]
+    },
+    {
+      "regionSlug": "kosicky-kraj",
+      "municipalityName": "Košice - Staré Mesto",
+      "parentCitySlug": "kosice",
+      "cityPartName": "Staré Mesto",
+      "regionalDistrictCodes": [
+        "801"
+      ]
+    },
+    {
+      "regionSlug": "kosicky-kraj",
+      "municipalityName": "Košice - Ťahanovce",
+      "parentCitySlug": "kosice",
+      "cityPartName": "Ťahanovce",
+      "regionalDistrictCodes": [
+        "801"
+      ]
+    },
+    {
+      "regionSlug": "kosicky-kraj",
+      "municipalityName": "Košice - Lorinčík",
+      "parentCitySlug": "kosice",
+      "cityPartName": "Lorinčík",
+      "regionalDistrictCodes": [
+        "802"
+      ]
+    },
+    {
+      "regionSlug": "kosicky-kraj",
+      "municipalityName": "Košice - Luník IX",
+      "parentCitySlug": "kosice",
+      "cityPartName": "Luník IX",
+      "regionalDistrictCodes": [
+        "802"
+      ]
+    },
+    {
+      "regionSlug": "kosicky-kraj",
+      "municipalityName": "Košice - Myslava",
+      "parentCitySlug": "kosice",
+      "cityPartName": "Myslava",
+      "regionalDistrictCodes": [
+        "802"
+      ]
+    },
+    {
+      "regionSlug": "kosicky-kraj",
+      "municipalityName": "Košice - Pereš",
+      "parentCitySlug": "kosice",
+      "cityPartName": "Pereš",
+      "regionalDistrictCodes": [
+        "802"
+      ]
+    },
+    {
+      "regionSlug": "kosicky-kraj",
+      "municipalityName": "Košice - Poľov",
+      "parentCitySlug": "kosice",
+      "cityPartName": "Poľov",
+      "regionalDistrictCodes": [
+        "802"
+      ]
+    },
+    {
+      "regionSlug": "kosicky-kraj",
+      "municipalityName": "Košice - Sídlisko KVP",
+      "parentCitySlug": "kosice",
+      "cityPartName": "Sídlisko KVP",
+      "regionalDistrictCodes": [
+        "802"
+      ]
+    },
+    {
+      "regionSlug": "kosicky-kraj",
+      "municipalityName": "Košice - Šaca",
+      "parentCitySlug": "kosice",
+      "cityPartName": "Šaca",
+      "regionalDistrictCodes": [
+        "802"
+      ]
+    },
+    {
+      "regionSlug": "kosicky-kraj",
+      "municipalityName": "Košice - Západ",
+      "parentCitySlug": "kosice",
+      "cityPartName": "Západ",
+      "regionalDistrictCodes": [
+        "802"
+      ]
+    },
+    {
+      "regionSlug": "kosicky-kraj",
+      "municipalityName": "Košice - Dargovských hrdinov",
+      "parentCitySlug": "kosice",
+      "cityPartName": "Dargovských hrdinov",
+      "regionalDistrictCodes": [
+        "803"
+      ]
+    },
+    {
+      "regionSlug": "kosicky-kraj",
+      "municipalityName": "Košice - Košická Nová Ves",
+      "parentCitySlug": "kosice",
+      "cityPartName": "Košická Nová Ves",
+      "regionalDistrictCodes": [
+        "803"
+      ]
+    },
+    {
+      "regionSlug": "kosicky-kraj",
+      "municipalityName": "Košice - Barca",
+      "parentCitySlug": "kosice",
+      "cityPartName": "Barca",
+      "regionalDistrictCodes": [
+        "804"
+      ]
+    },
+    {
+      "regionSlug": "kosicky-kraj",
+      "municipalityName": "Košice - Juh",
+      "parentCitySlug": "kosice",
+      "cityPartName": "Juh",
+      "regionalDistrictCodes": [
+        "804"
+      ]
+    },
+    {
+      "regionSlug": "kosicky-kraj",
+      "municipalityName": "Košice - Krásna",
+      "parentCitySlug": "kosice",
+      "cityPartName": "Krásna",
+      "regionalDistrictCodes": [
+        "804"
+      ]
+    },
+    {
+      "regionSlug": "kosicky-kraj",
+      "municipalityName": "Košice - Nad jazerom",
+      "parentCitySlug": "kosice",
+      "cityPartName": "Nad jazerom",
+      "regionalDistrictCodes": [
+        "804"
+      ]
+    },
+    {
+      "regionSlug": "kosicky-kraj",
+      "municipalityName": "Košice - Šebastovce",
+      "parentCitySlug": "kosice",
+      "cityPartName": "Šebastovce",
+      "regionalDistrictCodes": [
+        "804"
+      ]
+    },
+    {
+      "regionSlug": "kosicky-kraj",
+      "municipalityName": "Košice - Vyšné Opátske",
+      "parentCitySlug": "kosice",
+      "cityPartName": "Vyšné Opátske",
+      "regionalDistrictCodes": [
+        "804"
+      ]
+    },
+    {
+      "regionSlug": "kosicky-kraj",
+      "municipalityName": "Gelnica",
+      "seatSlug": "gelnica",
+      "regionalDistrictCodes": [
+        "806"
+      ]
+    },
+    {
+      "regionSlug": "kosicky-kraj",
+      "municipalityName": "Michalovce",
+      "seatSlug": "michalovce",
+      "regionalDistrictCodes": [
+        "807"
+      ]
+    },
+    {
+      "regionSlug": "kosicky-kraj",
+      "municipalityName": "Rožňava",
+      "seatSlug": "roznava",
+      "regionalDistrictCodes": [
+        "808"
+      ]
+    },
+    {
+      "regionSlug": "kosicky-kraj",
+      "municipalityName": "Sobrance",
+      "seatSlug": "sobrance",
+      "regionalDistrictCodes": [
+        "809"
+      ]
+    },
+    {
+      "regionSlug": "kosicky-kraj",
+      "municipalityName": "Spišská Nová Ves",
+      "seatSlug": "spisska-nova-ves",
+      "regionalDistrictCodes": [
+        "810"
+      ]
+    },
+    {
+      "regionSlug": "kosicky-kraj",
+      "municipalityName": "Trebišov",
+      "seatSlug": "trebisov",
+      "regionalDistrictCodes": [
+        "811"
+      ]
+    },
+    {
+      "regionSlug": "bratislavsky-kraj",
+      "municipalityName": "Bratislava",
+      "seatSlug": "bratislava",
+      "regionalDistrictCodes": [
+        "101",
+        "102",
+        "103",
+        "104",
+        "105",
+        "106",
+        "107",
+        "108",
+        "109",
+        "110",
+        "111"
+      ],
+      "scope": "union of city parts"
+    },
+    {
+      "regionSlug": "kosicky-kraj",
+      "municipalityName": "Košice",
+      "seatSlug": "kosice",
+      "regionalDistrictCodes": [
+        "801",
+        "802",
+        "803",
+        "804"
+      ],
+      "scope": "union of city parts"
+    }
+  ]
+}

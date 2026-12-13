@@ -52,7 +52,7 @@ export interface CandidateImage {
 
 export interface CandidacyResult {
   id: string;
-  status: 'elected' | 'not_elected' | 'substitute' | 'withdrawn';
+  status: 'elected' | 'not_elected' | 'substitute' | 'withdrawn' | 'votes_only';
   votes?: number | undefined;
   percentage?: string | undefined;
   sourceIds: string[];
@@ -65,12 +65,13 @@ export interface Candidacy {
   electionId: ElectionId;
   contestId: string;
   districtId?: string;
-  ballotNumber: number;
+  ballotNumber?: number | undefined;
   ageAtElection: number;
   occupationOfficial: string;
   displayNameOfficial?: string;
   affiliations: string[];
   independent: boolean;
+  independentLabel?: 'nezávislý kandidát' | 'nezávislá kandidátka';
   sourceIds: string[];
 }
 
@@ -210,14 +211,19 @@ export const candidacySchema = z.object({
   electionId: z.enum(['mayor', 'city-council', 'region-chair', 'region-council']),
   contestId: id,
   districtId: id.optional(),
-  ballotNumber: z.number().int().positive(),
+  ballotNumber: z.number().int().positive().optional(),
   ageAtElection: z.number().int().nonnegative(),
   occupationOfficial: requiredString,
   displayNameOfficial: requiredString.optional(),
   affiliations: z.array(requiredString),
   independent: z.boolean(),
+  independentLabel: z.enum(['nezávislý kandidát', 'nezávislá kandidátka']).optional(),
   sourceIds,
-}).strict();
+}).strict().superRefine((candidacy, context) => {
+  if (candidacy.independentLabel && !candidacy.independent) {
+    context.addIssue({ code: 'custom', message: 'Independent label requires an independent candidacy' });
+  }
+});
 
 export const claimSchema = z.object({
   id,
@@ -326,9 +332,14 @@ export const campaignFinanceSchema = z.object({
   candidacySearchNote: requiredString,
   headCandidacies: z.array(z.object({
     office: z.enum(['mayor', 'region-chair']), locality: requiredString,
-    population: z.number().int().nonnegative().optional(), independent: z.boolean(), sourceIds,
+    population: z.number().int().nonnegative().optional(), populationUnknownReason: requiredString.optional(), independent: z.boolean(), sourceIds,
   }).strict().superRefine((head, ctx) => {
-    if (head.office === 'mayor' && head.population === undefined) ctx.addIssue({ code: 'custom', message: 'Mayor duty needs verified population' });
+    if (head.office === 'mayor' && (head.population === undefined) === (head.populationUnknownReason === undefined)) {
+      ctx.addIssue({ code: 'custom', message: 'Mayor needs either verified population or an explicit unknown reason' });
+    }
+    if (head.office !== 'mayor' && head.populationUnknownReason !== undefined) {
+      ctx.addIssue({ code: 'custom', message: 'Population unknown reason applies only to mayor candidacies' });
+    }
   })),
   partyIds: z.array(id),
   account: financeAccountSchema,

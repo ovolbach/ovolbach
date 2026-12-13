@@ -117,14 +117,11 @@ function validateElectionFilter(data: GuideData, electionId: string): void {
   }
 }
 
-function candidateCategories(candidateId: string, coverage: ResearchCoverage[]): CategoryCoverageStatus[] {
-  return RESEARCH_CATEGORIES.map((category) => {
-    const matches = coverage.filter((record) => record.candidateId === candidateId && record.category === category);
-    if (matches.length > 1) {
-      throw new Error(`Duplicate coverage records for candidate ${candidateId}, category ${category}`);
-    }
-    return { category, status: matches[0]?.status ?? 'pending' };
-  });
+function candidateCategories(candidateId: string, coverage: Map<string, Map<ClaimCategory, CoverageStatus>>, publicSnapshot: boolean): CategoryCoverageStatus[] {
+  return RESEARCH_CATEGORIES.filter((category) => !publicSnapshot || category === 'basic' || coverage.get(candidateId)?.has(category)).map((category) => ({
+    category,
+    status: coverage.get(candidateId)?.get(category) ?? 'pending',
+  }));
 }
 
 function totalsFor(categories: CategoryCoverageStatus[]): CoverageTotals {
@@ -134,7 +131,7 @@ function totalsFor(categories: CategoryCoverageStatus[]): CoverageTotals {
   }, emptyTotals());
 }
 
-export function buildCoverageReport(data: GuideData, filter: ResearchFilter = {}): CoverageReport {
+export function buildCoverageReport(data: GuideData, filter: ResearchFilter = {}, publicSnapshot = false): CoverageReport {
   const electionId = optionalFilterValue(filter.electionId, 'election');
   const districtFilter = optionalFilterValue(filter.districtId, 'district');
   if (electionId) validateElectionFilter(data, electionId);
@@ -150,6 +147,20 @@ export function buildCoverageReport(data: GuideData, filter: ResearchFilter = {}
   }
 
   const candidateIds = new Set(matchingCandidacies.map((candidacy) => candidacy.candidateId));
+  const selectedIds = new Set(data.candidates.filter((candidate) => candidateIds.has(candidate.id)).map((candidate) => candidate.id));
+  const coverageByCandidate = new Map<string, Map<ClaimCategory, CoverageStatus>>();
+  for (const record of data.researchCoverage) {
+    if (!selectedIds.has(record.candidateId) || !RESEARCH_CATEGORIES.includes(record.category)) continue;
+    let categories = coverageByCandidate.get(record.candidateId);
+    if (!categories) {
+      categories = new Map();
+      coverageByCandidate.set(record.candidateId, categories);
+    }
+    if (categories.has(record.category)) {
+      throw new Error(`Duplicate coverage records for candidate ${record.candidateId}, category ${record.category}`);
+    }
+    categories.set(record.category, record.status);
+  }
   const candidates = data.candidates
     .filter((candidate) => candidateIds.has(candidate.id))
     .sort((left, right) => (
@@ -158,13 +169,13 @@ export function buildCoverageReport(data: GuideData, filter: ResearchFilter = {}
       || compareText(left.id, right.id)
     ))
     .map((candidate) => {
-      const categories = candidateCategories(candidate.id, data.researchCoverage);
+      const categories = candidateCategories(candidate.id, coverageByCandidate, publicSnapshot);
       const totals = totalsFor(categories);
       return {
         candidateId: candidate.id,
         displayName: candidate.displayName,
         categories,
-        totalCategories: RESEARCH_CATEGORIES.length,
+        totalCategories: categories.length,
         pendingCategories: categories.filter((category) => category.status === 'pending').map((category) => category.category),
         totals,
         releaseReady: totals.pending === 0,

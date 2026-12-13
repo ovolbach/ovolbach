@@ -13,21 +13,23 @@ import { listPublishedElectionContexts } from '../../../../lib/load-guide-data';
 import { isRegionalContext, publishedProfileRoutes, candidateProfilePath, type ProfilePageContext } from '../../../../lib/regional-context';
 import { getCandidateProfile } from '../../../../lib/selectors';
 import { PROFILE_CATEGORIES, summarizeElectionHistory } from '../../../../lib/profile-content';
-import { candidateSeoMetadata } from '../../../../lib/seo-metadata';
+import { profileSeoMetadata } from '../../../../lib/seo-metadata';
 import { getRelatedCandidateGroups } from '../../../../lib/related-candidates';
 
 export async function getStaticPaths() {
   const contexts = await listPublishedElectionContexts();
-  return publishedProfileRoutes(contexts).map((route) => ({
+  const routes = publishedProfileRoutes(contexts);
+  const metadata = profileSeoMetadata(routes);
+  return routes.map((route) => ({
     params: { city: route.routeSlug, year: String(route.context.year), slug: route.slug },
     props: {
-      context: route.context, candidateId: route.candidateId,
+      context: route.context, candidateId: route.candidateId, metadata: metadata.get(route.path)!,
       relatedCandidateGroups: getRelatedCandidateGroups(route.context, route.candidateId, contexts),
     },
   }));
 }
 
-const { candidateId } = Astro.props;
+const { candidateId, metadata } = Astro.props;
 const context = Astro.props.context as ProfilePageContext;
 const regional = isRegionalContext(context);
 const data = context.data;
@@ -35,8 +37,6 @@ const profile = getCandidateProfile(data, candidateId);
 const candidacies = getOfficialCandidacies(data, candidateId);
 if (regional) candidacies.sort((left, right) => Number(right.electionId === 'region-chair') - Number(left.electionId === 'region-chair'));
 const electionHistory = summarizeElectionHistory(profile.claims);
-const metadata = candidateSeoMetadata(profile.candidate, data.candidates, candidacies,
-  isRegionalContext(context) ? context.regionName : context.cityName, context.year);
 const breadcrumbs = [
   { label: 'Mestá, kraje a roky', href: '/' },
   ...(isRegionalContext(context) ? [{ label: `${context.regionName} ${context.year}`, href: context.basePath }] : []),
@@ -47,14 +47,13 @@ const breadcrumbs = [
   { label: profile.candidate.displayName, href: candidateProfilePath(context, candidateId) },
 ];
 const finance = data.campaignFinance.find((record) => record.candidateId === candidateId);
-if (!finance) throw new Error(`Missing campaign finance: ${candidateId}`);
-const financeParties = finance.partyIds.map((id) => {
+const financeParties = (finance?.partyIds ?? []).map((id) => {
   const party = data.financeParties.find((item) => item.id === id);
   if (!party) throw new Error(`Missing finance party: ${id}`);
   return party;
 });
 const partyNominations = candidacies.filter((item) => profile.candidacies.some((candidacy) => candidacy.id === item.id && !candidacy.independent));
-const hasIndependentCandidacy = profile.candidacies.some((candidacy) => candidacy.independent) || finance.headCandidacies.some((head) => head.independent);
+const hasIndependentCandidacy = profile.candidacies.some((candidacy) => candidacy.independent) || (finance?.headCandidacies.some((head) => head.independent) ?? false);
 ---
 
 <BaseLayout title={metadata.title} description={metadata.description} context={context} personName={profile.candidate.displayName} breadcrumbs={breadcrumbs}>
@@ -73,9 +72,10 @@ const hasIndependentCandidacy = profile.candidacies.some((candidacy) => candidac
 
     <ElectionHistoryTotals totals={electionHistory} sources={data.sources} recordId={`${candidateId}-election-history`} />
 
-    <CampaignFinance record={finance} parties={financeParties} sources={data.sources} partyNominations={partyNominations} hasIndependentCandidacy={hasIndependentCandidacy} />
+    {finance && <CampaignFinance record={finance} parties={financeParties} sources={data.sources} partyNominations={partyNominations} hasIndependentCandidacy={hasIndependentCandidacy} />}
 
-    {PROFILE_CATEGORIES.map((category) => (
+    {PROFILE_CATEGORIES.filter((category) => profile.researchCoverage.some((coverage) => coverage.category === category.id && coverage.status !== 'pending')
+      && (category.id !== 'basic' || profile.claims.some((claim) => claim.category === 'basic'))).map((category) => (
       <ClaimSection
         title={category.title}
         claims={profile.claims.filter((claim) => claim.category === category.id)}

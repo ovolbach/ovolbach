@@ -1,5 +1,6 @@
 const forms = document.querySelectorAll<HTMLFormElement>('[data-district-form]');
 const electionSelect = document.querySelector<HTMLSelectElement>('[data-election-select]');
+const regionalDistrictSelect = document.querySelector<HTMLSelectElement>('[data-regional-district-select]');
 const selectionStatus = document.querySelector<HTMLElement>('[data-selection-status]');
 const districtSections = document.querySelectorAll<HTMLElement>('[data-district]');
 const catalogueSections = document.querySelectorAll<HTMLElement>('[data-catalogue-election]');
@@ -15,7 +16,10 @@ function selectedDistrict(): string | null {
 function applySelection(): void {
   const district = selectedDistrict();
   const election = new URL(window.location.href).searchParams.get('volby');
+  const regionalDistrict = new URL(window.location.href).searchParams.get('krajsky-obvod');
   const invalidDistrict = district === 'invalid';
+  const invalidRegionalDistrict = Boolean(regionalDistrictSelect && regionalDistrict
+    && !Array.from(regionalDistrictSelect.options).some((option) => option.value === regionalDistrict));
   const validElection = electionSelect && Array.from(electionSelect.options).some((option) => option.value && option.value === election);
 
   forms.forEach((form) => {
@@ -23,6 +27,7 @@ function applySelection(): void {
     if (select) select.value = Array.from(select.options).find((item) => item.dataset.internalDistrict === district)?.value ?? '';
   });
   if (electionSelect) electionSelect.value = validElection ? election! : '';
+  if (regionalDistrictSelect) regionalDistrictSelect.value = invalidRegionalDistrict ? '' : regionalDistrict ?? '';
 
   districtSections.forEach((section) => {
     if (district && !invalidDistrict && section.dataset.district === district) section.dataset.selected = 'true';
@@ -30,11 +35,15 @@ function applySelection(): void {
   });
   catalogueSections.forEach((section) => {
     section.hidden = Boolean(!validElection || invalidDistrict || section.dataset.catalogueElection !== election
-      || (election === 'city-council' && section.dataset.district !== district));
+      || (election === 'city-council' && section.dataset.district !== district)
+      || (election === 'region-council' && regionalDistrictSelect
+        && (invalidRegionalDistrict || (regionalDistrict && section.dataset.regionalDistrict !== regionalDistrict))));
   });
 
   if (selectionStatus) selectionStatus.textContent = invalidDistrict
     ? 'Neplatný volebný obvod. Vyberte si obvod zo zoznamu.'
+    : invalidRegionalDistrict && election === 'region-council'
+      ? 'Neplatný krajský volebný obvod. Vyberte si obvod zo zoznamu.'
     : electionSelect && !validElection
       ? (election ? 'Neplatné voľby. Vyberte voľby zo zoznamu.' : 'Vyberte voľby a pri mestskom zastupiteľstve aj volebný obvod.')
       : electionSelect && election !== 'city-council' ? 'Zobrazené sú vybrané voľby.'
@@ -56,6 +65,10 @@ forms.forEach((form) => {
   if (!select) return;
   select.addEventListener('change', () => updateFilter('obvod', select.value));
   form.addEventListener('submit', (event) => { event.preventDefault(); updateFilter('obvod', select.value); });
+});
+regionalDistrictSelect?.addEventListener('change', () => updateFilter('krajsky-obvod', regionalDistrictSelect.value));
+regionalDistrictSelect?.form?.addEventListener('submit', (event) => {
+  event.preventDefault(); updateFilter('krajsky-obvod', regionalDistrictSelect.value);
 });
 electionSelect?.addEventListener('change', () => updateFilter('volby', electionSelect.value));
 electionSelect?.form?.addEventListener('submit', (event) => {
