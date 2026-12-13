@@ -8,6 +8,7 @@ import path from 'node:path';
 import { promisify } from 'node:util';
 import { listPublishedElectionContexts } from '../src/lib/load-guide-data';
 import { candidateProfilePath, publishedProfileRoutes } from '../src/lib/regional-context';
+import { districtsForPublishedCities } from '../src/lib/administrative-districts';
 
 // Run the production nginx configuration against the actual build, without
 // changing the system nginx installation or listening on a public interface.
@@ -119,7 +120,12 @@ try {
   for (const route of ['/martin/2026/kandidat/not-a-candidate/', '/zilinsky-kraj/2026/kandidat/not-a-candidate/', '/neexistuje/2026/kandidat/anna-belousovova/']) {
     assert.equal((await get(route)).status, 404, route);
   }
-  console.log(`nginx: ${checks} redirects checked (${redirects.length} old routes), ${profileRoutes.length} final profiles return 200, unknown routes return 404`);
+  const formerDistricts = districtsForPublishedCities(contexts);
+  for (const { district, city } of formerDistricts) {
+    const route = `/okres/${district.id}/${city.year}/`;
+    assert.equal((await get(route)).status, 404, route);
+  }
+  console.log(`nginx: ${checks} redirects checked (${redirects.length} old routes), ${profileRoutes.length} final profiles return 200, ${formerDistricts.length} former district pages return 404`);
 } finally {
   if (server && configPath) {
     await execFileAsync(nginxBin, ['-s', 'quit', '-p', `${prefix}/`, '-c', configPath]).catch(() => server?.kill());

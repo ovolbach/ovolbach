@@ -14,9 +14,10 @@ interface Props {
   profilePath: string;
   result?: CandidacyResult | undefined;
   headingLevel?: 'h3' | 'h4';
+  showComparison?: boolean;
 }
 
-const { record, sources, basePath, profilePath, result } = Astro.props;
+const { record, sources, basePath, profilePath, result, showComparison = true } = Astro.props;
 const Heading = Astro.props.headingLevel ?? 'h4';
 const linkedSources = resolveRecordSources([record, record.candidacy], sources);
 ---
@@ -31,5 +32,5 @@ const linkedSources = resolveRecordSources([record, record.candidacy], sources);
   </dl>
   <SourceLink recordId={record.candidacy.id} sourceIds={linkedSources.map((source) => source.id)} sources={linkedSources} />
   {result && <ElectionResult result={result} sources={sources} compact />}
-  <ComparisonSelection candidateId={record.id} candidateName={record.displayName} basePath={basePath} />
+  {showComparison && <ComparisonSelection candidateId={record.id} candidateName={record.displayName} basePath={basePath} />}
 </article>

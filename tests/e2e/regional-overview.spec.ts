@@ -14,7 +14,6 @@ test('main catalogue opens the published regional overview alongside the cities'
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Mestá, kraje a roky');
   const group = page.locator('.region-year-catalogue').filter({ has: page.locator(`h2 a[href="${REGION}"]`) });
   await expect(group.locator('h2')).toHaveText('Žilinský samosprávny kraj — 2026');
-  await expect(group.getByRole('heading', { level: 3, name: 'Okresy', exact: true })).toBeVisible();
   await expect(group.getByRole('heading', { level: 3, name: 'Mestá', exact: true })).toBeVisible();
   await expect(group.locator('.city-year-catalogue a')).toHaveCount(11);
   await page.getByRole('main').locator(`a[href="${REGION}"]`).click();

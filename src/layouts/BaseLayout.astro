@@ -14,6 +14,7 @@ interface Props {
   title: string;
   description: string;
   context?: ProfilePageContext;
+  overviewPath?: string | undefined;
   snapshotDate?: string;
   pageKind?: PageKind;
   breadcrumbs?: Breadcrumb[];
@@ -22,7 +23,7 @@ interface Props {
   robotsDirective?: 'noindex' | 'noindex,follow';
 }
 
-const { title, description, context, snapshotDate, pageKind = 'webpage', breadcrumbs = [], personName, indexable = true, robotsDirective = 'noindex' } = Astro.props;
+const { title, description, context, overviewPath, snapshotDate, pageKind = 'webpage', breadcrumbs = [], personName, indexable = true, robotsDirective = 'noindex' } = Astro.props;
 const regional = context && isRegionalContext(context);
 const citySlugs = context ? (isRegionalContext(context) ? context.citySlugs : context.profileCitySlugs ?? [context.citySlug]) : [];
 const shownSnapshotDate = context?.snapshotDate ?? snapshotDate ?? (await listElectionContextConfigs())
@@ -97,7 +98,7 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
     data-compare-catalogue={regional ? `${context.basePath}#kandidati` : undefined}
     data-compare-candidate-ids={regional ? JSON.stringify(context.comparisonCandidateIds) : undefined}>
     <a class="skip-link" href="#main-content">Preskočiť na obsah</a>
-    <SiteHeader context={context} />
+    <SiteHeader context={context} overviewPath={overviewPath} />
     <p class="shell snapshot-date" data-snapshot-date data-pagefind-ignore>Stav výskumu k <time datetime={shownSnapshotDate}>{shownSnapshotDate}</time>.</p>
     <Search context={context} />
     <main id="main-content" tabindex="-1" data-pagefind-body={indexable ? '' : undefined}>

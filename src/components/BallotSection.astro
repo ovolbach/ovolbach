@@ -11,9 +11,10 @@ interface Props {
   sources: Source[];
   headingLevel?: 'h2' | 'h3';
   context: ProfilePageContext;
+  showComparison?: boolean;
 }
 
-const { ballot, sources, context } = Astro.props;
+const { ballot, sources, context, showComparison = true } = Astro.props;
 const Heading = Astro.props.headingLevel ?? 'h3';
 const candidateHeadingLevel = Heading === 'h2' ? 'h3' : 'h4';
 const limit = getBallotSelectionLimit(ballot);
@@ -30,7 +31,7 @@ const limit = getBallotSelectionLimit(ballot);
   {ballot.candidates.length > 0 ? (
     <div class="candidate-list">
       {ballot.candidates.map((record) => <CandidateCard record={record} sources={sources} basePath={context.basePath} result={electionResult(context.year, context.regionSlug, record.candidacy.id)}
-        profilePath={candidateProfilePath(context, record.id)} headingLevel={candidateHeadingLevel} />)}
+        profilePath={candidateProfilePath(context, record.id)} headingLevel={candidateHeadingLevel} showComparison={showComparison} />)}
     </div>
   ) : <p>V oficiálnom zozname nie je žiadny kandidát.</p>}
 </section>

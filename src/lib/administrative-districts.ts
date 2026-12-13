@@ -76,8 +76,8 @@ export function districtsForPublishedCities<T extends {
   );
 }
 
-export function districtPath(district: AdministrativeDistrict, year: number): string {
-  return `/okres/${district.id}/${year}/`;
+export function districtGuidePath(district: AdministrativeDistrict, year: number): string {
+  return `/${district.id}/${year}/`;
 }
 
 export function publishedCityPartsForDistrict<T extends {

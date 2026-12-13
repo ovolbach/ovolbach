@@ -1,16 +1,61 @@
 import { expect, test } from '@playwright/test';
 
-test('Bratislava and Košice provide city-part guides through administrative districts', async ({ page }) => {
-  for (const [district, cityPart, label] of [
-    ['bratislava-i', 'bratislava-stare-mesto', 'Staré Mesto — voľby 2026'],
-    ['kosice-ii', 'kosice-zapad', 'Západ — voľby 2026'],
+test('city catalogue opens Bratislava and Košice districts with ballots and city parts', async ({ page }) => {
+  for (const [district, city, cityPart, label] of [
+    ['bratislava-i', 'Bratislava I', 'bratislava-stare-mesto', 'Staré Mesto — voľby 2026'],
+    ['kosice-ii', 'Košice II', 'kosice-zapad', 'Západ — voľby 2026'],
   ] as const) {
-    await page.goto(`/okres/${district}/2026/`);
+    await page.goto('/');
+    await page.getByRole('link', { name: `${city} — 2026`, exact: true }).click();
+    await expect(page).toHaveURL(`/${district}/2026/`);
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText(`${city} – voľby 2026`);
+    for (const ballot of ['mayor', 'city-council', 'region-chair', 'region-council']) {
+      await expect(page.locator(`[data-ballot-id="${ballot}"] [data-election-result]`).first()).toBeVisible();
+    }
     await expect(page.getByRole('heading', { name: 'Mestské časti', exact: true })).toBeVisible();
     await page.getByRole('link', { name: label, exact: true }).click();
     await expect(page).toHaveURL(`/${cityPart}/2026/`);
     await expect(page.locator('[data-election-result]').first()).toBeVisible();
   }
+});
+
+test('Košice shares district 13 and Košice-okolie keeps its regional ballots separate', async ({ page, request }) => {
+  const shared: string[][] = [];
+  for (const district of ['kosice-iii', 'kosice-iv']) {
+    await page.goto(`/${district}/2026/`);
+    const council = page.locator('[data-citywide-district="13"]');
+    await expect(council).toContainText('Košická Nová Ves');
+    await expect(council.locator('[data-election-result]').first()).toBeVisible();
+    shared.push(await council.locator('[data-candidate-card] h4 a')
+      .evaluateAll((anchors) => anchors.map((link) => link.getAttribute('href')!)));
+  }
+  expect(shared[0]!.length).toBeGreaterThan(0);
+  expect(shared[0]).toEqual(shared[1]);
+  await page.goto('/kosice-okolie/2026/');
+  await expect(page.locator('main')).toContainText('Mesto Košice leží mimo územia okresu Košice-okolie.');
+  await expect(page.locator('[data-ballot-id="mayor"], [data-ballot-id="city-council"]')).toHaveCount(0);
+  const county = page.locator('[data-district-regional-ballot]');
+  await expect(county).toHaveCount(2);
+  for (const number of [5, 6]) {
+    await expect(page.locator(`[data-district-regional-ballot="${number}"] [data-election-result]`).first()).toBeVisible();
+  }
+  for (const former of ['liptovsky-mikulas', 'bratislava-i', 'kosice-okolie']) {
+    expect((await request.get(`/okres/${former}/2026/`, { maxRedirects: 0 })).status()).toBe(404);
+  }
+  const sitemap = await (await request.get('/sitemap.xml')).text();
+  expect(sitemap).toContain('<loc>https://ovolbach.sk/kosice-okolie/2026/</loc>');
+  expect(sitemap).not.toContain('/okres/');
+});
+
+test('Trenčín retains its own ballots and links separately to the additional regional district', async ({ page }) => {
+  await page.goto('/trencin/2026/');
+  await expect(page.locator('[data-ballot-id="mayor"]').first()).toBeVisible();
+  const links = page.getByRole('region', { name: 'Ďalšie krajské volebné obvody v okrese' });
+  await expect(links.getByRole('link', { name: 'Volebný obvod č. 1', exact: true }))
+    .toHaveAttribute('href', '/banovce-nad-bebravou/2026/kandidati/?volby=region-council');
+  await page.goto('/liptovsky-mikulas/2026/');
+  await expect(page.locator('[data-ballot-id="region-council"]')).toHaveCount(1);
+  await expect(page.getByRole('region', { name: 'Ďalšie krajské volebné obvody v okrese' })).toHaveCount(0);
 });
 
 test('new candidate profiles expose official results while supplemental rows require approval', async ({ page }) => {

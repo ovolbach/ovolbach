@@ -1,0 +1,64 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BallotSection from './BallotSection.astro';
+import SourceLink from './SourceLink.astro';
+import { districtGuidePath } from '../lib/administrative-districts';
+import type { buildDistrictGuide } from '../lib/district-guides';
+
+type Props = ReturnType<typeof buildDistrictGuide>;
+const { district, city, cityParts, council, regional, mayor, chair } = Astro.props;
+const path = districtGuidePath(district, city.year);
+const regionPath = `/${city.regionSlug}/${city.year}/`;
+const heading = `${district.name} – voľby ${city.year}`;
+const hasMunicipalBallots = cityParts.length > 0;
+const snapshotDate = [city, ...regional.map(({ context }) => context)].map((context) => context.snapshotDate).sort().at(-1)!;
+---
+
+<BaseLayout title={`${heading} | ovolbach.sk`}
+  description={`Kandidáti, výsledky a volebné obvody pre okres ${district.name} v roku ${city.year}.`}
+  snapshotDate={snapshotDate} overviewPath={path} pageKind="collection"
+  breadcrumbs={[
+    { label: 'Mestá, kraje a roky', href: '/' },
+    { label: `${city.regionName} ${city.year}`, href: regionPath },
+    { label: heading, href: path },
+  ]}>
+  <h1>{heading}</h1>
+  <p>Sídlo okresu: <a href={city.basePath}>{city.cityName}</a>.
+    {district.id === 'kosice-okolie' && <> Mesto Košice leží mimo územia okresu Košice-okolie.
+      <SourceLink recordId="kosice-okolie-seat" sourceIds={['kosice-okolie-district-seat-2023']} sources={city.data.sources} />
+    </>}
+  </p>
+  {hasMunicipalBallots && <section>
+    <h2>Mestské časti</h2>
+    <ul>{cityParts.map((part) => <li><a href={part.basePath}>{part.cityPartName} — voľby {part.year}</a></li>)}</ul>
+    <ul>
+      <li><a href={`${city.basePath}kandidati/`}>Celomestský katalóg kandidátov</a></li>
+      <li><a href={`${city.basePath}porovnat/`}>Celomestské porovnanie kandidátov</a></li>
+      <li><a href={`${city.basePath}ako-volit/`}>Ako voliť v meste</a></li>
+      <li><a href={`${city.basePath}zdroje/`}>Zdroje celomestského sprievodcu</a></li>
+    </ul>
+  </section>}
+  {mayor && <section>
+    <h2>Celomestský hlasovací lístok</h2>
+    <BallotSection ballot={mayor} sources={city.data.sources} context={city} showComparison={false} />
+  </section>}
+  {council.length > 0 && <section>
+    <h2>Mestské zastupiteľstvo</h2>
+    <p>Volebné obvody mestského zastupiteľstva môžu zahŕňať mestské časti z viacerých okresov. Zobrazené sú úplné zoznamy kandidátov.</p>
+    {council.map(({ ballot, record }) => <section id={`mestsky-obvod-${record.number}`} data-citywide-district={record.number}>
+      <p>Volebný obvod č. {record.number} — {record.cityParts.join(', ')}. {record.note && `${record.note} `}
+        <SourceLink recordId={`city-council-district-${record.number}`} sourceIds={[record.sourceId]} sources={city.data.sources} />
+      </p>
+      <BallotSection ballot={ballot} sources={city.data.sources} context={city} showComparison={false} />
+    </section>)}
+  </section>}
+  <section>
+    <h2>Krajské hlasovacie lístky</h2>
+    {chair && <BallotSection ballot={chair} sources={city.data.sources} context={city} showComparison={false} />}
+    <p>Volebné obvody kraja zasahujúce do okresu môžu zahŕňať aj ďalšie okresy. Príslušný obvod závisí od obce.</p>
+    {regional.map(({ ballot, context }) => <div data-district-regional-ballot={ballot.district!.number}>
+      <BallotSection ballot={ballot} sources={context.data.sources} context={context} showComparison={false} />
+    </div>)}
+    <p><a href={regionPath}>Prehľad volieb v kraji</a></p>
+  </section>
+</BaseLayout>

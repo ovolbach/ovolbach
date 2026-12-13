@@ -1,8 +1,8 @@
 ---
 import { SITE_TITLE } from '../config/site';
 import { isRegionalContext, type ProfilePageContext } from '../lib/regional-context';
-interface Props { context?: ProfilePageContext | undefined }
-const { context } = Astro.props;
+interface Props { context?: ProfilePageContext | undefined; overviewPath?: string | undefined; }
+const { context, overviewPath } = Astro.props;
 const municipal = context && !isRegionalContext(context);
 ---
 
@@ -12,7 +12,7 @@ const municipal = context && !isRegionalContext(context);
     <nav aria-label="Hlavná navigácia">
       <ul class="site-nav">
         <li><a href="/">Mestá, kraje a roky</a></li>
-        {context && <li><a href={context.basePath}>Prehľad</a></li>}
+        {(overviewPath ?? context?.basePath) && <li><a href={overviewPath ?? context?.basePath}>Prehľad</a></li>}
         {context && <li><a href={municipal ? `${context.basePath}kandidati/` : `${context.basePath}#kandidati`}>Kandidáti</a></li>}
         {context && <li><a href={`${context.basePath}porovnat/`}>Porovnať</a></li>}
         {municipal && <li><a href={`${context.basePath}ako-volit/`}>Ako voliť</a></li>}

@@ -1,6 +1,7 @@
 import { expect, it } from 'vitest';
 import approvals from '../../research/2026-national-publication-approvals.json';
 import { districtsForPublishedCities, publishedCityPartsForDistrict } from '../../src/lib/administrative-districts';
+import { additionalDistrictBallotLinks, buildDistrictGuide, districtGuideCatalogue } from '../../src/lib/district-guides';
 import { electionResult } from '../../src/lib/election-results';
 import { listPublishedElectionContexts } from '../../src/lib/load-guide-data';
 import { getOfficialCandidacies } from '../../src/lib/official-facts';
@@ -15,6 +16,29 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
   expect(districts).toHaveLength(79);
   expect(new Set(districts.flatMap(({ district }) => publishedCityPartsForDistrict(district, contexts)
     .map((part) => part.citySlug))).size).toBe(39);
+  const guides = districtGuideCatalogue(contexts);
+  expect(guides).toHaveLength(79);
+  expect(new Set(guides.map((guide) => guide.href)).size).toBe(79);
+  expect(guides.find((guide) => guide.name === 'Liptovský Mikuláš')?.href).toBe('/liptovsky-mikulas/2026/');
+  expect(guides.find((guide) => guide.name === 'Bratislava I')?.href).toBe('/bratislava-i/2026/');
+  expect(guides.some((guide) => guide.href === '/bratislava/2026/' || guide.href === '/kosice/2026/')).toBe(false);
+
+  const districtGuide = (id: string) => {
+    const { district, city } = districts.find(({ district }) => district.id === id)!;
+    return buildDistrictGuide(district, city, contexts);
+  };
+  const sharedBallot = (id: string) => districtGuide(id).council.find(({ record }) => record.number === 13)?.ballot;
+  expect(sharedBallot('kosice-iii')?.candidates.length).toBeGreaterThan(0);
+  expect(sharedBallot('kosice-iii')).toEqual(sharedBallot('kosice-iv'));
+  const outskirts = districtGuide('kosice-okolie');
+  expect(outskirts.mayor).toBeUndefined();
+  expect(outskirts.chair).toBeUndefined();
+  expect(outskirts.council).toEqual([]);
+  expect(outskirts.regional.map(({ ballot }) => ballot.district?.number)).toEqual([5, 6]);
+
+  const trencin = districts.find(({ district }) => district.id === 'trencin')!;
+  expect(additionalDistrictBallotLinks(trencin.district, trencin.city, contexts).map(({ href }) => href))
+    .toEqual(['/banovce-nad-bebravou/2026/kandidati/?volby=region-council']);
   expect(publishedProfileRoutes(contexts)).toHaveLength(7465);
   const candidacies = new Map(contexts.flatMap(({ regionSlug, data }) => data.candidacies
     .map((row) => [row.id, { regionSlug, row }] as const)));

@@ -1,28 +1,52 @@
 ---
+import DistrictGuide from '../../../components/DistrictGuide.astro';
 import MunicipalOverview from '../../../components/MunicipalOverview.astro';
 import RegionalOverview from '../../../components/RegionalOverview.astro';
+import { districtsForPublishedCities } from '../../../lib/administrative-districts';
+import { additionalDistrictBallotLinks, buildDistrictGuide } from '../../../lib/district-guides';
 import { listPublishedElectionContexts, type ElectionContext } from '../../../lib/load-guide-data';
 import { isRegionalContext, regionalContexts, type ProfilePageContext } from '../../../lib/regional-context';
 
 export async function getStaticPaths() {
   const cities = await listPublishedElectionContexts();
+  const districts = districtsForPublishedCities(cities);
   return [
-    ...cities.map((context) => ({
-      params: { city: context.citySlug, year: String(context.year) }, props: { context,
-        parent: context.parentCitySlug ? cities.find((city) => city.citySlug === context.parentCitySlug
-          && city.regionSlug === context.regionSlug && city.year === context.year) : undefined },
-    })),
+    ...cities.map((context) => {
+      const district = districts.find(({ district, city }) => city === context && district.id === context.citySlug)?.district;
+      return {
+        params: { city: context.citySlug, year: String(context.year) },
+        props: {
+          context,
+          parent: context.parentCitySlug ? cities.find((city) => city.citySlug === context.parentCitySlug
+            && city.regionSlug === context.regionSlug && city.year === context.year) : undefined,
+          districtLinks: district ? additionalDistrictBallotLinks(district, context, cities) : [],
+        },
+      };
+    }),
     ...regionalContexts(cities).map((context) => ({
       params: { city: context.regionSlug, year: String(context.year) },
       props: { context, cityContexts: cities.filter((city) => city.regionSlug === context.regionSlug && city.year === context.year) },
     })),
+    ...districts.filter(({ district, city }) => district.id !== city.citySlug).map(({ district, city }) => ({
+      params: { city: district.id, year: String(city.year) },
+      props: { districtGuide: buildDistrictGuide(district, city, cities) },
+    })),
   ];
 }
 
-interface Props { context: ProfilePageContext; cityContexts?: ElectionContext[]; parent?: ElectionContext; }
-const { context, cityContexts = [], parent } = Astro.props;
+interface Props {
+  context?: ProfilePageContext;
+  cityContexts?: ElectionContext[];
+  parent?: ElectionContext;
+  districtLinks?: ReturnType<typeof additionalDistrictBallotLinks>;
+  districtGuide?: ReturnType<typeof buildDistrictGuide>;
+}
+const { context, cityContexts = [], parent, districtLinks = [], districtGuide } = Astro.props;
+if (!context && !districtGuide) throw new Error('Missing published guide');
 ---
 
-{isRegionalContext(context)
-  ? <RegionalOverview context={context} cityContexts={cityContexts} />
-  : <MunicipalOverview context={context} parent={parent} />}
+{districtGuide ? <DistrictGuide {...districtGuide} /> : context && (
+  isRegionalContext(context)
+    ? <RegionalOverview context={context} cityContexts={cityContexts} />
+    : <MunicipalOverview context={context} parent={parent} districtLinks={districtLinks} />
+)}

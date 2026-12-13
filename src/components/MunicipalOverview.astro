@@ -8,9 +8,10 @@ import ComparisonSelection from './ComparisonSelection.astro';
 import type { ElectionContext } from '../lib/load-guide-data';
 import { getBallotsForDistrict, getRegionalCouncilBallots } from '../lib/selectors';
 import { getCityDistrictUrlMappings } from '../lib/district-url';
+import type { additionalDistrictBallotLinks } from '../lib/district-guides';
 
-interface Props { context: ElectionContext; parent?: ElectionContext | undefined; }
-const { context, parent } = Astro.props;
+interface Props { context: ElectionContext; parent?: ElectionContext | undefined; districtLinks?: ReturnType<typeof additionalDistrictBallotLinks>; }
+const { context, parent, districtLinks = [] } = Astro.props;
 const data = context.data;
 const districtMappings = getCityDistrictUrlMappings(data.districts);
 const districtsById = new Map(data.districts.map((district) => [district.id, district]));
@@ -61,6 +62,14 @@ const regionalBallots = [
     {regionalBallots.map((ballot) => (
       <BallotSection ballot={ballot} sources={data.sources} headingLevel="h3" context={context} />
     ))}
+  </section>}
+  {districtLinks.length > 0 && <section aria-labelledby="county-district-links">
+    <h2 id="county-district-links">Ďalšie krajské volebné obvody v okrese</h2>
+    <p>Zoznamy pre ďalšie obce v okrese. Hlasovacie lístky pre mesto sú uvedené vyššie.</p>
+    <ul>{districtLinks.map(({ ballot, href, sources }) => <li>
+      <a href={href}>{ballot.name}</a>
+      <SourceLink recordId={ballot.id} sourceIds={ballot.sourceIds} sources={sources} />
+    </li>)}</ul>
   </section>}
   <script>
     import '../scripts/district-selection';
