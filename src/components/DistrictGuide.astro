@@ -45,12 +45,12 @@ const snapshotDate = [city, ...regional.map(({ context }) => context)].map((cont
   {council.length > 0 && <section>
     <h2>Mestské zastupiteľstvo</h2>
     <p>Volebné obvody mestského zastupiteľstva môžu zahŕňať mestské časti z viacerých okresov. Zobrazené sú úplné zoznamy kandidátov.</p>
-    {council.map(({ ballot, record }) => <section id={`mestsky-obvod-${record.number}`} data-citywide-district={record.number}>
+    {council.map(({ ballot, record }) => <div id={`mestsky-obvod-${record.number}`} data-citywide-district={record.number}>
       <p>Volebný obvod č. {record.number} — {record.cityParts.join(', ')}. {record.note && `${record.note} `}
         <SourceLink recordId={`city-council-district-${record.number}`} sourceIds={[record.sourceId]} sources={city.data.sources} />
       </p>
       <BallotSection ballot={ballot} sources={city.data.sources} context={city} showComparison={false} />
-    </section>)}
+    </div>)}
   </section>}
   <section>
     <h2>Krajské hlasovacie lístky</h2>
