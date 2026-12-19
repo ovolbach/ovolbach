@@ -1,0 +1,38 @@
+{
+  "citySlug": "lucenec",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 90,
+  "receiptDigests": {
+    "three-cities-additional-2018-elections.json": "d14e5d87fe412474ed9c0dfc2647fba7690edf5f77b0a4e67b0c839b697e1fb5"
+  },
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-lucenec-city-council-2-22-city-election-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-2-22",
+      "category": "previous_elections",
+      "sourceIds": [
+        "lucenec-history-2018-municipal-protocol"
+      ],
+      "receipts": [
+        "three-cities-additional-2018-elections.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "lucenec-history-2018-municipal-protocol",
+      "status": 200,
+      "sha256": "c2d259a818be2d8cce2ecf9e111ea9174cb8c8498d8cc0d7fb137bde7f9b0bd7"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/lucenec/2026/kandidat/ivan-silaci/"
+  ]
+}

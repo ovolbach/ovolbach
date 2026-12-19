@@ -198,6 +198,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['partizanske', 2],
   ];
   const releases = [
+    { city: 'lucenec', count: 1, receipt: 'lucenec-2026-history-archive-followup.json' },
     { city: 'cadca', count: 1, receipt: 'cadca-2026-history-archive-followup.json' },
     { city: 'bytca', count: 6, receipt: 'bytca-2026-history-archive-followup.json' },
     { city: 'galanta', count: 10, receipt: 'galanta-2026-office-followup.json' },
