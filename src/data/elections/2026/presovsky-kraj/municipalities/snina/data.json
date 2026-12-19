@@ -851,6 +851,663 @@
       ]
     }
   ],
-  "claims": [],
-  "researchCoverage": []
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-snina-peter-volosin-declared-office-2025",
+      "candidateId": "draft-national-presovsky-kraj-snina-peter-volosin",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Verejná funkcia podľa oznámenia"
+      },
+      "text": {
+        "sk": "V oznámení za rok 2025 uviedol funkciu poslanca zastupiteľstva Prešovského samosprávneho kraja."
+      },
+      "period": "2025",
+      "sourceIds": [
+        "psk-declarations-2025"
+      ],
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-peter-volosin-psk-second-council-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-snina-peter-volosin",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie poslaneckého sľubu"
+      },
+      "text": {
+        "sk": "Prešovský samosprávny kraj uvádza, že Peter Vološin zložil poslanecký sľub na zasadnutí 23. novembra 2026."
+      },
+      "period": "2026-11-23",
+      "sourceIds": [
+        "psk-second-council-report-2026",
+        "psk-inaugural-council-report-2026",
+        "draft-psk-region-9-roster-2026"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-peter-volosin-regional-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-snina-peter-volosin",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Krajské voľby 2022"
+      },
+      "text": {
+        "sk": "Voľby do zastupiteľstva Prešovského samosprávneho kraja 2022, obvod č. 9: 3312 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "psk-results-2022",
+        "draft-psk-region-9-roster-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-psk-region-council-9",
+        "office": "regional_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-1-3-snina-index-office-2023",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-3",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Mestské zastupiteľstvo"
+      },
+      "text": {
+        "sk": "V mestskom zozname majetkových priznaní poslancov označenom rokom 2023 je uvedený ako poslanec mestského zastupiteľstva."
+      },
+      "period": "2023",
+      "sourceIds": [
+        "snina-declarations-city-index-2023"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-1-26-snina-index-office-2023",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-26",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Mestské zastupiteľstvo"
+      },
+      "text": {
+        "sk": "V mestskom zozname majetkových priznaní poslancov označenom rokom 2023 je uvedená ako poslankyňa mestského zastupiteľstva."
+      },
+      "period": "2023",
+      "sourceIds": [
+        "snina-declarations-city-index-2023"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-1-28-snina-index-office-2023",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-28",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Mestské zastupiteľstvo"
+      },
+      "text": {
+        "sk": "V mestskom zozname majetkových priznaní poslancov označenom rokom 2023 je uvedený ako poslanec mestského zastupiteľstva."
+      },
+      "period": "2023",
+      "sourceIds": [
+        "snina-declarations-city-index-2023"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-2-5-snina-index-office-2023",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-2-5",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Mestské zastupiteľstvo"
+      },
+      "text": {
+        "sk": "V mestskom zozname majetkových priznaní poslancov označenom rokom 2023 je uvedená ako poslankyňa mestského zastupiteľstva."
+      },
+      "period": "2023",
+      "sourceIds": [
+        "snina-declarations-city-index-2023"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-2-8-snina-index-office-2023",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-2-8",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Mestské zastupiteľstvo"
+      },
+      "text": {
+        "sk": "V mestskom zozname majetkových priznaní poslancov označenom rokom 2023 je uvedený ako poslanec mestského zastupiteľstva."
+      },
+      "period": "2023",
+      "sourceIds": [
+        "snina-declarations-city-index-2023"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-tomas-kirnak-psk-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-snina-tomas-kirnak",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie poslaneckého sľubu"
+      },
+      "text": {
+        "sk": "Podklad na druhé zasadnutie Zastupiteľstva Prešovského samosprávneho kraja uvádza medzi poslancami, ktorí 9. novembra 2026 zložili sľub, aj meno Tomáš Kirňák."
+      },
+      "period": "2026-11-09",
+      "sourceIds": [
+        "psk-oath-meeting-material-2026",
+        "psk-inaugural-council-report-2026",
+        "draft-psk-region-9-roster-2026"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-1-1-inaugural-snina-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-1",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Mesto Snina uviedlo, že Ladislav Alušík 17. novembra 2026 zložil sľub poslanca mestského zastupiteľstva."
+      },
+      "period": "2026-11-17",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "snina-inaugural-oaths-2026",
+        "snina-council-1-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-1-4-inaugural-snina-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-4",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslankyne"
+      },
+      "text": {
+        "sk": "Mesto Snina uviedlo, že Mária Čopová 17. novembra 2026 zložila sľub poslankyne mestského zastupiteľstva."
+      },
+      "period": "2026-11-17",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "snina-inaugural-oaths-2026",
+        "snina-council-1-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-peter-cus-inaugural-snina-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-snina-peter-cus",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Mesto Snina uviedlo, že Peter Čus 17. novembra 2026 zložil sľub poslanca mestského zastupiteľstva."
+      },
+      "period": "2026-11-17",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "snina-inaugural-oaths-2026",
+        "snina-council-1-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-1-10-inaugural-snina-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-10",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Mesto Snina uviedlo, že Peter Hasin 17. novembra 2026 zložil sľub poslanca mestského zastupiteľstva."
+      },
+      "period": "2026-11-17",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "snina-inaugural-oaths-2026",
+        "snina-council-1-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-1-17-inaugural-snina-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-17",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Mesto Snina uviedlo, že Marek Kirňak 17. novembra 2026 zložil sľub poslanca mestského zastupiteľstva."
+      },
+      "period": "2026-11-17",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "snina-inaugural-oaths-2026",
+        "snina-council-1-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-peter-kuchtanin-inaugural-snina-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-snina-peter-kuchtanin",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Mesto Snina uviedlo, že Peter Kuchtanin 17. novembra 2026 zložil sľub poslanca mestského zastupiteľstva."
+      },
+      "period": "2026-11-17",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "snina-inaugural-oaths-2026",
+        "snina-council-1-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-1-20-inaugural-snina-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-20",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Mesto Snina uviedlo, že Marián Lojan 17. novembra 2026 zložil sľub poslanca mestského zastupiteľstva."
+      },
+      "period": "2026-11-17",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "snina-inaugural-oaths-2026",
+        "snina-council-1-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-1-23-inaugural-snina-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-23",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Mesto Snina uviedlo, že Tomáš Potocký 17. novembra 2026 zložil sľub poslanca mestského zastupiteľstva."
+      },
+      "period": "2026-11-17",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "snina-inaugural-oaths-2026",
+        "snina-council-1-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-1-27-inaugural-snina-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-27",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Mesto Snina uviedlo, že Anton Vass 17. novembra 2026 zložil sľub poslanca mestského zastupiteľstva."
+      },
+      "period": "2026-11-17",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "snina-inaugural-oaths-2026",
+        "snina-council-1-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-1-29-inaugural-snina-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-29",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Mesto Snina uviedlo, že Peter Vružek 17. novembra 2026 zložil sľub poslanca mestského zastupiteľstva."
+      },
+      "period": "2026-11-17",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "snina-inaugural-oaths-2026",
+        "snina-council-1-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-2-3-inaugural-snina-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-2-3",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Mesto Snina uviedlo, že Marek Gerboc 17. novembra 2026 zložil sľub poslanca mestského zastupiteľstva."
+      },
+      "period": "2026-11-17",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "snina-inaugural-oaths-2026",
+        "snina-council-2-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-2-4-inaugural-snina-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-2-4",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Mesto Snina uviedlo, že Dušan Hačko 17. novembra 2026 zložil sľub poslanca mestského zastupiteľstva."
+      },
+      "period": "2026-11-17",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "snina-inaugural-oaths-2026",
+        "snina-council-2-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-2-7-inaugural-snina-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-2-7",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Mesto Snina uviedlo, že Jozef Milovčík 17. novembra 2026 zložil sľub poslanca mestského zastupiteľstva."
+      },
+      "period": "2026-11-17",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "snina-inaugural-oaths-2026",
+        "snina-council-2-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-2-10-inaugural-snina-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-2-10",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslankyne"
+      },
+      "text": {
+        "sk": "Mesto Snina uviedlo, že Anna Volovská 17. novembra 2026 zložila sľub poslankyne mestského zastupiteľstva."
+      },
+      "period": "2026-11-17",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "snina-inaugural-oaths-2026",
+        "snina-council-2-candidates-2026"
+      ]
+    }
+  ],
+  "researchCoverage": [
+    {
+      "id": "coverage-draft-national-presovsky-kraj-snina-peter-volosin-public_office",
+      "candidateId": "draft-national-presovsky-kraj-snina-peter-volosin",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "psk-declarations-2025",
+        "psk-second-council-report-2026",
+        "psk-inaugural-council-report-2026",
+        "draft-psk-region-9-roster-2026"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-snina-peter-volosin-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-snina-peter-volosin",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "psk-results-2022",
+        "draft-psk-region-9-roster-2026"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-snina-city-council-1-3-public_office",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-3",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "snina-declarations-city-index-2023"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-snina-city-council-1-26-public_office",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-26",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "snina-declarations-city-index-2023"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-snina-city-council-1-28-public_office",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-28",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "snina-declarations-city-index-2023"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-snina-city-council-2-5-public_office",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-2-5",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "snina-declarations-city-index-2023"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-snina-city-council-2-8-public_office",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-2-8",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "snina-declarations-city-index-2023"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-snina-tomas-kirnak-public_office",
+      "candidateId": "draft-national-presovsky-kraj-snina-tomas-kirnak",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "psk-oath-meeting-material-2026",
+        "psk-inaugural-council-report-2026",
+        "draft-psk-region-9-roster-2026"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-snina-city-council-1-1-public_office",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-1",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "snina-inaugural-oaths-2026",
+        "snina-council-1-candidates-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-snina-city-council-1-4-public_office",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-4",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "snina-inaugural-oaths-2026",
+        "snina-council-1-candidates-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-snina-peter-cus-public_office",
+      "candidateId": "draft-national-presovsky-kraj-snina-peter-cus",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "snina-inaugural-oaths-2026",
+        "snina-council-1-candidates-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-snina-city-council-1-10-public_office",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-10",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "snina-inaugural-oaths-2026",
+        "snina-council-1-candidates-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-snina-city-council-1-17-public_office",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-17",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "snina-inaugural-oaths-2026",
+        "snina-council-1-candidates-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-snina-peter-kuchtanin-public_office",
+      "candidateId": "draft-national-presovsky-kraj-snina-peter-kuchtanin",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "snina-inaugural-oaths-2026",
+        "snina-council-1-candidates-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-snina-city-council-1-20-public_office",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-20",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "snina-inaugural-oaths-2026",
+        "snina-council-1-candidates-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-snina-city-council-1-23-public_office",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-23",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "snina-inaugural-oaths-2026",
+        "snina-council-1-candidates-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-snina-city-council-1-27-public_office",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-27",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "snina-inaugural-oaths-2026",
+        "snina-council-1-candidates-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-snina-city-council-1-29-public_office",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-29",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "snina-inaugural-oaths-2026",
+        "snina-council-1-candidates-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-snina-city-council-2-3-public_office",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-2-3",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "snina-inaugural-oaths-2026",
+        "snina-council-2-candidates-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-snina-city-council-2-4-public_office",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-2-4",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "snina-inaugural-oaths-2026",
+        "snina-council-2-candidates-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-snina-city-council-2-7-public_office",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-2-7",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "snina-inaugural-oaths-2026",
+        "snina-council-2-candidates-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-snina-city-council-2-10-public_office",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-2-10",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "snina-inaugural-oaths-2026",
+        "snina-council-2-candidates-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    }
+  ]
 }
