@@ -1,0 +1,436 @@
+{
+  "citySlug": "senica",
+  "regionSlug": "trnavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 67,
+  "method": "Schválené tvrdenia sú priradené k aktuálnym kandidátom podľa ID a kontrolované proti pôvodným dokladom o totožnosti. Nedostupné tabuľky boli nahradené iba dokladmi, ktoré podporujú zaznamenané tvrdenie.",
+  "receiptDigests": {
+    "national-2022-single-substitute-results.json": "dca8b1989eeec43381665cd12744e94008a5099f7569ed56b6686ce862487232",
+    "national-2026-strict-2022-election-reconciliation.json": "c1176cf61bfe8be9a8857125f90fda0acd0b543c997ba63954c625f5d08b0573",
+    "senica-two-2022-local-election-results.json": "cd711a2d816325313cfd8b68fe6330ea73ebd4a21fd289a83048a8db46d66e17"
+  },
+  "sources": [
+    {
+      "id": "senica-history-2022-postoj",
+      "status": 200,
+      "sha256": "6ed3cd397861740b67c1e1147d37113a3467d58abdcc3f950ab3aac43e529168"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-1-2-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-1-2",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "senica-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "senica-city-candidate-list-2022-newspaper",
+        "senica-municipal-election-results-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-2-2-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-2-2",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "senica-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "senica-city-candidate-list-2022-newspaper",
+        "senica-municipal-election-results-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-2-21-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-2-21",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "senica-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "senica-city-candidate-list-2022-newspaper",
+        "senica-municipal-election-results-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-3-14-local-council-election-2022",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-3-14",
+      "category": "previous_elections",
+      "receipts": [
+        "senica-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "senica-city-candidate-list-2022-newspaper",
+        "senica-municipal-election-results-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-4-16-local-council-election-2022",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-4-16",
+      "category": "previous_elections",
+      "receipts": [
+        "senica-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "senica-city-candidate-list-2022-newspaper",
+        "senica-municipal-election-results-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-2-7-local-council-election-2022",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-2-7",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2022-single-substitute-results.json",
+        "senica-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "senica-city-candidate-list-2022-newspaper",
+        "senica-municipal-election-results-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-2-13-local-council-election-2022",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-2-13",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2022-single-substitute-results.json",
+        "senica-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "senica-city-candidate-list-2022-newspaper",
+        "senica-municipal-election-results-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-4-13-local-council-election-2022",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-4-13",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2022-single-substitute-results.json",
+        "senica-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "senica-city-candidate-list-2022-newspaper",
+        "senica-municipal-election-results-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-4-2-local-council-election-2022",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-4-2",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2022-single-substitute-results.json",
+        "senica-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "senica-city-candidate-list-2022-newspaper",
+        "senica-municipal-election-results-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-3-5-local-council-election-2022",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-3-5",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2022-single-substitute-results.json",
+        "senica-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "senica-city-candidate-list-2022-newspaper",
+        "senica-municipal-election-results-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-2-6-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-2-6",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "senica-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022",
+        "senica-municipal-election-results-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-2-10-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-2-10",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "senica-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022",
+        "senica-municipal-election-results-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-3-22-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-3-22",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "senica-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "senica-city-candidate-list-2022-newspaper",
+        "senica-municipal-election-results-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-2-20-local-council-result-2022",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-2-20",
+      "category": "previous_elections",
+      "receipts": [
+        "senica-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "senica-municipal-election-results-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-2-12-local-council-result-2022",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-2-12",
+      "category": "previous_elections",
+      "receipts": [
+        "senica-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "senica-city-candidate-list-2022-newspaper",
+        "senica-municipal-election-results-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-martin-lidaj-local-council-result-2022",
+      "candidateId": "draft-national-trnavsky-kraj-senica-martin-lidaj",
+      "category": "previous_elections",
+      "receipts": [
+        "senica-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "senica-municipal-election-results-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-4-9-local-council-result-2022",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-4-9",
+      "category": "previous_elections",
+      "receipts": [
+        "senica-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "senica-city-candidate-list-2022-newspaper",
+        "senica-municipal-election-results-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-3-7-senica-municipal-history-2022",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-3-7",
+      "category": "previous_elections",
+      "receipts": [
+        "senica-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "senica-city-candidate-list-2022-newspaper",
+        "senica-municipal-election-results-2022"
+      ]
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-national-trnavsky-kraj-senica-city-council-1-1-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trnavsky-kraj-senica-city-council-2-6-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trnavsky-kraj-senica-city-council-2-20-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trnavsky-kraj-senica-city-council-2-21-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trnavsky-kraj-senica-city-council-2-10-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trnavsky-kraj-senica-city-council-2-12-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trnavsky-kraj-senica-city-council-2-16-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trnavsky-kraj-senica-city-council-2-2-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trnavsky-kraj-senica-marek-stitny-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trnavsky-kraj-senica-city-council-3-14-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trnavsky-kraj-senica-city-council-3-22-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trnavsky-kraj-senica-jarmila-barcaj-drinkova-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trnavsky-kraj-senica-martin-lidaj-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trnavsky-kraj-senica-city-council-3-15-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trnavsky-kraj-senica-city-council-3-16-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trnavsky-kraj-senica-city-council-4-9-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trnavsky-kraj-senica-city-council-4-16-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trnavsky-kraj-senica-city-council-4-13-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trnavsky-kraj-senica-city-council-4-1-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trnavsky-kraj-senica-city-council-1-2-declared-council-office-2025",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trnavsky-kraj-senica-martin-dzacovsky-ttsk-deputy-chair-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    }
+  ],
+  "profiles": [
+    "/senica/2026/kandidat/dusan-podmajersky-2/",
+    "/senica/2026/kandidat/filip-lackovic-2/",
+    "/senica/2026/kandidat/ivan-haba/",
+    "/senica/2026/kandidat/ivana-micova/",
+    "/senica/2026/kandidat/kristina-chuda-2/",
+    "/senica/2026/kandidat/lenka-vcelkova/",
+    "/senica/2026/kandidat/lubica-kristofova/",
+    "/senica/2026/kandidat/lubica-vyletelova/",
+    "/senica/2026/kandidat/lubomir-mica/",
+    "/senica/2026/kandidat/lubomir-stvrtecky/",
+    "/senica/2026/kandidat/marek-grimm/",
+    "/senica/2026/kandidat/marta-stitna/",
+    "/senica/2026/kandidat/martin-conka/",
+    "/senica/2026/kandidat/martin-lidaj/",
+    "/senica/2026/kandidat/pavol-mikulicek/",
+    "/senica/2026/kandidat/peter-hutta/",
+    "/senica/2026/kandidat/roman-kalamen/",
+    "/senica/2026/kandidat/roman-sova-2/"
+  ]
+}

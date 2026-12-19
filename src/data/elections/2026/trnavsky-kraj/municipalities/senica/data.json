@@ -1356,6 +1356,584 @@
       ]
     }
   ],
-  "claims": [],
-  "researchCoverage": []
+  "claims": [
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-1-2-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-1-2",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Senica, obvod č. 1: 182 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-senica-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-2-2-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-2-2",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Senica, obvod č. 2: 525 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-senica-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-2-21-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-2-21",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Senica, obvod č. 2: 507 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-senica-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-3-14-local-council-election-2022",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-3-14",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Senica, obvod č. 3: 488 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-senica-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-4-16-local-council-election-2022",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-4-16",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Senica, obvod č. 4: 466 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-senica-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-2-7-local-council-election-2022",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-2-7",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Senica, obvod č. 2: 397 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-senica-2022",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-2-13-local-council-election-2022",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-2-13",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Senica, obvod č. 2: 243 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-senica-2022",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-4-13-local-council-election-2022",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-4-13",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Senica, obvod č. 4: 383 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-senica-2022",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-4-2-local-council-election-2022",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-4-2",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Senica, obvod č. 4: 204 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-senica-2022",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-3-5-local-council-election-2022",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-3-5",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Senica, obvod č. 5: 17 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-senica-2022",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-2-6-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-2-6",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Senica, obvod č. 2: 827 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-senica-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-2-10-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-2-10",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Senica, obvod č. 2: 641 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-senica-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-3-22-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-3-22",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Senica, obvod č. 3: 528 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-senica-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-2-20-local-council-result-2022",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-2-20",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Senica, obvod č. 4: 489 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-senica-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-2-12-local-council-result-2022",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-2-12",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Senica, obvod č. 2: 657 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-senica-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-martin-lidaj-local-council-result-2022",
+      "candidateId": "draft-national-trnavsky-kraj-senica-martin-lidaj",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Senica, obvod č. 3: 406 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-senica-city-council",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-4-9-local-council-result-2022",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-4-9",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Senica, obvod č. 5: 105 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-senica-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-city-council-3-7-senica-municipal-history-2022",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-3-7",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Mestské voľby 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Senica, obvod č. 3: 477 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-senica-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    }
+  ],
+  "researchCoverage": [
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-senica-city-council-1-2-previous_elections",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-1-2",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-senica-city-council-2-2-previous_elections",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-2-2",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-senica-city-council-2-21-previous_elections",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-2-21",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-senica-city-council-3-14-previous_elections",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-3-14",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-senica-city-council-4-16-previous_elections",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-4-16",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-senica-city-council-2-7-previous_elections",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-2-7",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-senica-city-council-2-13-previous_elections",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-2-13",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-senica-city-council-4-13-previous_elections",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-4-13",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-senica-city-council-4-2-previous_elections",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-4-2",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-senica-city-council-3-5-previous_elections",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-3-5",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-senica-city-council-2-6-previous_elections",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-2-6",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-senica-city-council-2-10-previous_elections",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-2-10",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-senica-city-council-3-22-previous_elections",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-3-22",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-senica-city-council-2-20-previous_elections",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-2-20",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-senica-city-council-2-12-previous_elections",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-2-12",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-senica-martin-lidaj-previous_elections",
+      "candidateId": "draft-national-trnavsky-kraj-senica-martin-lidaj",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-senica-city-council-4-9-previous_elections",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-4-9",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-senica-city-council-3-7-previous_elections",
+      "candidateId": "draft-national-trnavsky-kraj-senica-city-council-3-7",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "senica-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    }
+  ]
 }
