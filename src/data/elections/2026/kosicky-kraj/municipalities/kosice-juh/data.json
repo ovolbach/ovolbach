@@ -1306,7 +1306,25 @@
       ]
     }
   ],
-  "claims": [],
+  "claims": [
+    {
+      "id": "draft-ksk-juh-mayor-0-6-local-oath-2026",
+      "candidateId": "draft-ksk-kosice-juh-anna-sukenikova",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Anna Súkeníková zložila 19. novembra 2026 sľub starostky."
+      },
+      "sourceIds": [
+        "kosice-constituent-oaths-nov19-tasr-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-19"
+    }
+  ],
   "researchCoverage": [
     {
       "id": "coverage-draft-ksk-juh-mayor-0-2-basic",
