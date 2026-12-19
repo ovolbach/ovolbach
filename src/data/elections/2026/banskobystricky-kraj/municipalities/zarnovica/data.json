@@ -732,6 +732,613 @@
       ]
     }
   ],
-  "claims": [],
-  "researchCoverage": []
+  "claims": [
+    {
+      "id": "draft-zarnovica-alena-kazimirova-mayor-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-alena-kazimirova",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby primátora 2022"
+      },
+      "text": {
+        "sk": "Vo voľbách primátora Žarnovice v roku 2022 získala 1 286 hlasov a bola zvolená."
+      },
+      "period": "2022",
+      "election": {
+        "contestId": "2022-zarnovica-mayor",
+        "office": "mayor",
+        "outcome": "elected"
+      },
+      "sourceIds": [
+        "zarnovica-mayor-registration-2022",
+        "zarnovica-mayor-results-2022",
+        "zarnovica-city-chronicle-2022"
+      ],
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "draft-zarnovica-radim-vojtko-mayor-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-radim-vojtko",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby primátora 2022"
+      },
+      "text": {
+        "sk": "Vo voľbách primátora Žarnovice v roku 2022 získal 177 hlasov a nebol zvolený."
+      },
+      "period": "2022",
+      "election": {
+        "contestId": "2022-zarnovica-mayor",
+        "office": "mayor",
+        "outcome": "not_elected"
+      },
+      "sourceIds": [
+        "zarnovica-mayor-registration-2022",
+        "zarnovica-mayor-results-2022",
+        "zarnovica-city-chronicle-2022"
+      ],
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "draft-zarnovica-radim-vojtko-council-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-radim-vojtko",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "V roku 2022 bol zvolený za poslanca mestského zastupiteľstva v Žarnovici so 174 hlasmi vo volebnom obvode č. 5."
+      },
+      "period": "2022",
+      "election": {
+        "contestId": "2022-zarnovica-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      },
+      "sourceIds": [
+        "zarnovica-mayor-registration-2022",
+        "zarnovica-city-chronicle-2022"
+      ],
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "draft-zarnovica-radim-vojtko-council-resignation-2024",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-radim-vojtko",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Mestské zastupiteľstvo"
+      },
+      "text": {
+        "sk": "Podľa zápisnice mestského zastupiteľstva z 21. februára 2024 sa vzdal poslaneckého mandátu; mestu bolo jeho vzdanie sa doručené 24. januára 2024."
+      },
+      "period": "2024",
+      "sourceIds": [
+        "zarnovica-mayor-registration-2022",
+        "zarnovica-city-chronicle-2022",
+        "zarnovica-council-minutes-2024-02-21"
+      ],
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-1-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-1",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Žarnovica, obvod č. 4: 247 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "zarnovica-city-chronicle-2022",
+        "zarnovica-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-zarnovica-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-2-11-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-2-11",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Žarnovica, obvod č. 8: 78 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "zarnovica-city-chronicle-2022",
+        "zarnovica-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-zarnovica-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-2-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-2",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Žarnovica, obvod č. 3: 161 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "zarnovica-city-chronicle-2022",
+        "zarnovica-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-zarnovica-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-1-3-inaugural-zarnovica-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-1-3",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Mesto Žarnovica v uznesení č. 201/2026 uviedlo, že Vladimír Černák 18. novembra 2026 zložil sľub poslanca mestského zastupiteľstva."
+      },
+      "period": "2026-11-18",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "zarnovica-inaugural-oaths-2026",
+        "zarnovica-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-1-6-inaugural-zarnovica-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-1-6",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Mesto Žarnovica v uznesení č. 201/2026 uviedlo, že Jaroslav Považan 18. novembra 2026 zložil sľub poslanca mestského zastupiteľstva."
+      },
+      "period": "2026-11-18",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "zarnovica-inaugural-oaths-2026",
+        "zarnovica-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-1-8-inaugural-zarnovica-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-1-8",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Mesto Žarnovica v uznesení č. 201/2026 uviedlo, že Rudolf Vallo 18. novembra 2026 zložil sľub poslanca mestského zastupiteľstva."
+      },
+      "period": "2026-11-18",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "zarnovica-inaugural-oaths-2026",
+        "zarnovica-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-2-1-inaugural-zarnovica-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-2-1",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Mesto Žarnovica v uznesení č. 201/2026 uviedlo, že Štefan Balko 18. novembra 2026 zložil sľub poslanca mestského zastupiteľstva."
+      },
+      "period": "2026-11-18",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "zarnovica-inaugural-oaths-2026",
+        "zarnovica-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-2-2-inaugural-zarnovica-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-2-2",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Mesto Žarnovica v uznesení č. 201/2026 uviedlo, že Karol Bielek 18. novembra 2026 zložil sľub poslanca mestského zastupiteľstva."
+      },
+      "period": "2026-11-18",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "zarnovica-inaugural-oaths-2026",
+        "zarnovica-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-martin-cakovsky-inaugural-zarnovica-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-martin-cakovsky",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Mesto Žarnovica v uznesení č. 201/2026 uviedlo, že Martin Čákovský 18. novembra 2026 zložil sľub poslanca mestského zastupiteľstva."
+      },
+      "period": "2026-11-18",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "zarnovica-inaugural-oaths-2026",
+        "zarnovica-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-2-10-inaugural-zarnovica-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-2-10",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Mesto Žarnovica v uznesení č. 201/2026 uviedlo, že Andrej Trvalec 18. novembra 2026 zložil sľub poslanca mestského zastupiteľstva."
+      },
+      "period": "2026-11-18",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "zarnovica-inaugural-oaths-2026",
+        "zarnovica-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-1-inaugural-zarnovica-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-1",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Mesto Žarnovica v uznesení č. 201/2026 uviedlo, že Peter Bakoš 18. novembra 2026 zložil sľub poslanca mestského zastupiteľstva."
+      },
+      "period": "2026-11-18",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "zarnovica-inaugural-oaths-2026",
+        "zarnovica-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-7-inaugural-zarnovica-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-7",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Mesto Žarnovica v uznesení č. 201/2026 uviedlo, že Martin Michalík 18. novembra 2026 zložil sľub poslanca mestského zastupiteľstva."
+      },
+      "period": "2026-11-18",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "zarnovica-inaugural-oaths-2026",
+        "zarnovica-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-8-inaugural-zarnovica-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-8",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Mesto Žarnovica v uznesení č. 201/2026 uviedlo, že Tomáš Moravčík 18. novembra 2026 zložil sľub poslanca mestského zastupiteľstva."
+      },
+      "period": "2026-11-18",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "zarnovica-inaugural-oaths-2026",
+        "zarnovica-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-11-inaugural-zarnovica-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-11",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslankyne"
+      },
+      "text": {
+        "sk": "Mesto Žarnovica v uznesení č. 201/2026 uviedlo, že Lucia Vrtíková 18. novembra 2026 zložila sľub poslankyne mestského zastupiteľstva."
+      },
+      "period": "2026-11-18",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "zarnovica-inaugural-oaths-2026",
+        "zarnovica-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-13-inaugural-zarnovica-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-13",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Mesto Žarnovica v uznesení č. 201/2026 uviedlo, že Karel Zvolský 18. novembra 2026 zložil sľub poslanca mestského zastupiteľstva."
+      },
+      "period": "2026-11-18",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "zarnovica-inaugural-oaths-2026",
+        "zarnovica-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-alena-kazimirova-inaugural-zarnovica-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-alena-kazimirova",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub primátorky"
+      },
+      "text": {
+        "sk": "Mesto Žarnovica v uznesení č. 200/2026 uviedlo, že Alena Kazimírová 18. novembra 2026 zložila sľub primátorky mesta."
+      },
+      "period": "2026-11-18",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "zarnovica-inaugural-oaths-2026",
+        "zarnovica-mayor-roster-2026"
+      ]
+    }
+  ],
+  "researchCoverage": [
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zarnovica-alena-kazimirova-previous_elections",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-alena-kazimirova",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "zarnovica-mayor-registration-2022",
+        "zarnovica-mayor-results-2022",
+        "zarnovica-city-chronicle-2022"
+      ],
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zarnovica-radim-vojtko-previous_elections",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-radim-vojtko",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "zarnovica-mayor-registration-2022",
+        "zarnovica-mayor-results-2022",
+        "zarnovica-city-chronicle-2022"
+      ],
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zarnovica-radim-vojtko-public_office",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-radim-vojtko",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "zarnovica-mayor-registration-2022",
+        "zarnovica-city-chronicle-2022",
+        "zarnovica-council-minutes-2024-02-21"
+      ],
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zarnovica-city-council-3-1-previous_elections",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-1",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "zarnovica-city-chronicle-2022",
+        "zarnovica-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zarnovica-city-council-2-11-previous_elections",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-2-11",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "zarnovica-city-chronicle-2022",
+        "zarnovica-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zarnovica-city-council-3-2-previous_elections",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-2",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "zarnovica-city-chronicle-2022",
+        "zarnovica-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zarnovica-city-council-1-3-public_office",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-1-3",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "zarnovica-inaugural-oaths-2026",
+        "zarnovica-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zarnovica-city-council-1-6-public_office",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-1-6",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "zarnovica-inaugural-oaths-2026",
+        "zarnovica-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zarnovica-city-council-1-8-public_office",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-1-8",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "zarnovica-inaugural-oaths-2026",
+        "zarnovica-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zarnovica-city-council-2-1-public_office",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-2-1",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "zarnovica-inaugural-oaths-2026",
+        "zarnovica-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zarnovica-city-council-2-2-public_office",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-2-2",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "zarnovica-inaugural-oaths-2026",
+        "zarnovica-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zarnovica-martin-cakovsky-public_office",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-martin-cakovsky",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "zarnovica-inaugural-oaths-2026",
+        "zarnovica-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zarnovica-city-council-2-10-public_office",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-2-10",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "zarnovica-inaugural-oaths-2026",
+        "zarnovica-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zarnovica-city-council-3-1-public_office",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-1",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "zarnovica-inaugural-oaths-2026",
+        "zarnovica-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zarnovica-city-council-3-7-public_office",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-7",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "zarnovica-inaugural-oaths-2026",
+        "zarnovica-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zarnovica-city-council-3-8-public_office",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-8",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "zarnovica-inaugural-oaths-2026",
+        "zarnovica-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zarnovica-city-council-3-11-public_office",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-11",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "zarnovica-inaugural-oaths-2026",
+        "zarnovica-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zarnovica-city-council-3-13-public_office",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-13",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "zarnovica-inaugural-oaths-2026",
+        "zarnovica-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zarnovica-alena-kazimirova-public_office",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-alena-kazimirova",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "zarnovica-inaugural-oaths-2026",
+        "zarnovica-mayor-roster-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    }
+  ]
 }

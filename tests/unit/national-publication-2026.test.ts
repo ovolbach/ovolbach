@@ -58,6 +58,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['krupina', 64],
     ['ilava', 22],
     ['partizanske', 42],
+    ['zarnovica', 20],
   ]);
   for (const [city, claimCount] of cityUpdates) {
     const context = contexts.find((row) => row.citySlug === city)!;
