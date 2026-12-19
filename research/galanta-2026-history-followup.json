@@ -1,0 +1,338 @@
+{
+  "citySlug": "galanta",
+  "regionSlug": "trnavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 51,
+  "receiptDigests": {
+    "galanta-2022-council-history-overlay.json": "6db0f08d6514a03bc8544ae55aa6f7c50c65bf99aca793d663a4c507c6a05f02",
+    "galanta-kolek-paska-2022-election-overlay.json": "b8501051f5c2b02918af1f3ddb601d39420a242cddea63ec6abc9511621d5ba5",
+    "national-2022-single-substitute-results.json": "dca8b1989eeec43381665cd12744e94008a5099f7569ed56b6686ce862487232",
+    "national-2026-strict-2022-election-reconciliation.json": "c1176cf61bfe8be9a8857125f90fda0acd0b543c997ba63954c625f5d08b0573"
+  },
+  "claims": [
+    {
+      "id": "draft-galanta-peter-kolek-mayor-2022",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-peter-kolek",
+      "category": "previous_elections",
+      "sourceIds": [
+        "galanta-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "galanta-kolek-paska-2022-election-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-galanta-peter-paska-mayor-2022",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-2-21",
+      "category": "previous_elections",
+      "sourceIds": [
+        "galanta-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "galanta-kolek-paska-2022-election-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-galanta-mikulas-horvath-council-2022",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-1-6",
+      "category": "previous_elections",
+      "sourceIds": [
+        "galanta-history-2022-official-protocol",
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "galanta-2022-council-history-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-galanta-peter-wolf-council-2022",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-1-9",
+      "category": "previous_elections",
+      "sourceIds": [
+        "galanta-history-2022-official-protocol",
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "galanta-2022-council-history-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-galanta-tomas-horvath-council-2022",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-2-10",
+      "category": "previous_elections",
+      "sourceIds": [
+        "galanta-history-2022-official-protocol",
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "galanta-2022-council-history-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-galanta-valeria-mytnikova-council-2022",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-valeria-mytnikova",
+      "category": "previous_elections",
+      "sourceIds": [
+        "galanta-history-2022-official-protocol",
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "galanta-2022-council-history-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-galanta-augustin-popluhar-council-2022",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-2-23",
+      "category": "previous_elections",
+      "sourceIds": [
+        "galanta-history-2022-official-protocol",
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "galanta-2022-council-history-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-galanta-peter-zavodsky-council-2022",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-2-30",
+      "category": "previous_elections",
+      "sourceIds": [
+        "galanta-history-2022-official-protocol",
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "galanta-2022-council-history-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-galanta-marta-vajdova-council-2022",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-marta-vajdova",
+      "category": "previous_elections",
+      "sourceIds": [
+        "galanta-history-2022-official-protocol",
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "galanta-2022-council-history-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-city-council-2-7-local-council-election-2022",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-2-7",
+      "category": "previous_elections",
+      "sourceIds": [
+        "galanta-history-2022-official-protocol",
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-city-council-1-7-local-council-election-2022",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-1-7",
+      "category": "previous_elections",
+      "sourceIds": [
+        "galanta-history-2022-official-protocol",
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-city-council-3-2-local-council-election-2022",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-3-2",
+      "category": "previous_elections",
+      "sourceIds": [
+        "galanta-history-2022-official-protocol",
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-city-council-1-10-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-1-10",
+      "category": "previous_elections",
+      "sourceIds": [
+        "galanta-history-2022-official-protocol",
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-city-council-2-1-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-2-1",
+      "category": "previous_elections",
+      "sourceIds": [
+        "galanta-history-2022-official-protocol",
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-city-council-2-6-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-2-6",
+      "category": "previous_elections",
+      "sourceIds": [
+        "galanta-history-2022-official-protocol",
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-city-council-2-13-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-2-13",
+      "category": "previous_elections",
+      "sourceIds": [
+        "galanta-history-2022-official-protocol",
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-city-council-2-26-2022-same-occupation-substitute",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-2-26",
+      "category": "previous_elections",
+      "sourceIds": [
+        "galanta-history-2022-official-protocol",
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-city-council-2-31-2022-compatible-occupation-substitute",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-2-31",
+      "category": "previous_elections",
+      "sourceIds": [
+        "galanta-history-2022-official-protocol",
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "galanta-history-2022-official-protocol",
+      "status": 200,
+      "sha256": "ab6440776c0699b426b60831d23126b86c85c5654220bdcf447ba6c807d9ed25"
+    },
+    {
+      "id": "statistics-2022-council-registration-wayback-20241201",
+      "status": 200,
+      "sha256": "2fc93023e5787de713da79acd8f74b21b7deab0f159d046e29b3db9903249bc2"
+    },
+    {
+      "id": "statistics-2022-council-results-wayback-20230314",
+      "status": 200,
+      "sha256": "b12fcaf8c3ce3aac36cb5adceb29ef6b74408e99841fb798ea090bc3145150a0"
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-galanta-zuzana-morovicova-handover-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-galanta-peter-kolek-handover-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-galanta-augustin-popluhar-substitute-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-galanta-mikulas-horvath-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-galanta-tomas-horvath-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-galanta-valeria-mytnikova-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-galanta-augustin-popluhar-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-galanta-peter-zavodsky-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-galanta-marta-vajdova-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-galanta-peter-wolf-oath-2022-12",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    }
+  ],
+  "profiles": [
+    "/galanta/2026/kandidat/augustin-popluhar/",
+    "/galanta/2026/kandidat/eleonora-zuzakova/",
+    "/galanta/2026/kandidat/lucia-galambosova/",
+    "/galanta/2026/kandidat/marta-vajdova/",
+    "/galanta/2026/kandidat/mikulas-horvath/",
+    "/galanta/2026/kandidat/milan-bican/",
+    "/galanta/2026/kandidat/peter-kolek/",
+    "/galanta/2026/kandidat/peter-paska/",
+    "/galanta/2026/kandidat/peter-wolf/",
+    "/galanta/2026/kandidat/peter-zavodsky/",
+    "/galanta/2026/kandidat/peter-zelinka/",
+    "/galanta/2026/kandidat/petr-kosler/",
+    "/galanta/2026/kandidat/tomas-horvath/",
+    "/galanta/2026/kandidat/valeria-mytnikova/",
+    "/galanta/2026/kandidat/veronika-temnakova/",
+    "/galanta/2026/kandidat/zoltan-kovago/",
+    "/galanta/2026/kandidat/zsolt-barczi/",
+    "/galanta/2026/kandidat/zuzana-gauliederova/"
+  ]
+}
