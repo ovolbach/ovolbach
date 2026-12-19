@@ -102,6 +102,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['bardejov', 7],
     ['spisska-nova-ves', 10],
     ['trebisov', 21],
+    ['tvrdosin', 14],
   ]);
   for (const [city, claimCount] of cityUpdates) {
     const context = contexts.find((row) => row.citySlug === city)!;
