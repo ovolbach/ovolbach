@@ -167,6 +167,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['medzilaborce', 6],
     ['skalica', 8],
     ['nove-zamky', 18],
+    ['bytca', 4],
   ];
   const releases = [
     ...[...cityUpdates].map(([city, count]) => ({ city, count, receipt: `${city}-2026-city-update.json` })),
