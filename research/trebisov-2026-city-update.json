@@ -1,0 +1,523 @@
+{
+  "citySlug": "trebisov",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 89,
+  "method": "Schválené tvrdenia sú priradené k aktuálnym kandidátom podľa ID a kontrolované proti pôvodným dokladom o totožnosti. Nedostupné tabuľky boli nahradené iba dokladmi, ktoré podporujú zaznamenané tvrdenie.",
+  "receiptDigests": {
+    "national-2022-single-substitute-results.json": "dca8b1989eeec43381665cd12744e94008a5099f7569ed56b6686ce862487232",
+    "national-2026-strict-2022-election-reconciliation.json": "c1176cf61bfe8be9a8857125f90fda0acd0b543c997ba63954c625f5d08b0573",
+    "trebisov-ivan-2022-local-election-result.json": "9904739bb95fb327acce3c5e9e404500d1ffab0f456ff992059e639b9d3dcd26",
+    "trebisov-two-2022-local-election-results.json": "432e49b32a2e778c620d6733afc53309a18a44fee573dedbee206ee9df89b003"
+  },
+  "sources": [
+    {
+      "id": "ksk-trebisov-registered-candidates-2022",
+      "status": 200,
+      "sha256": "8b3439a60068de800798a05b28e68568c3834764717cc32df785c1be6de6bfca"
+    },
+    {
+      "id": "trebisov-council-registration-2022",
+      "status": 200,
+      "sha256": "3db4e1104a36ef9ca6749b6d22a5df7a6231d159716aa590fcda29ef6d2dbf33"
+    },
+    {
+      "id": "trebisov-council-result-2022",
+      "status": 200,
+      "sha256": "a4dd06133b36df2ee587b4ac6dc871d35068aa1cf1422c74267babcb7b732509"
+    },
+    {
+      "id": "trebisov-history-2022-postoj",
+      "status": 200,
+      "sha256": "8f1e0db1ce855b65b57bc0153b19f017a64d031dca933382eed0d230ecacb78c"
+    },
+    {
+      "id": "trebisov-ivan-campaign-profile-2022",
+      "status": 200,
+      "sha256": "0849cbf4f8ef81075f4e76a21028ad9893d2c38c26a941c54333351817a992f1"
+    },
+    {
+      "id": "trebisov-municipal-infolist-election-2022",
+      "status": 200,
+      "sha256": "766830e9f0bee8bfaef0597911c310d1ae6ef3f1ad0dcec166bda1d0e9110811"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-1-7-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-1-7",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "trebisov-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "trebisov-council-registration-2022",
+        "trebisov-council-result-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022",
+        "trebisov-municipal-infolist-election-2022"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-1-15-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-1-15",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "trebisov-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "trebisov-council-registration-2022",
+        "trebisov-council-result-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022",
+        "trebisov-municipal-infolist-election-2022"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-2-4-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-2-4",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "trebisov-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "trebisov-council-registration-2022",
+        "trebisov-council-result-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022",
+        "trebisov-municipal-infolist-election-2022"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-2-16-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-2-16",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "trebisov-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "trebisov-council-registration-2022",
+        "trebisov-council-result-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022",
+        "trebisov-municipal-infolist-election-2022"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-2-22-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-2-22",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "trebisov-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "trebisov-council-registration-2022",
+        "trebisov-council-result-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022",
+        "trebisov-municipal-infolist-election-2022"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-2-42-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-2-42",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "trebisov-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "trebisov-council-registration-2022",
+        "trebisov-council-result-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022",
+        "trebisov-municipal-infolist-election-2022"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-1-16-local-council-election-2022",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-1-16",
+      "category": "previous_elections",
+      "receipts": [
+        "trebisov-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "trebisov-council-registration-2022",
+        "trebisov-council-result-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022",
+        "trebisov-municipal-infolist-election-2022"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-1-21-local-council-election-2022",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-1-21",
+      "category": "previous_elections",
+      "receipts": [
+        "trebisov-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "trebisov-council-registration-2022",
+        "trebisov-council-result-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022",
+        "trebisov-municipal-infolist-election-2022"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-2-15-local-council-election-2022",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-2-15",
+      "category": "previous_elections",
+      "receipts": [
+        "trebisov-ivan-2022-local-election-result.json"
+      ],
+      "sourceIds": [
+        "trebisov-council-registration-2022",
+        "trebisov-council-result-2022",
+        "ksk-trebisov-registered-candidates-2022",
+        "trebisov-ivan-campaign-profile-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-2-20-local-council-election-2022",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-2-20",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ],
+      "sourceIds": [
+        "trebisov-council-registration-2022",
+        "trebisov-council-result-2022",
+        "trebisov-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-2-7-local-council-election-2022",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-2-7",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ],
+      "sourceIds": [
+        "trebisov-council-registration-2022",
+        "trebisov-council-result-2022",
+        "trebisov-history-2022-postoj",
+        "trebisov-municipal-infolist-election-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-2-6-local-council-election-2022",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-2-6",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ],
+      "sourceIds": [
+        "trebisov-council-registration-2022",
+        "trebisov-council-result-2022",
+        "trebisov-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-1-28-local-council-election-2022",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-1-28",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ],
+      "sourceIds": [
+        "trebisov-council-registration-2022",
+        "trebisov-council-result-2022",
+        "trebisov-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-1-13-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-1-13",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "trebisov-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "trebisov-council-registration-2022",
+        "trebisov-council-result-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022",
+        "trebisov-municipal-infolist-election-2022"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-1-29-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-1-29",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "trebisov-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "trebisov-council-registration-2022",
+        "trebisov-council-result-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022",
+        "trebisov-municipal-infolist-election-2022"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-2-8-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-2-8",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "trebisov-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "trebisov-council-registration-2022",
+        "trebisov-council-result-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022",
+        "trebisov-municipal-infolist-election-2022"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-2-31-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-2-31",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "trebisov-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "trebisov-council-registration-2022",
+        "trebisov-council-result-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022",
+        "trebisov-municipal-infolist-election-2022"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-1-19-2022-compatible-occupation-substitute",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-1-19",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "trebisov-council-registration-2022",
+        "trebisov-council-result-2022",
+        "trebisov-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-1-4-2022-compatible-occupation-elected",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-1-4",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "trebisov-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "trebisov-council-registration-2022",
+        "trebisov-council-result-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022",
+        "trebisov-municipal-infolist-election-2022"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-1-12-2022-compatible-occupation-elected",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-1-12",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "trebisov-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "trebisov-council-registration-2022",
+        "trebisov-council-result-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022",
+        "trebisov-municipal-infolist-election-2022"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-1-34-history-2022-municipal-council",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-1-34",
+      "category": "previous_elections",
+      "receipts": [
+        "trebisov-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "trebisov-council-registration-2022",
+        "trebisov-council-result-2022",
+        "trebisov-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-national-kosicky-kraj-trebisov-city-council-1-4-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-trebisov-city-council-1-7-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-trebisov-city-council-1-12-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-trebisov-city-council-1-13-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-trebisov-city-council-1-15-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-trebisov-city-council-1-16-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-trebisov-city-council-1-21-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-trebisov-city-council-1-29-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-trebisov-city-council-2-4-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-trebisov-city-council-2-8-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-trebisov-city-council-2-16-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-trebisov-city-council-2-22-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-trebisov-city-council-2-31-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-trebisov-city-council-2-42-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-trebisov-city-council-1-34-trebisov-city-office-head-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    }
+  ],
+  "profiles": [
+    "/trebisov/2026/kandidat/babken-chaclarian/",
+    "/trebisov/2026/kandidat/beata-kerestanova/",
+    "/trebisov/2026/kandidat/ivan-hrdlik/",
+    "/trebisov/2026/kandidat/iveta-ceplikova/",
+    "/trebisov/2026/kandidat/jan-kacin/",
+    "/trebisov/2026/kandidat/jozef-faber/",
+    "/trebisov/2026/kandidat/jozef-gazdag/",
+    "/trebisov/2026/kandidat/jozef-krucovcin/",
+    "/trebisov/2026/kandidat/ladislav-ivan/",
+    "/trebisov/2026/kandidat/lenka-janokova/",
+    "/trebisov/2026/kandidat/maria-hurcikova/",
+    "/trebisov/2026/kandidat/marian-kristof/",
+    "/trebisov/2026/kandidat/martin-telepovsky/",
+    "/trebisov/2026/kandidat/mikulas-fedor/",
+    "/trebisov/2026/kandidat/milan-onisik/",
+    "/trebisov/2026/kandidat/miroslav-davala/",
+    "/trebisov/2026/kandidat/peter-duc/",
+    "/trebisov/2026/kandidat/peter-sovak-2/",
+    "/trebisov/2026/kandidat/roman-ostrozovic/",
+    "/trebisov/2026/kandidat/slavomir-partila/",
+    "/trebisov/2026/kandidat/vladimir-hornak/"
+  ]
+}
