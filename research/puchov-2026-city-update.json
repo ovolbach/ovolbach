@@ -1,0 +1,453 @@
+{
+  "citySlug": "puchov",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 64,
+  "method": "Schválené tvrdenia sú priradené k aktuálnym kandidátom podľa ID a kontrolované proti pôvodným dokladom o totožnosti. Nedostupné tabuľky boli nahradené iba dokladmi, ktoré podporujú zaznamenané tvrdenie.",
+  "receiptDigests": {
+    "puchov-2026-basic-coverage-reconciliation.json": "8cf95b01fda24f24f11ee6fbeb6153109ed371440d4f3004ab790bf161403116"
+  },
+  "sources": [
+    {
+      "id": "draft-tsk-region-8-roster-2026",
+      "status": 200,
+      "sha256": "88ecbe4505eb51f6f9ace8824c1ca831429761d310c4cc6a3eea02265aaeecde"
+    },
+    {
+      "id": "puchov-campaign-candidate-list-2026",
+      "status": 200,
+      "sha256": "fc7a30415e20b1dd0eabc7363b5c61125e016384497fe019703bc5f059ee8f82"
+    },
+    {
+      "id": "puchov-election-protocol-2026",
+      "status": 200,
+      "sha256": "eb15a31234a8bed7940f94880a04801ac435b01a187f191c2cd864325b6aa584"
+    },
+    {
+      "id": "puchov-inaugural-resolution-2026",
+      "status": 200,
+      "sha256": "7b55527cdff353f25c49aa0f2a9c00fe0305b336d03bd2a3a3a36ede3568bb50"
+    },
+    {
+      "id": "puchov-resolution-233-2026",
+      "status": 200,
+      "sha256": "b919416a288e18f9fd86aaa43adb4623f5bef29cd0c362b21f3e33429022556e"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-katarina-henekova-puchov-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-katarina-henekova",
+      "category": "public_office",
+      "receipts": [
+        "puchov-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "puchov-inaugural-resolution-2026",
+        "puchov-election-protocol-2026",
+        "puchov-campaign-candidate-list-2026",
+        "draft-tsk-region-8-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-1-2-puchov-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-1-2",
+      "category": "public_office",
+      "receipts": [
+        "puchov-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "puchov-inaugural-resolution-2026",
+        "puchov-election-protocol-2026",
+        "puchov-campaign-candidate-list-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-1-6-puchov-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-1-6",
+      "category": "public_office",
+      "receipts": [
+        "puchov-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "puchov-inaugural-resolution-2026",
+        "puchov-election-protocol-2026",
+        "puchov-campaign-candidate-list-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-2-1-puchov-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-2-1",
+      "category": "public_office",
+      "receipts": [
+        "puchov-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "puchov-inaugural-resolution-2026",
+        "puchov-election-protocol-2026",
+        "puchov-campaign-candidate-list-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-2-5-puchov-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-2-5",
+      "category": "public_office",
+      "receipts": [
+        "puchov-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "puchov-inaugural-resolution-2026",
+        "puchov-election-protocol-2026",
+        "puchov-campaign-candidate-list-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-2-4-puchov-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-2-4",
+      "category": "public_office",
+      "receipts": [
+        "puchov-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "puchov-inaugural-resolution-2026",
+        "puchov-election-protocol-2026",
+        "puchov-campaign-candidate-list-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-miroslav-kubicar-puchov-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-miroslav-kubicar",
+      "category": "public_office",
+      "receipts": [
+        "puchov-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "puchov-inaugural-resolution-2026",
+        "puchov-election-protocol-2026",
+        "puchov-campaign-candidate-list-2026",
+        "draft-tsk-region-8-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-3-11-puchov-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-3-11",
+      "category": "public_office",
+      "receipts": [
+        "puchov-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "puchov-inaugural-resolution-2026",
+        "puchov-election-protocol-2026",
+        "puchov-campaign-candidate-list-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-3-4-puchov-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-3-4",
+      "category": "public_office",
+      "receipts": [
+        "puchov-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "puchov-inaugural-resolution-2026",
+        "puchov-election-protocol-2026",
+        "puchov-campaign-candidate-list-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-3-10-puchov-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-3-10",
+      "category": "public_office",
+      "receipts": [
+        "puchov-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "puchov-inaugural-resolution-2026",
+        "puchov-election-protocol-2026",
+        "puchov-campaign-candidate-list-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-peter-bilik-puchov-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-peter-bilik",
+      "category": "public_office",
+      "receipts": [
+        "puchov-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "puchov-inaugural-resolution-2026",
+        "puchov-election-protocol-2026",
+        "puchov-campaign-candidate-list-2026",
+        "draft-tsk-region-8-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-4-2-puchov-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-4-2",
+      "category": "public_office",
+      "receipts": [
+        "puchov-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "puchov-inaugural-resolution-2026",
+        "puchov-election-protocol-2026",
+        "puchov-campaign-candidate-list-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-4-9-puchov-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-4-9",
+      "category": "public_office",
+      "receipts": [
+        "puchov-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "puchov-inaugural-resolution-2026",
+        "puchov-election-protocol-2026",
+        "puchov-campaign-candidate-list-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-5-8-puchov-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-5-8",
+      "category": "public_office",
+      "receipts": [
+        "puchov-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "puchov-inaugural-resolution-2026",
+        "puchov-election-protocol-2026",
+        "puchov-campaign-candidate-list-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-5-1-puchov-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-5-1",
+      "category": "public_office",
+      "receipts": [
+        "puchov-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "puchov-inaugural-resolution-2026",
+        "puchov-election-protocol-2026",
+        "puchov-campaign-candidate-list-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-5-7-puchov-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-5-7",
+      "category": "public_office",
+      "receipts": [
+        "puchov-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "puchov-inaugural-resolution-2026",
+        "puchov-election-protocol-2026",
+        "puchov-campaign-candidate-list-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-6-1-puchov-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-6-1",
+      "category": "public_office",
+      "receipts": [
+        "puchov-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "puchov-inaugural-resolution-2026",
+        "puchov-election-protocol-2026",
+        "puchov-campaign-candidate-list-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-4-1-puchov-oath-december-2026",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-4-1",
+      "category": "public_office",
+      "receipts": [
+        "puchov-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "puchov-resolution-233-2026",
+        "puchov-election-protocol-2026",
+        "puchov-campaign-candidate-list-2026"
+      ]
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-puchov-katarina-henekova-mayor-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-puchov-katarina-henekova-regional-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-puchov-katarina-henekova-mayor-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-puchov-roman-hvizdak-mayor-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-puchov-roman-hvizdak-region-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-puchov-marian-michalec-mayor-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-puchov-marian-michalec-region-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-puchov-city-council-3-8-strict-history-2022-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-puchov-city-council-5-6-strict-history-2022-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-puchov-city-council-4-1-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-puchov-city-council-3-8-city-election-2018",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-puchov-city-council-1-4-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-puchov-city-council-3-4-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-puchov-city-council-3-1-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-puchov-city-council-3-5-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-puchov-city-council-4-4-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-puchov-miroslav-kubicar-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-puchov-city-council-3-8-history-2018-mayor",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-puchov-city-council-1-2-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-puchov-city-council-1-6-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-puchov-city-council-2-1-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-puchov-city-council-4-2-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-puchov-city-council-5-5-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-puchov-city-council-1-2-puchov-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-puchov-city-council-1-6-puchov-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-puchov-city-council-2-1-puchov-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-puchov-city-council-4-2-puchov-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-puchov-city-council-5-5-puchov-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-puchov-peter-bilik-tsk-inaugural-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-puchov-katarina-henekova-tsk-inaugural-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    }
+  ],
+  "profiles": [
+    "/puchov/2026/kandidat/cyril-crkon-1/",
+    "/puchov/2026/kandidat/eva-baricova/",
+    "/puchov/2026/kandidat/jarmila-haluskova/",
+    "/puchov/2026/kandidat/juraj-lednicky/",
+    "/puchov/2026/kandidat/katarina-henekova/",
+    "/puchov/2026/kandidat/lubos-kmosena/",
+    "/puchov/2026/kandidat/ludmila-hanuliakova/",
+    "/puchov/2026/kandidat/marian-misun-1/",
+    "/puchov/2026/kandidat/miriam-baskova-gabcova/",
+    "/puchov/2026/kandidat/miroslav-kubicar/",
+    "/puchov/2026/kandidat/peter-bilik/",
+    "/puchov/2026/kandidat/peter-hrbacek/",
+    "/puchov/2026/kandidat/peter-karumnik/",
+    "/puchov/2026/kandidat/peter-seba/",
+    "/puchov/2026/kandidat/petra-maskova/",
+    "/puchov/2026/kandidat/roman-bercik/",
+    "/puchov/2026/kandidat/roman-rosina/",
+    "/puchov/2026/kandidat/roman-spacek/"
+  ]
+}
