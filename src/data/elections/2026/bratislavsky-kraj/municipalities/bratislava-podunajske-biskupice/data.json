@@ -1673,7 +1673,330 @@
       ]
     }
   ],
-  "claims": [],
+  "claims": [
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-1-4-local-council-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-1-4",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Podunajské Biskupice, obvod č. 1: 226 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "biskupice-election-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-bratislava-podunajske-biskupice-city-council",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-2-19-local-council-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-2-19",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Podunajské Biskupice, obvod č. 2: 270 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "biskupice-election-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-bratislava-podunajske-biskupice-city-council",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-2-4-local-council-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-2-4",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Podunajské Biskupice, obvod č. 3: 175 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "biskupice-election-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-bratislava-podunajske-biskupice-city-council",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-1-16-local-council-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-1-16",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Podunajské Biskupice, obvod č. 1: 751 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "biskupice-election-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-bratislava-podunajske-biskupice-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-1-16-oath-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-1-16",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca v roku 2022"
+      },
+      "text": {
+        "sk": "Na zasadnutí Miestneho zastupiteľstva mestskej časti Bratislava - Podunajské Biskupice 28. novembra 2022 zložil Eduard Vandriak sľub poslanca."
+      },
+      "period": "2022-11-28",
+      "sourceIds": [
+        "biskupice-council-resolutions-2022-11-28"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-2-5-local-council-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-2-5",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Podunajské Biskupice, obvod č. 2: 827 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "biskupice-election-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-bratislava-podunajske-biskupice-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-2-5-oath-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-2-5",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca v roku 2022"
+      },
+      "text": {
+        "sk": "Na zasadnutí Miestneho zastupiteľstva mestskej časti Bratislava - Podunajské Biskupice 28. novembra 2022 zložil Michal Drábik sľub poslanca."
+      },
+      "period": "2022-11-28",
+      "sourceIds": [
+        "biskupice-council-resolutions-2022-11-28"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-2-8-local-council-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-2-8",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Podunajské Biskupice, obvod č. 2: 913 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "biskupice-election-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-bratislava-podunajske-biskupice-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-2-8-oath-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-2-8",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca v roku 2022"
+      },
+      "text": {
+        "sk": "Na zasadnutí Miestneho zastupiteľstva mestskej časti Bratislava - Podunajské Biskupice 28. novembra 2022 zložil Kristián Kevický sľub poslanca."
+      },
+      "period": "2022-11-28",
+      "sourceIds": [
+        "biskupice-council-resolutions-2022-11-28"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-3-6-local-council-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-3-6",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Podunajské Biskupice, obvod č. 3: 538 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "biskupice-election-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-bratislava-podunajske-biskupice-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-3-6-oath-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-3-6",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca v roku 2022"
+      },
+      "text": {
+        "sk": "Na zasadnutí Miestneho zastupiteľstva mestskej časti Bratislava - Podunajské Biskupice 28. novembra 2022 zložil Kristián Lesko sľub poslanca."
+      },
+      "period": "2022-11-28",
+      "sourceIds": [
+        "biskupice-council-resolutions-2022-11-28"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-3-8-local-council-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-3-8",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Podunajské Biskupice, obvod č. 3: 482 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "biskupice-election-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-bratislava-podunajske-biskupice-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-3-8-oath-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-3-8",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca v roku 2022"
+      },
+      "text": {
+        "sk": "Na zasadnutí Miestneho zastupiteľstva mestskej časti Bratislava - Podunajské Biskupice 28. novembra 2022 zložil Matúš Mendl sľub poslanca."
+      },
+      "period": "2022-11-28",
+      "sourceIds": [
+        "biskupice-council-resolutions-2022-11-28"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-2-13-local-council-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-2-13",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Podunajské Biskupice, obvod č. 2: 840 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "biskupice-election-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-bratislava-podunajske-biskupice-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-3-1-2022-compatible-occupation-substitute",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-3-1",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Podunajské Biskupice, obvod č. 3: 334 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "biskupice-election-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-bratislava-podunajske-biskupice-city-council",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-3-12-biskupice-oath-2024",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-3-12",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca po nastúpení náhradníka"
+      },
+      "text": {
+        "sk": "Miestne zastupiteľstvo mestskej časti Bratislava-Podunajské Biskupice v uznesení zo zasadnutia 24. septembra 2024 konštatovalo, že Boris Vereš zložil sľub poslanca a dostal osvedčenie o tom, že sa stal poslancom."
+      },
+      "period": "2024-09-24",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "biskupice-veres-council-oath-2024"
+      ]
+    }
+  ],
   "researchCoverage": [
     {
       "id": "coverage-draft-bsk-podunajske-biskupice-city-council-1-1-basic",
@@ -2190,6 +2513,166 @@
         "finance-national-councillors-2026"
       ],
       "checkedAt": "2026-12-11"
+    },
+    {
+      "id": "coverage-draft-bsk-podunajske-biskupice-city-council-1-4-local-council-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-1-4",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "biskupice-election-commission-results-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-podunajske-biskupice-city-council-2-19-local-council-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-2-19",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "biskupice-election-commission-results-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-podunajske-biskupice-city-council-2-4-local-council-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-2-4",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "biskupice-election-commission-results-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-podunajske-biskupice-city-council-1-16-local-council-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-1-16",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "biskupice-election-commission-results-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-podunajske-biskupice-city-council-1-16-oath-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-1-16",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "biskupice-council-resolutions-2022-11-28"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-podunajske-biskupice-city-council-2-5-local-council-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-2-5",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "biskupice-election-commission-results-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-podunajske-biskupice-city-council-2-5-oath-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-2-5",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "biskupice-council-resolutions-2022-11-28"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-podunajske-biskupice-city-council-2-8-local-council-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-2-8",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "biskupice-election-commission-results-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-podunajske-biskupice-city-council-2-8-oath-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-2-8",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "biskupice-council-resolutions-2022-11-28"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-podunajske-biskupice-city-council-3-6-local-council-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-3-6",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "biskupice-election-commission-results-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-podunajske-biskupice-city-council-3-6-oath-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-3-6",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "biskupice-council-resolutions-2022-11-28"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-podunajske-biskupice-city-council-3-8-local-council-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-3-8",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "biskupice-election-commission-results-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-podunajske-biskupice-city-council-3-8-oath-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-3-8",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "biskupice-council-resolutions-2022-11-28"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-podunajske-biskupice-city-council-2-13-local-council-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-2-13",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "biskupice-election-commission-results-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-podunajske-biskupice-city-council-3-1-2022-compatible-occupation-substitute",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-3-1",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "biskupice-election-commission-results-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-podunajske-biskupice-city-council-3-12-biskupice-oath-2024",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-3-12",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "biskupice-veres-council-oath-2024"
+      ]
     }
   ]
 }

@@ -1,0 +1,221 @@
+{
+  "citySlug": "bratislava-podunajske-biskupice",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 50,
+  "method": "Nezávislá kontrola verejných uznesení, zápisníc a očitých správ o zložení sľubu. Identita bola priradená ku kandidátovi podľa konkrétnej kandidatúry a obvodu.",
+  "sources": [
+    {
+      "id": "biskupice-council-resolutions-2022-11-28",
+      "status": 200,
+      "originalReviewLog": "independent-borough-history-2022"
+    },
+    {
+      "id": "biskupice-election-commission-results-2022",
+      "status": 200,
+      "originalReviewLog": "independent-borough-history-2022"
+    },
+    {
+      "id": "biskupice-veres-council-oath-2024",
+      "status": 200,
+      "originalReviewLog": "independent-borough-history-2022"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-1-4-local-council-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-1-4",
+      "category": "previous_elections",
+      "sourceIds": [
+        "biskupice-election-commission-results-2022"
+      ],
+      "receipts": [
+        "bratislava-biskupice-three-2022-substitutes.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-2-19-local-council-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-2-19",
+      "category": "previous_elections",
+      "sourceIds": [
+        "biskupice-election-commission-results-2022"
+      ],
+      "receipts": [
+        "bratislava-biskupice-three-2022-substitutes.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-2-4-local-council-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-2-4",
+      "category": "previous_elections",
+      "sourceIds": [
+        "biskupice-election-commission-results-2022"
+      ],
+      "receipts": [
+        "bratislava-biskupice-three-2022-substitutes.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-1-16-local-council-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-1-16",
+      "category": "previous_elections",
+      "sourceIds": [
+        "biskupice-election-commission-results-2022"
+      ],
+      "receipts": [
+        "bratislava-biskupice-five-history-oath-index.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-1-16-oath-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-1-16",
+      "category": "public_office",
+      "sourceIds": [
+        "biskupice-council-resolutions-2022-11-28"
+      ],
+      "receipts": [
+        "bratislava-biskupice-five-history-oath-index.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-2-5-local-council-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-2-5",
+      "category": "previous_elections",
+      "sourceIds": [
+        "biskupice-election-commission-results-2022"
+      ],
+      "receipts": [
+        "bratislava-biskupice-five-history-oath-index.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-2-5-oath-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-2-5",
+      "category": "public_office",
+      "sourceIds": [
+        "biskupice-council-resolutions-2022-11-28"
+      ],
+      "receipts": [
+        "bratislava-biskupice-five-history-oath-index.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-2-8-local-council-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-2-8",
+      "category": "previous_elections",
+      "sourceIds": [
+        "biskupice-election-commission-results-2022"
+      ],
+      "receipts": [
+        "bratislava-biskupice-five-history-oath-index.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-2-8-oath-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-2-8",
+      "category": "public_office",
+      "sourceIds": [
+        "biskupice-council-resolutions-2022-11-28"
+      ],
+      "receipts": [
+        "bratislava-biskupice-five-history-oath-index.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-3-6-local-council-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-3-6",
+      "category": "previous_elections",
+      "sourceIds": [
+        "biskupice-election-commission-results-2022"
+      ],
+      "receipts": [
+        "bratislava-biskupice-five-history-oath-index.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-3-6-oath-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-3-6",
+      "category": "public_office",
+      "sourceIds": [
+        "biskupice-council-resolutions-2022-11-28"
+      ],
+      "receipts": [
+        "bratislava-biskupice-five-history-oath-index.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-3-8-local-council-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-3-8",
+      "category": "previous_elections",
+      "sourceIds": [
+        "biskupice-election-commission-results-2022"
+      ],
+      "receipts": [
+        "bratislava-biskupice-five-history-oath-index.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-3-8-oath-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-3-8",
+      "category": "public_office",
+      "sourceIds": [
+        "biskupice-council-resolutions-2022-11-28"
+      ],
+      "receipts": [
+        "bratislava-biskupice-five-history-oath-index.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-2-13-local-council-2022",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-2-13",
+      "category": "previous_elections",
+      "sourceIds": [
+        "biskupice-election-commission-results-2022"
+      ],
+      "receipts": [
+        "bratislava-biskupice-medved-2022-election.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-3-1-2022-compatible-occupation-substitute",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-3-1",
+      "category": "previous_elections",
+      "sourceIds": [
+        "biskupice-election-commission-results-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-3-12-biskupice-oath-2024",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-3-12",
+      "category": "public_office",
+      "sourceIds": [
+        "biskupice-veres-council-oath-2024"
+      ],
+      "receipts": [
+        "biskupice-veres-council-oath-2024.json"
+      ]
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/bratislava-podunajske-biskupice/2026/kandidat/boris-bolecek/",
+    "/bratislava-podunajske-biskupice/2026/kandidat/boris-veres/",
+    "/bratislava-podunajske-biskupice/2026/kandidat/branislav-dinka/",
+    "/bratislava-podunajske-biskupice/2026/kandidat/eduard-vandriak/",
+    "/bratislava-podunajske-biskupice/2026/kandidat/kristian-kevicky/",
+    "/bratislava-podunajske-biskupice/2026/kandidat/kristian-lesko/",
+    "/bratislava-podunajske-biskupice/2026/kandidat/martin-medved/",
+    "/bratislava-podunajske-biskupice/2026/kandidat/matus-mendl/",
+    "/bratislava-podunajske-biskupice/2026/kandidat/michal-drabik/",
+    "/bratislava-podunajske-biskupice/2026/kandidat/milan-cerny/",
+    "/bratislava-podunajske-biskupice/2026/kandidat/zuzana-spalekova/"
+  ]
+}
