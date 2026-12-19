@@ -1,0 +1,153 @@
+{
+  "citySlug": "turcianske-teplice",
+  "regionSlug": "zilinsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 34,
+  "method": "Schválené tvrdenia sú priradené k aktuálnym kandidátom podľa ID a kontrolované proti pôvodným dokladom o totožnosti. Nedostupné tabuľky boli nahradené iba dokladmi, ktoré podporujú zaznamenané tvrdenie.",
+  "receiptDigests": {
+    "national-2026-strict-2022-election-reconciliation.json": "c1176cf61bfe8be9a8857125f90fda0acd0b543c997ba63954c625f5d08b0573",
+    "ten-cities-2022-local-election-results.json": "b8eb23fd1c65a77c862f6ac9268d7cb2638a31425d148b4d30384bca5fbd3c41",
+    "turcianske-teplice-hus-gabriel-2022-election-office-overlay.json": "607bfef2eb506e10ad2f7cac513e70791c479d98ac82e54ba95a00f7d01b37e1"
+  },
+  "sources": [
+    {
+      "id": "turcianske-teplice-city-results-2022",
+      "status": 200,
+      "sha256": "ac890908c007e6ce654261cc193debfb9400989a85bb6d8325aaf7457e8bf2dd"
+    },
+    {
+      "id": "turcianske-teplice-council-minutes-2026-04-16",
+      "status": 200,
+      "sha256": "e95d8aa4858a2442996d77fac3fc9d009f6c70d8783c70c70ad33b587ce4db17"
+    },
+    {
+      "id": "turcianske-teplice-local-rosters-2026",
+      "status": 200,
+      "sha256": "936d3529f259b2473b5a4447c6dd8fdf5f6bd92c654f1c0082be8693c61cd7e6"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-turcianske-teplice-igor-hus-previous_elections",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-mayor-0-2",
+      "category": "previous_elections",
+      "receipts": [
+        "turcianske-teplice-hus-gabriel-2022-election-office-overlay.json"
+      ],
+      "sourceIds": [
+        "turcianske-teplice-city-results-2022",
+        "turcianske-teplice-local-rosters-2026"
+      ],
+      "replacedSourceIds": [
+        "statistics-mayor-candidates-2022"
+      ]
+    },
+    {
+      "id": "draft-turcianske-teplice-igor-hus-public_office",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-mayor-0-2",
+      "category": "public_office",
+      "receipts": [
+        "turcianske-teplice-hus-gabriel-2022-election-office-overlay.json"
+      ],
+      "sourceIds": [
+        "turcianske-teplice-local-rosters-2026"
+      ]
+    },
+    {
+      "id": "draft-turcianske-teplice-dusan-gabriel-previous_elections",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-dusan-gabriel",
+      "category": "previous_elections",
+      "receipts": [
+        "turcianske-teplice-hus-gabriel-2022-election-office-overlay.json"
+      ],
+      "sourceIds": [
+        "turcianske-teplice-city-results-2022",
+        "turcianske-teplice-local-rosters-2026"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022"
+      ]
+    },
+    {
+      "id": "draft-turcianske-teplice-dusan-gabriel-public_office",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-dusan-gabriel",
+      "category": "public_office",
+      "receipts": [
+        "turcianske-teplice-hus-gabriel-2022-election-office-overlay.json"
+      ],
+      "sourceIds": [
+        "turcianske-teplice-council-minutes-2026-04-16"
+      ],
+      "replacedSourceIds": [
+        "zamerane-turcianske-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-21-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-21",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "turcianske-teplice-city-results-2022",
+        "turcianske-teplice-local-rosters-2026"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-13-local-council-election-2022",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-13",
+      "category": "previous_elections",
+      "receipts": [
+        "ten-cities-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "turcianske-teplice-city-results-2022",
+        "turcianske-teplice-local-rosters-2026"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-2-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-2",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "turcianske-teplice-city-results-2022",
+        "turcianske-teplice-local-rosters-2026"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-21-history-2018-municipal_council",
+      "category": "previous_elections",
+      "reason": "Nedostupný rozhodujúci oficiálny zdroj s hlasmi a výsledkom."
+    }
+  ],
+  "profiles": [
+    "/turcianske-teplice/2026/kandidat/dusan-gabriel/",
+    "/turcianske-teplice/2026/kandidat/elena-klochanova/",
+    "/turcianske-teplice/2026/kandidat/igor-hus/",
+    "/turcianske-teplice/2026/kandidat/livia-dobrotova/",
+    "/turcianske-teplice/2026/kandidat/marta-malikova/"
+  ]
+}
