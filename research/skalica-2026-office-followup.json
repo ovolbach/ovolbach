@@ -1,0 +1,76 @@
+{
+  "citySlug": "skalica",
+  "regionSlug": "trnavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Nezávislé overenie výkonu verejnej funkcie podľa úradných uznesení, zápisníc a oznámení mesta alebo kraja.",
+  "municipalCandidates": 59,
+  "receiptDigests": {},
+  "claims": [
+    {
+      "id": "draft-skalica-veronika-buc-county-vicechair-2026",
+      "candidateId": "draft-national-trnavsky-kraj-skalica-veronika-buc",
+      "category": "public_office",
+      "sourceIds": [
+        "tt-regional-inauguration-2022-2026",
+        "skalica-mayor-roster-2026"
+      ],
+      "receipts": []
+    },
+    {
+      "id": "draft-skalica-veronika-buc-mayoral-oath-2026",
+      "candidateId": "draft-national-trnavsky-kraj-skalica-veronika-buc",
+      "category": "public_office",
+      "sourceIds": [
+        "skalica-inaugural-oaths-2026"
+      ],
+      "receipts": []
+    },
+    {
+      "id": "draft-skalica-peter-pobuda-office-2026",
+      "candidateId": "draft-national-trnavsky-kraj-skalica-city-council-1-18",
+      "category": "public_office",
+      "sourceIds": [
+        "skalica-inaugural-oaths-2026",
+        "skalica-pobuda-mandate-notice-2026"
+      ],
+      "receipts": []
+    }
+  ],
+  "sources": [
+    {
+      "id": "skalica-inaugural-oaths-2026",
+      "status": 200,
+      "sha256": "5fa681cdf89eb062051d02de44ae6091b99b7190b138e41c3ac2be8499e74d54"
+    },
+    {
+      "id": "skalica-mayor-roster-2026",
+      "status": 200,
+      "sha256": "d8146ad4fee1ee62eba47126cedcb5f6b907e50e3ae8fdf75089723aff1f657a"
+    },
+    {
+      "id": "skalica-pobuda-mandate-notice-2026",
+      "status": 200,
+      "reviewedEvidence": "Independent review: official notice explicitly gives 18 November 2026 as the date the replacement took effect"
+    },
+    {
+      "id": "tt-regional-inauguration-2022-2026",
+      "status": 200,
+      "reviewedEvidence": "Independent review: official regional article confirms election of Veronika Buc as vice-chair at the 16 November 2022 inaugural meeting"
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-skalica-veronika-buc-regional-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    }
+  ],
+  "profiles": [
+    "/skalica/2026/kandidat/peter-pobuda/",
+    "/skalica/2026/kandidat/veronika-buc/"
+  ]
+}

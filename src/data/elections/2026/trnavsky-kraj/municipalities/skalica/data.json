@@ -1822,6 +1822,59 @@
         "office": "municipal_council",
         "outcome": "substitute"
       }
+    },
+    {
+      "id": "draft-skalica-veronika-buc-county-vicechair-2026",
+      "candidateId": "draft-national-trnavsky-kraj-skalica-veronika-buc",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Podpredsedníčka kraja"
+      },
+      "text": {
+        "sk": "Zastupiteľstvo Trnavského samosprávneho kraja ju 16. novembra 2022 zvolilo za podpredsedníčku kraja. Túto funkciu uvádza aj zoznam kandidátov mesta Skalica z 8. septembra 2026."
+      },
+      "period": "2022-11-16",
+      "sourceIds": [
+        "tt-regional-inauguration-2022-2026",
+        "skalica-mayor-roster-2026"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-skalica-veronika-buc-mayoral-oath-2026",
+      "candidateId": "draft-national-trnavsky-kraj-skalica-veronika-buc",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub primátorky"
+      },
+      "text": {
+        "sk": "Dňa 18. novembra 2026 zložila sľub primátorky mesta Skalica a ujala sa funkcie."
+      },
+      "period": "2026-11-18",
+      "sourceIds": [
+        "skalica-inaugural-oaths-2026"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-skalica-peter-pobuda-office-2026",
+      "candidateId": "draft-national-trnavsky-kraj-skalica-city-council-1-18",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Nastúpenie náhradníka"
+      },
+      "text": {
+        "sk": "Dňa 18. novembra 2026 nastúpil ako náhradník na uvoľnený mandát poslanca Mestského zastupiteľstva v Skalici za volebný obvod č. 1. Na ustanovujúcom zasadnutí zložil poslanecký sľub."
+      },
+      "period": "2026-11-18",
+      "sourceIds": [
+        "skalica-inaugural-oaths-2026",
+        "skalica-pobuda-mandate-notice-2026"
+      ],
+      "checkedAt": "2026-12-19"
     }
   ],
   "researchCoverage": [
@@ -2060,6 +2113,29 @@
       "sourceIds": [
         "skalica-history-2022-roster",
         "skalica-city-results-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-skalica-veronika-buc-public_office",
+      "candidateId": "draft-national-trnavsky-kraj-skalica-veronika-buc",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "tt-regional-inauguration-2022-2026",
+        "skalica-mayor-roster-2026",
+        "skalica-inaugural-oaths-2026"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-skalica-city-council-1-18-public_office",
+      "candidateId": "draft-national-trnavsky-kraj-skalica-city-council-1-18",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "skalica-inaugural-oaths-2026",
+        "skalica-pobuda-mandate-notice-2026"
       ],
       "checkedAt": "2026-12-19"
     }
