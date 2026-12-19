@@ -1260,6 +1260,29 @@
         "ksk-public-officials-declarations-2023"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-ksk-roznava-michal-domik-regional-election-2022",
+      "candidateId": "draft-ksk-roznava-michal-domik",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby zastupiteľstva Košického samosprávneho kraja 2022"
+      },
+      "text": {
+        "sk": "Voľby zastupiteľstva Košického samosprávneho kraja 2022, obvod č. 8: 6889 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "kosice-region-history-2022-commission-publication",
+        "statistics-2022-regional-election-results-wayback"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-ksk-region-council",
+        "office": "regional_council",
+        "outcome": "elected"
+      }
     }
   ],
   "researchCoverage": [
@@ -1468,6 +1491,17 @@
       "status": "found",
       "sourceIds": [
         "ksk-public-officials-declarations-2023"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-ksk-roznava-michal-domik-previous_elections",
+      "candidateId": "draft-ksk-roznava-michal-domik",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "kosice-region-history-2022-commission-publication",
+        "statistics-2022-regional-election-results-wayback"
       ],
       "checkedAt": "2026-12-19"
     }
