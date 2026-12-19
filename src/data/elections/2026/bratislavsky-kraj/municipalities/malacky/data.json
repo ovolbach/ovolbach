@@ -1268,6 +1268,376 @@
       "checkedAt": "2026-12-13",
       "id": "draft-national-bratislavsky-kraj-malacky-city-council-6-11-malacky-council-oath-2026",
       "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-6-11"
+    },
+    {
+      "id": "draft-bsk-region-council-12-1-local-council-election-2022",
+      "candidateId": "draft-bsk-region-council-12-1",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Malacky, obvod č. 2: 210 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "malacky-election-2022-official-roster",
+        "malacky-election-2022-chronicle",
+        "malacky-election-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-malacky-2022",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-bsk-region-council-12-3-local-council-election-2022",
+      "candidateId": "draft-bsk-region-council-12-3",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Malacky, obvod č. 6: 606 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "malacky-election-2022-official-roster",
+        "malacky-election-2022-chronicle"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-malacky-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-malacky-city-council-1-3-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-1-3",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Malacky, obvod č. 1: 389 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "malacky-election-2022-official-roster",
+        "malacky-election-2022-chronicle"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-malacky-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-malacky-city-council-4-1-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-4-1",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Malacky, obvod č. 4: 529 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "malacky-election-2022-official-roster",
+        "malacky-election-2022-chronicle"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-malacky-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-malacky-city-council-6-1-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-6-1",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Malacky, obvod č. 6: 571 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "malacky-election-2022-official-roster",
+        "malacky-election-2022-chronicle"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-malacky-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-malacky-city-council-1-3-history-2018-municipal_council",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-1-3",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2018"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2018, Malacky, obvod č. 1: 451 hlasov; výsledok: zvolenie."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "malacky-city-council-candidates-2018",
+        "malacky-council-results-2018-official"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2018-malacky-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-malacky-city-council-6-1-history-2018-municipal_council",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-6-1",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2018"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2018, Malacky, obvod č. 6: 712 hlasov; výsledok: zvolenie."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "malacky-city-council-candidates-2018",
+        "malacky-council-results-2018-official"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2018-malacky-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-malacky-city-council-1-5-local-council-election-2022",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-1-5",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Malacky, obvod č. 1: 472 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "malacky-election-2022-official-roster",
+        "malacky-election-2022-chronicle"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-malacky-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-malacky-city-council-4-5-local-council-election-2022",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-4-5",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Malacky, obvod č. 4: 432 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "malacky-election-2022-official-roster",
+        "malacky-election-2022-chronicle"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-malacky-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-malacky-city-council-4-1-city-election-2018",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-4-1",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2018"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2018, Malacky, obvod č. 4: 687 hlasov; výsledok: zvolenie."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "malacky-city-council-candidates-2018",
+        "malacky-council-results-2018-official"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2018-malacky-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-malacky-city-council-2-2-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-2-2",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Malacky, obvod č. 2: 571 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "malacky-election-2022-official-roster",
+        "malacky-election-2022-chronicle"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-malacky-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-malacky-city-council-2-4-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-2-4",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Malacky, obvod č. 2: 450 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "malacky-election-2022-official-roster",
+        "malacky-election-2022-chronicle"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-malacky-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-malacky-city-council-3-6-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-3-6",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Malacky, obvod č. 3: 366 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "malacky-election-2022-official-roster",
+        "malacky-election-2022-chronicle"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-malacky-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-malacky-city-council-5-1-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-5-1",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Malacky, obvod č. 5: 327 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "malacky-election-2022-official-roster",
+        "malacky-election-2022-chronicle"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-malacky-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-malacky-city-council-5-6-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-5-6",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Malacky, obvod č. 5: 597 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "malacky-election-2022-official-roster",
+        "malacky-election-2022-chronicle"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-malacky-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-malacky-city-council-1-7-2022-compatible-occupation-substitute",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-1-7",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Malacky, obvod č. 6: 219 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "malacky-election-2022-official-roster",
+        "malacky-election-2022-chronicle",
+        "malacky-election-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-malacky-city-council",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
     }
   ],
   "researchCoverage": [
@@ -1410,6 +1780,157 @@
         "malacky-council-inaugural-resolutions-2026"
       ],
       "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-bsk-region-council-12-1-previous_elections",
+      "candidateId": "draft-bsk-region-council-12-1",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "malacky-election-2022-official-roster",
+        "malacky-election-2022-chronicle",
+        "malacky-election-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-bsk-region-council-12-3-previous_elections",
+      "candidateId": "draft-bsk-region-council-12-3",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "malacky-election-2022-official-roster",
+        "malacky-election-2022-chronicle"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-bratislavsky-kraj-malacky-city-council-1-3-previous_elections",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-1-3",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "malacky-election-2022-official-roster",
+        "malacky-election-2022-chronicle",
+        "malacky-city-council-candidates-2018",
+        "malacky-council-results-2018-official"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-bratislavsky-kraj-malacky-city-council-4-1-previous_elections",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-4-1",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "malacky-election-2022-official-roster",
+        "malacky-election-2022-chronicle",
+        "malacky-city-council-candidates-2018",
+        "malacky-council-results-2018-official"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-bratislavsky-kraj-malacky-city-council-6-1-previous_elections",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-6-1",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "malacky-election-2022-official-roster",
+        "malacky-election-2022-chronicle",
+        "malacky-city-council-candidates-2018",
+        "malacky-council-results-2018-official"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-bratislavsky-kraj-malacky-city-council-1-5-previous_elections",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-1-5",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "malacky-election-2022-official-roster",
+        "malacky-election-2022-chronicle"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-bratislavsky-kraj-malacky-city-council-4-5-previous_elections",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-4-5",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "malacky-election-2022-official-roster",
+        "malacky-election-2022-chronicle"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-bratislavsky-kraj-malacky-city-council-2-2-previous_elections",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-2-2",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "malacky-election-2022-official-roster",
+        "malacky-election-2022-chronicle"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-bratislavsky-kraj-malacky-city-council-2-4-previous_elections",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-2-4",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "malacky-election-2022-official-roster",
+        "malacky-election-2022-chronicle"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-bratislavsky-kraj-malacky-city-council-3-6-previous_elections",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-3-6",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "malacky-election-2022-official-roster",
+        "malacky-election-2022-chronicle"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-bratislavsky-kraj-malacky-city-council-5-1-previous_elections",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-5-1",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "malacky-election-2022-official-roster",
+        "malacky-election-2022-chronicle"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-bratislavsky-kraj-malacky-city-council-5-6-previous_elections",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-5-6",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "malacky-election-2022-official-roster",
+        "malacky-election-2022-chronicle"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-bratislavsky-kraj-malacky-city-council-1-7-previous_elections",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-1-7",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "malacky-election-2022-official-roster",
+        "malacky-election-2022-chronicle",
+        "malacky-election-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
     }
   ]
 }
