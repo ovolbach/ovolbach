@@ -1,0 +1,341 @@
+{
+  "citySlug": "kysucke-nove-mesto",
+  "regionSlug": "zilinsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Nezávislé overenie výkonu verejnej funkcie podľa úradných uznesení, zápisníc a oznámení mesta alebo kraja.",
+  "municipalCandidates": 55,
+  "receiptDigests": {
+    "kysucke-nove-mesto-2022-election-office-overlay.json": "7b91cf1b174626d75317ed6998bbec4454d1cfecea896d65ba3a9c6eb3748794",
+    "kysucke-nove-mesto-2026-inaugural-oaths-overlay.json": "0f241cf920dc4cf097adc6d7affb2edea5259b73624e8f2478cba4685feb61ea",
+    "kysucke-nove-mesto-city-summary-basic-2026.json": "a454d2a70aa2f041afc075cb2d70d3d83b0f9a2f74eebba5ea6dd932cb19c5d7",
+    "kysucke-nove-mesto-official-ballots-2026.json": "dec837f828a55f218b6008e183b8cdb6b6f7792c8bf02f7d4c855a5bb89cfdbd"
+  },
+  "claims": [
+    {
+      "id": "draft-knm-mihalda-oath-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-mayor-0-3",
+      "category": "public_office",
+      "sourceIds": [
+        "knm-2022-inaugural-office-minutes",
+        "knm-2022-mayoral-oath-scan"
+      ],
+      "receipts": [
+        "kysucke-nove-mesto-2022-election-office-overlay.json",
+        "kysucke-nove-mesto-official-ballots-2026.json"
+      ]
+    },
+    {
+      "id": "draft-knm-serik-deputy-mayor-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-frantisek-serik",
+      "category": "public_office",
+      "sourceIds": [
+        "knm-2022-inaugural-office-minutes"
+      ],
+      "receipts": [
+        "kysucke-nove-mesto-2022-election-office-overlay.json",
+        "kysucke-nove-mesto-official-ballots-2026.json"
+      ]
+    },
+    {
+      "id": "draft-knm-marian-mihalda-oath-2026",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-mayor-0-3",
+      "category": "public_office",
+      "sourceIds": [
+        "knm-2026-municipal-inaugural-minutes",
+        "knm-tasr-inaugural-oaths-2026"
+      ],
+      "receipts": [
+        "kysucke-nove-mesto-2026-inaugural-oaths-overlay.json",
+        "kysucke-nove-mesto-official-ballots-2026.json"
+      ]
+    },
+    {
+      "id": "draft-knm-patrik-adzima-oath-2026",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-1",
+      "category": "public_office",
+      "sourceIds": [
+        "knm-2026-municipal-inaugural-minutes",
+        "knm-tasr-inaugural-oaths-2026"
+      ],
+      "receipts": [
+        "kysucke-nove-mesto-2026-inaugural-oaths-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-knm-matej-fabsik-oath-2026",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-matej-fabsik",
+      "category": "public_office",
+      "sourceIds": [
+        "knm-2026-municipal-inaugural-minutes",
+        "knm-tasr-inaugural-oaths-2026"
+      ],
+      "receipts": [
+        "kysucke-nove-mesto-2026-inaugural-oaths-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-knm-felicita-chromjakova-oath-2026",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-felicita-chromjakova",
+      "category": "public_office",
+      "sourceIds": [
+        "knm-2026-municipal-inaugural-minutes",
+        "knm-tasr-inaugural-oaths-2026"
+      ],
+      "receipts": [
+        "kysucke-nove-mesto-2026-inaugural-oaths-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-knm-martina-janekova-oath-2026",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-7",
+      "category": "public_office",
+      "sourceIds": [
+        "knm-2026-municipal-inaugural-minutes",
+        "knm-tasr-inaugural-oaths-2026"
+      ],
+      "receipts": [
+        "kysucke-nove-mesto-2026-inaugural-oaths-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-knm-dusan-mician-oath-2026",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-12",
+      "category": "public_office",
+      "sourceIds": [
+        "knm-2026-municipal-inaugural-minutes",
+        "knm-tasr-inaugural-oaths-2026"
+      ],
+      "receipts": [
+        "kysucke-nove-mesto-2026-inaugural-oaths-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-knm-rudolf-mlich-oath-2026",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-rudolf-mlich",
+      "category": "public_office",
+      "sourceIds": [
+        "knm-2026-municipal-inaugural-minutes",
+        "knm-tasr-inaugural-oaths-2026"
+      ],
+      "receipts": [
+        "kysucke-nove-mesto-2026-inaugural-oaths-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-knm-ivan-polacek-oath-2026",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-15",
+      "category": "public_office",
+      "sourceIds": [
+        "knm-2026-municipal-inaugural-minutes",
+        "knm-tasr-inaugural-oaths-2026"
+      ],
+      "receipts": [
+        "kysucke-nove-mesto-2026-inaugural-oaths-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-knm-lukas-hrosovsky-oath-2026",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-lukas-hrosovsky",
+      "category": "public_office",
+      "sourceIds": [
+        "knm-2026-municipal-inaugural-minutes",
+        "knm-tasr-inaugural-oaths-2026"
+      ],
+      "receipts": [
+        "kysucke-nove-mesto-2026-inaugural-oaths-overlay.json",
+        "kysucke-nove-mesto-official-ballots-2026.json"
+      ]
+    },
+    {
+      "id": "draft-knm-zuzana-kubicova-oath-2026",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-2-5",
+      "category": "public_office",
+      "sourceIds": [
+        "knm-2026-municipal-inaugural-minutes",
+        "knm-tasr-inaugural-oaths-2026"
+      ],
+      "receipts": [
+        "kysucke-nove-mesto-2026-inaugural-oaths-overlay.json",
+        "kysucke-nove-mesto-city-summary-basic-2026.json"
+      ]
+    },
+    {
+      "id": "draft-knm-martin-priecko-oath-2026",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-2-8",
+      "category": "public_office",
+      "sourceIds": [
+        "knm-2026-municipal-inaugural-minutes",
+        "knm-tasr-inaugural-oaths-2026"
+      ],
+      "receipts": [
+        "kysucke-nove-mesto-2026-inaugural-oaths-overlay.json",
+        "kysucke-nove-mesto-official-ballots-2026.json"
+      ]
+    },
+    {
+      "id": "draft-knm-milan-gazdik-oath-2026",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-3-2",
+      "category": "public_office",
+      "sourceIds": [
+        "knm-2026-municipal-inaugural-minutes",
+        "knm-tasr-inaugural-oaths-2026"
+      ],
+      "receipts": [
+        "kysucke-nove-mesto-2026-inaugural-oaths-overlay.json",
+        "kysucke-nove-mesto-official-ballots-2026.json"
+      ]
+    },
+    {
+      "id": "draft-knm-ondrej-holiencik-oath-2026",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-3-3",
+      "category": "public_office",
+      "sourceIds": [
+        "knm-2026-municipal-inaugural-minutes",
+        "knm-tasr-inaugural-oaths-2026"
+      ],
+      "receipts": [
+        "kysucke-nove-mesto-2026-inaugural-oaths-overlay.json",
+        "kysucke-nove-mesto-official-ballots-2026.json"
+      ]
+    },
+    {
+      "id": "draft-knm-elena-holiencikova-oath-2026",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-3-4",
+      "category": "public_office",
+      "sourceIds": [
+        "knm-2026-municipal-inaugural-minutes",
+        "knm-tasr-inaugural-oaths-2026"
+      ],
+      "receipts": [
+        "kysucke-nove-mesto-2026-inaugural-oaths-overlay.json",
+        "kysucke-nove-mesto-city-summary-basic-2026.json"
+      ]
+    },
+    {
+      "id": "draft-knm-jozef-jakubik-oath-2026",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-3-5",
+      "category": "public_office",
+      "sourceIds": [
+        "knm-2026-municipal-inaugural-minutes",
+        "knm-tasr-inaugural-oaths-2026"
+      ],
+      "receipts": [
+        "kysucke-nove-mesto-2026-inaugural-oaths-overlay.json",
+        "kysucke-nove-mesto-city-summary-basic-2026.json"
+      ]
+    },
+    {
+      "id": "draft-knm-peter-janik-oath-2026",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-peter-janik",
+      "category": "public_office",
+      "sourceIds": [
+        "knm-2026-municipal-inaugural-minutes",
+        "knm-tasr-inaugural-oaths-2026"
+      ],
+      "receipts": [
+        "kysucke-nove-mesto-2026-inaugural-oaths-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-knm-frantisek-serik-oath-2026",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-frantisek-serik",
+      "category": "public_office",
+      "sourceIds": [
+        "knm-2026-municipal-inaugural-minutes",
+        "knm-tasr-inaugural-oaths-2026"
+      ],
+      "receipts": [
+        "kysucke-nove-mesto-2026-inaugural-oaths-overlay.json",
+        "kysucke-nove-mesto-official-ballots-2026.json"
+      ]
+    },
+    {
+      "id": "draft-knm-frantisek-tulec-oath-2026",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-10",
+      "category": "public_office",
+      "sourceIds": [
+        "knm-2026-municipal-inaugural-minutes",
+        "knm-tasr-inaugural-oaths-2026"
+      ],
+      "receipts": [
+        "kysucke-nove-mesto-2026-inaugural-oaths-overlay.json",
+        "kysucke-nove-mesto-city-summary-basic-2026.json"
+      ]
+    },
+    {
+      "id": "draft-knm-lena-turcaniova-oath-2026",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-11",
+      "category": "public_office",
+      "sourceIds": [
+        "knm-2026-municipal-inaugural-minutes",
+        "knm-tasr-inaugural-oaths-2026"
+      ],
+      "receipts": [
+        "kysucke-nove-mesto-2026-inaugural-oaths-overlay.json",
+        "kysucke-nove-mesto-city-summary-basic-2026.json"
+      ]
+    },
+    {
+      "id": "draft-knm-eva-vlckova-oath-2026",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-12",
+      "category": "public_office",
+      "sourceIds": [
+        "knm-2026-municipal-inaugural-minutes",
+        "knm-tasr-inaugural-oaths-2026"
+      ],
+      "receipts": [
+        "kysucke-nove-mesto-2026-inaugural-oaths-overlay.json",
+        "kysucke-nove-mesto-city-summary-basic-2026.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "knm-2022-inaugural-office-minutes",
+      "status": 200,
+      "sha256": "defe9100eebe87f3c8171a7fb7a50b9bc4a40e6d0943714203aea27aaa328e97"
+    },
+    {
+      "id": "knm-2022-mayoral-oath-scan",
+      "status": 200,
+      "sha256": "2d16913725e67ae58bf7bdd9e5ad868c59e309f2a7692a0c53cad438236e73b4"
+    },
+    {
+      "id": "knm-2026-municipal-inaugural-minutes",
+      "status": 200,
+      "sha256": "82c420f891e95c879d1c8b796e6124559a2670cf376f7e0feb1aa0444902c269"
+    },
+    {
+      "id": "knm-tasr-inaugural-oaths-2026",
+      "status": 200,
+      "sha256": "b00c24cc50502ed6e312185098fb2dbe2ae3cb2376c7e677831ad9acc7a050fc"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/kysucke-nove-mesto/2026/kandidat/dusan-mician-1/",
+    "/kysucke-nove-mesto/2026/kandidat/elena-holiencikova/",
+    "/kysucke-nove-mesto/2026/kandidat/eva-vlckova/",
+    "/kysucke-nove-mesto/2026/kandidat/felicita-chromjakova/",
+    "/kysucke-nove-mesto/2026/kandidat/frantisek-serik/",
+    "/kysucke-nove-mesto/2026/kandidat/frantisek-tulec/",
+    "/kysucke-nove-mesto/2026/kandidat/ivan-polacek/",
+    "/kysucke-nove-mesto/2026/kandidat/jozef-jakubik/",
+    "/kysucke-nove-mesto/2026/kandidat/lena-turcaniova/",
+    "/kysucke-nove-mesto/2026/kandidat/lukas-hrosovsky/",
+    "/kysucke-nove-mesto/2026/kandidat/marian-mihalda/",
+    "/kysucke-nove-mesto/2026/kandidat/martin-priecko/",
+    "/kysucke-nove-mesto/2026/kandidat/martina-janekova/",
+    "/kysucke-nove-mesto/2026/kandidat/matej-fabsik/",
+    "/kysucke-nove-mesto/2026/kandidat/milan-gazdik-1/",
+    "/kysucke-nove-mesto/2026/kandidat/ondrej-holiencik-1/",
+    "/kysucke-nove-mesto/2026/kandidat/patrik-adzima/",
+    "/kysucke-nove-mesto/2026/kandidat/peter-janik-1/",
+    "/kysucke-nove-mesto/2026/kandidat/rudolf-mlich/",
+    "/kysucke-nove-mesto/2026/kandidat/zuzana-kubicova/"
+  ]
+}
