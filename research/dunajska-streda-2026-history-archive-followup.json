@@ -1,0 +1,56 @@
+{
+  "citySlug": "dunajska-streda",
+  "regionSlug": "trnavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 48,
+  "receiptDigests": {
+    "dunajska-streda-bachman-2018-election.json": "da54347946080ad638c6538c60eb04a8886e223fe52f61e70e4da603be04f90d",
+    "trnavsky-2026-regional-roster-reconciliation.json": "9ad8896e32239d3eb4c4ffb180f053f7e14a06317460d07c00bd643600e50919"
+  },
+  "claims": [
+    {
+      "id": "draft-national-trnavsky-kraj-dunajska-streda-city-council-1-2-history-2018-municipal_council",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-city-council-1-2",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2018-municipal-elected-wayback-20190324"
+      ],
+      "receipts": [
+        "dunajska-streda-bachman-2018-election.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-dunajska-streda-zoltan-hajos-regional-history-2022",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-zoltan-hajos",
+      "category": "previous_elections",
+      "sourceIds": [
+        "dunajska-streda-history-2022-regional-commission"
+      ],
+      "receipts": [
+        "trnavsky-2026-regional-roster-reconciliation.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "dunajska-streda-history-2022-regional-commission",
+      "status": 200,
+      "sha256": "18923c4284a8ea68085f4490d97abd43b5f03888e1b8689bc8f05278d0cbbaa7"
+    },
+    {
+      "id": "statistics-2018-municipal-elected-wayback-20190324",
+      "status": 200,
+      "sha256": "9a0b4aec1976a2576c34be8683875701d0f2939eb756b24c285143661d78ab11"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/dunajska-streda/2026/kandidat/ladislav-bachman/",
+    "/dunajska-streda/2026/kandidat/zoltan-hajos/"
+  ]
+}
