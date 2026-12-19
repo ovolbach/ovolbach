@@ -1,0 +1,68 @@
+{
+  "citySlug": "kezmarok",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 62,
+  "receiptDigests": {
+    "presovsky-kraj-linked-six-declarations-and-elections.json": "81fe8ebfcfef5307f7ad21f6e57376b74f07fc7347ac657b487edf42b9ef2fcf",
+    "three-cities-retired-candidates-2018-elections.json": "a8ae05307c599f5166a077d337c4d4cbb337ba217612534f73a0b3f8b97e739a"
+  },
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-jan-ferencak-regional-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-jan-ferencak",
+      "category": "previous_elections",
+      "sourceIds": [
+        "psk-results-2022"
+      ],
+      "receipts": [
+        "presovsky-kraj-linked-six-declarations-and-elections.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-3-12-city-election-2018",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-3-12",
+      "category": "previous_elections",
+      "sourceIds": [
+        "sita-kezmarok-candidates-2018",
+        "kezmarok-history-2018-municipal-newspaper"
+      ],
+      "receipts": [
+        "three-cities-retired-candidates-2018-elections.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "kezmarok-history-2018-municipal-newspaper",
+      "status": 200,
+      "reviewedEvidence": "Previously reviewed result; election commission quoted on p. 7"
+    },
+    {
+      "id": "psk-results-2022",
+      "status": 200,
+      "sha256": "401b979e712ccc6ccd06fd449a3bd8bde254658fdd0e448a261ec9b725870464"
+    },
+    {
+      "id": "sita-kezmarok-candidates-2018",
+      "status": 200,
+      "sha256": "e7cff82121091902f8a49b0bc9f4bf50f794568a8caacbd507b79fc1579235dd"
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-national-presovsky-kraj-kezmarok-jan-ferencak-declared-office-2025",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    }
+  ],
+  "profiles": [
+    "/kezmarok/2026/kandidat/eleonora-levicka/",
+    "/kezmarok/2026/kandidat/jan-ferencak/"
+  ]
+}
