@@ -1,0 +1,50 @@
+{
+  "citySlug": "stara-lubovna",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 58,
+  "receiptDigests": {
+    "presovsky-kraj-five-linked-declarations-and-elections.json": "df9302492c3041824081b9a4a59247c02804c12682d43989a0ea9a86f67a8a06"
+  },
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-peter-bizovsky-regional-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-peter-bizovsky",
+      "category": "previous_elections",
+      "sourceIds": [
+        "stara-lubovna-history-2022-regional-commission"
+      ],
+      "receipts": [
+        "presovsky-kraj-five-linked-declarations-and-elections.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-frantisek-orlovsky-regional-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-frantisek-orlovsky",
+      "category": "previous_elections",
+      "sourceIds": [
+        "stara-lubovna-history-2022-regional-commission"
+      ],
+      "receipts": [
+        "presovsky-kraj-five-linked-declarations-and-elections.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "stara-lubovna-history-2022-regional-commission",
+      "status": 200,
+      "sha256": "401b979e712ccc6ccd06fd449a3bd8bde254658fdd0e448a261ec9b725870464"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/stara-lubovna/2026/kandidat/frantisek-orlovsky/",
+    "/stara-lubovna/2026/kandidat/peter-bizovsky/"
+  ]
+}

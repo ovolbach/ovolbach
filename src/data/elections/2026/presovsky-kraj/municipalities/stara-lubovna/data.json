@@ -1906,6 +1906,50 @@
         "psk-second-council-minutes-2026"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-peter-bizovsky-regional-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-peter-bizovsky",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Krajské voľby 2022"
+      },
+      "text": {
+        "sk": "Voľby do zastupiteľstva Prešovského samosprávneho kraja 2022, obvod č. 10: 7279 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "stara-lubovna-history-2022-regional-commission"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-psk-region-council-10",
+        "office": "regional_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-frantisek-orlovsky-regional-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-frantisek-orlovsky",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Krajské voľby 2022"
+      },
+      "text": {
+        "sk": "Voľby do zastupiteľstva Prešovského samosprávneho kraja 2022, obvod č. 10: 4903 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "stara-lubovna-history-2022-regional-commission"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-psk-region-council-10",
+        "office": "regional_council",
+        "outcome": "elected"
+      }
     }
   ],
   "researchCoverage": [
@@ -2263,6 +2307,26 @@
         "psk-declarations-2025",
         "psk-oath-meeting-material-2026",
         "psk-second-council-minutes-2026"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-stara-lubovna-peter-bizovsky-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-peter-bizovsky",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "stara-lubovna-history-2022-regional-commission"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-stara-lubovna-frantisek-orlovsky-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-frantisek-orlovsky",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "stara-lubovna-history-2022-regional-commission"
       ],
       "checkedAt": "2026-12-19"
     }
