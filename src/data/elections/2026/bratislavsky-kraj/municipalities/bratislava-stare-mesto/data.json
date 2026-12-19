@@ -2299,7 +2299,25 @@
       ]
     }
   ],
-  "claims": [],
+  "claims": [
+    {
+      "id": "draft-bsk-stare-mesto-mayor-0-3-local-oath-2026",
+      "candidateId": "draft-bsk-city-council-1-23",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Matej Vagač zložil 17. novembra 2026 sľub starostu."
+      },
+      "sourceIds": [
+        "bratislava-stare-mesto-inaugural-news-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-17"
+    }
+  ],
   "researchCoverage": [
     {
       "id": "coverage-draft-bsk-stare-mesto-city-council-1-1-basic",
