@@ -1802,7 +1802,25 @@
       ]
     }
   ],
-  "claims": [],
+  "claims": [
+    {
+      "id": "draft-bsk-karlova-ves-mayor-0-1-local-oath-2026",
+      "candidateId": "draft-bsk-city-council-9-8",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Martin Vician zložil 17. novembra 2026 sľub starostu."
+      },
+      "sourceIds": [
+        "bratislava-karlova-ves-oath-tasr-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-17"
+    }
+  ],
   "researchCoverage": [
     {
       "id": "coverage-draft-bsk-karlova-ves-city-council-1-1-basic",
