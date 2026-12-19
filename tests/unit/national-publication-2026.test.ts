@@ -81,6 +81,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['rimavska-sobota', 20],
     ['piestany', 21],
     ['galanta', 14],
+    ['malacky', 14],
   ]);
   for (const [city, claimCount] of cityUpdates) {
     const context = contexts.find((row) => row.citySlug === city)!;
