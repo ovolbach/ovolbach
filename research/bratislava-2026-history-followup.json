@@ -1,0 +1,597 @@
+{
+  "citySlug": "bratislava",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 222,
+  "receiptDigests": {
+    "bratislava-aufrichtova-five-2017-2022-results.json": "f4c8d04e1eb643d0768e5c9d1adfe67042cce1742ee277a2fddf0ff4e7c2d11b",
+    "bratislava-biskupice-dilik-2022-2025.json": "d2863fb87d971e2e7503b5f2dfe955ab5ed9e412e1e8bc8eb999d9198e4e24ab",
+    "bratislava-biskupice-lamos-2022-and-basic.json": "55c219275a1684771576b2455dcc6d9a3ed8bc641e74569f530a07b7585b92ae",
+    "bratislava-biskupice-lamos-oath-declaration.json": "6cd9883efd6af8af540eb345fac44e07e068b41d39eb878d8b932d48ca9e76fb",
+    "bratislava-city27-three-history-2022.json": "16ebbc3b5282682bcdb87c4a1e55c5ddf5a44c54c84bc5c11672eb3fd82a56cd",
+    "bratislava-staremesto-two-2022-substitute-results.json": "21f2241c4693330ab53380c06834a4134dd82b0f16d0e08990e9f5bbdd8f4e24",
+    "bratislava-two-citywide-2022-history.json": "251751fb570c389163c9ee05b83a633a968236420071420a5afe4c415e37edf4",
+    "national-2022-crossballot-history-results.json": "1f437400bb5b4d21dd321c08080dd60098c7c8fd74fc6998cd111f133d8ec841"
+  },
+  "claims": [
+    {
+      "id": "draft-bsk-bratislava-ruzinov-matus-mehes-local-council-election-2022",
+      "candidateId": "draft-bsk-bratislava-ruzinov-matus-mehes",
+      "category": "previous_elections",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ],
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json",
+        "national-2022-crossballot-history-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-bratislava-ruzinov-jana-polacikova-local-council-election-2022",
+      "candidateId": "draft-bsk-bratislava-ruzinov-jana-polacikova",
+      "category": "previous_elections",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ],
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json",
+        "national-2022-crossballot-history-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-bratislava-ruzinov-slavomir-drozd-local-council-election-2022",
+      "candidateId": "draft-bsk-bratislava-ruzinov-slavomir-drozd",
+      "category": "previous_elections",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ],
+      "receipts": [
+        "national-2022-crossballot-history-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-bratislava-ruzinov-martin-patoprsty-local-council-election-2022",
+      "candidateId": "draft-bsk-bratislava-ruzinov-martin-patoprsty",
+      "category": "previous_elections",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ],
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json",
+        "national-2022-crossballot-history-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-bratislava-dubravka-igor-cajka-local-council-election-2022",
+      "candidateId": "draft-bsk-bratislava-dubravka-igor-cajka",
+      "category": "previous_elections",
+      "sourceIds": [
+        "bratislava-history-2022-dubravka-protocol"
+      ],
+      "receipts": [
+        "national-2022-crossballot-history-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-bratislava-dubravka-stefan-macejak-local-council-election-2022",
+      "candidateId": "draft-bsk-bratislava-dubravka-stefan-macejak",
+      "category": "previous_elections",
+      "sourceIds": [
+        "bratislava-history-2022-dubravka-protocol"
+      ],
+      "receipts": [
+        "national-2022-crossballot-history-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-bratislava-podunajske-biskupice-roman-lamos-mayor-2022",
+      "candidateId": "draft-bsk-bratislava-podunajske-biskupice-roman-lamos",
+      "category": "previous_elections",
+      "sourceIds": [
+        "bratislava-history-2022-biskupice-protocol"
+      ],
+      "receipts": [
+        "bratislava-biskupice-lamos-2022-and-basic.json",
+        "bratislava-biskupice-lamos-oath-declaration.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-bratislava-podunajske-biskupice-roman-lamos-city-council-2022",
+      "candidateId": "draft-bsk-bratislava-podunajske-biskupice-roman-lamos",
+      "category": "previous_elections",
+      "sourceIds": [
+        "bratislava-history-2022-city-protocol"
+      ],
+      "receipts": [
+        "bratislava-biskupice-lamos-2022-and-basic.json",
+        "bratislava-biskupice-lamos-oath-declaration.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-city-council-8-24-city-council-2022",
+      "candidateId": "draft-bsk-city-council-8-24",
+      "category": "previous_elections",
+      "sourceIds": [
+        "bratislava-history-2022-city-protocol"
+      ],
+      "receipts": [
+        "bratislava-two-citywide-2022-history.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-city-council-10-16-city-council-2022",
+      "candidateId": "draft-bsk-city-council-10-16",
+      "category": "previous_elections",
+      "sourceIds": [
+        "bratislava-history-2022-city-protocol"
+      ],
+      "receipts": [
+        "bratislava-two-citywide-2022-history.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-city-council-2-1-local-council-2022",
+      "candidateId": "draft-bsk-city-council-2-1",
+      "category": "previous_elections",
+      "sourceIds": [
+        "bratislava-history-2022-biskupice-council"
+      ],
+      "receipts": [
+        "bratislava-biskupice-dilik-2022-2025.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-region-council-1-20-local-council-election-2022",
+      "candidateId": "draft-bsk-region-council-1-20",
+      "category": "previous_elections",
+      "sourceIds": [
+        "bratislava-history-2022-stare-mesto-protocol"
+      ],
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-city-council-1-21-local-council-election-2022",
+      "candidateId": "draft-bsk-city-council-1-21",
+      "category": "previous_elections",
+      "sourceIds": [
+        "bratislava-history-2022-stare-mesto-protocol"
+      ],
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-city-council-1-21-city-council-2022",
+      "candidateId": "draft-bsk-city-council-1-21",
+      "category": "previous_elections",
+      "sourceIds": [
+        "bratislava-history-2022-city-protocol"
+      ],
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-city-council-1-21-regional-council-2022",
+      "candidateId": "draft-bsk-city-council-1-21",
+      "category": "previous_elections",
+      "sourceIds": [
+        "biskupice-bsk-elected-substitutes-2022"
+      ],
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-city-council-1-1-regional-council-2017",
+      "candidateId": "draft-bsk-city-council-1-1",
+      "category": "previous_elections",
+      "sourceIds": [
+        "za-a-osk-2017-tab04b"
+      ],
+      "receipts": [
+        "bratislava-aufrichtova-five-2017-2022-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-city-council-1-1-local-mayor-2018",
+      "candidateId": "draft-bsk-city-council-1-1",
+      "category": "previous_elections",
+      "sourceIds": [
+        "bratislava-history-2018-stare-mesto-newspaper"
+      ],
+      "receipts": [
+        "bratislava-aufrichtova-five-2017-2022-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-city-council-1-1-city-council-2018",
+      "candidateId": "draft-bsk-city-council-1-1",
+      "category": "previous_elections",
+      "sourceIds": [
+        "bratislava-history-2018-stare-mesto-newspaper"
+      ],
+      "receipts": [
+        "bratislava-aufrichtova-five-2017-2022-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-city-council-1-1-city-council-2022",
+      "candidateId": "draft-bsk-city-council-1-1",
+      "category": "previous_elections",
+      "sourceIds": [
+        "bratislava-history-2022-city-protocol"
+      ],
+      "receipts": [
+        "bratislava-aufrichtova-five-2017-2022-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-city-council-1-1-regional-council-2022",
+      "candidateId": "draft-bsk-city-council-1-1",
+      "category": "previous_elections",
+      "sourceIds": [
+        "biskupice-bsk-elected-substitutes-2022"
+      ],
+      "receipts": [
+        "bratislava-aufrichtova-five-2017-2022-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-region-council-3-5-mayor-election-2022",
+      "candidateId": "draft-bsk-region-council-3-5",
+      "category": "previous_elections",
+      "sourceIds": [
+        "bratislava-history-2022-vrakuna-protocol"
+      ],
+      "receipts": [
+        "bratislava-city27-three-history-2022.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-region-council-3-5-city-council-election-2022",
+      "candidateId": "draft-bsk-region-council-3-5",
+      "category": "previous_elections",
+      "sourceIds": [
+        "bratislava-history-2022-city-protocol"
+      ],
+      "receipts": [
+        "bratislava-city27-three-history-2022.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-region-council-7-3-mayor-election-2022",
+      "candidateId": "draft-bsk-region-council-7-3",
+      "category": "previous_elections",
+      "sourceIds": [
+        "bratislava-history-2022-karlova-ves-protocol"
+      ],
+      "receipts": [
+        "bratislava-city27-three-history-2022.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-region-council-7-3-city-council-election-2022",
+      "candidateId": "draft-bsk-region-council-7-3",
+      "category": "previous_elections",
+      "sourceIds": [
+        "bratislava-history-2022-city-protocol"
+      ],
+      "receipts": [
+        "bratislava-city27-three-history-2022.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-city-council-3-2-local-council-election-2022",
+      "candidateId": "draft-bsk-city-council-3-2",
+      "category": "previous_elections",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ],
+      "receipts": [
+        "bratislava-city27-three-history-2022.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-bratislava-staremesto-petra-hitkova-elected-2022-followup",
+      "candidateId": "draft-bsk-bratislava-staremesto-petra-hitkova",
+      "category": "previous_elections",
+      "sourceIds": [
+        "bratislava-history-2022-stare-mesto-protocol"
+      ],
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-region-council-1-17-elected-2022-occupation-followup",
+      "candidateId": "draft-bsk-region-council-1-17",
+      "category": "previous_elections",
+      "sourceIds": [
+        "bratislava-history-2022-stare-mesto-protocol"
+      ],
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-city-council-1-8-elected-2022-illes",
+      "candidateId": "draft-bsk-city-council-1-8",
+      "category": "previous_elections",
+      "sourceIds": [
+        "bratislava-history-2022-stare-mesto-protocol"
+      ],
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-region-council-2-32-local-council-election-2022",
+      "candidateId": "draft-bsk-region-council-2-32",
+      "category": "previous_elections",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ],
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-bratislava-ruzinov-michal-palenik-local-council-election-2022",
+      "candidateId": "draft-bsk-bratislava-ruzinov-michal-palenik",
+      "category": "previous_elections",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ],
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-region-council-2-7-local-council-election-2022",
+      "candidateId": "draft-bsk-region-council-2-7",
+      "category": "previous_elections",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ],
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "biskupice-bsk-elected-substitutes-2022",
+      "status": 200,
+      "sha256": "9c8f2294133550ae9b5eeffbc064e16c4f9528a1a41271fcca79777a6c972bcd"
+    },
+    {
+      "id": "bratislava-history-2018-stare-mesto-newspaper",
+      "status": 200,
+      "reviewedEvidence": "Independent review: municipal newspaper, p. 3, 6104 and 5890 votes and both elections explicitly confirmed"
+    },
+    {
+      "id": "bratislava-history-2022-biskupice-council",
+      "status": 200,
+      "reviewedEvidence": "Independent review: official municipal publication, p. 1, Peter Dilik, district 1, 580 votes and substitute designation"
+    },
+    {
+      "id": "bratislava-history-2022-biskupice-protocol",
+      "status": 200,
+      "reviewedEvidence": "Official commission PDF, p. 12, 3090 votes and elected mayor"
+    },
+    {
+      "id": "bratislava-history-2022-city-protocol",
+      "status": 200,
+      "reviewedEvidence": "Independent review: official commission PDF including elected councillors and substitutes, pp. 2–6 and 28"
+    },
+    {
+      "id": "bratislava-history-2022-dubravka-protocol",
+      "status": 200,
+      "reviewedEvidence": "Independent review: official local commission PDF, pp. 3–4"
+    },
+    {
+      "id": "bratislava-history-2022-karlova-ves-protocol",
+      "status": 200,
+      "reviewedEvidence": "Independent review: official inaugural meeting PDF, p. 2, 9434 votes and elected mayor"
+    },
+    {
+      "id": "bratislava-history-2022-stare-mesto-protocol",
+      "status": 200,
+      "reviewedEvidence": "Independent review: official local commission PDF, pp. 2–3 and list of substitutes"
+    },
+    {
+      "id": "bratislava-history-2022-vrakuna-protocol",
+      "status": 200,
+      "reviewedEvidence": "Independent review: local commission PDF, p. 8, 4621 votes and elected mayor"
+    },
+    {
+      "id": "ruzinov-election-commission-results-2022",
+      "status": 200,
+      "sha256": "3eb2e0b320b0facebf5482ce0a61407603e7e9c0ecc96158aa900f293403880b"
+    },
+    {
+      "id": "za-a-osk-2017-tab04b",
+      "status": 200,
+      "sha256": "0b89fc30047e2abea452d1edb655de0be5656db1a9a6cc6a71e6c1023d3865bb"
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-bsk-bratislava-podunajske-biskupice-roman-lamos-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bsk-city-council-2-1-oath-2024",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bsk-region-council-3-5-office-2026-11-02",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bsk-region-council-7-3-office-2026-06-01",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bsk-region-council-2-9-government-gazette-office-2025",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bsk-region-council-1-20-public_office-staremesto-index-followup",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bsk-city-council-1-21-public_office-staremesto-index-followup",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bsk-bratislava-staremesto-petra-hitkova-office-vote-2023-followup",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bsk-region-council-1-17-office-vote-2023-occupation-followup",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bsk-city-council-1-8-office-vote-2023-illes",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bsk-city-council-1-8-office-announcement-2024-illes",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bsk-region-council-2-32-local-council-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bsk-bratislava-ruzinov-michal-palenik-local-council-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bsk-region-council-2-7-local-council-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bsk-bratislava-ruzinov-matus-mehes-local-council-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bsk-bratislava-ruzinov-martin-patoprsty-local-council-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bsk-bratislava-ruzinov-jana-polacikova-local-council-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bsk-bratislava-petrzalka-daniel-klimovsky-petrzalka-inaugural-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bsk-city-council-10-42-petrzalka-inaugural-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bsk-city-council-10-24-petrzalka-inaugural-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bsk-city-council-10-26-petrzalka-inaugural-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bsk-city-council-10-5-petrzalka-inaugural-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bsk-city-council-10-44-petrzalka-inaugural-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bsk-city-council-10-39-petrzalka-inaugural-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bsk-city-council-10-48-petrzalka-inaugural-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bsk-city-council-10-9-petrzalka-inaugural-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bsk-bratislava-petrzalka-jan-hrcka-petrzalka-inaugural-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bsk-bratislava-devinskanovaves-darius-krajcir-devinska-inaugural-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bsk-city-council-6-11-vajnory-inaugural-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    }
+  ],
+  "profiles": [
+    "/bratislava/2026/kandidat/lenka-jakubcova/",
+    "/bratislava/2026/kandidat/roman-weinstuk/",
+    "/bratislavsky-kraj/2026/kandidat/dana-cahojova/",
+    "/bratislavsky-kraj/2026/kandidat/david-staruch/",
+    "/bratislavsky-kraj/2026/kandidat/erik-illes/",
+    "/bratislavsky-kraj/2026/kandidat/igor-cajka/",
+    "/bratislavsky-kraj/2026/kandidat/jana-polacikova/",
+    "/bratislavsky-kraj/2026/kandidat/maria-barancova/",
+    "/bratislavsky-kraj/2026/kandidat/martin-kuruc/",
+    "/bratislavsky-kraj/2026/kandidat/martin-patoprsty/",
+    "/bratislavsky-kraj/2026/kandidat/matus-mehes/",
+    "/bratislavsky-kraj/2026/kandidat/michal-palenik/",
+    "/bratislavsky-kraj/2026/kandidat/monika-durajkova/",
+    "/bratislavsky-kraj/2026/kandidat/peter-dilik/",
+    "/bratislavsky-kraj/2026/kandidat/petr-skalnik/",
+    "/bratislavsky-kraj/2026/kandidat/petra-hitkova/",
+    "/bratislavsky-kraj/2026/kandidat/radoslav-stevcik/",
+    "/bratislavsky-kraj/2026/kandidat/roman-lamos/",
+    "/bratislavsky-kraj/2026/kandidat/slavomir-drozd/",
+    "/bratislavsky-kraj/2026/kandidat/stefan-macejak/",
+    "/bratislavsky-kraj/2026/kandidat/sven-sovcik/",
+    "/bratislavsky-kraj/2026/kandidat/zuzana-aufrichtova/"
+  ]
+}
