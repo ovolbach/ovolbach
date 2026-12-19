@@ -1273,6 +1273,684 @@
       ]
     }
   ],
-  "claims": [],
-  "researchCoverage": []
+  "claims": [
+    {
+      "id": "draft-knm-marian-mihalda-mayor-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-mayor-0-3",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Mestské voľby 2022"
+      },
+      "text": {
+        "sk": "V roku 2022 získal vo voľbách primátora mesta Kysucké Nové Mesto 4529 hlasov a bol zvolený."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-kysucke-nove-mesto-mayor",
+        "office": "mayor",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-knm-matej-fabsik-mayor-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-matej-fabsik",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Mestské voľby 2022"
+      },
+      "text": {
+        "sk": "V roku 2022 získal vo voľbách primátora mesta Kysucké Nové Mesto 1182 hlasov a nebol zvolený."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-kysucke-nove-mesto-mayor",
+        "office": "mayor",
+        "outcome": "not_elected"
+      }
+    },
+    {
+      "id": "draft-knm-matej-fabsik-council-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-matej-fabsik",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Mestské voľby 2022"
+      },
+      "text": {
+        "sk": "V roku 2022 získal vo voľbách Mestského zastupiteľstva v Kysuckom Novom Meste vo volebnom obvode č. 1 470 hlasov a bol zvolený."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-kysucke-nove-mesto-council-1",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-knm-matej-fabsik-regional-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-matej-fabsik",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Krajské voľby 2022"
+      },
+      "text": {
+        "sk": "V roku 2022 získal vo voľbách do Zastupiteľstva Žilinského samosprávneho kraja vo volebnom obvode č. 4 2629 hlasov a bol zvolený."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "zsk-history-2022-roster",
+        "dk-zsk-commission2022-c3"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-zilinsky-kraj-regional-council-4",
+        "office": "regional_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-knm-rudolf-mlich-council-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-rudolf-mlich",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Mestské voľby 2022"
+      },
+      "text": {
+        "sk": "V roku 2022 získal vo voľbách Mestského zastupiteľstva v Kysuckom Novom Meste vo volebnom obvode č. 1 380 hlasov a bol zvolený."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-kysucke-nove-mesto-council-1",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-knm-felicita-chromjakova-council-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-felicita-chromjakova",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Mestské voľby 2022"
+      },
+      "text": {
+        "sk": "V roku 2022 získala vo voľbách Mestského zastupiteľstva v Kysuckom Novom Meste vo volebnom obvode č. 2 468 hlasov a bola zvolená."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-kysucke-nove-mesto-council-2",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-knm-felicita-chromjakova-regional-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-felicita-chromjakova",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Krajské voľby 2022"
+      },
+      "text": {
+        "sk": "V roku 2022 získala vo voľbách do Zastupiteľstva Žilinského samosprávneho kraja vo volebnom obvode č. 4 1471 hlasov a nebola zvolená."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "zsk-history-2022-roster",
+        "dk-zsk-commission2022-c3"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-zilinsky-kraj-regional-council-4",
+        "office": "regional_council",
+        "outcome": "not_elected"
+      }
+    },
+    {
+      "id": "draft-knm-frantisek-serik-council-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-frantisek-serik",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Mestské voľby 2022"
+      },
+      "text": {
+        "sk": "V roku 2022 získal vo voľbách Mestského zastupiteľstva v Kysuckom Novom Meste vo volebnom obvode č. 4 546 hlasov a bol zvolený."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-kysucke-nove-mesto-council-4",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-knm-frantisek-serik-regional-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-frantisek-serik",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Krajské voľby 2022"
+      },
+      "text": {
+        "sk": "V roku 2022 získal vo voľbách do Zastupiteľstva Žilinského samosprávneho kraja vo volebnom obvode č. 4 1638 hlasov a nebol zvolený."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "zsk-history-2022-roster",
+        "dk-zsk-commission2022-c3"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-zilinsky-kraj-regional-council-4",
+        "office": "regional_council",
+        "outcome": "not_elected"
+      }
+    },
+    {
+      "id": "draft-knm-peter-janik-regional-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-peter-janik",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Krajské voľby 2022"
+      },
+      "text": {
+        "sk": "V roku 2022 získal vo voľbách do Zastupiteľstva Žilinského samosprávneho kraja vo volebnom obvode č. 4 884 hlasov a nebol zvolený."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "zsk-history-2022-roster",
+        "dk-zsk-commission2022-c3"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-zilinsky-kraj-regional-council-4",
+        "office": "regional_council",
+        "outcome": "not_elected"
+      }
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-3-4-office-history-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-3-4",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Kysucké Nové Mesto, obvod č. 7: 182 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022-10-29",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-kysucke-nove-mesto-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-12-office-history-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-12",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Kysucké Nové Mesto, obvod č. 5: 250 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022-10-29",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-kysucke-nove-mesto-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-6-substitute-history-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-6",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Kysucké Nové Mesto, obvod č. 4: 142 hlasov; výsledok: náhradník."
+      },
+      "period": "2022-10-29",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-kysucke-nove-mesto-city-council",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-2-3-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-2-3",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Kysucké Nové Mesto, obvod č. 6: 244 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-kysucke-nove-mesto-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-2-8-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-2-8",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Kysucké Nové Mesto, obvod č. 6: 304 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-kysucke-nove-mesto-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-10-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-10",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Kysucké Nové Mesto, obvod č. 4: 260 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-kysucke-nove-mesto-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-2-1-2022-same-occupation-substitute",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-2-1",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Kysucké Nové Mesto, obvod č. 6: 90 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-kysucke-nove-mesto-city-council",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-11-2022-compatible-occupation-elected",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-11",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Kysucké Nové Mesto, obvod č. 5: 385 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-kysucke-nove-mesto-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-3-3-district-seat-history-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-3-3",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Kysucké Nové Mesto, obvod č. 3: 265 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022-10-29",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-kysucke-nove-mesto-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-7-district-seat-history-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-7",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Kysucké Nové Mesto, obvod č. 2: 525 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022-10-29",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-kysucke-nove-mesto-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-19-district-seat-history-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-19",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Kysucké Nové Mesto, obvod č. 2: 434 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022-10-29",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-kysucke-nove-mesto-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    }
+  ],
+  "researchCoverage": [
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-kysucke-nove-mesto-mayor-0-3-previous_elections",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-mayor-0-3",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-kysucke-nove-mesto-matej-fabsik-previous_elections",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-matej-fabsik",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022",
+        "zsk-history-2022-roster",
+        "dk-zsk-commission2022-c3"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-kysucke-nove-mesto-rudolf-mlich-previous_elections",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-rudolf-mlich",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-kysucke-nove-mesto-felicita-chromjakova-previous_elections",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-felicita-chromjakova",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022",
+        "zsk-history-2022-roster",
+        "dk-zsk-commission2022-c3"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-kysucke-nove-mesto-frantisek-serik-previous_elections",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-frantisek-serik",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022",
+        "zsk-history-2022-roster",
+        "dk-zsk-commission2022-c3"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-kysucke-nove-mesto-peter-janik-previous_elections",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-peter-janik",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "zsk-history-2022-roster",
+        "dk-zsk-commission2022-c3"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-3-4-previous_elections",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-3-4",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-12-previous_elections",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-12",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-6-previous_elections",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-6",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-2-3-previous_elections",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-2-3",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-2-8-previous_elections",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-2-8",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-10-previous_elections",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-10",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-2-1-previous_elections",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-2-1",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-11-previous_elections",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-11",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-3-3-previous_elections",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-3-3",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-7-previous_elections",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-7",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-19-previous_elections",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-19",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    }
+  ]
 }

@@ -1,0 +1,520 @@
+{
+  "citySlug": "kysucke-nove-mesto",
+  "regionSlug": "zilinsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 55,
+  "method": "Schválené tvrdenia sú priradené k aktuálnym kandidátom podľa ID a kontrolované proti pôvodným dokladom o totožnosti. Nedostupné tabuľky boli nahradené iba dokladmi, ktoré podporujú zaznamenané tvrdenie.",
+  "receiptDigests": {
+    "kysucke-nove-mesto-2022-election-office-overlay.json": "7b91cf1b174626d75317ed6998bbec4454d1cfecea896d65ba3a9c6eb3748794",
+    "kysucke-nove-mesto-official-ballots-2026.json": "dec837f828a55f218b6008e183b8cdb6b6f7792c8bf02f7d4c855a5bb89cfdbd",
+    "national-2026-strict-2022-election-reconciliation.json": "c1176cf61bfe8be9a8857125f90fda0acd0b543c997ba63954c625f5d08b0573",
+    "national-seventeen-substitute-results-2022.json": "6f6599528191ce66f63b6c4276b66d7b3a23be23d63a99240803de3a1d6b3f33",
+    "national-twelve-council-history-2022.json": "272a3ab4eef08477858a465cd0a26bc76ff5668817cd612c767bb7dcda8d4059"
+  },
+  "sources": [
+    {
+      "id": "dk-zsk-commission2022-c3",
+      "status": 200,
+      "sha256": "37a990d96b48a8867316288c3fae1ced926a26ec2c7153bd2f4154332771e47a"
+    },
+    {
+      "id": "knm-city-results-page-2022",
+      "status": 200,
+      "sha256": "c39f655f432177c8e4e6020a898986f40f81a8d89d93bbc4c22afebb83cc60ac"
+    },
+    {
+      "id": "knm-city-results-report-2022",
+      "status": 200,
+      "sha256": "6b1435926e428dc72df0331f9b8d4cd29f5e5b918fe3bb63511da336ab4b6629"
+    },
+    {
+      "id": "zsk-history-2022-roster",
+      "status": 200,
+      "sha256": "2496633cf9c5f19dcf0bfdccee553067c504129c3ec8d3f510503db892257448"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-knm-marian-mihalda-mayor-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-mayor-0-3",
+      "category": "previous_elections",
+      "receipts": [
+        "kysucke-nove-mesto-2022-election-office-overlay.json",
+        "kysucke-nove-mesto-official-ballots-2026.json"
+      ],
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-mayor-candidates-2022",
+        "statistics-mayor-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-knm-matej-fabsik-mayor-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-matej-fabsik",
+      "category": "previous_elections",
+      "receipts": [
+        "kysucke-nove-mesto-2022-election-office-overlay.json"
+      ],
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-mayor-candidates-2022",
+        "statistics-mayor-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-knm-matej-fabsik-council-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-matej-fabsik",
+      "category": "previous_elections",
+      "receipts": [
+        "kysucke-nove-mesto-2022-election-office-overlay.json"
+      ],
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-knm-rudolf-mlich-council-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-rudolf-mlich",
+      "category": "previous_elections",
+      "receipts": [
+        "kysucke-nove-mesto-2022-election-office-overlay.json"
+      ],
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-knm-felicita-chromjakova-council-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-felicita-chromjakova",
+      "category": "previous_elections",
+      "receipts": [
+        "kysucke-nove-mesto-2022-election-office-overlay.json"
+      ],
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-knm-frantisek-serik-council-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-frantisek-serik",
+      "category": "previous_elections",
+      "receipts": [
+        "kysucke-nove-mesto-2022-election-office-overlay.json",
+        "kysucke-nove-mesto-official-ballots-2026.json"
+      ],
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-knm-matej-fabsik-regional-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-matej-fabsik",
+      "category": "previous_elections",
+      "receipts": [
+        "kysucke-nove-mesto-2022-election-office-overlay.json"
+      ],
+      "sourceIds": [
+        "zsk-history-2022-roster",
+        "dk-zsk-commission2022-c3"
+      ],
+      "replacedSourceIds": [
+        "knm-county-candidates-2022",
+        "statistics-regional-candidates-2022",
+        "statistics-regional-results-2022"
+      ]
+    },
+    {
+      "id": "draft-knm-felicita-chromjakova-regional-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-felicita-chromjakova",
+      "category": "previous_elections",
+      "receipts": [
+        "kysucke-nove-mesto-2022-election-office-overlay.json"
+      ],
+      "sourceIds": [
+        "zsk-history-2022-roster",
+        "dk-zsk-commission2022-c3"
+      ],
+      "replacedSourceIds": [
+        "knm-county-candidates-2022",
+        "statistics-regional-candidates-2022",
+        "statistics-regional-results-2022"
+      ]
+    },
+    {
+      "id": "draft-knm-frantisek-serik-regional-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-frantisek-serik",
+      "category": "previous_elections",
+      "receipts": [
+        "kysucke-nove-mesto-2022-election-office-overlay.json",
+        "kysucke-nove-mesto-official-ballots-2026.json"
+      ],
+      "sourceIds": [
+        "zsk-history-2022-roster",
+        "dk-zsk-commission2022-c3"
+      ],
+      "replacedSourceIds": [
+        "knm-county-candidates-2022",
+        "statistics-regional-candidates-2022",
+        "statistics-regional-results-2022"
+      ]
+    },
+    {
+      "id": "draft-knm-peter-janik-regional-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-peter-janik",
+      "category": "previous_elections",
+      "receipts": [
+        "kysucke-nove-mesto-2022-election-office-overlay.json"
+      ],
+      "sourceIds": [
+        "zsk-history-2022-roster",
+        "dk-zsk-commission2022-c3"
+      ],
+      "replacedSourceIds": [
+        "knm-county-candidates-2022",
+        "statistics-regional-candidates-2022",
+        "statistics-regional-results-2022"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-3-4-office-history-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-3-4",
+      "category": "previous_elections",
+      "receipts": [
+        "national-twelve-council-history-2022.json"
+      ],
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022",
+        "statistics-2026-kysucke-nove-mesto-council-candidates"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-12-office-history-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-12",
+      "category": "previous_elections",
+      "receipts": [
+        "national-twelve-council-history-2022.json"
+      ],
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022",
+        "statistics-2026-kysucke-nove-mesto-council-candidates"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-6-substitute-history-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-6",
+      "category": "previous_elections",
+      "receipts": [
+        "national-seventeen-substitute-results-2022.json"
+      ],
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314",
+        "statistics-2026-municipal-registration-archive"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-2-3-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-2-3",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-2-8-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-2-8",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-10-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-10",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-2-1-2022-same-occupation-substitute",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-2-1",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-11-2022-compatible-occupation-elected",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-11",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-3-3-district-seat-history-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-3-3",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-7-district-seat-history-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-7",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-19-district-seat-history-2022",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-19",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "knm-city-results-report-2022",
+        "knm-city-results-page-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-knm-mihalda-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-knm-serik-deputy-mayor-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-knm-marian-mihalda-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-knm-patrik-adzima-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-knm-matej-fabsik-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-knm-felicita-chromjakova-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-knm-martina-janekova-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-knm-dusan-mician-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-knm-rudolf-mlich-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-knm-ivan-polacek-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-knm-lukas-hrosovsky-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-knm-zuzana-kubicova-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-knm-martin-priecko-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-knm-milan-gazdik-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-knm-ondrej-holiencik-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-knm-elena-holiencikova-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-knm-jozef-jakubik-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-knm-peter-janik-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-knm-frantisek-serik-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-knm-frantisek-tulec-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-knm-lena-turcaniova-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-knm-eva-vlckova-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    }
+  ],
+  "profiles": [
+    "/kysucke-nove-mesto/2026/kandidat/elena-holiencikova/",
+    "/kysucke-nove-mesto/2026/kandidat/eva-vlckova/",
+    "/kysucke-nove-mesto/2026/kandidat/felicita-chromjakova/",
+    "/kysucke-nove-mesto/2026/kandidat/frantisek-serik/",
+    "/kysucke-nove-mesto/2026/kandidat/frantisek-tulec/",
+    "/kysucke-nove-mesto/2026/kandidat/jaroslav-adamek/",
+    "/kysucke-nove-mesto/2026/kandidat/jozef-padych/",
+    "/kysucke-nove-mesto/2026/kandidat/lena-turcaniova/",
+    "/kysucke-nove-mesto/2026/kandidat/lubomir-jezo/",
+    "/kysucke-nove-mesto/2026/kandidat/lukas-vojsovic/",
+    "/kysucke-nove-mesto/2026/kandidat/marian-mihalda/",
+    "/kysucke-nove-mesto/2026/kandidat/martin-priecko/",
+    "/kysucke-nove-mesto/2026/kandidat/martina-janekova/",
+    "/kysucke-nove-mesto/2026/kandidat/matej-fabsik/",
+    "/kysucke-nove-mesto/2026/kandidat/ondrej-holiencik-1/",
+    "/kysucke-nove-mesto/2026/kandidat/peter-janik-1/",
+    "/kysucke-nove-mesto/2026/kandidat/rudolf-mlich/"
+  ]
+}
