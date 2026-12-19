@@ -1,0 +1,133 @@
+{
+  "citySlug": "humenne",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Nezávislé overenie výkonu verejnej funkcie podľa úradných uznesení, zápisníc a oznámení mesta alebo kraja.",
+  "municipalCandidates": 95,
+  "receiptDigests": {
+    "presovsky-2026-regional-roster-reconciliation.json": "aa3d3aaffb42c08d22597c376284a2bdb0101d7a386c9265ef0babdf2ab47256",
+    "presovsky-kraj-five-linked-declarations-and-elections.json": "df9302492c3041824081b9a4a59247c02804c12682d43989a0ea9a86f67a8a06",
+    "presovsky-kraj-mudry-declaration-and-election.json": "4cf127245711e3938d0b5f0de01096919dbc2664cccc946a47341f3a3d877ec9",
+    "psk-regional-oaths-for-joint-release.json": "7ab18bf777e8fb27d4e6542edebf59ef1b3b18ffda59b99ed44a5281e1c06dc0"
+  },
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-humenne-michal-babin-declared-office-2025",
+      "candidateId": "draft-national-presovsky-kraj-humenne-michal-babin",
+      "category": "public_office",
+      "sourceIds": [
+        "psk-declarations-2025"
+      ],
+      "receipts": [
+        "presovsky-kraj-five-linked-declarations-and-elections.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-humenne-luciana-hoptova-declared-office-2025",
+      "candidateId": "draft-national-presovsky-kraj-humenne-luciana-hoptova",
+      "category": "public_office",
+      "sourceIds": [
+        "psk-declarations-2025"
+      ],
+      "receipts": [
+        "presovsky-kraj-five-linked-declarations-and-elections.json",
+        "psk-regional-oaths-for-joint-release.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-humenne-ondrej-mudry-declared-office-2025",
+      "candidateId": "draft-national-presovsky-kraj-humenne-ondrej-mudry",
+      "category": "public_office",
+      "sourceIds": [
+        "psk-declarations-2025"
+      ],
+      "receipts": [
+        "presovsky-kraj-mudry-declaration-and-election.json",
+        "psk-regional-oaths-for-joint-release.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-region-council-2-14-psk-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-region-council-2-14",
+      "category": "public_office",
+      "sourceIds": [
+        "psk-oath-meeting-material-2026",
+        "psk-second-council-minutes-2026"
+      ],
+      "receipts": [
+        "presovsky-2026-regional-roster-reconciliation.json",
+        "psk-regional-oaths-for-joint-release.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-humenne-luciana-hoptova-psk-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-humenne-luciana-hoptova",
+      "category": "public_office",
+      "sourceIds": [
+        "psk-oath-meeting-material-2026",
+        "psk-second-council-minutes-2026"
+      ],
+      "receipts": [
+        "presovsky-2026-regional-roster-reconciliation.json",
+        "psk-regional-oaths-for-joint-release.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-humenne-ondrej-mudry-psk-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-humenne-ondrej-mudry",
+      "category": "public_office",
+      "sourceIds": [
+        "psk-oath-meeting-material-2026",
+        "psk-second-council-minutes-2026"
+      ],
+      "receipts": [
+        "presovsky-2026-regional-roster-reconciliation.json",
+        "psk-regional-oaths-for-joint-release.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "psk-declarations-2025",
+      "status": 200,
+      "sha256": "a17eb6e464c4ab43b81a95108af9432cee8fd3131e9a2e46c3ed3eb80a146398"
+    },
+    {
+      "id": "psk-oath-meeting-material-2026",
+      "status": 200,
+      "sha256": "bf0f36b11e60336344b3d0e098180ed2346c312b8e9a0474fcf2bd5a8f071d8f"
+    },
+    {
+      "id": "psk-second-council-minutes-2026",
+      "status": 200,
+      "sha256": "c501d7e8541f2481bea22b3ae7878378e87edace771d5b0a67ff87da06e0d476"
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-national-presovsky-kraj-humenne-michal-babin-regional-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-humenne-luciana-hoptova-regional-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-humenne-ondrej-mudry-regional-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    }
+  ],
+  "profiles": [
+    "/humenne/2026/kandidat/luciana-hoptova/",
+    "/humenne/2026/kandidat/michal-babin/",
+    "/humenne/2026/kandidat/ondrej-mudry/",
+    "/presovsky-kraj/2026/kandidat/ivo-hopta/"
+  ]
+}

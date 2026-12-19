@@ -2688,6 +2688,111 @@
         "office": "municipal_council",
         "outcome": "substitute"
       }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-humenne-michal-babin-declared-office-2025",
+      "candidateId": "draft-national-presovsky-kraj-humenne-michal-babin",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Verejná funkcia podľa oznámenia"
+      },
+      "text": {
+        "sk": "V oznámení za rok 2025 uviedol funkciu poslanca zastupiteľstva Prešovského samosprávneho kraja."
+      },
+      "period": "2025",
+      "sourceIds": [
+        "psk-declarations-2025"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-humenne-luciana-hoptova-declared-office-2025",
+      "candidateId": "draft-national-presovsky-kraj-humenne-luciana-hoptova",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Verejná funkcia podľa oznámenia"
+      },
+      "text": {
+        "sk": "V oznámení za rok 2025 uviedla funkciu poslanca zastupiteľstva Prešovského samosprávneho kraja."
+      },
+      "period": "2025",
+      "sourceIds": [
+        "psk-declarations-2025"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-humenne-ondrej-mudry-declared-office-2025",
+      "candidateId": "draft-national-presovsky-kraj-humenne-ondrej-mudry",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Verejná funkcia podľa oznámenia"
+      },
+      "text": {
+        "sk": "V oznámení za rok 2025 uviedol funkciu poslanca zastupiteľstva Prešovského samosprávneho kraja."
+      },
+      "period": "2025",
+      "sourceIds": [
+        "psk-declarations-2025"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-region-council-2-14-psk-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-region-council-2-14",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie poslaneckého sľubu"
+      },
+      "text": {
+        "sk": "Podklad na druhé zasadnutie Zastupiteľstva Prešovského samosprávneho kraja uvádza medzi poslancami, ktorí 9. novembra 2026 zložili sľub, aj meno Ivo Hopta."
+      },
+      "period": "2026-11-09",
+      "sourceIds": [
+        "psk-oath-meeting-material-2026",
+        "psk-second-council-minutes-2026"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-humenne-luciana-hoptova-psk-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-humenne-luciana-hoptova",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie poslaneckého sľubu"
+      },
+      "text": {
+        "sk": "Podklad na druhé zasadnutie Zastupiteľstva Prešovského samosprávneho kraja uvádza medzi poslancami, ktorí 9. novembra 2026 zložili sľub, aj meno Luciána Hoptová."
+      },
+      "period": "2026-11-09",
+      "sourceIds": [
+        "psk-oath-meeting-material-2026",
+        "psk-second-council-minutes-2026"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-humenne-ondrej-mudry-psk-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-humenne-ondrej-mudry",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie poslaneckého sľubu"
+      },
+      "text": {
+        "sk": "Podklad na druhé zasadnutie Zastupiteľstva Prešovského samosprávneho kraja uvádza medzi poslancami, ktorí 9. novembra 2026 zložili sľub, aj meno Ondrej Mudry."
+      },
+      "period": "2026-11-09",
+      "sourceIds": [
+        "psk-oath-meeting-material-2026",
+        "psk-second-council-minutes-2026"
+      ],
+      "checkedAt": "2026-12-19"
     }
   ],
   "researchCoverage": [
@@ -3100,6 +3205,51 @@
       "sourceIds": [
         "humenne-history-2022-city-council-registration",
         "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-humenne-michal-babin-public_office",
+      "candidateId": "draft-national-presovsky-kraj-humenne-michal-babin",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "psk-declarations-2025"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-humenne-luciana-hoptova-public_office",
+      "candidateId": "draft-national-presovsky-kraj-humenne-luciana-hoptova",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "psk-declarations-2025",
+        "psk-oath-meeting-material-2026",
+        "psk-second-council-minutes-2026"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-humenne-ondrej-mudry-public_office",
+      "candidateId": "draft-national-presovsky-kraj-humenne-ondrej-mudry",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "psk-declarations-2025",
+        "psk-oath-meeting-material-2026",
+        "psk-second-council-minutes-2026"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-region-council-2-14-public_office",
+      "candidateId": "draft-national-presovsky-kraj-region-council-2-14",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "psk-oath-meeting-material-2026",
+        "psk-second-council-minutes-2026"
       ],
       "checkedAt": "2026-12-19"
     }
