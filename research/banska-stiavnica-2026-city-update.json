@@ -1,0 +1,129 @@
+{
+  "citySlug": "banska-stiavnica",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 55,
+  "method": "Schválené tvrdenia sú priradené k aktuálnym kandidátom podľa ID a kontrolované proti pôvodným dokladom o totožnosti. Nedostupné tabuľky boli nahradené iba dokladmi, ktoré podporujú zaznamenané tvrdenie.",
+  "receiptDigests": {
+    "banska-stiavnica-mikulas-pal-2026-office-overlay.json": "e48b551e0a965f0a95e8663fa36772faeb609294127e62aaa795b52ec3bb8a25"
+  },
+  "sources": [
+    {
+      "id": "stiavnica-bbsk-pal-may-2026",
+      "status": 200,
+      "sha256": "81a9b4aff57f13e79c76af43eac5bfbfd28a5b880582fbe1e4f075dc448f98fe"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-banska-stiavnica-mikulas-pal-office-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-banska-stiavnica-mikulas-pal",
+      "category": "public_office",
+      "receipts": [
+        "banska-stiavnica-mikulas-pal-2026-office-overlay.json"
+      ],
+      "sourceIds": [
+        "stiavnica-bbsk-pal-may-2026"
+      ],
+      "replacedSourceIds": [
+        "mikulas-pal-hackfest-program-2026",
+        "draft-bbsk-regional-roster-2026"
+      ]
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-banska-stiavnica-mikulas-pal-mayor-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-banska-stiavnica-mikulas-pal-council-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-banska-stiavnica-mikulas-pal-regional-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-2-strict-history-2022-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-31-strict-history-2022-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-33-strict-history-2022-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-33-strict-history-2022-mayor",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-2-history-2018-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-20-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-11-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-33-city-election-2018",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-44-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-12-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-banska-stiavnica-mayor-0-1-office-history-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-8-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-26-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-13-2022-same-occupation-substitute",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    }
+  ],
+  "profiles": [
+    "/banska-stiavnica/2026/kandidat/mikulas-pal/"
+  ]
+}

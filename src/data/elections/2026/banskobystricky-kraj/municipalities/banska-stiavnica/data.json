@@ -1083,6 +1083,35 @@
       ]
     }
   ],
-  "claims": [],
-  "researchCoverage": []
+  "claims": [
+    {
+      "id": "draft-banska-stiavnica-mikulas-pal-office-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-banska-stiavnica-mikulas-pal",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Funkcia v samosprávnom kraji"
+      },
+      "text": {
+        "sk": "Banskobystrický samosprávny kraj ho 21. mája 2026 uviedol ako svojho podpredsedu."
+      },
+      "period": "2026-05-21",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "stiavnica-bbsk-pal-may-2026"
+      ]
+    }
+  ],
+  "researchCoverage": [
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-banska-stiavnica-mikulas-pal-public_office",
+      "candidateId": "draft-national-banskobystricky-kraj-banska-stiavnica-mikulas-pal",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "stiavnica-bbsk-pal-may-2026"
+      ],
+      "checkedAt": "2026-12-19"
+    }
+  ]
 }
