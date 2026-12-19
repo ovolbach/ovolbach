@@ -1,0 +1,141 @@
+{
+  "citySlug": "puchov",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 64,
+  "receiptDigests": {
+    "puchov-henekova-2022-election-office-overlay.json": "7bc2a6fe584a26d795e0206c17667d4526ace973af8c3afcdebee32be8c82267",
+    "puchov-hvizdak-michalec-2022-election-overlay.json": "e86f785b4c3770665cebc77ac357bc636af5f81b9547342f1dd40e532e8df606",
+    "puchov-kovacikova-2018-election-and-mayoral-lead.json": "bda0a8c71ed1eaa56c3dc280a83258a5a155831e73e4adae50de6071f53ad443",
+    "puchov-kovacikova-mayoral-2018-resolution.json": "b72f8c6a36a5265adfa1da60342a3d692109f439b8a2940ef776780a862e4718"
+  },
+  "claims": [
+    {
+      "id": "draft-puchov-katarina-henekova-regional-2022",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-katarina-henekova",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-regional-election-results-wayback"
+      ],
+      "receipts": [
+        "puchov-henekova-2022-election-office-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-puchov-roman-hvizdak-region-2022",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-roman-hvizdak",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-regional-election-results-wayback"
+      ],
+      "receipts": [
+        "puchov-hvizdak-michalec-2022-election-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-puchov-marian-michalec-region-2022",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-marian-michalec",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-regional-election-results-wayback"
+      ],
+      "receipts": [
+        "puchov-hvizdak-michalec-2022-election-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-3-8-city-election-2018",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-3-8",
+      "category": "previous_elections",
+      "sourceIds": [
+        "puchov-history-2018-municipal-protocol"
+      ],
+      "receipts": [
+        "puchov-kovacikova-2018-election-and-mayoral-lead.json",
+        "puchov-kovacikova-mayoral-2018-resolution.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-3-8-history-2018-mayor",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-3-8",
+      "category": "previous_elections",
+      "sourceIds": [
+        "puchov-history-2018-municipal-protocol",
+        "puchov-history-2018-mayoral-registration"
+      ],
+      "receipts": [
+        "puchov-kovacikova-mayoral-2018-resolution.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "puchov-history-2018-mayoral-registration",
+      "status": 200,
+      "sha256": "d2810705191e60fced15021bda9b62187a430e040d12d686881f4b4f9847b0c6"
+    },
+    {
+      "id": "puchov-history-2018-municipal-protocol",
+      "status": 200,
+      "sha256": "b3366e7a131807bad723757114952891d5966f36ef26e0d6d6d72f81fe833f11"
+    },
+    {
+      "id": "statistics-2022-regional-election-results-wayback",
+      "status": 200,
+      "sha256": "f39b7c5d8262a00f94bb2d0c718a566fb8c02af3f45feb9699ce3b2fc4cccc7a"
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-puchov-katarina-henekova-mayor-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-puchov-city-council-1-2-puchov-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-puchov-city-council-1-6-puchov-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-puchov-city-council-2-1-puchov-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-puchov-city-council-4-2-puchov-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-puchov-city-council-5-5-puchov-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-puchov-peter-bilik-tsk-inaugural-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-puchov-katarina-henekova-tsk-inaugural-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    }
+  ],
+  "profiles": [
+    "/puchov/2026/kandidat/irena-kovacikova/",
+    "/puchov/2026/kandidat/katarina-henekova/",
+    "/puchov/2026/kandidat/marian-michalec/",
+    "/puchov/2026/kandidat/roman-hvizdak/"
+  ]
+}

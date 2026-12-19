@@ -199,6 +199,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['krupina', 8],
   ];
   const releases = [
+    { city: 'puchov', count: 5, receipt: 'puchov-2026-history-archive-followup.json' },
     { city: 'povazska-bystrica', count: 5, receipt: 'povazska-bystrica-2026-history-archive-followup.json' },
     { city: 'dunajska-streda', count: 2, receipt: 'dunajska-streda-2026-history-archive-followup.json' },
     { city: 'myjava', count: 2, receipt: 'myjava-2026-history-archive-followup.json' },
