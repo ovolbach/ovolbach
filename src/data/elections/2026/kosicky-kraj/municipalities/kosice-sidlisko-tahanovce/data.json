@@ -927,7 +927,195 @@
       ]
     }
   ],
-  "claims": [],
+  "claims": [
+    {
+      "id": "draft-ksk-sidlisko-tahanovce-mayor-0-1-local-oath-2026",
+      "candidateId": "draft-ksk-kosice-sidlisko-tahanovce-milos-ihnat",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Miloš Ihnát zložil 18. novembra 2026 sľub starostu."
+      },
+      "sourceIds": [
+        "kosice-tahanovce-sidlisko-oaths-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-18"
+    },
+    {
+      "id": "draft-ksk-sidlisko-tahanovce-city-council-1-1-local-oath-2026",
+      "candidateId": "draft-ksk-sidlisko-tahanovce-city-council-1-1",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Uršula Ambrušová zložila 18. novembra 2026 sľub poslankyne miestneho zastupiteľstva."
+      },
+      "sourceIds": [
+        "kosice-tahanovce-sidlisko-oaths-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-18"
+    },
+    {
+      "id": "draft-ksk-sidlisko-tahanovce-city-council-1-6-local-oath-2026",
+      "candidateId": "draft-ksk-kosice-sidlisko-tahanovce-marek-fedorocko",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Marek Fedoročko zložil 18. novembra 2026 sľub poslanca miestneho zastupiteľstva."
+      },
+      "sourceIds": [
+        "kosice-tahanovce-sidlisko-oaths-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-18"
+    },
+    {
+      "id": "draft-ksk-sidlisko-tahanovce-city-council-1-11-local-oath-2026",
+      "candidateId": "draft-ksk-sidlisko-tahanovce-city-council-1-11",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Mária Horváthová zložila 18. novembra 2026 sľub poslankyne miestneho zastupiteľstva."
+      },
+      "sourceIds": [
+        "kosice-tahanovce-sidlisko-oaths-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-18"
+    },
+    {
+      "id": "draft-ksk-sidlisko-tahanovce-city-council-1-13-local-oath-2026",
+      "candidateId": "draft-ksk-kosice-sidlisko-tahanovce-jan-ivanecky",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Ján Ivanecký zložil 18. novembra 2026 sľub poslanca miestneho zastupiteľstva."
+      },
+      "sourceIds": [
+        "kosice-tahanovce-sidlisko-oaths-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-18"
+    },
+    {
+      "id": "draft-ksk-sidlisko-tahanovce-city-council-1-14-local-oath-2026",
+      "candidateId": "draft-ksk-city-council-3-6",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Miroslav Janitor zložil 18. novembra 2026 sľub poslanca miestneho zastupiteľstva."
+      },
+      "sourceIds": [
+        "kosice-tahanovce-sidlisko-oaths-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-18"
+    },
+    {
+      "id": "draft-ksk-sidlisko-tahanovce-city-council-1-16-local-oath-2026",
+      "candidateId": "draft-ksk-kosice-sidlisko-tahanovce-tomas-jurkovic",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Tomáš Jurkovič zložil 18. novembra 2026 sľub poslanca miestneho zastupiteľstva."
+      },
+      "sourceIds": [
+        "kosice-tahanovce-sidlisko-oaths-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-18"
+    },
+    {
+      "id": "draft-ksk-sidlisko-tahanovce-city-council-1-25-local-oath-2026",
+      "candidateId": "draft-ksk-kosice-sidlisko-tahanovce-zuzana-slivenska",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Zuzana Slivenská zložila 18. novembra 2026 sľub poslankyne miestneho zastupiteľstva."
+      },
+      "sourceIds": [
+        "kosice-tahanovce-sidlisko-oaths-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-18"
+    },
+    {
+      "id": "draft-ksk-sidlisko-tahanovce-city-council-1-26-local-oath-2026",
+      "candidateId": "draft-ksk-kosice-sidlisko-tahanovce-miroslav-spak",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Miroslav Špak zložil 18. novembra 2026 sľub poslanca miestneho zastupiteľstva."
+      },
+      "sourceIds": [
+        "kosice-tahanovce-sidlisko-oaths-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-18"
+    },
+    {
+      "id": "draft-ksk-sidlisko-tahanovce-city-council-1-28-local-oath-2026",
+      "candidateId": "draft-ksk-sidlisko-tahanovce-city-council-1-28",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Dominika Tressová zložila 18. novembra 2026 sľub poslankyne miestneho zastupiteľstva."
+      },
+      "sourceIds": [
+        "kosice-tahanovce-sidlisko-oaths-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-18"
+    },
+    {
+      "id": "draft-ksk-sidlisko-tahanovce-city-council-1-30-local-oath-2026",
+      "candidateId": "draft-ksk-region-council-1-41",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Eva Zummerová zložila 18. novembra 2026 sľub poslankyne miestneho zastupiteľstva."
+      },
+      "sourceIds": [
+        "kosice-tahanovce-sidlisko-oaths-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-18"
+    }
+  ],
   "researchCoverage": [
     {
       "id": "coverage-draft-ksk-kosice-sidlisko-tahanovce-jan-ivanecky-basic",
@@ -1128,6 +1316,76 @@
         "finance-national-councillors-2026"
       ],
       "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "coverage-draft-ksk-sidlisko-tahanovce-city-council-1-1-local-oath-2026",
+      "candidateId": "draft-ksk-sidlisko-tahanovce-city-council-1-1",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-tahanovce-sidlisko-oaths-2026"
+      ]
+    },
+    {
+      "id": "coverage-draft-ksk-sidlisko-tahanovce-city-council-1-11-local-oath-2026",
+      "candidateId": "draft-ksk-sidlisko-tahanovce-city-council-1-11",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-tahanovce-sidlisko-oaths-2026"
+      ]
+    },
+    {
+      "id": "coverage-draft-ksk-sidlisko-tahanovce-city-council-1-13-local-oath-2026",
+      "candidateId": "draft-ksk-kosice-sidlisko-tahanovce-jan-ivanecky",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-tahanovce-sidlisko-oaths-2026"
+      ]
+    },
+    {
+      "id": "coverage-draft-ksk-sidlisko-tahanovce-city-council-1-14-local-oath-2026",
+      "candidateId": "draft-ksk-city-council-3-6",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-tahanovce-sidlisko-oaths-2026"
+      ]
+    },
+    {
+      "id": "coverage-draft-ksk-sidlisko-tahanovce-city-council-1-16-local-oath-2026",
+      "candidateId": "draft-ksk-kosice-sidlisko-tahanovce-tomas-jurkovic",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-tahanovce-sidlisko-oaths-2026"
+      ]
+    },
+    {
+      "id": "coverage-draft-ksk-sidlisko-tahanovce-city-council-1-28-local-oath-2026",
+      "candidateId": "draft-ksk-sidlisko-tahanovce-city-council-1-28",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-tahanovce-sidlisko-oaths-2026"
+      ]
+    },
+    {
+      "id": "coverage-draft-ksk-sidlisko-tahanovce-city-council-1-30-local-oath-2026",
+      "candidateId": "draft-ksk-region-council-1-41",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-tahanovce-sidlisko-oaths-2026"
+      ]
     }
   ]
 }

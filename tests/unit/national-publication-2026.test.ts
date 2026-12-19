@@ -141,6 +141,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['bratislava-karlova-ves', 1],
     ['bratislava-vrakuna', 1],
     ['kosice-dargovskych-hrdinov', 14],
+    ['kosice-sidlisko-tahanovce', 11],
   ]);
   for (const [city, claimCount] of cityUpdates) {
     const context = contexts.find((row) => row.citySlug === city)!;
