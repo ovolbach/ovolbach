@@ -1,0 +1,248 @@
+{
+  "citySlug": "svidnik",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 50,
+  "receiptDigests": {
+    "national-2022-crossballot-history-results.json": "1f437400bb5b4d21dd321c08080dd60098c7c8fd74fc6998cd111f133d8ec841",
+    "national-2022-single-substitute-results.json": "dca8b1989eeec43381665cd12744e94008a5099f7569ed56b6686ce862487232",
+    "national-2026-strict-2022-election-reconciliation.json": "c1176cf61bfe8be9a8857125f90fda0acd0b543c997ba63954c625f5d08b0573"
+  },
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-city-council-1-7-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-1-7",
+      "category": "previous_elections",
+      "sourceIds": [
+        "svidnik-history-2022-official-roster",
+        "svidnik-history-2022-postoj"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-city-council-1-11-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-1-11",
+      "category": "previous_elections",
+      "sourceIds": [
+        "svidnik-history-2022-official-roster",
+        "svidnik-history-2022-postoj"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-city-council-2-14-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-2-14",
+      "category": "previous_elections",
+      "sourceIds": [
+        "svidnik-history-2022-official-roster",
+        "svidnik-history-2022-postoj"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-city-council-3-3-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-3-3",
+      "category": "previous_elections",
+      "sourceIds": [
+        "svidnik-history-2022-official-roster",
+        "svidnik-history-2022-postoj"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-city-council-3-14-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-3-14",
+      "category": "previous_elections",
+      "sourceIds": [
+        "svidnik-history-2022-official-roster",
+        "svidnik-history-2022-postoj"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-city-council-2-11-local-council-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-2-11",
+      "category": "previous_elections",
+      "sourceIds": [
+        "svidnik-history-2022-official-roster",
+        "svidnik-history-2022-postoj"
+      ],
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-pavel-olejar-local-council-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-pavel-olejar",
+      "category": "previous_elections",
+      "sourceIds": [
+        "svidnik-history-2022-official-roster",
+        "svidnik-history-2022-postoj"
+      ],
+      "receipts": [
+        "national-2022-crossballot-history-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-cyril-dudas-local-council-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-cyril-dudas",
+      "category": "previous_elections",
+      "sourceIds": [
+        "svidnik-history-2022-official-roster",
+        "svidnik-history-2022-postoj"
+      ],
+      "receipts": [
+        "national-2022-crossballot-history-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-city-council-1-4-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-1-4",
+      "category": "previous_elections",
+      "sourceIds": [
+        "svidnik-history-2022-official-roster",
+        "svidnik-history-2022-postoj"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-city-council-2-8-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-2-8",
+      "category": "previous_elections",
+      "sourceIds": [
+        "svidnik-history-2022-official-roster",
+        "svidnik-history-2022-postoj"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-city-council-3-13-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-3-13",
+      "category": "previous_elections",
+      "sourceIds": [
+        "svidnik-history-2022-official-roster",
+        "svidnik-history-2022-postoj"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-city-council-2-12-2022-compatible-occupation-substitute",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-2-12",
+      "category": "previous_elections",
+      "sourceIds": [
+        "svidnik-history-2022-official-roster",
+        "svidnik-history-2022-postoj"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-city-council-2-10-district-seat-history-2022",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-2-10",
+      "category": "previous_elections",
+      "sourceIds": [
+        "svidnik-history-2022-official-roster",
+        "svidnik-history-2022-postoj"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "svidnik-history-2022-official-roster",
+      "status": 200,
+      "reviewedEvidence": "Svidník independent review, municipal registration"
+    },
+    {
+      "id": "svidnik-history-2022-postoj",
+      "status": 200,
+      "reviewedEvidence": "Svidník independent review, votes and statuses"
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-national-presovsky-kraj-svidnik-city-council-1-7-history-2018-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-svidnik-city-council-1-11-history-2018-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-svidnik-michal-ilkanin-declared-office-2025",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-svidnik-michal-ilkanin-regional-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-svidnik-jan-vook-declared-office-2025",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-svidnik-jan-vook-regional-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-svidnik-city-council-3-3-history-2018-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-svidnik-michal-ilkanin-psk-inaugural-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-svidnik-jan-vook-psk-inaugural-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    }
+  ],
+  "profiles": [
+    "/svidnik/2026/kandidat/adrian-labun/",
+    "/svidnik/2026/kandidat/cyril-dudas/",
+    "/svidnik/2026/kandidat/frantisek-marko/",
+    "/svidnik/2026/kandidat/jana-mihalicova/",
+    "/svidnik/2026/kandidat/jozef-los-bozik/",
+    "/svidnik/2026/kandidat/jozef-vencurik/",
+    "/svidnik/2026/kandidat/kamil-benko/",
+    "/svidnik/2026/kandidat/martin-miscik/",
+    "/svidnik/2026/kandidat/martin-zdinak/",
+    "/svidnik/2026/kandidat/ondrej-tyc/",
+    "/svidnik/2026/kandidat/pavel-olejar/",
+    "/svidnik/2026/kandidat/stanislav-hvozda/",
+    "/svidnik/2026/kandidat/vladimir-kalinak/"
+  ]
+}
