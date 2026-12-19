@@ -1,0 +1,33 @@
+{
+  "citySlug": "bratislava-rusovce",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "public_office"
+  ],
+  "municipalCandidates": 22,
+  "method": "Nezávislá kontrola verejných uznesení, zápisníc a očitých správ o zložení sľubu. Identita bola priradená ku kandidátovi podľa konkrétnej kandidatúry a obvodu.",
+  "sources": [
+    {
+      "id": "bratislava-rusovce-crz-soza-2026",
+      "status": 200,
+      "sha256": "cc032bbdd1ff3238bf2dc03d898ed5ad05cec169d18c66e98d5d348b6ddcf177"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-bsk-rusovce-mayor-0-1-local-office-2026",
+      "candidateId": "draft-bsk-bratislava-rusovce-radovan-jencik",
+      "category": "public_office",
+      "municipalCandidacyId": "draft-bsk-rusovce-mayor-0-1",
+      "sourceIds": [
+        "bratislava-rusovce-crz-soza-2026"
+      ]
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/bratislavsky-kraj/2026/kandidat/radovan-jencik/"
+  ]
+}

@@ -667,7 +667,25 @@
       ]
     }
   ],
-  "claims": [],
+  "claims": [
+    {
+      "id": "draft-bsk-rusovce-mayor-0-1-local-office-2026",
+      "candidateId": "draft-bsk-bratislava-rusovce-radovan-jencik",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Verejná funkcia"
+      },
+      "text": {
+        "sk": "V zmluve uzatvorenej 4. decembra 2026 je Radovan Jenčík uvedený ako starosta mestskej časti Bratislava – Rusovce."
+      },
+      "sourceIds": [
+        "bratislava-rusovce-crz-soza-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-12-04"
+    }
+  ],
   "researchCoverage": [
     {
       "id": "coverage-draft-bsk-rusovce-city-council-1-1-basic",
@@ -888,6 +906,16 @@
         "finance-national-councillors-2026"
       ],
       "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "coverage-draft-bsk-rusovce-mayor-0-1-local-office-2026",
+      "candidateId": "draft-bsk-bratislava-rusovce-radovan-jencik",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "bratislava-rusovce-crz-soza-2026"
+      ]
     }
   ]
 }
