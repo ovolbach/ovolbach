@@ -1,0 +1,429 @@
+{
+  "citySlug": "nove-mesto-nad-vahom",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 82,
+  "method": "Schválené tvrdenia sú priradené k aktuálnym kandidátom podľa ID a kontrolované proti pôvodným dokladom o totožnosti. Nedostupné tabuľky boli nahradené iba dokladmi, ktoré podporujú zaznamenané tvrdenie.",
+  "receiptDigests": {
+    "nove-mesto-nad-vahom-council-oaths-2026.json": "b73ab85dea1a0e7334811dd346e450e9eaa5d87b2c195ca9e8c65c9d5cebafdd",
+    "tsk-regional-inaugural-oaths-2026.json": "a346b6c99a84e9f6865c7da01f2facc0ae2328ee868cfc8665a1634c631cecdc"
+  },
+  "sources": [
+    {
+      "id": "nove-mesto-nad-vahom-council-inaugural-minutes-2026",
+      "status": 200,
+      "sha256": "7b21def27b7e5002401b74270cc0e399ab363af90d0558a43e3eeaf0b3dcae7b"
+    },
+    {
+      "id": "tsk-2026-results-index",
+      "status": 200,
+      "sha256": "8c2491b08bbe751b4d4ea9370ac89a19f105b0a0719e92fcf4d2ad30ff8e1a9c"
+    },
+    {
+      "id": "tsk-inaugural-attendance",
+      "status": 200,
+      "sha256": "431392450ea8285e94d5acdc57524b53766b0b004d87c4482f6f3313f00f6185"
+    },
+    {
+      "id": "tsk-inaugural-official-news",
+      "status": 200,
+      "sha256": "a7e29acf587d5ad844b772c283b864981cd7dad4f61a61fe9979a2810ad008f0"
+    },
+    {
+      "id": "tsk-inaugural-votes",
+      "status": 200,
+      "sha256": "a5d02691c321092a94d96754e5e7bdf68b73d708631a6897037b9bde2ca05578"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-1-1-nmnv-council-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-1-1",
+      "category": "public_office",
+      "receipts": [
+        "nove-mesto-nad-vahom-council-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "nove-mesto-nad-vahom-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-region-council-4-3-nmnv-council-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-4-3",
+      "category": "public_office",
+      "receipts": [
+        "nove-mesto-nad-vahom-council-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "nove-mesto-nad-vahom-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-katarina-chlebikova-nmnv-council-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-katarina-chlebikova",
+      "category": "public_office",
+      "receipts": [
+        "nove-mesto-nad-vahom-council-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "nove-mesto-nad-vahom-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-1-11-nmnv-council-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-1-11",
+      "category": "public_office",
+      "receipts": [
+        "nove-mesto-nad-vahom-council-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "nove-mesto-nad-vahom-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-1-18-nmnv-council-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-1-18",
+      "category": "public_office",
+      "receipts": [
+        "nove-mesto-nad-vahom-council-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "nove-mesto-nad-vahom-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-iveta-antalova-nmnv-council-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-iveta-antalova",
+      "category": "public_office",
+      "receipts": [
+        "nove-mesto-nad-vahom-council-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "nove-mesto-nad-vahom-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-2-7-nmnv-council-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-2-7",
+      "category": "public_office",
+      "receipts": [
+        "nove-mesto-nad-vahom-council-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "nove-mesto-nad-vahom-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-2-13-nmnv-council-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-2-13",
+      "category": "public_office",
+      "receipts": [
+        "nove-mesto-nad-vahom-council-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "nove-mesto-nad-vahom-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-2-16-nmnv-council-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-2-16",
+      "category": "public_office",
+      "receipts": [
+        "nove-mesto-nad-vahom-council-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "nove-mesto-nad-vahom-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-region-council-4-2-nmnv-council-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-4-2",
+      "category": "public_office",
+      "receipts": [
+        "nove-mesto-nad-vahom-council-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "nove-mesto-nad-vahom-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-karol-durdik-nmnv-council-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-karol-durdik",
+      "category": "public_office",
+      "receipts": [
+        "nove-mesto-nad-vahom-council-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "nove-mesto-nad-vahom-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-region-council-4-12-nmnv-council-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-4-12",
+      "category": "public_office",
+      "receipts": [
+        "nove-mesto-nad-vahom-council-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "nove-mesto-nad-vahom-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-3-14-nmnv-council-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-3-14",
+      "category": "public_office",
+      "receipts": [
+        "nove-mesto-nad-vahom-council-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "nove-mesto-nad-vahom-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-3-21-nmnv-council-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-3-21",
+      "category": "public_office",
+      "receipts": [
+        "nove-mesto-nad-vahom-council-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "nove-mesto-nad-vahom-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-pavol-durdik-nmnv-council-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-pavol-durdik",
+      "category": "public_office",
+      "receipts": [
+        "nove-mesto-nad-vahom-council-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "nove-mesto-nad-vahom-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-4-5-nmnv-council-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-4-5",
+      "category": "public_office",
+      "receipts": [
+        "nove-mesto-nad-vahom-council-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "nove-mesto-nad-vahom-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-4-6-nmnv-council-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-4-6",
+      "category": "public_office",
+      "receipts": [
+        "nove-mesto-nad-vahom-council-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "nove-mesto-nad-vahom-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-region-council-4-16-nmnv-council-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-4-16",
+      "category": "public_office",
+      "receipts": [
+        "nove-mesto-nad-vahom-council-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "nove-mesto-nad-vahom-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-4-9-nmnv-council-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-4-9",
+      "category": "public_office",
+      "receipts": [
+        "nove-mesto-nad-vahom-council-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "nove-mesto-nad-vahom-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-region-council-4-20-tsk-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-4-20",
+      "category": "public_office",
+      "receipts": [
+        "tsk-regional-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "tsk-inaugural-official-news",
+        "tsk-inaugural-attendance",
+        "tsk-inaugural-votes",
+        "tsk-2026-results-index"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-iveta-antalova-tsk-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-iveta-antalova",
+      "category": "public_office",
+      "receipts": [
+        "tsk-regional-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "tsk-inaugural-official-news",
+        "tsk-inaugural-attendance",
+        "tsk-inaugural-votes",
+        "tsk-2026-results-index"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-region-council-4-2-tsk-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-4-2",
+      "category": "public_office",
+      "receipts": [
+        "tsk-regional-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "tsk-inaugural-official-news",
+        "tsk-inaugural-attendance",
+        "tsk-inaugural-votes",
+        "tsk-2026-results-index"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-katarina-chlebikova-tsk-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-katarina-chlebikova",
+      "category": "public_office",
+      "receipts": [
+        "tsk-regional-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "tsk-inaugural-official-news",
+        "tsk-inaugural-attendance",
+        "tsk-inaugural-votes",
+        "tsk-2026-results-index"
+      ]
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-3-9-strict-history-2022-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-4-9-strict-history-2022-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-4-9-history-2018-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-3-9-city-election-2018",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-1-4-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-1-21-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-1-13-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-3-18-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-4-14-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-karol-durdik-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-pavol-durdik-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-region-council-4-3-2018-bielik-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-region-council-4-3-2022-bielik-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-1-18-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-1-22-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-2-13-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-4-6-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-1-5-2022-compatible-occupation-substitute",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-3-14-2022-compatible-occupation-elected",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    }
+  ],
+  "profiles": [
+    "/nove-mesto-nad-vahom/2026/kandidat/andrej-neuschl/",
+    "/nove-mesto-nad-vahom/2026/kandidat/filip-loffay/",
+    "/nove-mesto-nad-vahom/2026/kandidat/filip-vavrincik/",
+    "/nove-mesto-nad-vahom/2026/kandidat/iveta-antalova/",
+    "/nove-mesto-nad-vahom/2026/kandidat/jan-pavlicek/",
+    "/nove-mesto-nad-vahom/2026/kandidat/jaroslav-baca/",
+    "/nove-mesto-nad-vahom/2026/kandidat/jozef-trstensky/",
+    "/nove-mesto-nad-vahom/2026/kandidat/karol-durdik/",
+    "/nove-mesto-nad-vahom/2026/kandidat/katarina-chlebikova/",
+    "/nove-mesto-nad-vahom/2026/kandidat/lubomir-trautenberger/",
+    "/nove-mesto-nad-vahom/2026/kandidat/marian-mora/",
+    "/nove-mesto-nad-vahom/2026/kandidat/martin-kolnik/",
+    "/nove-mesto-nad-vahom/2026/kandidat/matej-bielik/",
+    "/nove-mesto-nad-vahom/2026/kandidat/michal-bartek/",
+    "/nove-mesto-nad-vahom/2026/kandidat/michal-kimlicka/",
+    "/nove-mesto-nad-vahom/2026/kandidat/miriam-heldesova/",
+    "/nove-mesto-nad-vahom/2026/kandidat/miroslav-ostrenka/",
+    "/nove-mesto-nad-vahom/2026/kandidat/pavol-durdik/",
+    "/nove-mesto-nad-vahom/2026/kandidat/tatiana-skovajsova/",
+    "/nove-mesto-nad-vahom/2026/kandidat/tomas-malec/"
+  ]
+}
