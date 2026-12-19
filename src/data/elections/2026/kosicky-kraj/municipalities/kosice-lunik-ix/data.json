@@ -363,6 +363,75 @@
       ],
       "checkedAt": "2026-12-19",
       "period": "2026-12"
+    },
+    {
+      "id": "draft-ksk-lunik-ix-city-council-1-1-local-council-election-2022",
+      "candidateId": "draft-ksk-lunik-ix-city-council-1-1",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Košice - Luník IX, obvod č. 1: 148 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-kosice-lunik-ix-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-ksk-lunik-ix-city-council-1-4-local-council-election-2022",
+      "candidateId": "draft-ksk-lunik-ix-city-council-1-4",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Košice - Luník IX, obvod č. 1: 143 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-kosice-lunik-ix-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-ksk-lunik-ix-city-council-1-9-local-council-election-2022",
+      "candidateId": "draft-ksk-lunik-ix-city-council-1-9",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Košice - Luník IX, obvod č. 1: 192 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-kosice-lunik-ix-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
     }
   ],
   "researchCoverage": [
@@ -485,6 +554,39 @@
       "sourceIds": [
         "kosice-lunik-ix-mayor-office"
       ]
+    },
+    {
+      "id": "coverage-draft-ksk-lunik-ix-city-council-1-1-previous_elections",
+      "candidateId": "draft-ksk-lunik-ix-city-council-1-1",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-ksk-lunik-ix-city-council-1-4-previous_elections",
+      "candidateId": "draft-ksk-lunik-ix-city-council-1-4",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-ksk-lunik-ix-city-council-1-9-previous_elections",
+      "candidateId": "draft-ksk-lunik-ix-city-council-1-9",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19"
     }
   ]
 }
