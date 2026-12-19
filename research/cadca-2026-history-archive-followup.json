@@ -1,0 +1,38 @@
+{
+  "citySlug": "cadca",
+  "regionSlug": "zilinsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 64,
+  "receiptDigests": {
+    "cadca-strapac-2018-election.json": "592988c1724dcbee013cbf50a07ec4f043a034e21eb025af02e75f2e2cc00c7d"
+  },
+  "claims": [
+    {
+      "id": "draft-national-zilinsky-kraj-cadca-city-council-3-14-history-2018-municipal_council",
+      "candidateId": "draft-national-zilinsky-kraj-cadca-city-council-3-14",
+      "category": "previous_elections",
+      "sourceIds": [
+        "cadca-history-2018-municipal-protocol"
+      ],
+      "receipts": [
+        "cadca-strapac-2018-election.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "cadca-history-2018-municipal-protocol",
+      "status": 200,
+      "sha256": "4758d543196290f15510127b48014840e194b11616b8e25e28fed3b2f6338281"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/cadca/2026/kandidat/peter-strapac/"
+  ]
+}
