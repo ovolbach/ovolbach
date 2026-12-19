@@ -1,0 +1,97 @@
+{
+  "citySlug": "levice",
+  "regionSlug": "nitriansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Nezávislé overenie výkonu verejnej funkcie podľa úradných uznesení, zápisníc a oznámení mesta alebo kraja.",
+  "municipalCandidates": 73,
+  "receiptDigests": {
+    "levice-2026-basic-coverage-reconciliation.json": "fedd2e3f0bd8c45e897d7c96e668686b7a1e3b3cb02cb0521402541e275d8dd9"
+  },
+  "claims": [
+    {
+      "id": "draft-national-nitriansky-kraj-levice-city-council-1-12-levice-office-2022",
+      "candidateId": "draft-national-nitriansky-kraj-levice-city-council-1-12",
+      "category": "public_office",
+      "sourceIds": [
+        "levice-council-inaugural-oaths-2022"
+      ],
+      "receipts": [
+        "levice-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-levice-city-council-1-14-levice-office-2022",
+      "candidateId": "draft-national-nitriansky-kraj-levice-city-council-1-14",
+      "category": "public_office",
+      "sourceIds": [
+        "levice-council-inaugural-oaths-2022"
+      ],
+      "receipts": [
+        "levice-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-levice-city-council-2-8-levice-office-2022",
+      "candidateId": "draft-national-nitriansky-kraj-levice-city-council-2-8",
+      "category": "public_office",
+      "sourceIds": [
+        "levice-council-inaugural-oaths-2022"
+      ],
+      "receipts": [
+        "levice-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-levice-city-council-2-24-levice-office-2022",
+      "candidateId": "draft-national-nitriansky-kraj-levice-city-council-2-24",
+      "category": "public_office",
+      "sourceIds": [
+        "levice-council-inaugural-oaths-2022"
+      ],
+      "receipts": [
+        "levice-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-levice-city-council-2-25-levice-office-2022",
+      "candidateId": "draft-national-nitriansky-kraj-levice-city-council-2-25",
+      "category": "public_office",
+      "sourceIds": [
+        "levice-council-inaugural-oaths-2022"
+      ],
+      "receipts": [
+        "levice-2026-basic-coverage-reconciliation.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "levice-council-inaugural-oaths-2022",
+      "status": 200,
+      "sha256": "15f43d4a2d756f1e801ea5bf83166d50f7491611efd08f6f50337709389302bd"
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-national-nitriansky-kraj-levice-city-council-2-17-regional-election-2017",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-levice-city-council-2-17-regional-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    }
+  ],
+  "profiles": [
+    "/levice/2026/kandidat/matej-hasko/",
+    "/levice/2026/kandidat/roman-durcat/",
+    "/levice/2026/kandidat/roman-salinka/",
+    "/levice/2026/kandidat/stefan-kalocsay/",
+    "/levice/2026/kandidat/viliam-rybar/"
+  ]
+}
