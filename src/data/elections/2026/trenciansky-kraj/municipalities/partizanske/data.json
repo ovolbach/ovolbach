@@ -1720,6 +1720,52 @@
         "tsk-inaugural-votes",
         "tsk-2026-results-index"
       ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-2-3-local-council-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-2-3",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Partizánske, obvod č. 2: 302 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-partizanske-2022",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-6-7-local-council-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-6-7",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Partizánske, obvod č. 7: 195 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-partizanske-2022",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
     }
   ],
   "researchCoverage": [
@@ -2132,6 +2178,28 @@
         "tsk-2026-results-index"
       ],
       "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-partizanske-city-council-2-3-previous_elections",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-2-3",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-partizanske-city-council-6-7-previous_elections",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-6-7",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19"
     }
   ]
 }

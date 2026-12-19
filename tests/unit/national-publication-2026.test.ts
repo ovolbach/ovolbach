@@ -195,6 +195,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['sabinov', 13],
     ['bratislava', 31],
     ['kosice', 31],
+    ['partizanske', 2],
   ];
   const releases = [
     { city: 'cadca', count: 1, receipt: 'cadca-2026-history-archive-followup.json' },
