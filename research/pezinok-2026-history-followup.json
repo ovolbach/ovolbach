@@ -1,0 +1,293 @@
+{
+  "citySlug": "pezinok",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 74,
+  "receiptDigests": {
+    "national-2022-crossballot-history-results.json": "1f437400bb5b4d21dd321c08080dd60098c7c8fd74fc6998cd111f133d8ec841",
+    "national-2022-single-substitute-results.json": "dca8b1989eeec43381665cd12744e94008a5099f7569ed56b6686ce862487232",
+    "national-2026-strict-2022-election-reconciliation.json": "c1176cf61bfe8be9a8857125f90fda0acd0b543c997ba63954c625f5d08b0573",
+    "national-seventeen-substitute-results-2022.json": "6f6599528191ce66f63b6c4276b66d7b3a23be23d63a99240803de3a1d6b3f33",
+    "pezinok-three-2022-local-election-results.json": "d6f060780c8ea9a950bd112d62d0a015fed26cec5c2341744bce99af516edc02"
+  },
+  "claims": [
+    {
+      "id": "draft-bsk-region-council-17-7-local-council-election-2022",
+      "candidateId": "draft-bsk-region-council-17-7",
+      "category": "previous_elections",
+      "sourceIds": [
+        "pezinok-history-2022-official-roster",
+        "pezinok-history-2022-official"
+      ],
+      "receipts": [
+        "national-2022-crossballot-history-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-pezinok-city-council-2-1-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-2-1",
+      "category": "previous_elections",
+      "sourceIds": [
+        "pezinok-history-2022-official-roster",
+        "pezinok-history-2022-official"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-pezinok-city-council-1-8-local-council-election-2022",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-1-8",
+      "category": "previous_elections",
+      "sourceIds": [
+        "pezinok-history-2022-official-roster",
+        "pezinok-history-2022-official"
+      ],
+      "receipts": [
+        "pezinok-three-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-pezinok-city-council-4-7-local-council-election-2022",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-4-7",
+      "category": "previous_elections",
+      "sourceIds": [
+        "pezinok-history-2022-official-roster",
+        "pezinok-history-2022-official"
+      ],
+      "receipts": [
+        "pezinok-three-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-pezinok-city-council-4-16-local-council-election-2022",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-4-16",
+      "category": "previous_elections",
+      "sourceIds": [
+        "pezinok-history-2022-official-roster",
+        "pezinok-history-2022-official"
+      ],
+      "receipts": [
+        "pezinok-three-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-pezinok-city-council-5-1-local-council-election-2022",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-5-1",
+      "category": "previous_elections",
+      "sourceIds": [
+        "pezinok-history-2022-official-roster",
+        "pezinok-history-2022-postoj",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-pezinok-city-council-4-8-substitute-history-2022",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-4-8",
+      "category": "previous_elections",
+      "sourceIds": [
+        "pezinok-history-2022-official-roster",
+        "pezinok-history-2022-postoj",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-seventeen-substitute-results-2022.json"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-pezinok-city-council-1-14-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-1-14",
+      "category": "previous_elections",
+      "sourceIds": [
+        "pezinok-history-2022-official-roster",
+        "pezinok-history-2022-official"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-pezinok-city-council-3-3-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-3-3",
+      "category": "previous_elections",
+      "sourceIds": [
+        "pezinok-history-2022-official-roster",
+        "pezinok-history-2022-official"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-pezinok-city-council-3-14-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-3-14",
+      "category": "previous_elections",
+      "sourceIds": [
+        "pezinok-history-2022-official-roster",
+        "pezinok-history-2022-official"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-pezinok-city-council-3-17-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-3-17",
+      "category": "previous_elections",
+      "sourceIds": [
+        "pezinok-history-2022-official-roster",
+        "pezinok-history-2022-official"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-pezinok-city-council-3-19-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-3-19",
+      "category": "previous_elections",
+      "sourceIds": [
+        "pezinok-history-2022-official-roster",
+        "pezinok-history-2022-official"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-pezinok-city-council-4-12-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-4-12",
+      "category": "previous_elections",
+      "sourceIds": [
+        "pezinok-history-2022-official-roster",
+        "pezinok-history-2022-official"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-pezinok-city-council-4-17-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-4-17",
+      "category": "previous_elections",
+      "sourceIds": [
+        "pezinok-history-2022-official-roster",
+        "pezinok-history-2022-official"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-pezinok-city-council-1-4-2022-compatible-occupation-substitute",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-1-4",
+      "category": "previous_elections",
+      "sourceIds": [
+        "pezinok-history-2022-official-roster",
+        "pezinok-history-2022-postoj",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-pezinok-city-council-3-22-2022-compatible-occupation-substitute",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-3-22",
+      "category": "previous_elections",
+      "sourceIds": [
+        "pezinok-history-2022-official-roster",
+        "pezinok-history-2022-postoj",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "pezinok-history-2022-official",
+      "status": 200,
+      "sha256": "b9cdfd6ba279e3ba945d4bcf68879fe20f7f9ac05a494ba88562b1e7ef77f027"
+    },
+    {
+      "id": "pezinok-history-2022-official-roster",
+      "status": 200,
+      "sha256": "d6b93258c2a57c72078cb43a350e3dd49437fd5361bd0b156eeed44f03af50cf"
+    },
+    {
+      "id": "pezinok-history-2022-postoj",
+      "status": 200,
+      "sha256": "2b33c4aacf4a6d31853367dc73a6470df71d03c42dc521e9287a1f404a356b7a"
+    },
+    {
+      "id": "statistics-2022-council-results-wayback-20230314",
+      "status": 200,
+      "sha256": "b12fcaf8c3ce3aac36cb5adceb29ef6b74408e99841fb798ea090bc3145150a0"
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-national-bratislavsky-kraj-pezinok-city-council-1-14-pezinok-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-bratislavsky-kraj-pezinok-city-council-3-3-pezinok-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-bratislavsky-kraj-pezinok-city-council-3-14-pezinok-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-bratislavsky-kraj-pezinok-city-council-3-17-pezinok-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-bratislavsky-kraj-pezinok-city-council-3-19-pezinok-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-bratislavsky-kraj-pezinok-city-council-4-12-pezinok-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-bratislavsky-kraj-pezinok-city-council-4-17-pezinok-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    }
+  ],
+  "profiles": [
+    "/pezinok/2026/kandidat/drahomir-halcin/",
+    "/pezinok/2026/kandidat/eva-pilatova/",
+    "/pezinok/2026/kandidat/jan-hajtmanek/",
+    "/pezinok/2026/kandidat/jozef-chynoransky/",
+    "/pezinok/2026/kandidat/juraj-patek/",
+    "/pezinok/2026/kandidat/justin-sedlak/",
+    "/pezinok/2026/kandidat/marian-sipos/",
+    "/pezinok/2026/kandidat/miroslav-holzmann/",
+    "/pezinok/2026/kandidat/olga-votavova/",
+    "/pezinok/2026/kandidat/ondrej-prostrednik/",
+    "/pezinok/2026/kandidat/pavel-alexy/",
+    "/pezinok/2026/kandidat/peter-halan/",
+    "/pezinok/2026/kandidat/roman-sipos/",
+    "/pezinok/2026/kandidat/tomas-pitonak/",
+    "/pezinok/2026/kandidat/tomas-tahotny/",
+    "/pezinok/2026/kandidat/zdeno-cech/"
+  ]
+}
