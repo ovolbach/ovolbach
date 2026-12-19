@@ -232,7 +232,93 @@
       ]
     }
   ],
-  "claims": [],
+  "claims": [
+    {
+      "id": "draft-ksk-kavecany-mayor-0-1-kosice-kavecany-verified-oath-2026",
+      "candidateId": "draft-ksk-kavecany-mayor-0-1",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Martin BALČÍK zložil 12. novembra 2026 sľub starostu."
+      },
+      "sourceIds": [
+        "kosice-kavecany-inaugural-oaths-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-12"
+    },
+    {
+      "id": "draft-ksk-kavecany-city-council-1-1-kosice-kavecany-verified-oath-2026",
+      "candidateId": "draft-ksk-kavecany-city-council-1-1",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Michal BRADOVKA zložil 12. novembra 2026 sľub poslanca miestneho zastupiteľstva."
+      },
+      "sourceIds": [
+        "kosice-kavecany-inaugural-oaths-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-12"
+    },
+    {
+      "id": "draft-ksk-kavecany-city-council-1-2-kosice-kavecany-verified-oath-2026",
+      "candidateId": "draft-ksk-kavecany-city-council-1-2",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Gabriel HUDÁK zložil 12. novembra 2026 sľub poslanca miestneho zastupiteľstva."
+      },
+      "sourceIds": [
+        "kosice-kavecany-inaugural-oaths-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-12"
+    },
+    {
+      "id": "draft-ksk-kavecany-city-council-1-3-kosice-kavecany-verified-oath-2026",
+      "candidateId": "draft-ksk-kavecany-city-council-1-3",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Ján ONDIRA zložil 12. novembra 2026 sľub poslanca miestneho zastupiteľstva."
+      },
+      "sourceIds": [
+        "kosice-kavecany-inaugural-oaths-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-12"
+    },
+    {
+      "id": "draft-ksk-kavecany-city-council-1-4-kosice-kavecany-verified-oath-2026",
+      "candidateId": "draft-ksk-kavecany-city-council-1-4",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Agáta ŠEMRÁKOVÁ zložila 12. novembra 2026 sľub poslankyne miestneho zastupiteľstva."
+      },
+      "sourceIds": [
+        "kosice-kavecany-inaugural-oaths-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-12"
+    }
+  ],
   "researchCoverage": [
     {
       "id": "coverage-draft-ksk-kavecany-mayor-0-1-basic",
@@ -299,6 +385,56 @@
         "finance-national-councillors-2026"
       ],
       "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "coverage-draft-ksk-kavecany-mayor-0-1-kosice-kavecany-verified-oath-2026",
+      "candidateId": "draft-ksk-kavecany-mayor-0-1",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-kavecany-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "coverage-draft-ksk-kavecany-city-council-1-1-kosice-kavecany-verified-oath-2026",
+      "candidateId": "draft-ksk-kavecany-city-council-1-1",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-kavecany-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "coverage-draft-ksk-kavecany-city-council-1-2-kosice-kavecany-verified-oath-2026",
+      "candidateId": "draft-ksk-kavecany-city-council-1-2",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-kavecany-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "coverage-draft-ksk-kavecany-city-council-1-3-kosice-kavecany-verified-oath-2026",
+      "candidateId": "draft-ksk-kavecany-city-council-1-3",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-kavecany-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "coverage-draft-ksk-kavecany-city-council-1-4-kosice-kavecany-verified-oath-2026",
+      "candidateId": "draft-ksk-kavecany-city-council-1-4",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-kavecany-inaugural-oaths-2026"
+      ]
     }
   ]
 }
