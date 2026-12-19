@@ -196,6 +196,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['bratislava', 31],
     ['kosice', 31],
     ['partizanske', 2],
+    ['krupina', 8],
   ];
   const releases = [
     { city: 'roznava', count: 1, receipt: 'roznava-2026-office-followup.json' },

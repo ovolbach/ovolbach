@@ -1,0 +1,160 @@
+{
+  "citySlug": "krupina",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 25,
+  "receiptDigests": {
+    "krupina-four-regional-history-2022.json": "92d996626b774a3c2075b6878eb5e012c83dc6a1d8664214b3527abc94f789c5",
+    "krupina-regional-substitutes-2022.json": "335557c77db0288347ea0d752396c7c24045f0c1c2c9d75ddfb1e72330769fcf",
+    "krupina-skopal-regional-election-2022.json": "bd3f2c2242a67ab1ac2d30ea33ae3207a684e80f55762d7e0a4c32584c93b171",
+    "krupina-skopal-regional-votes-2022.json": "f1c4b5c0f95e31812e7fadb556c382cb1b9dff1a7fa6cded7c01e1b4d968fd3a",
+    "krupina-three-regional-history-2017.json": "1962fd972c64dfa36c27aa6c36d5ab81e15a8d9ee7793e742cacb4c77f4917dd"
+  },
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-region-council-5-4-bbsk-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-region-council-5-4",
+      "category": "previous_elections",
+      "sourceIds": [
+        "krupina-bbsk-council-ballot-2022",
+        "statistics-2022-regional-election-results-wayback"
+      ],
+      "receipts": [
+        "krupina-skopal-regional-election-2022.json",
+        "krupina-skopal-regional-votes-2022.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-region-council-5-4-krupina-regional-election-2017",
+      "candidateId": "draft-national-banskobystricky-kraj-region-council-5-4",
+      "category": "previous_elections",
+      "sourceIds": [
+        "krupina-history-2017-regional-elected"
+      ],
+      "receipts": [
+        "krupina-three-regional-history-2017.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-radoslav-vazan-krupina-regional-election-2017",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-radoslav-vazan",
+      "category": "previous_elections",
+      "sourceIds": [
+        "krupina-history-2017-regional-elected"
+      ],
+      "receipts": [
+        "krupina-three-regional-history-2017.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-4-krupina-regional-election-2017",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-4",
+      "category": "previous_elections",
+      "sourceIds": [
+        "krupina-history-2017-regional-votes",
+        "krupina-history-2017-regional-substitutes"
+      ],
+      "receipts": [
+        "krupina-three-regional-history-2017.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-radoslav-vazan-krupina-regional-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-radoslav-vazan",
+      "category": "previous_elections",
+      "sourceIds": [
+        "krupina-bbsk-council-ballot-2022",
+        "statistics-2022-regional-election-results-wayback"
+      ],
+      "receipts": [
+        "krupina-four-regional-history-2022.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-10-krupina-regional-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-10",
+      "category": "previous_elections",
+      "sourceIds": [
+        "krupina-bbsk-council-ballot-2022",
+        "statistics-2022-regional-election-results-wayback"
+      ],
+      "receipts": [
+        "krupina-four-regional-history-2022.json",
+        "krupina-regional-substitutes-2022.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-14-krupina-regional-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-14",
+      "category": "previous_elections",
+      "sourceIds": [
+        "krupina-bbsk-council-ballot-2022",
+        "statistics-2022-regional-election-results-wayback"
+      ],
+      "receipts": [
+        "krupina-four-regional-history-2022.json",
+        "krupina-regional-substitutes-2022.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-6-krupina-regional-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-6",
+      "category": "previous_elections",
+      "sourceIds": [
+        "krupina-bbsk-council-ballot-2022",
+        "statistics-2022-regional-election-results-wayback"
+      ],
+      "receipts": [
+        "krupina-four-regional-history-2022.json",
+        "krupina-regional-substitutes-2022.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "krupina-bbsk-council-ballot-2022",
+      "status": 200,
+      "sha256": "ba090d17aab0ef9f84bdc6decb08f1345aa17e9562b8cc8e3f9b46563179f106"
+    },
+    {
+      "id": "krupina-history-2017-regional-elected",
+      "status": 200,
+      "sha256": "b862d75053e06a5eb93910507a57510ec472142ee0129e3b7f9648908460c14e"
+    },
+    {
+      "id": "krupina-history-2017-regional-substitutes",
+      "status": 200,
+      "sha256": "a892ed3a813bf54d8fa2940e512ed330bfe094fb54e28ceae528d00bc3e6e798"
+    },
+    {
+      "id": "krupina-history-2017-regional-votes",
+      "status": 200,
+      "sha256": "8ac6c54ca94e6fb489e70618bff2c95f4bbdc2dba2a5d8ac5d3e66d5f84e0852"
+    },
+    {
+      "id": "statistics-2022-regional-election-results-wayback",
+      "status": 200,
+      "sha256": "f39b7c5d8262a00f94bb2d0c718a566fb8c02af3f45feb9699ce3b2fc4cccc7a"
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-national-banskobystricky-kraj-krupina-peter-vician-krupina-regional-election-2022",
+      "category": "previous_elections",
+      "reason": "Nedostupný rozhodujúci oficiálny zdroj s hlasmi a výsledkom."
+    }
+  ],
+  "profiles": [
+    "/banskobystricky-kraj/2026/kandidat/maros-skopal/",
+    "/banskobystricky-kraj/2026/kandidat/radoslav-vazan/",
+    "/krupina/2026/kandidat/adrian-macko/",
+    "/krupina/2026/kandidat/jozef-krilek/",
+    "/krupina/2026/kandidat/olga-buryova/",
+    "/krupina/2026/kandidat/peter-filus/"
+  ]
+}
