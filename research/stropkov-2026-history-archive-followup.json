@@ -1,0 +1,44 @@
+{
+  "citySlug": "stropkov",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 55,
+  "receiptDigests": {
+    "three-cities-additional-2018-elections.json": "d14e5d87fe412474ed9c0dfc2647fba7690edf5f77b0a4e67b0c839b697e1fb5"
+  },
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-stropkov-city-council-1-42-city-election-2018",
+      "candidateId": "draft-national-presovsky-kraj-stropkov-city-council-1-42",
+      "category": "previous_elections",
+      "sourceIds": [
+        "stropkov-history-2018-municipal-chronicle",
+        "stropkov-history-2018-sita"
+      ],
+      "receipts": [
+        "three-cities-additional-2018-elections.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "stropkov-history-2018-municipal-chronicle",
+      "status": 200,
+      "sha256": "cbf62789cd1d0a52d1a187cfe8e5d19c45b37d38086097af48a3a0b9922649d5"
+    },
+    {
+      "id": "stropkov-history-2018-sita",
+      "status": 200,
+      "sha256": "2966a9271fa5bccde0495f7cb1a87c6d8f2b2ad32af6a5339c3ba6d38cd76a62"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/stropkov/2026/kandidat/jana-slivkova/"
+  ]
+}
