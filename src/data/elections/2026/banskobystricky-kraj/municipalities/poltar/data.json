@@ -698,6 +698,529 @@
       ]
     }
   ],
-  "claims": [],
-  "researchCoverage": []
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-24-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-24",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Poltár, obvod č. 1: 625 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "poltar-city-council-registration-2022",
+        "poltar-city-inaugural-minutes-2022",
+        "poltar-city-election-results-2022"
+      ],
+      "checkedAt": "2026-12-12",
+      "election": {
+        "contestId": "2022-poltar-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-27-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-27",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Poltár, obvod č. 1: 565 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "poltar-city-council-registration-2022",
+        "poltar-city-inaugural-minutes-2022",
+        "poltar-city-election-results-2022"
+      ],
+      "checkedAt": "2026-12-12",
+      "election": {
+        "contestId": "oso-council-poltar-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-30-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-30",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Poltár, obvod č. 3: 48 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "poltar-city-council-registration-2022",
+        "poltar-city-inaugural-minutes-2022",
+        "poltar-city-election-results-2022"
+      ],
+      "checkedAt": "2026-12-12",
+      "election": {
+        "contestId": "oso-council-poltar-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-2-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-2",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Poltár, obvod č. 1: 510 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "poltar-city-council-registration-2022",
+        "poltar-city-inaugural-minutes-2022",
+        "poltar-city-election-results-2022"
+      ],
+      "checkedAt": "2026-12-12",
+      "election": {
+        "contestId": "oso-council-poltar-2022",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-11-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-11",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Poltár, obvod č. 1: 475 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "poltar-city-council-registration-2022",
+        "poltar-city-inaugural-minutes-2022",
+        "poltar-city-election-results-2022"
+      ],
+      "checkedAt": "2026-12-12",
+      "election": {
+        "contestId": "oso-council-poltar-2022",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-8-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-8",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Poltár, obvod č. 1: 385 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "poltar-city-council-registration-2022",
+        "poltar-city-inaugural-minutes-2022",
+        "poltar-city-election-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-poltar-2022",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-12-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-12",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Poltár, obvod č. 1: 323 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "poltar-city-council-registration-2022",
+        "poltar-city-inaugural-minutes-2022",
+        "poltar-city-election-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-poltar-2022",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-29-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-29",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Poltár, obvod č. 1: 593 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "poltar-city-council-registration-2022",
+        "poltar-city-inaugural-minutes-2022",
+        "poltar-city-election-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-poltar-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-26-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-26",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Poltár, obvod č. 1: 710 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "poltar-city-council-registration-2022",
+        "poltar-city-inaugural-minutes-2022",
+        "poltar-city-election-results-2022"
+      ],
+      "checkedAt": "2026-12-12",
+      "election": {
+        "contestId": "oso-council-poltar-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-24-poltar-meeting-2024-06-20",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-24",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Účasť na hlasovaní mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Zápisnica Mestského zastupiteľstva v Poltári z 20. júna 2024 uvádza medzi hlasujúcimi poslancami: Zdenko Račko."
+      },
+      "period": "2024-06-20",
+      "sourceIds": [
+        "poltar-council-minutes-2024-06-20",
+        "poltar-city-council-registration-2022",
+        "poltar-city-inaugural-minutes-2022"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-26-poltar-meeting-2024-06-20",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-26",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Účasť na hlasovaní mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Zápisnica Mestského zastupiteľstva v Poltári z 20. júna 2024 uvádza medzi hlasujúcimi poslancami: Ján Skýpala."
+      },
+      "period": "2024-06-20",
+      "sourceIds": [
+        "poltar-council-minutes-2024-06-20",
+        "poltar-city-council-registration-2022",
+        "poltar-city-inaugural-minutes-2022"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-27-poltar-meeting-2024-06-20",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-27",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Účasť na hlasovaní mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Zápisnica Mestského zastupiteľstva v Poltári z 20. júna 2024 uvádza medzi hlasujúcimi poslancami: Lenka Sojková."
+      },
+      "period": "2024-06-20",
+      "sourceIds": [
+        "poltar-council-minutes-2024-06-20",
+        "poltar-city-council-registration-2022",
+        "poltar-city-inaugural-minutes-2022"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-30-poltar-meeting-2024-06-20",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-30",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Účasť na hlasovaní mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Zápisnica Mestského zastupiteľstva v Poltári z 20. júna 2024 uvádza medzi hlasujúcimi poslancami: Anna Turoňová."
+      },
+      "period": "2024-06-20",
+      "sourceIds": [
+        "poltar-council-minutes-2024-06-20",
+        "poltar-city-council-registration-2022",
+        "poltar-city-inaugural-minutes-2022"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-14-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-14",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Poltár, obvod č. 1: 591 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "poltar-city-council-registration-2022",
+        "poltar-city-inaugural-minutes-2022",
+        "poltar-city-election-results-2022",
+        "poltar-council-roster-2026",
+        "poltar-council-minutes-2024-11",
+        "malinec-school-plan-2024-2025"
+      ],
+      "checkedAt": "2026-12-12",
+      "election": {
+        "contestId": "oso-council-poltar-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-14-poltar-meeting-2024-11-21",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-14",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Účasť na zasadnutí mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Zápisnica Mestského zastupiteľstva v Poltári z 21. novembra 2024 uvádza Vlastu Kojnokovú medzi prítomnými poslancami."
+      },
+      "period": "2024-11-21",
+      "sourceIds": [
+        "poltar-council-minutes-2024-11",
+        "poltar-council-roster-2026",
+        "malinec-school-plan-2024-2025"
+      ],
+      "checkedAt": "2026-12-12"
+    }
+  ],
+  "researchCoverage": [
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-poltar-city-council-1-24-previous_elections",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-24",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "poltar-city-council-registration-2022",
+        "poltar-city-inaugural-minutes-2022",
+        "poltar-city-election-results-2022"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-poltar-city-council-1-27-previous_elections",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-27",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "poltar-city-council-registration-2022",
+        "poltar-city-inaugural-minutes-2022",
+        "poltar-city-election-results-2022"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-poltar-city-council-1-30-previous_elections",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-30",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "poltar-city-council-registration-2022",
+        "poltar-city-inaugural-minutes-2022",
+        "poltar-city-election-results-2022"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-poltar-city-council-1-2-previous_elections",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-2",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "poltar-city-council-registration-2022",
+        "poltar-city-inaugural-minutes-2022",
+        "poltar-city-election-results-2022"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-poltar-city-council-1-11-previous_elections",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-11",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "poltar-city-council-registration-2022",
+        "poltar-city-inaugural-minutes-2022",
+        "poltar-city-election-results-2022"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-poltar-city-council-1-8-previous_elections",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-8",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "poltar-city-council-registration-2022",
+        "poltar-city-inaugural-minutes-2022",
+        "poltar-city-election-results-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-poltar-city-council-1-12-previous_elections",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-12",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "poltar-city-council-registration-2022",
+        "poltar-city-inaugural-minutes-2022",
+        "poltar-city-election-results-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-poltar-city-council-1-29-previous_elections",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-29",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "poltar-city-council-registration-2022",
+        "poltar-city-inaugural-minutes-2022",
+        "poltar-city-election-results-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-poltar-city-council-1-26-previous_elections",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-26",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "poltar-city-council-registration-2022",
+        "poltar-city-inaugural-minutes-2022",
+        "poltar-city-election-results-2022"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-poltar-city-council-1-24-public_office",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-24",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "poltar-council-minutes-2024-06-20",
+        "poltar-city-council-registration-2022",
+        "poltar-city-inaugural-minutes-2022"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-poltar-city-council-1-26-public_office",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-26",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "poltar-council-minutes-2024-06-20",
+        "poltar-city-council-registration-2022",
+        "poltar-city-inaugural-minutes-2022"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-poltar-city-council-1-27-public_office",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-27",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "poltar-council-minutes-2024-06-20",
+        "poltar-city-council-registration-2022",
+        "poltar-city-inaugural-minutes-2022"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-poltar-city-council-1-30-public_office",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-30",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "poltar-council-minutes-2024-06-20",
+        "poltar-city-council-registration-2022",
+        "poltar-city-inaugural-minutes-2022"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-poltar-city-council-1-14-previous_elections",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-14",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "poltar-city-council-registration-2022",
+        "poltar-city-inaugural-minutes-2022",
+        "poltar-city-election-results-2022",
+        "poltar-council-roster-2026",
+        "poltar-council-minutes-2024-11",
+        "malinec-school-plan-2024-2025"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-poltar-city-council-1-14-public_office",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-14",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "poltar-council-minutes-2024-11",
+        "poltar-council-roster-2026",
+        "malinec-school-plan-2024-2025"
+      ],
+      "checkedAt": "2026-12-12"
+    }
+  ]
 }
