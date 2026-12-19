@@ -346,7 +346,25 @@
       ]
     }
   ],
-  "claims": [],
+  "claims": [
+    {
+      "id": "draft-ksk-lunik-ix-mayor-0-1-local-office-2026",
+      "candidateId": "draft-ksk-lunik-ix-mayor-0-1",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Verejná funkcia"
+      },
+      "text": {
+        "sk": "Mestská časť Košice – Luník IX uvádzala v decembri 2026 ako svojho starostu Marcela Šaňu."
+      },
+      "sourceIds": [
+        "kosice-lunik-ix-mayor-office"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-12"
+    }
+  ],
   "researchCoverage": [
     {
       "id": "coverage-draft-ksk-lunik-ix-mayor-0-1-basic",
@@ -457,6 +475,16 @@
         "finance-national-councillors-2026"
       ],
       "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "coverage-draft-ksk-lunik-ix-mayor-0-1-local-office-2026",
+      "candidateId": "draft-ksk-lunik-ix-mayor-0-1",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-lunik-ix-mayor-office"
+      ]
     }
   ]
 }

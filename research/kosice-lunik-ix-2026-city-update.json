@@ -1,0 +1,33 @@
+{
+  "citySlug": "kosice-lunik-ix",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "public_office"
+  ],
+  "municipalCandidates": 10,
+  "method": "Nezávislá kontrola verejných uznesení, zápisníc a očitých správ o zložení sľubu. Identita bola priradená ku kandidátovi podľa konkrétnej kandidatúry a obvodu.",
+  "sources": [
+    {
+      "id": "kosice-lunik-ix-mayor-office",
+      "status": 200,
+      "originalReviewLog": "82338"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-ksk-lunik-ix-mayor-0-1-local-office-2026",
+      "candidateId": "draft-ksk-lunik-ix-mayor-0-1",
+      "category": "public_office",
+      "municipalCandidacyId": "draft-ksk-lunik-ix-mayor-0-1",
+      "sourceIds": [
+        "kosice-lunik-ix-mayor-office"
+      ]
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/kosice-lunik-ix/2026/kandidat/marcel-sana/"
+  ]
+}
