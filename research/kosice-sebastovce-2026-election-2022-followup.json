@@ -1,0 +1,48 @@
+{
+  "citySlug": "kosice-sebastovce",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Pôvodná správa volebnej komisie v oficiálnom občasníku a registračná listina 2026 overené samostatne; historický výsledok a totožnosť navyše preveril nezávislý druhý kontrolór.",
+  "municipalCandidates": 6,
+  "claims": [
+    {
+      "id": "draft-ksk-sebastovce-mayor-0-1-local-mayor-election-2022",
+      "candidateId": "draft-ksk-sebastovce-mayor-0-1",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-sebastovce-official-results-news-2022",
+        "draft-kosice-sebastovce-mayor-roster-2026"
+      ],
+      "reviewedEvidence": "Oficiálna správa volebnej komisie z roku 2022 uvádza Moniku Puzderovú ako zvolenú s 210 platnými hlasmi. Oficiálna registrácia kandidátov 2026 uvádza rovnaké meno, mestskú časť a povolanie starostka; bola vizuálne prečítaná zo skenu. Totožnosť je založená na zhode mena, lokality a funkcie.",
+      "independentReview": {
+        "checkedAt": "2026-12-19",
+        "finding": "Nezávisle overené zvolenie a 210 hlasov podľa občasníka mestskej časti a oficiálnej správy mesta Košice; kandidatúru a identitu pre rok 2026 potvrdzujú porovnateľné volebné profily.",
+        "sources": [
+          "https://www.impoinfo.com/upload_news/772.pdf#page=2",
+          "https://e1.kosice.sk/clanok/kosickym-primatorom-zostava-jaroslav-polacek-svoj-mandat-obhajilo-aj-17-starostov",
+          "https://www.chcemvolit.sk/vysledky/2026/obec/kosice-sebastovce-599786",
+          "https://hnonline.sk/volby2026/komunalne-volby-2026/96308804-komunalne-volby-2026-kosice-sebastovce-kompletny-zoznam-kandidatov-na-primatora-a-poslancov"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "kosice-sebastovce-official-results-news-2022",
+      "status": 200
+    },
+    {
+      "id": "draft-kosice-sebastovce-mayor-roster-2026",
+      "status": 200,
+      "observation": "Sken vizuálne overený; textová extrakcia bola prázdna."
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/kosice-sebastovce/2026/kandidat/monika-puzderova/"
+  ]
+}
