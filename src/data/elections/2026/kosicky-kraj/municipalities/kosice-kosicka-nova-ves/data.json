@@ -328,6 +328,29 @@
       ],
       "checkedAt": "2026-12-19",
       "period": "2026-11-19"
+    },
+    {
+      "id": "draft-ksk-kosicka-nova-ves-city-council-1-8-local-council-election-2022",
+      "candidateId": "draft-ksk-kosicka-nova-ves-city-council-1-8",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Košice - Košická Nová Ves, obvod č. 1: 567 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-kosice-kosicka-nova-ves-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
     }
   ],
   "researchCoverage": [
@@ -395,6 +418,17 @@
       "sourceIds": [
         "kosice-constituent-oaths-nov19-tasr-2026"
       ]
+    },
+    {
+      "id": "coverage-draft-ksk-kosicka-nova-ves-city-council-1-8-previous_elections",
+      "candidateId": "draft-ksk-kosicka-nova-ves-city-council-1-8",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19"
     }
   ]
 }
