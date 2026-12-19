@@ -1348,6 +1348,28 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-adrian-kalinak-regional-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-adrian-kalinak",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Krajské voľby 2022"
+      },
+      "text": {
+        "sk": "Voľby do zastupiteľstva Prešovského samosprávneho kraja 2022, obvod č. 5: 2066 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "medzilaborce-history-2022-regional-commission"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-psk-region-council-5",
+        "office": "regional_council",
+        "outcome": "elected"
+      }
     }
   ],
   "researchCoverage": [
@@ -1553,6 +1575,16 @@
         "medzilaborce-municipal-council-roster-2022-print",
         "medzilaborce-history-2022-election-result",
         "medzilaborce-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-medzilaborce-adrian-kalinak-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-adrian-kalinak",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "medzilaborce-history-2022-regional-commission"
       ],
       "checkedAt": "2026-12-19"
     }

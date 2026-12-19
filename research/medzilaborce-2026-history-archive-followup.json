@@ -1,0 +1,38 @@
+{
+  "citySlug": "medzilaborce",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 47,
+  "receiptDigests": {
+    "presovsky-kraj-kalinak-declaration-and-election.json": "05f01e7802ca4d51a0725c45a8134e2af1e5f952c8122e97e937e7de1f4751bc"
+  },
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-adrian-kalinak-regional-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-adrian-kalinak",
+      "category": "previous_elections",
+      "sourceIds": [
+        "medzilaborce-history-2022-regional-commission"
+      ],
+      "receipts": [
+        "presovsky-kraj-kalinak-declaration-and-election.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "medzilaborce-history-2022-regional-commission",
+      "status": 200,
+      "sha256": "401b979e712ccc6ccd06fd449a3bd8bde254658fdd0e448a261ec9b725870464"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/medzilaborce/2026/kandidat/adrian-kalinak/"
+  ]
+}
