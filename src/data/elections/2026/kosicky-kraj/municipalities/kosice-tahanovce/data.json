@@ -396,7 +396,25 @@
       ]
     }
   ],
-  "claims": [],
+  "claims": [
+    {
+      "id": "draft-ksk-tahanovce-mayor-0-3-local-oath-2026",
+      "candidateId": "draft-ksk-kosice-tahanovce-ladislav-strojny",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Ladislav Strojný zložil 23. novembra 2026 sľub starostu."
+      },
+      "sourceIds": [
+        "kosice-constituent-oaths-nov23-tasr-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-23"
+    }
+  ],
   "researchCoverage": [
     {
       "id": "coverage-draft-ksk-tahanovce-mayor-0-2-basic",
@@ -500,6 +518,16 @@
         "statistics-2026-municipal-registration-archive"
       ],
       "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "coverage-draft-ksk-tahanovce-mayor-0-3-local-oath-2026",
+      "candidateId": "draft-ksk-kosice-tahanovce-ladislav-strojny",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-constituent-oaths-nov23-tasr-2026"
+      ]
     }
   ]
 }
