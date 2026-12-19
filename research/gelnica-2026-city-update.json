@@ -1,0 +1,263 @@
+{
+  "citySlug": "gelnica",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 45,
+  "method": "Schválené tvrdenia sú priradené k aktuálnym kandidátom podľa ID a kontrolované proti pôvodným dokladom o totožnosti. Nedostupné tabuľky boli nahradené iba dokladmi, ktoré podporujú zaznamenané tvrdenie.",
+  "receiptDigests": {
+    "gelnica-inaugural-oaths-2026.json": "d9af414221f6e73a36571d893b6c63b4fc68b4ea7a4d43a7cb2ca9c8e148d5ed"
+  },
+  "sources": [
+    {
+      "id": "gelnica-inaugural-oaths-2026",
+      "status": 200,
+      "sha256": "5101151adbc650b4b9507e65665da52778c08f4f7a5adca06aa30aeafb72ddd8"
+    },
+    {
+      "id": "gelnica-municipal-candidates-2026",
+      "status": 200,
+      "sha256": "a7b472534ad1728528f6ec800967bd61a37a0f490db7135da38afd60ae3496b7"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-city-council-1-4-inaugural-gelnica-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-1-4",
+      "category": "public_office",
+      "receipts": [
+        "gelnica-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "gelnica-inaugural-oaths-2026",
+        "gelnica-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-city-council-1-5-inaugural-gelnica-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-1-5",
+      "category": "public_office",
+      "receipts": [
+        "gelnica-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "gelnica-inaugural-oaths-2026",
+        "gelnica-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-city-council-1-9-inaugural-gelnica-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-1-9",
+      "category": "public_office",
+      "receipts": [
+        "gelnica-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "gelnica-inaugural-oaths-2026",
+        "gelnica-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-city-council-2-1-inaugural-gelnica-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-2-1",
+      "category": "public_office",
+      "receipts": [
+        "gelnica-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "gelnica-inaugural-oaths-2026",
+        "gelnica-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-city-council-3-3-inaugural-gelnica-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-3-3",
+      "category": "public_office",
+      "receipts": [
+        "gelnica-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "gelnica-inaugural-oaths-2026",
+        "gelnica-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-city-council-3-7-inaugural-gelnica-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-3-7",
+      "category": "public_office",
+      "receipts": [
+        "gelnica-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "gelnica-inaugural-oaths-2026",
+        "gelnica-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-city-council-4-4-inaugural-gelnica-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-4-4",
+      "category": "public_office",
+      "receipts": [
+        "gelnica-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "gelnica-inaugural-oaths-2026",
+        "gelnica-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-city-council-4-5-inaugural-gelnica-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-4-5",
+      "category": "public_office",
+      "receipts": [
+        "gelnica-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "gelnica-inaugural-oaths-2026",
+        "gelnica-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-city-council-4-7-inaugural-gelnica-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-4-7",
+      "category": "public_office",
+      "receipts": [
+        "gelnica-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "gelnica-inaugural-oaths-2026",
+        "gelnica-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-city-council-5-1-inaugural-gelnica-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-5-1",
+      "category": "public_office",
+      "receipts": [
+        "gelnica-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "gelnica-inaugural-oaths-2026",
+        "gelnica-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-city-council-5-2-inaugural-gelnica-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-5-2",
+      "category": "public_office",
+      "receipts": [
+        "gelnica-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "gelnica-inaugural-oaths-2026",
+        "gelnica-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-city-council-5-5-inaugural-gelnica-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-5-5",
+      "category": "public_office",
+      "receipts": [
+        "gelnica-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "gelnica-inaugural-oaths-2026",
+        "gelnica-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-city-council-6-2-inaugural-gelnica-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-6-2",
+      "category": "public_office",
+      "receipts": [
+        "gelnica-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "gelnica-inaugural-oaths-2026",
+        "gelnica-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-mayor-0-1-inaugural-gelnica-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-mayor-0-1",
+      "category": "public_office",
+      "receipts": [
+        "gelnica-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "gelnica-inaugural-oaths-2026",
+        "gelnica-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-mayor-0-3-inaugural-gelnica-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-mayor-0-3",
+      "category": "public_office",
+      "receipts": [
+        "gelnica-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "gelnica-inaugural-oaths-2026",
+        "gelnica-municipal-candidates-2026"
+      ]
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-national-kosicky-kraj-gelnica-city-council-4-1-strict-history-2022-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-gelnica-city-council-4-6-strict-history-2022-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-gelnica-city-council-1-13-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-gelnica-city-council-3-6-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-gelnica-city-council-3-3-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-gelnica-city-council-5-5-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-gelnica-city-council-1-2-district-seat-history-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    }
+  ],
+  "profiles": [
+    "/gelnica/2026/kandidat/dusan-tomasko/",
+    "/gelnica/2026/kandidat/gabriela-oravcova-1/",
+    "/gelnica/2026/kandidat/gabriela-oravcova-2/",
+    "/gelnica/2026/kandidat/henrieta-mihalikova/",
+    "/gelnica/2026/kandidat/igor-hutka/",
+    "/gelnica/2026/kandidat/jaroslav-koval/",
+    "/gelnica/2026/kandidat/jaroslav-rendos/",
+    "/gelnica/2026/kandidat/jozef-huzvar/",
+    "/gelnica/2026/kandidat/ladislav-gross/",
+    "/gelnica/2026/kandidat/lydia-leskova/",
+    "/gelnica/2026/kandidat/martin-macejko/",
+    "/gelnica/2026/kandidat/radoslav-kuraj/",
+    "/gelnica/2026/kandidat/stanislava-hunyadiova/",
+    "/gelnica/2026/kandidat/tomas-gross/",
+    "/gelnica/2026/kandidat/vladimir-varga/"
+  ]
+}
