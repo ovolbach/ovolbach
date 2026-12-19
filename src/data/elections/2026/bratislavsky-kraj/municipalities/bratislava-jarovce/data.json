@@ -271,7 +271,74 @@
       ]
     }
   ],
-  "claims": [],
+  "claims": [
+    {
+      "id": "draft-bsk-jarovce-city-council-1-2-2022-compatible-occupation-elected",
+      "candidateId": "draft-bsk-jarovce-city-council-1-2",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Jarovce, obvod č. 1: 749 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "jarovce-results-2022-topky"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-jarovce-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-bsk-jarovce-city-council-1-6-2022-compatible-occupation-elected",
+      "candidateId": "draft-bsk-jarovce-city-council-1-6",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Jarovce, obvod č. 1: 675 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "jarovce-results-2022-topky"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-jarovce-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-bsk-jarovce-city-council-1-3-2022-compatible-occupation-elected",
+      "candidateId": "draft-bsk-jarovce-city-council-1-3",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Jarovce, obvod č. 1: 608 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "jarovce-results-2022-topky"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-jarovce-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    }
+  ],
   "researchCoverage": [
     {
       "id": "coverage-draft-bsk-jarovce-mayor-0-1-basic",
@@ -360,6 +427,36 @@
         "statistics-2026-bratislava-jarovce-city-council-candidates"
       ],
       "checkedAt": "2026-12-11"
+    },
+    {
+      "id": "coverage-draft-bsk-jarovce-city-council-1-2-2022-compatible-occupation-elected",
+      "candidateId": "draft-bsk-jarovce-city-council-1-2",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "jarovce-results-2022-topky"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-jarovce-city-council-1-6-2022-compatible-occupation-elected",
+      "candidateId": "draft-bsk-jarovce-city-council-1-6",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "jarovce-results-2022-topky"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-jarovce-city-council-1-3-2022-compatible-occupation-elected",
+      "candidateId": "draft-bsk-jarovce-city-council-1-3",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "jarovce-results-2022-topky"
+      ]
     }
   ]
 }
