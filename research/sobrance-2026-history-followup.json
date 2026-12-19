@@ -1,0 +1,123 @@
+{
+  "citySlug": "sobrance",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 44,
+  "receiptDigests": {
+    "national-2022-single-substitute-results.json": "dca8b1989eeec43381665cd12744e94008a5099f7569ed56b6686ce862487232",
+    "national-2026-strict-2022-election-reconciliation.json": "c1176cf61bfe8be9a8857125f90fda0acd0b543c997ba63954c625f5d08b0573"
+  },
+  "claims": [
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-city-council-3-6-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-city-council-3-6",
+      "category": "previous_elections",
+      "sourceIds": [
+        "sobrance-council-registration-2022",
+        "sobrance-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-city-council-2-1-local-council-election-2022",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-city-council-2-1",
+      "category": "previous_elections",
+      "sourceIds": [
+        "sobrance-council-registration-2022",
+        "sobrance-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-city-council-2-3-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-city-council-2-3",
+      "category": "previous_elections",
+      "sourceIds": [
+        "sobrance-council-registration-2022",
+        "sobrance-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-city-council-4-2-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-city-council-4-2",
+      "category": "previous_elections",
+      "sourceIds": [
+        "sobrance-council-registration-2022",
+        "sobrance-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-city-council-4-4-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-city-council-4-4",
+      "category": "previous_elections",
+      "sourceIds": [
+        "sobrance-council-registration-2022",
+        "sobrance-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-city-council-2-4-changed-nomination-history-2022",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-city-council-2-4",
+      "category": "previous_elections",
+      "sourceIds": [
+        "sobrance-council-registration-2022",
+        "sobrance-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-city-council-2-2-changed-nomination-history-2022",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-city-council-2-2",
+      "category": "previous_elections",
+      "sourceIds": [
+        "sobrance-council-registration-2022",
+        "sobrance-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sobrance-council-registration-2022",
+      "status": 200,
+      "sha256": "3d928311e54bd506df9d0b17a0ecc846b8ace1b7923a9e54013127623a006e46"
+    },
+    {
+      "id": "sobrance-election-protocol-2022",
+      "status": 200,
+      "sha256": "15e651cc4188f5fd31a498123f05d9ba9dbd12079637fbca37e96c2b0acf07cb"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/sobrance/2026/kandidat/boris-hrebenak/",
+    "/sobrance/2026/kandidat/juraj-belan/",
+    "/sobrance/2026/kandidat/livia-busova/",
+    "/sobrance/2026/kandidat/peter-curpakovic/",
+    "/sobrance/2026/kandidat/petronela-cergetova/",
+    "/sobrance/2026/kandidat/stefan-dzurina/",
+    "/sobrance/2026/kandidat/zdenko-kondik/"
+  ]
+}
