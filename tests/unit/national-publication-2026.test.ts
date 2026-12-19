@@ -199,6 +199,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['krupina', 8],
   ];
   const releases = [
+    { city: 'kosice-polov', count: 2, receipt: 'kosice-polov-2026-borough-reviewed-followup.json' },
     { city: 'kosice-peres', count: 1, receipt: 'kosice-peres-2026-borough-reviewed-followup.json' },
     { city: 'kosice-nad-jazerom', count: 4, receipt: 'kosice-nad-jazerom-2026-borough-reviewed-followup.json' },
     { city: 'kosice-myslava', count: 1, receipt: 'kosice-myslava-2026-borough-reviewed-followup.json' },
