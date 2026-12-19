@@ -197,6 +197,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['kosice', 31],
   ];
   const releases = [
+    { city: 'banska-stiavnica', count: 2, receipt: 'banska-stiavnica-2026-history-2018-followup.json' },
     ...[...cityUpdates].map(([city, count]) => ({ city, count, receipt: `${city}-2026-city-update.json` })),
     ...historyFollowups.map(([city, count]) => ({ city, count, receipt: `${city}-2026-history-followup.json` })),
   ];

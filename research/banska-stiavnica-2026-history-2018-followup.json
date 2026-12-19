@@ -1,0 +1,58 @@
+{
+  "citySlug": "banska-stiavnica",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 55,
+  "receiptDigests": {
+    "banska-stiavnica-bacik-2018-election.json": "4dec86871bf6ac0e7ff0ee3003acc7ddd4254b03d44f4a7f3fcaa2058c7b5811",
+    "banska-stiavnica-micura-2018-election.json": "decb44fea048496e48e54279631829f46571193c6ec16d689daf0cf828e29631"
+  },
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-2-history-2018-municipal_council",
+      "candidateId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-2",
+      "category": "previous_elections",
+      "sourceIds": [
+        "banska-stiavnica-history-2018-newspaper",
+        "banska-stiavnica-history-2018-chronicle"
+      ],
+      "receipts": [
+        "banska-stiavnica-bacik-2018-election.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-33-city-election-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-33",
+      "category": "previous_elections",
+      "sourceIds": [
+        "banska-stiavnica-history-2018-newspaper",
+        "banska-stiavnica-history-2018-chronicle"
+      ],
+      "receipts": [
+        "banska-stiavnica-micura-2018-election.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "banska-stiavnica-history-2018-chronicle",
+      "status": 200,
+      "sha256": "1b81726406fa16a61b9519dc0cebf18b572669aa70e3a34232b147670100cb66"
+    },
+    {
+      "id": "banska-stiavnica-history-2018-newspaper",
+      "status": 200,
+      "sha256": "00c0a54feb5a5dffb2c8e652387d343095218cfe82a05772f82dc1020c98a0b5"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/banska-stiavnica/2026/kandidat/pavel-bacik/",
+    "/banska-stiavnica/2026/kandidat/stefan-micura/"
+  ]
+}
