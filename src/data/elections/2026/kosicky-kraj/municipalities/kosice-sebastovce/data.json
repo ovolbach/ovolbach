@@ -223,7 +223,25 @@
       ]
     }
   ],
-  "claims": [],
+  "claims": [
+    {
+      "id": "draft-ksk-sebastovce-mayor-0-1-local-office-2026",
+      "candidateId": "draft-ksk-sebastovce-mayor-0-1",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Verejná funkcia"
+      },
+      "text": {
+        "sk": "V zmluve z 12. novembra 2026 je Monika Puzderová uvedená ako štatutárna zástupkyňa mestskej časti Košice – Šebastovce."
+      },
+      "sourceIds": [
+        "kosice-sebastovce-crz-contract-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-12"
+    }
+  ],
   "researchCoverage": [
     {
       "id": "coverage-draft-ksk-sebastovce-mayor-0-1-basic",
@@ -290,6 +308,16 @@
         "finance-national-councillors-2026"
       ],
       "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "coverage-draft-ksk-sebastovce-mayor-0-1-local-office-2026",
+      "candidateId": "draft-ksk-sebastovce-mayor-0-1",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-sebastovce-crz-contract-2026"
+      ]
     }
   ]
 }
