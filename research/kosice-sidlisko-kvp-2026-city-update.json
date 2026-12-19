@@ -1,0 +1,132 @@
+{
+  "citySlug": "kosice-sidlisko-kvp",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 33,
+  "method": "Schválené tvrdenia sú priradené k aktuálnym kandidátom podľa ID a kontrolované proti pôvodným dokladom o totožnosti. Nedostupné tabuľky boli nahradené iba dokladmi, ktoré podporujú zaznamenané tvrdenie.",
+  "receiptDigests": {
+    "kosice-kvp-2026-official-winners-reconciliation.json": "aecec52baef2390e61cc5ac97c099e64fdac0427442d77aea44c5e85e6edd247"
+  },
+  "sources": [
+    {
+      "id": "draft-kosice-sidlisko-kvp-mayor-2026",
+      "status": 200,
+      "sha256": "246bff31d9e8f87a01a114214b9fc0473feaf9bf313498370009c022a03c682e"
+    },
+    {
+      "id": "kosice-kvp-2026-election-results-notice",
+      "status": 200,
+      "sha256": "ba7ee8fc80dfbabe150b07f09ad21bbde15ca3f998f97e67fce773120c21b54d"
+    },
+    {
+      "id": "kosice-kvp-inaugural-resolutions-2026",
+      "status": 200,
+      "sha256": "ccee12d252932dc25743ec3a666fa8092ca97789522ec1febc685eb4a414d445"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-ksk-kosice-kvp-roman-matousek-kvp-mayor-oath-2026",
+      "candidateId": "draft-ksk-kosice-kvp-roman-matousek",
+      "category": "public_office",
+      "receipts": [
+        "kosice-kvp-2026-official-winners-reconciliation.json"
+      ],
+      "sourceIds": [
+        "kosice-kvp-inaugural-resolutions-2026",
+        "kosice-kvp-2026-election-results-notice",
+        "draft-kosice-sidlisko-kvp-mayor-2026"
+      ]
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-ksk-kosice-kvp-marian-horensky-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-ksk-city-council-6-25-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-kosice-kvp-zdeno-bartok-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-kosice-kvp-matej-kepic-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-kosice-kvp-iveta-adamcikova-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-kosice-kvp-marian-horensky-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-city-council-6-20-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-city-council-6-27-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-sidlisko-kvp-city-council-1-4-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-ksk-sidlisko-kvp-city-council-4-4-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-ksk-sidlisko-kvp-city-council-1-1-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-sidlisko-kvp-city-council-1-4-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-sidlisko-kvp-city-council-2-2-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-sidlisko-kvp-city-council-3-2-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-kosice-kvp-marian-koszoru-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-sidlisko-kvp-city-council-4-4-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    }
+  ],
+  "profiles": [
+    "/kosicky-kraj/2026/kandidat/roman-matousek/"
+  ]
+}

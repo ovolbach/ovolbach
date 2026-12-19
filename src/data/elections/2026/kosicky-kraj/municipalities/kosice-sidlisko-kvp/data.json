@@ -915,7 +915,27 @@
       ]
     }
   ],
-  "claims": [],
+  "claims": [
+    {
+      "id": "draft-ksk-kosice-kvp-roman-matousek-kvp-mayor-oath-2026",
+      "candidateId": "draft-ksk-kosice-kvp-roman-matousek",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu starostu"
+      },
+      "text": {
+        "sk": "Miestne zastupiteľstvo mestskej časti Košice - Sídlisko KVP konštatovalo, že Roman Matoušek zložil sľub starostu na zasadnutí 18. novembra 2026."
+      },
+      "period": "2026-11-18",
+      "sourceIds": [
+        "kosice-kvp-inaugural-resolutions-2026",
+        "kosice-kvp-2026-election-results-notice",
+        "draft-kosice-sidlisko-kvp-mayor-2026"
+      ],
+      "checkedAt": "2026-12-12"
+    }
+  ],
   "researchCoverage": [
     {
       "id": "coverage-draft-ksk-kosice-kvp-marian-koszoru-basic",
@@ -1050,6 +1070,18 @@
         "finance-national-councillors-2026"
       ],
       "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "coverage-draft-ksk-kosice-kvp-roman-matousek-public_office",
+      "candidateId": "draft-ksk-kosice-kvp-roman-matousek",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "kosice-kvp-inaugural-resolutions-2026",
+        "kosice-kvp-2026-election-results-notice",
+        "draft-kosice-sidlisko-kvp-mayor-2026"
+      ],
+      "checkedAt": "2026-12-12"
     }
   ]
 }
