@@ -1,0 +1,33 @@
+{
+  "citySlug": "kosice-nad-jazerom",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "public_office"
+  ],
+  "municipalCandidates": 51,
+  "method": "Nezávislá kontrola verejných uznesení, zápisníc a očitých správ o zložení sľubu. Identita bola priradená ku kandidátovi podľa konkrétnej kandidatúry a obvodu.",
+  "sources": [
+    {
+      "id": "kosice-constituent-oaths-nov23-tasr-2026",
+      "status": 200,
+      "originalReviewLog": "54409"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-ksk-nad-jazerom-mayor-0-4-local-oath-2026",
+      "candidateId": "draft-ksk-region-council-4-7",
+      "category": "public_office",
+      "municipalCandidacyId": "draft-ksk-nad-jazerom-mayor-0-4",
+      "sourceIds": [
+        "kosice-constituent-oaths-nov23-tasr-2026"
+      ]
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/kosicky-kraj/2026/kandidat/peter-cech/"
+  ]
+}

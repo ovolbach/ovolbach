@@ -1569,7 +1569,25 @@
       ]
     }
   ],
-  "claims": [],
+  "claims": [
+    {
+      "id": "draft-ksk-nad-jazerom-mayor-0-4-local-oath-2026",
+      "candidateId": "draft-ksk-region-council-4-7",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Peter Čech zložil 23. novembra 2026 sľub starostu."
+      },
+      "sourceIds": [
+        "kosice-constituent-oaths-nov23-tasr-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-23"
+    }
+  ],
   "researchCoverage": [
     {
       "id": "coverage-draft-ksk-kosice-nad-jazerom-richard-beli-basic",

@@ -127,6 +127,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['kosice-zapad', 1],
     ['kosice-myslava', 1],
     ['kosice-saca', 1],
+    ['kosice-nad-jazerom', 1],
   ]);
   for (const [city, claimCount] of cityUpdates) {
     const context = contexts.find((row) => row.citySlug === city)!;
