@@ -1,0 +1,816 @@
+{
+  "citySlug": "partizanske",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 37,
+  "method": "Schválené tvrdenia sú priradené k aktuálnym kandidátom podľa ID a kontrolované proti pôvodným dokladom o totožnosti. Nedostupné tabuľky boli nahradené iba dokladmi, ktoré podporujú zaznamenané tvrdenie.",
+  "receiptDigests": {
+    "national-2026-strict-2022-election-reconciliation.json": "c1176cf61bfe8be9a8857125f90fda0acd0b543c997ba63954c625f5d08b0573",
+    "partizanske-bozik-2022-election-office-overlay.json": "ddcd651cd4b96e5c8c17a361f07519a61dae6e9b58a39b3997f1a05c7a5f49b5",
+    "partizanske-grolmus-2018-history-and-2025-declaration.json": "994aba26c4214f814bad9042e5de600fd725fa452c1585d5d2e3458cc7a5d6e8",
+    "partizanske-marko-2018-election.json": "835571f2bb950566f8a7ba085154d4018374189315cfc03c02f9c522b653cc79",
+    "partizanske-seven-declarations-and-2022-results.json": "a4aa064543dd85b6d3ebd8a6c0e2d8fa959275a45242724bac04be84f047a7cf",
+    "partizanske-six-more-declarations-and-2022-results.json": "4c9cccdec30f3dc99b33258888f8fbd9668f82f856857feb82e8eb14f8780d44",
+    "partizanske-three-linked-history-and-declarations.json": "1464b02cc6d9de2622a2bfaf2ce3fa09602c4622f556bc8694a243f5234027a2",
+    "ten-cities-2022-local-election-results.json": "b8eb23fd1c65a77c862f6ac9268d7cb2638a31425d148b4d30384bca5fbd3c41",
+    "tsk-regional-inaugural-oaths-2026.json": "a346b6c99a84e9f6865c7da01f2facc0ae2328ee868cfc8665a1634c631cecdc"
+  },
+  "sources": [
+    {
+      "id": "partizanske-barborka-declaration-2025",
+      "status": 200,
+      "sha256": "11e6f62f1863e1c32d0aec347dfd2ec20e4994ab350c55765111b2e4daa6178e"
+    },
+    {
+      "id": "partizanske-beno-declaration-2025",
+      "status": 200,
+      "sha256": "836761b17a499dffa0e7618d6488de053cc237fa566985f8c4a15fbadcd48fad"
+    },
+    {
+      "id": "partizanske-bielesova-declaration-2025",
+      "status": 200,
+      "sha256": "d30b0dcee53ae098e63412f547fdd0c3fe3b2349620ef81350df89f0628191e2"
+    },
+    {
+      "id": "partizanske-city-council-minutes-2018",
+      "status": 200,
+      "sha256": "2e8da30f7624d812f64cfef3799d80b2b83d1e83767d23d684724cebe977cc1a"
+    },
+    {
+      "id": "partizanske-city-oath-december-2018",
+      "status": 200,
+      "sha256": "2b9feddeecb348ee060ff71771ee19c6452632004a7e4be81a5ed132a23a5ef8"
+    },
+    {
+      "id": "partizanske-council-candidates-2014",
+      "status": 200,
+      "sha256": "c917d4c1024de012a08b645bce95c498b1f661c716db81de5a22a232ae1f9096"
+    },
+    {
+      "id": "partizanske-council-candidates-2022",
+      "status": 200,
+      "sha256": "18da3b2186866c63f6f4cef76199009da4ad707646ec19dfba65dc9824748587"
+    },
+    {
+      "id": "partizanske-council-inaugural-minutes-2022",
+      "status": 200,
+      "sha256": "cdaef83d03cf17a3dcf0d4ae08d794ae160c119b62302ab1b0f813a2bc0bef90"
+    },
+    {
+      "id": "partizanske-durinova-declaration-2025",
+      "status": 200,
+      "sha256": "0bee50923bfaafb6770e20ef1caa7556393f239f3fe484a8d32c948ee342fea6"
+    },
+    {
+      "id": "partizanske-fiksel-city-minutes-2024",
+      "status": 200,
+      "sha256": "100816f221459eaed201c30e727689042e4c794b092824443522df6ec0f3849d"
+    },
+    {
+      "id": "partizanske-fiksel-declaration-2025",
+      "status": 200,
+      "sha256": "96c52c10094584bc674fdeec31e15b985a31609dc0adfeafde1185f49b632e9a"
+    },
+    {
+      "id": "partizanske-grolmus-declaration-2025",
+      "status": 200,
+      "sha256": "9e32f00cb373d49ad27307058edb94e476ec4dc0b91f591fa9c8952fdbc839a7"
+    },
+    {
+      "id": "partizanske-horvath-declaration-2025",
+      "status": 200,
+      "sha256": "d8548a52219810b59e55a7fc4e36ae7ccc1148fc624ced43f442f581820f53e7"
+    },
+    {
+      "id": "partizanske-karasek-declaration-2025",
+      "status": 200,
+      "sha256": "2ea916b1368e4da15f46f4c8f48484415633c63f94b2f2ba2d05afa68ac73b4a"
+    },
+    {
+      "id": "partizanske-kmet-declaration-2025",
+      "status": 200,
+      "sha256": "0918831ef150f04980dd28db89230a416895f749fee5af57657246a060c77420"
+    },
+    {
+      "id": "partizanske-mariani-declaration-2025",
+      "status": 200,
+      "sha256": "1f0bc849dd7b83feb667ebb431a9cb66d9891a02040341059e5a9b3bac924754"
+    },
+    {
+      "id": "partizanske-marko-declaration-2024",
+      "status": 200,
+      "sha256": "13f2ba27db888dffa60e988a4be4bfd42cddd60ce0409b349862c6576ce3c487"
+    },
+    {
+      "id": "partizanske-marko-declaration-2025",
+      "status": 200,
+      "sha256": "a701340ab348ef41870e14b635b5b009fb8840de5ebc852b1f36fdf9befd7fe1"
+    },
+    {
+      "id": "partizanske-mayor-roster-2022",
+      "status": 200,
+      "sha256": "1c4daede346e04debaaf2ce537c82ea673c3585924317dae87321c7778f964ae"
+    },
+    {
+      "id": "partizanske-merasicky-declaration-2025",
+      "status": 200,
+      "sha256": "496dded5652d21e22bee105e3510278784be4434f9496ae02df40fb79ad394d4"
+    },
+    {
+      "id": "partizanske-mik-declaration-2025",
+      "status": 200,
+      "sha256": "392cfb5c02648380200c37ebdf08f88d12ab7bf24a20793e3ac924f9ed0d79b2"
+    },
+    {
+      "id": "partizanske-trco-declaration-2025",
+      "status": 200,
+      "sha256": "910bad3e876452a48a7fcf2edfe71db57686882206dd2a5a7562e7d8af1d1a62"
+    },
+    {
+      "id": "partizanske-vavro-declaration-2025",
+      "status": 200,
+      "sha256": "8a38c5018eacf07f099e048b6fcb72ac2945f628cf00dafead60ece426e37136"
+    },
+    {
+      "id": "partizanske-veres-declaration-2025",
+      "status": 200,
+      "sha256": "18052a1dd51ea13a56d102445f203b8efef6152a9ab762c2c8d7353a2da63c91"
+    },
+    {
+      "id": "sita-partizanske-candidates-2018",
+      "status": 200,
+      "sha256": "60283d716da68bde7404e668da89ef3bdfe0fb071a398c93c6a9e85b6a76b354"
+    },
+    {
+      "id": "tsk-2026-results-index",
+      "status": 200,
+      "sha256": "8c2491b08bbe751b4d4ea9370ac89a19f105b0a0719e92fcf4d2ad30ff8e1a9c"
+    },
+    {
+      "id": "tsk-inaugural-attendance",
+      "status": 200,
+      "sha256": "431392450ea8285e94d5acdc57524b53766b0b004d87c4482f6f3313f00f6185"
+    },
+    {
+      "id": "tsk-inaugural-official-news",
+      "status": 200,
+      "sha256": "a7e29acf587d5ad844b772c283b864981cd7dad4f61a61fe9979a2810ad008f0"
+    },
+    {
+      "id": "tsk-inaugural-resolutions",
+      "status": 200,
+      "sha256": "05735ff474b331465ca3a765332c7fdf2295c0c8b0be265b89e93c7eec741b58"
+    },
+    {
+      "id": "tsk-inaugural-votes",
+      "status": 200,
+      "sha256": "a5d02691c321092a94d96754e5e7bdf68b73d708631a6897037b9bde2ca05578"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-partizanske-jozef-bozik-mayor-2022",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-jozef-bozik",
+      "category": "previous_elections",
+      "receipts": [
+        "partizanske-bozik-2022-election-office-overlay.json"
+      ],
+      "sourceIds": [
+        "partizanske-mayor-roster-2022",
+        "partizanske-council-inaugural-minutes-2022"
+      ]
+    },
+    {
+      "id": "draft-partizanske-jozef-bozik-mayor-oath-2022",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-jozef-bozik",
+      "category": "public_office",
+      "receipts": [
+        "partizanske-bozik-2022-election-office-overlay.json"
+      ],
+      "sourceIds": [
+        "partizanske-council-inaugural-minutes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-2-2-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-2-2",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "partizanske-marko-2018-election.json",
+        "partizanske-seven-declarations-and-2022-results.json"
+      ],
+      "sourceIds": [
+        "partizanske-council-candidates-2022",
+        "partizanske-council-inaugural-minutes-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-4-1-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-4-1",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "partizanske-grolmus-2018-history-and-2025-declaration.json"
+      ],
+      "sourceIds": [
+        "partizanske-council-candidates-2022",
+        "partizanske-council-inaugural-minutes-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-2-1-local-council-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-2-1",
+      "category": "previous_elections",
+      "receipts": [
+        "partizanske-seven-declarations-and-2022-results.json",
+        "ten-cities-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "partizanske-council-candidates-2022",
+        "partizanske-council-inaugural-minutes-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-4-1-city-election-2018",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-4-1",
+      "category": "previous_elections",
+      "receipts": [
+        "partizanske-grolmus-2018-history-and-2025-declaration.json"
+      ],
+      "sourceIds": [
+        "partizanske-city-council-minutes-2018",
+        "sita-partizanske-candidates-2018",
+        "partizanske-council-candidates-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-elected-2018-xlsx"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-4-1-city-oath-2018",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-4-1",
+      "category": "public_office",
+      "receipts": [
+        "partizanske-grolmus-2018-history-and-2025-declaration.json"
+      ],
+      "sourceIds": [
+        "partizanske-city-oath-december-2018"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-4-1-declared-city-office-2025",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-4-1",
+      "category": "public_office",
+      "receipts": [
+        "partizanske-grolmus-2018-history-and-2025-declaration.json"
+      ],
+      "sourceIds": [
+        "partizanske-grolmus-declaration-2025"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-5-1-declared-city-office-2025",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-5-1",
+      "category": "public_office",
+      "receipts": [
+        "partizanske-seven-declarations-and-2022-results.json"
+      ],
+      "sourceIds": [
+        "partizanske-bielesova-declaration-2025"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-5-1-city-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-5-1",
+      "category": "previous_elections",
+      "receipts": [
+        "partizanske-seven-declarations-and-2022-results.json"
+      ],
+      "sourceIds": [
+        "partizanske-council-candidates-2022",
+        "partizanske-bielesova-declaration-2025",
+        "partizanske-council-inaugural-minutes-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-5-3-declared-city-office-2025",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-5-3",
+      "category": "public_office",
+      "receipts": [
+        "partizanske-seven-declarations-and-2022-results.json"
+      ],
+      "sourceIds": [
+        "partizanske-fiksel-declaration-2025"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-5-3-city-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-5-3",
+      "category": "previous_elections",
+      "receipts": [
+        "partizanske-seven-declarations-and-2022-results.json"
+      ],
+      "sourceIds": [
+        "partizanske-council-candidates-2022",
+        "partizanske-fiksel-declaration-2025",
+        "partizanske-fiksel-city-minutes-2024",
+        "partizanske-council-inaugural-minutes-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-2-1-declared-city-office-2025",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-2-1",
+      "category": "public_office",
+      "receipts": [
+        "partizanske-seven-declarations-and-2022-results.json"
+      ],
+      "sourceIds": [
+        "partizanske-karasek-declaration-2025"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-2-2-declared-city-office-2025",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-2-2",
+      "category": "public_office",
+      "receipts": [
+        "partizanske-seven-declarations-and-2022-results.json"
+      ],
+      "sourceIds": [
+        "partizanske-marko-declaration-2025"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-4-6-declared-city-office-2025",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-4-6",
+      "category": "public_office",
+      "receipts": [
+        "partizanske-seven-declarations-and-2022-results.json"
+      ],
+      "sourceIds": [
+        "partizanske-mik-declaration-2025"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-4-6-city-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-4-6",
+      "category": "previous_elections",
+      "receipts": [
+        "partizanske-seven-declarations-and-2022-results.json"
+      ],
+      "sourceIds": [
+        "partizanske-council-candidates-2022",
+        "partizanske-mik-declaration-2025",
+        "partizanske-council-inaugural-minutes-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-5-5-declared-city-office-2025",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-5-5",
+      "category": "public_office",
+      "receipts": [
+        "partizanske-seven-declarations-and-2022-results.json"
+      ],
+      "sourceIds": [
+        "partizanske-trco-declaration-2025"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-5-5-city-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-5-5",
+      "category": "previous_elections",
+      "receipts": [
+        "partizanske-seven-declarations-and-2022-results.json"
+      ],
+      "sourceIds": [
+        "partizanske-council-candidates-2022",
+        "partizanske-trco-declaration-2025",
+        "partizanske-council-inaugural-minutes-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-6-6-declared-city-office-2025",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-6-6",
+      "category": "public_office",
+      "receipts": [
+        "partizanske-seven-declarations-and-2022-results.json"
+      ],
+      "sourceIds": [
+        "partizanske-vavro-declaration-2025"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-6-6-city-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-6-6",
+      "category": "previous_elections",
+      "receipts": [
+        "partizanske-seven-declarations-and-2022-results.json"
+      ],
+      "sourceIds": [
+        "partizanske-council-candidates-2022",
+        "partizanske-vavro-declaration-2025",
+        "partizanske-council-inaugural-minutes-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-andrej-barborka-declared-city-office-2025",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-andrej-barborka",
+      "category": "public_office",
+      "receipts": [
+        "partizanske-six-more-declarations-and-2022-results.json"
+      ],
+      "sourceIds": [
+        "partizanske-barborka-declaration-2025"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-andrej-barborka-city-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-andrej-barborka",
+      "category": "previous_elections",
+      "receipts": [
+        "partizanske-six-more-declarations-and-2022-results.json"
+      ],
+      "sourceIds": [
+        "partizanske-council-candidates-2022",
+        "partizanske-barborka-declaration-2025",
+        "partizanske-council-inaugural-minutes-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-3-1-declared-city-office-2025",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-3-1",
+      "category": "public_office",
+      "receipts": [
+        "partizanske-six-more-declarations-and-2022-results.json"
+      ],
+      "sourceIds": [
+        "partizanske-beno-declaration-2025"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-3-1-city-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-3-1",
+      "category": "previous_elections",
+      "receipts": [
+        "partizanske-six-more-declarations-and-2022-results.json"
+      ],
+      "sourceIds": [
+        "partizanske-council-candidates-2022",
+        "partizanske-beno-declaration-2025",
+        "partizanske-council-inaugural-minutes-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-5-2-declared-city-office-2025",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-5-2",
+      "category": "public_office",
+      "receipts": [
+        "partizanske-six-more-declarations-and-2022-results.json"
+      ],
+      "sourceIds": [
+        "partizanske-durinova-declaration-2025"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-5-2-city-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-5-2",
+      "category": "previous_elections",
+      "receipts": [
+        "partizanske-six-more-declarations-and-2022-results.json"
+      ],
+      "sourceIds": [
+        "partizanske-council-candidates-2022",
+        "partizanske-durinova-declaration-2025",
+        "partizanske-council-inaugural-minutes-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-6-4-declared-city-office-2025",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-6-4",
+      "category": "public_office",
+      "receipts": [
+        "partizanske-six-more-declarations-and-2022-results.json"
+      ],
+      "sourceIds": [
+        "partizanske-horvath-declaration-2025"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-6-4-city-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-6-4",
+      "category": "previous_elections",
+      "receipts": [
+        "partizanske-six-more-declarations-and-2022-results.json"
+      ],
+      "sourceIds": [
+        "partizanske-council-candidates-2022",
+        "partizanske-horvath-declaration-2025",
+        "partizanske-council-inaugural-minutes-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-4-3-declared-city-office-2025",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-4-3",
+      "category": "public_office",
+      "receipts": [
+        "partizanske-six-more-declarations-and-2022-results.json"
+      ],
+      "sourceIds": [
+        "partizanske-kmet-declaration-2025"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-4-3-city-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-4-3",
+      "category": "previous_elections",
+      "receipts": [
+        "partizanske-six-more-declarations-and-2022-results.json"
+      ],
+      "sourceIds": [
+        "partizanske-council-candidates-2022",
+        "partizanske-kmet-declaration-2025",
+        "partizanske-council-candidates-2014",
+        "sita-partizanske-candidates-2018",
+        "partizanske-council-inaugural-minutes-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-3-5-declared-city-office-2025",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-3-5",
+      "category": "public_office",
+      "receipts": [
+        "partizanske-six-more-declarations-and-2022-results.json"
+      ],
+      "sourceIds": [
+        "partizanske-veres-declaration-2025"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-3-5-city-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-3-5",
+      "category": "previous_elections",
+      "receipts": [
+        "partizanske-six-more-declarations-and-2022-results.json"
+      ],
+      "sourceIds": [
+        "partizanske-council-candidates-2022",
+        "partizanske-veres-declaration-2025",
+        "partizanske-council-inaugural-minutes-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-erich-dvonc-city-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-erich-dvonc",
+      "category": "previous_elections",
+      "receipts": [
+        "partizanske-three-linked-history-and-declarations.json"
+      ],
+      "sourceIds": [
+        "partizanske-council-candidates-2022",
+        "partizanske-council-inaugural-minutes-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-martin-mariani-city-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-martin-mariani",
+      "category": "previous_elections",
+      "receipts": [
+        "partizanske-three-linked-history-and-declarations.json"
+      ],
+      "sourceIds": [
+        "partizanske-council-candidates-2022",
+        "partizanske-council-inaugural-minutes-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-martin-mariani-declared-city-office-2025",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-martin-mariani",
+      "category": "public_office",
+      "receipts": [
+        "partizanske-three-linked-history-and-declarations.json"
+      ],
+      "sourceIds": [
+        "partizanske-mariani-declaration-2025"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-tomas-merasicky-city-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-tomas-merasicky",
+      "category": "previous_elections",
+      "receipts": [
+        "partizanske-three-linked-history-and-declarations.json"
+      ],
+      "sourceIds": [
+        "partizanske-council-candidates-2022",
+        "partizanske-council-inaugural-minutes-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-tomas-merasicky-declared-city-office-2025",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-tomas-merasicky",
+      "category": "public_office",
+      "receipts": [
+        "partizanske-three-linked-history-and-declarations.json"
+      ],
+      "sourceIds": [
+        "partizanske-merasicky-declaration-2025"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-2-2-city-election-2018",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-2-2",
+      "category": "previous_elections",
+      "receipts": [
+        "partizanske-marko-2018-election.json"
+      ],
+      "sourceIds": [
+        "partizanske-city-council-minutes-2018",
+        "sita-partizanske-candidates-2018",
+        "partizanske-council-candidates-2022",
+        "partizanske-marko-declaration-2024"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-elected-2018-xlsx"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-erich-dvonc-tsk-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-erich-dvonc",
+      "category": "public_office",
+      "receipts": [
+        "tsk-regional-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "tsk-inaugural-official-news",
+        "tsk-inaugural-attendance",
+        "tsk-inaugural-votes",
+        "tsk-2026-results-index"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-jozef-bozik-tsk-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-jozef-bozik",
+      "category": "public_office",
+      "receipts": [
+        "tsk-regional-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "tsk-inaugural-official-news",
+        "tsk-inaugural-attendance",
+        "tsk-inaugural-votes",
+        "tsk-2026-results-index"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-tomas-merasicky-tsk-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-tomas-merasicky",
+      "category": "public_office",
+      "receipts": [
+        "tsk-regional-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "tsk-inaugural-official-news",
+        "tsk-inaugural-attendance",
+        "tsk-inaugural-votes",
+        "tsk-2026-results-index"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-jozef-bozik-tsk-deputy-chair-2026",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-jozef-bozik",
+      "category": "public_office",
+      "receipts": [
+        "tsk-regional-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "tsk-inaugural-resolutions",
+        "tsk-2026-results-index"
+      ]
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-partizanske-jozef-bozik-regional-2022",
+      "category": "previous_elections",
+      "reason": "Nedostupný rozhodujúci oficiálny zdroj s hlasmi a výsledkom."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-partizanske-city-council-2-3-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Nedostupný rozhodujúci oficiálny zdroj s hlasmi a výsledkom."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-partizanske-city-council-6-7-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Nedostupný rozhodujúci oficiálny zdroj s hlasmi a výsledkom."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-partizanske-city-council-6-1-2022-same-occupation-substitute",
+      "category": "previous_elections",
+      "reason": "Nedostupný rozhodujúci oficiálny zdroj s hlasmi a výsledkom."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-partizanske-city-council-1-2-2022-compatible-occupation-substitute",
+      "category": "previous_elections",
+      "reason": "Nedostupný rozhodujúci oficiálny zdroj s hlasmi a výsledkom."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-partizanske-city-council-1-4-2022-compatible-occupation-substitute",
+      "category": "previous_elections",
+      "reason": "Nedostupný rozhodujúci oficiálny zdroj s hlasmi a výsledkom."
+    }
+  ],
+  "profiles": [
+    "/partizanske/2026/kandidat/andrej-barborka/",
+    "/partizanske/2026/kandidat/andrej-grolmus/",
+    "/partizanske/2026/kandidat/anton-horvath/",
+    "/partizanske/2026/kandidat/dusan-veres/",
+    "/partizanske/2026/kandidat/erich-dvonc/",
+    "/partizanske/2026/kandidat/gabriela-durinova/",
+    "/partizanske/2026/kandidat/igor-kmet/",
+    "/partizanske/2026/kandidat/jozef-bozik/",
+    "/partizanske/2026/kandidat/lubomir-beno/",
+    "/partizanske/2026/kandidat/lubomir-fiksel/",
+    "/partizanske/2026/kandidat/maria-bielesova/",
+    "/partizanske/2026/kandidat/martin-mariani/",
+    "/partizanske/2026/kandidat/michal-trco/",
+    "/partizanske/2026/kandidat/radovan-mik/",
+    "/partizanske/2026/kandidat/roman-vavro/",
+    "/partizanske/2026/kandidat/tomas-merasicky/",
+    "/partizanske/2026/kandidat/vladimir-karasek/",
+    "/partizanske/2026/kandidat/vladimir-marko/"
+  ]
+}
