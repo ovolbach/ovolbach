@@ -1900,7 +1900,25 @@
       ]
     }
   ],
-  "claims": [],
+  "claims": [
+    {
+      "id": "draft-bsk-nove-mesto-mayor-0-2-local-oath-2026",
+      "candidateId": "draft-bsk-bratislava-novemesto-matus-cupka",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Matúš Čupka zložil 10. novembra 2026 sľub starostu."
+      },
+      "sourceIds": [
+        "bratislava-nove-mesto-inaugural-minutes-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-10"
+    }
+  ],
   "researchCoverage": [
     {
       "id": "coverage-draft-bsk-nove-mesto-city-council-1-1-basic",

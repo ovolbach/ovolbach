@@ -1,0 +1,33 @@
+{
+  "citySlug": "bratislava-nove-mesto",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "public_office"
+  ],
+  "municipalCandidates": 63,
+  "method": "Nezávislá kontrola verejných uznesení, zápisníc a očitých správ o zložení sľubu. Identita bola priradená ku kandidátovi podľa konkrétnej kandidatúry a obvodu.",
+  "sources": [
+    {
+      "id": "bratislava-nove-mesto-inaugural-minutes-2026",
+      "status": 200,
+      "originalReviewLog": "94616"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-bsk-nove-mesto-mayor-0-2-local-oath-2026",
+      "candidateId": "draft-bsk-bratislava-novemesto-matus-cupka",
+      "category": "public_office",
+      "municipalCandidacyId": "draft-bsk-nove-mesto-mayor-0-2",
+      "sourceIds": [
+        "bratislava-nove-mesto-inaugural-minutes-2026"
+      ]
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/bratislavsky-kraj/2026/kandidat/matus-cupka/"
+  ]
+}
