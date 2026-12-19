@@ -1479,6 +1479,76 @@
         "office": "municipal_council",
         "outcome": "substitute"
       }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-michal-ilkanin-declared-office-2025",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-michal-ilkanin",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Verejná funkcia podľa oznámenia"
+      },
+      "text": {
+        "sk": "V oznámení za rok 2025 uviedol funkciu poslanca zastupiteľstva Prešovského samosprávneho kraja."
+      },
+      "period": "2025",
+      "sourceIds": [
+        "psk-declarations-2025"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-jan-vook-declared-office-2025",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-jan-vook",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Verejná funkcia podľa oznámenia"
+      },
+      "text": {
+        "sk": "V oznámení za rok 2025 uviedol funkciu poslanca zastupiteľstva Prešovského samosprávneho kraja."
+      },
+      "period": "2025",
+      "sourceIds": [
+        "psk-declarations-2025"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-michal-ilkanin-psk-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-michal-ilkanin",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie poslaneckého sľubu"
+      },
+      "text": {
+        "sk": "Podklad na druhé zasadnutie Zastupiteľstva Prešovského samosprávneho kraja uvádza medzi poslancami, ktorí 9. novembra 2026 zložili sľub, aj meno Michal Iľkanin."
+      },
+      "period": "2026-11-09",
+      "sourceIds": [
+        "psk-oath-meeting-material-2026",
+        "psk-second-council-minutes-2026"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-jan-vook-psk-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-jan-vook",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie poslaneckého sľubu"
+      },
+      "text": {
+        "sk": "Podklad na druhé zasadnutie Zastupiteľstva Prešovského samosprávneho kraja uvádza medzi poslancami, ktorí 9. novembra 2026 zložili sľub, aj meno Ján Vook."
+      },
+      "period": "2026-11-09",
+      "sourceIds": [
+        "psk-oath-meeting-material-2026",
+        "psk-second-council-minutes-2026"
+      ],
+      "checkedAt": "2026-12-19"
     }
   ],
   "researchCoverage": [
@@ -1722,6 +1792,30 @@
       "sourceIds": [
         "svidnik-history-2022-official-roster",
         "svidnik-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-svidnik-michal-ilkanin-public_office",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-michal-ilkanin",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "psk-declarations-2025",
+        "psk-oath-meeting-material-2026",
+        "psk-second-council-minutes-2026"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-svidnik-jan-vook-public_office",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-jan-vook",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "psk-declarations-2025",
+        "psk-oath-meeting-material-2026",
+        "psk-second-council-minutes-2026"
       ],
       "checkedAt": "2026-12-19"
     }

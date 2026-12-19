@@ -1,0 +1,116 @@
+{
+  "citySlug": "svidnik",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Nezávislé overenie výkonu verejnej funkcie podľa úradných uznesení, zápisníc a oznámení mesta alebo kraja.",
+  "municipalCandidates": 50,
+  "receiptDigests": {
+    "presovsky-2026-regional-roster-reconciliation.json": "aa3d3aaffb42c08d22597c376284a2bdb0101d7a386c9265ef0babdf2ab47256",
+    "presovsky-kraj-linked-six-declarations-and-elections.json": "81fe8ebfcfef5307f7ad21f6e57376b74f07fc7347ac657b487edf42b9ef2fcf",
+    "psk-regional-oaths-for-joint-release.json": "7ab18bf777e8fb27d4e6542edebf59ef1b3b18ffda59b99ed44a5281e1c06dc0"
+  },
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-michal-ilkanin-declared-office-2025",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-michal-ilkanin",
+      "category": "public_office",
+      "sourceIds": [
+        "psk-declarations-2025"
+      ],
+      "receipts": [
+        "presovsky-kraj-linked-six-declarations-and-elections.json",
+        "psk-regional-oaths-for-joint-release.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-jan-vook-declared-office-2025",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-jan-vook",
+      "category": "public_office",
+      "sourceIds": [
+        "psk-declarations-2025"
+      ],
+      "receipts": [
+        "presovsky-kraj-linked-six-declarations-and-elections.json",
+        "psk-regional-oaths-for-joint-release.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-michal-ilkanin-psk-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-michal-ilkanin",
+      "category": "public_office",
+      "sourceIds": [
+        "psk-oath-meeting-material-2026",
+        "psk-second-council-minutes-2026"
+      ],
+      "receipts": [
+        "presovsky-2026-regional-roster-reconciliation.json",
+        "psk-regional-oaths-for-joint-release.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-jan-vook-psk-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-jan-vook",
+      "category": "public_office",
+      "sourceIds": [
+        "psk-oath-meeting-material-2026",
+        "psk-second-council-minutes-2026"
+      ],
+      "receipts": [
+        "presovsky-2026-regional-roster-reconciliation.json",
+        "psk-regional-oaths-for-joint-release.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "psk-declarations-2025",
+      "status": 200,
+      "sha256": "a17eb6e464c4ab43b81a95108af9432cee8fd3131e9a2e46c3ed3eb80a146398"
+    },
+    {
+      "id": "psk-oath-meeting-material-2026",
+      "status": 200,
+      "sha256": "bf0f36b11e60336344b3d0e098180ed2346c312b8e9a0474fcf2bd5a8f071d8f"
+    },
+    {
+      "id": "psk-second-council-minutes-2026",
+      "status": 200,
+      "sha256": "c501d7e8541f2481bea22b3ae7878378e87edace771d5b0a67ff87da06e0d476"
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-national-presovsky-kraj-svidnik-city-council-1-7-history-2018-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-svidnik-city-council-1-11-history-2018-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-svidnik-michal-ilkanin-regional-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-svidnik-jan-vook-regional-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-svidnik-city-council-3-3-history-2018-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    }
+  ],
+  "profiles": [
+    "/svidnik/2026/kandidat/jan-vook/",
+    "/svidnik/2026/kandidat/michal-ilkanin/"
+  ]
+}
