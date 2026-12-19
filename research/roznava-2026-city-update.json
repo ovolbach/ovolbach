@@ -1,0 +1,237 @@
+{
+  "citySlug": "roznava",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 43,
+  "method": "Schválené tvrdenia sú priradené k aktuálnym kandidátom podľa ID a kontrolované proti pôvodným dokladom o totožnosti. Nedostupné tabuľky boli nahradené iba dokladmi, ktoré podporujú zaznamenané tvrdenie.",
+  "receiptDigests": {
+    "roznava-inaugural-oaths-2026.json": "d87084f03498bb02506feb766e994ba02e098fd316b63bd96758c0d0e2ab08a7"
+  },
+  "sources": [
+    {
+      "id": "roznava-inaugural-minutes-2026",
+      "status": 200,
+      "sha256": "c17d219ff6b61ad04fc4376a5c39618c1832b2740f27caca56024e0f8eac493a"
+    },
+    {
+      "id": "roznava-inaugural-oaths-2026",
+      "status": 200,
+      "sha256": "1e373c455297bed9c0f6b6316ad8caabff0e5baade769a98ffadd0cbb2dd39cd"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-ksk-region-council-8-1-inaugural-roznava-oath-2026",
+      "candidateId": "draft-ksk-region-council-8-1",
+      "category": "public_office",
+      "receipts": [
+        "roznava-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "roznava-inaugural-oaths-2026",
+        "roznava-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-ksk-region-council-8-10-inaugural-roznava-oath-2026",
+      "candidateId": "draft-ksk-region-council-8-10",
+      "category": "public_office",
+      "receipts": [
+        "roznava-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "roznava-inaugural-oaths-2026",
+        "roznava-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-ksk-roznava-gregor-gallo-inaugural-roznava-oath-2026",
+      "candidateId": "draft-ksk-roznava-gregor-gallo",
+      "category": "public_office",
+      "receipts": [
+        "roznava-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "roznava-inaugural-oaths-2026",
+        "roznava-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-ksk-region-council-8-4-inaugural-roznava-oath-2026",
+      "candidateId": "draft-ksk-region-council-8-4",
+      "category": "public_office",
+      "receipts": [
+        "roznava-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "roznava-inaugural-oaths-2026",
+        "roznava-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-ksk-region-council-8-6-inaugural-roznava-oath-2026",
+      "candidateId": "draft-ksk-region-council-8-6",
+      "category": "public_office",
+      "receipts": [
+        "roznava-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "roznava-inaugural-oaths-2026",
+        "roznava-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-roznava-city-council-1-5-inaugural-roznava-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-roznava-city-council-1-5",
+      "category": "public_office",
+      "receipts": [
+        "roznava-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "roznava-inaugural-oaths-2026",
+        "roznava-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-roznava-city-council-1-6-inaugural-roznava-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-roznava-city-council-1-6",
+      "category": "public_office",
+      "receipts": [
+        "roznava-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "roznava-inaugural-oaths-2026",
+        "roznava-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-roznava-city-council-1-10-inaugural-roznava-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-roznava-city-council-1-10",
+      "category": "public_office",
+      "receipts": [
+        "roznava-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "roznava-inaugural-oaths-2026",
+        "roznava-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-roznava-city-council-1-12-inaugural-roznava-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-roznava-city-council-1-12",
+      "category": "public_office",
+      "receipts": [
+        "roznava-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "roznava-inaugural-oaths-2026",
+        "roznava-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-roznava-city-council-2-5-inaugural-roznava-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-roznava-city-council-2-5",
+      "category": "public_office",
+      "receipts": [
+        "roznava-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "roznava-inaugural-oaths-2026",
+        "roznava-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-roznava-city-council-2-6-inaugural-roznava-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-roznava-city-council-2-6",
+      "category": "public_office",
+      "receipts": [
+        "roznava-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "roznava-inaugural-oaths-2026",
+        "roznava-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-roznava-city-council-2-12-inaugural-roznava-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-roznava-city-council-2-12",
+      "category": "public_office",
+      "receipts": [
+        "roznava-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "roznava-inaugural-oaths-2026",
+        "roznava-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-roznava-city-council-2-18-inaugural-roznava-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-roznava-city-council-2-18",
+      "category": "public_office",
+      "receipts": [
+        "roznava-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "roznava-inaugural-oaths-2026",
+        "roznava-inaugural-minutes-2026"
+      ]
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-ksk-roznava-michal-domik-regional-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-ksk-roznava-michal-domik-office-declaration-2023",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-roznava-city-council-2-8-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-roznava-city-council-2-1-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-roznava-city-council-1-5-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-roznava-city-council-1-10-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-roznava-city-council-2-17-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    }
+  ],
+  "profiles": [
+    "/kosicky-kraj/2026/kandidat/matus-bischof/",
+    "/kosicky-kraj/2026/kandidat/michal-drengubiak/",
+    "/kosicky-kraj/2026/kandidat/zoltan-beke/",
+    "/kosicky-kraj/2026/kandidat/zoltan-breuer/",
+    "/roznava/2026/kandidat/attila-kelecsenyi/",
+    "/roznava/2026/kandidat/david-dzacar/",
+    "/roznava/2026/kandidat/gregor-gallo/",
+    "/roznava/2026/kandidat/jan-lach/",
+    "/roznava/2026/kandidat/ladislav-david/",
+    "/roznava/2026/kandidat/levente-tarkanyi/",
+    "/roznava/2026/kandidat/miroslav-demeny/",
+    "/roznava/2026/kandidat/ondrej-bolacek/",
+    "/roznava/2026/kandidat/robert-kobezda/"
+  ]
+}
