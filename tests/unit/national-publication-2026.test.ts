@@ -199,6 +199,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['krupina', 8],
   ];
   const releases = [
+    { city: 'sala', count: 27, receipt: 'sala-2026-office-followup.json' },
     { city: 'senica', count: 21, receipt: 'senica-2026-office-followup.json' },
     { city: 'topolcany', count: 23, receipt: 'topolcany-2026-office-followup.json' },
     { city: 'zvolen', count: 13, receipt: 'zvolen-2026-office-followup.json' },
