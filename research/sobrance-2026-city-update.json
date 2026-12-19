@@ -1,0 +1,255 @@
+{
+  "citySlug": "sobrance",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 44,
+  "method": "Schválené tvrdenia sú priradené k aktuálnym kandidátom podľa ID a kontrolované proti pôvodným dokladom o totožnosti. Nedostupné tabuľky boli nahradené iba dokladmi, ktoré podporujú zaznamenané tvrdenie.",
+  "receiptDigests": {
+    "sobrance-inaugural-oaths-2026.json": "6aeab4b6697484f99ac32ac469a76feed19179c340f21809dd53a1cd88bc9903"
+  },
+  "sources": [
+    {
+      "id": "sobrance-council-candidates-2026",
+      "status": 200,
+      "sha256": "00bd21a862af75a266658eae07157cbf1a352cd4123ea33224e3117b7a67f5ef"
+    },
+    {
+      "id": "sobrance-mayor-candidates-2026",
+      "status": 200,
+      "sha256": "ac48d907f39776ccd651844cb6087ca735ebccc88ada0a5e8de2a375a797e862"
+    },
+    {
+      "id": "sobrance-resolution-74-2026",
+      "status": 200,
+      "sha256": "6ab69194385de884f26331af3a1275e855cffb76c68998061dd299ed27075929"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-mayor-0-4-inaugural-sobrance-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-mayor-0-4",
+      "category": "public_office",
+      "receipts": [
+        "sobrance-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "sobrance-resolution-74-2026",
+        "sobrance-mayor-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-city-council-1-2-inaugural-sobrance-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-city-council-1-2",
+      "category": "public_office",
+      "receipts": [
+        "sobrance-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "sobrance-resolution-74-2026",
+        "sobrance-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-city-council-1-3-inaugural-sobrance-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-city-council-1-3",
+      "category": "public_office",
+      "receipts": [
+        "sobrance-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "sobrance-resolution-74-2026",
+        "sobrance-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-city-council-1-4-inaugural-sobrance-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-city-council-1-4",
+      "category": "public_office",
+      "receipts": [
+        "sobrance-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "sobrance-resolution-74-2026",
+        "sobrance-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-city-council-2-2-inaugural-sobrance-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-city-council-2-2",
+      "category": "public_office",
+      "receipts": [
+        "sobrance-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "sobrance-resolution-74-2026",
+        "sobrance-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-city-council-2-3-inaugural-sobrance-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-city-council-2-3",
+      "category": "public_office",
+      "receipts": [
+        "sobrance-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "sobrance-resolution-74-2026",
+        "sobrance-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-city-council-2-4-inaugural-sobrance-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-city-council-2-4",
+      "category": "public_office",
+      "receipts": [
+        "sobrance-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "sobrance-resolution-74-2026",
+        "sobrance-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-city-council-3-2-inaugural-sobrance-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-city-council-3-2",
+      "category": "public_office",
+      "receipts": [
+        "sobrance-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "sobrance-resolution-74-2026",
+        "sobrance-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-city-council-3-5-inaugural-sobrance-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-city-council-3-5",
+      "category": "public_office",
+      "receipts": [
+        "sobrance-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "sobrance-resolution-74-2026",
+        "sobrance-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-city-council-3-6-inaugural-sobrance-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-city-council-3-6",
+      "category": "public_office",
+      "receipts": [
+        "sobrance-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "sobrance-resolution-74-2026",
+        "sobrance-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-city-council-4-2-inaugural-sobrance-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-city-council-4-2",
+      "category": "public_office",
+      "receipts": [
+        "sobrance-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "sobrance-resolution-74-2026",
+        "sobrance-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-city-council-4-4-inaugural-sobrance-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-city-council-4-4",
+      "category": "public_office",
+      "receipts": [
+        "sobrance-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "sobrance-resolution-74-2026",
+        "sobrance-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-city-council-4-9-inaugural-sobrance-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-city-council-4-9",
+      "category": "public_office",
+      "receipts": [
+        "sobrance-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "sobrance-resolution-74-2026",
+        "sobrance-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-city-council-4-10-inaugural-sobrance-oath-2026",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-city-council-4-10",
+      "category": "public_office",
+      "receipts": [
+        "sobrance-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "sobrance-resolution-74-2026",
+        "sobrance-council-candidates-2026"
+      ]
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-national-kosicky-kraj-sobrance-city-council-3-6-strict-history-2022-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-sobrance-city-council-2-1-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-sobrance-city-council-2-3-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-sobrance-city-council-4-2-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-sobrance-city-council-4-4-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-sobrance-city-council-2-4-changed-nomination-history-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-sobrance-city-council-2-2-changed-nomination-history-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    }
+  ],
+  "profiles": [
+    "/sobrance/2026/kandidat/anna-sedlakova/",
+    "/sobrance/2026/kandidat/boris-hrebenak/",
+    "/sobrance/2026/kandidat/jan-sklar/",
+    "/sobrance/2026/kandidat/juraj-belan/",
+    "/sobrance/2026/kandidat/luboslav-tomco/",
+    "/sobrance/2026/kandidat/lukas-kudlac/",
+    "/sobrance/2026/kandidat/maria-kasicova/",
+    "/sobrance/2026/kandidat/maros-kovac/",
+    "/sobrance/2026/kandidat/martin-kenderes/",
+    "/sobrance/2026/kandidat/pavol-fecik/",
+    "/sobrance/2026/kandidat/peter-curpakovic/",
+    "/sobrance/2026/kandidat/petronela-cergetova/",
+    "/sobrance/2026/kandidat/stefan-dzurina/",
+    "/sobrance/2026/kandidat/zdenko-kondik/"
+  ]
+}
