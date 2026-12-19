@@ -1,0 +1,132 @@
+{
+  "citySlug": "puchov",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Nezávislé overenie výkonu verejnej funkcie podľa úradných uznesení, zápisníc a oznámení mesta alebo kraja.",
+  "municipalCandidates": 64,
+  "receiptDigests": {
+    "puchov-2026-basic-coverage-reconciliation.json": "8cf95b01fda24f24f11ee6fbeb6153109ed371440d4f3004ab790bf161403116",
+    "tsk-regional-inaugural-oaths-2026.json": "a346b6c99a84e9f6865c7da01f2facc0ae2328ee868cfc8665a1634c631cecdc"
+  },
+  "claims": [
+    {
+      "id": "draft-puchov-katarina-henekova-mayor-oath-2022",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-katarina-henekova",
+      "category": "public_office",
+      "sourceIds": [
+        "puchov-history-2022-municipal-oaths"
+      ],
+      "receipts": []
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-1-2-puchov-oath-2022",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-1-2",
+      "category": "public_office",
+      "sourceIds": [
+        "puchov-history-2022-municipal-oaths"
+      ],
+      "receipts": [
+        "puchov-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-1-6-puchov-oath-2022",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-1-6",
+      "category": "public_office",
+      "sourceIds": [
+        "puchov-history-2022-municipal-oaths"
+      ],
+      "receipts": [
+        "puchov-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-2-1-puchov-oath-2022",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-2-1",
+      "category": "public_office",
+      "sourceIds": [
+        "puchov-history-2022-municipal-oaths"
+      ],
+      "receipts": [
+        "puchov-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-4-2-puchov-oath-2022",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-4-2",
+      "category": "public_office",
+      "sourceIds": [
+        "puchov-history-2022-municipal-oaths"
+      ],
+      "receipts": [
+        "puchov-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-5-5-puchov-oath-2022",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-5-5",
+      "category": "public_office",
+      "sourceIds": [
+        "puchov-history-2022-municipal-oaths"
+      ],
+      "receipts": [
+        "puchov-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-peter-bilik-tsk-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-peter-bilik",
+      "category": "public_office",
+      "sourceIds": [
+        "tsk-inaugural-official-news",
+        "tsk-inaugural-attendance"
+      ],
+      "receipts": [
+        "tsk-regional-inaugural-oaths-2026.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-katarina-henekova-tsk-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-katarina-henekova",
+      "category": "public_office",
+      "sourceIds": [
+        "tsk-inaugural-official-news",
+        "tsk-inaugural-attendance"
+      ],
+      "receipts": [
+        "tsk-regional-inaugural-oaths-2026.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "puchov-history-2022-municipal-oaths",
+      "status": 200,
+      "sha256": "383f213dc0f737935c9151d9f6fdef4807153e6602afdef3c55eedd13c612e09"
+    },
+    {
+      "id": "tsk-inaugural-attendance",
+      "status": 200,
+      "sha256": "431392450ea8285e94d5acdc57524b53766b0b004d87c4482f6f3313f00f6185"
+    },
+    {
+      "id": "tsk-inaugural-official-news",
+      "status": 200,
+      "sha256": "a7e29acf587d5ad844b772c283b864981cd7dad4f61a61fe9979a2810ad008f0"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/puchov/2026/kandidat/daniel-koncovy/",
+    "/puchov/2026/kandidat/katarina-henekova/",
+    "/puchov/2026/kandidat/ludmila-hanuliakova/",
+    "/puchov/2026/kandidat/miriam-baskova-gabcova/",
+    "/puchov/2026/kandidat/peter-bilik/",
+    "/puchov/2026/kandidat/peter-seba/",
+    "/puchov/2026/kandidat/roman-bercik/"
+  ]
+}
