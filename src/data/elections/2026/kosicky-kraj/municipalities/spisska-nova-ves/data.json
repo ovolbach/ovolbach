@@ -1669,6 +1669,29 @@
         "office": "municipal_council",
         "outcome": "substitute"
       }
+    },
+    {
+      "id": "draft-ksk-spisska-nova-ves-pavol-becarik-regional-election-2022",
+      "candidateId": "draft-ksk-spisska-nova-ves-pavol-becarik",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby zastupiteľstva Košického samosprávneho kraja 2022"
+      },
+      "text": {
+        "sk": "Voľby zastupiteľstva Košického samosprávneho kraja 2022, obvod č. 10: 8900 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "kosice-region-history-2022-commission-publication",
+        "statistics-2022-regional-election-results-wayback"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-ksk-region-council",
+        "office": "regional_council",
+        "outcome": "elected"
+      }
     }
   ],
   "researchCoverage": [
@@ -1779,6 +1802,17 @@
       "sourceIds": [
         "spisska-history-2022-roster",
         "spisska-history-2022-results"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-ksk-spisska-nova-ves-pavol-becarik-previous_elections",
+      "candidateId": "draft-ksk-spisska-nova-ves-pavol-becarik",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "kosice-region-history-2022-commission-publication",
+        "statistics-2022-regional-election-results-wayback"
       ],
       "checkedAt": "2026-12-19"
     }
