@@ -543,6 +543,52 @@
       ],
       "checkedAt": "2026-12-19",
       "period": "2026-11-19"
+    },
+    {
+      "id": "draft-ksk-barca-city-council-1-2-local-council-election-2022",
+      "candidateId": "draft-ksk-barca-city-council-1-2",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Košice - Barca, obvod č. 1: 388 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-kosice-barca-2022",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-ksk-barca-city-council-1-6-2022-compatible-occupation-elected",
+      "candidateId": "draft-ksk-barca-city-council-1-6",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Košice - Barca, obvod č. 1: 410 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-kosice-barca-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
     }
   ],
   "researchCoverage": [
@@ -711,6 +757,28 @@
       "sourceIds": [
         "kosice-constituent-oaths-nov19-tasr-2026"
       ]
+    },
+    {
+      "id": "coverage-draft-ksk-barca-city-council-1-2-previous_elections",
+      "candidateId": "draft-ksk-barca-city-council-1-2",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-ksk-barca-city-council-1-6-previous_elections",
+      "candidateId": "draft-ksk-barca-city-council-1-6",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19"
     }
   ]
 }
