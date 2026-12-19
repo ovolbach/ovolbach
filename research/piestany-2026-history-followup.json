@@ -1,0 +1,216 @@
+{
+  "citySlug": "piestany",
+  "regionSlug": "trnavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 81,
+  "receiptDigests": {
+    "four-cities-history-2022-crossballot.json": "f38c1d41d040b90d49226333041d25599ea7df68701a68406eca26f7f60d1afc",
+    "national-2022-crossballot-history-results.json": "1f437400bb5b4d21dd321c08080dd60098c7c8fd74fc6998cd111f133d8ec841",
+    "national-2022-single-substitute-results.json": "dca8b1989eeec43381665cd12744e94008a5099f7569ed56b6686ce862487232",
+    "national-2026-strict-2022-election-reconciliation.json": "c1176cf61bfe8be9a8857125f90fda0acd0b543c997ba63954c625f5d08b0573"
+  },
+  "claims": [
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-city-council-2-16-local-council-election-2022",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-city-council-2-16",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-martin-cifra-local-council-election-2022",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-martin-cifra",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314",
+        "piestany-history-2022-official-news",
+        "piestany-history-2022-election-notice"
+      ],
+      "receipts": [
+        "national-2022-crossballot-history-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-peter-jancovic-local-council-election-2022",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-peter-jancovic",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314",
+        "piestany-history-2022-official-news",
+        "piestany-history-2022-election-notice"
+      ],
+      "receipts": [
+        "national-2022-crossballot-history-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-remo-cicutto-local-council-election-2022",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-remo-cicutto",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314",
+        "piestany-history-2022-official-news",
+        "piestany-history-2022-election-notice"
+      ],
+      "receipts": [
+        "national-2022-crossballot-history-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-eva-rohonova-local-council-election-2022",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-eva-rohonova",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314",
+        "piestany-history-2022-official-news",
+        "piestany-history-2022-election-notice"
+      ],
+      "receipts": [
+        "national-2022-crossballot-history-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-iveta-babicova-local-council-election-2022",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-iveta-babicova",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314",
+        "piestany-history-2022-official-news",
+        "piestany-history-2022-election-notice"
+      ],
+      "receipts": [
+        "national-2022-crossballot-history-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-marian-seitler-local-council-election-2022",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-marian-seitler",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-2022-crossballot-history-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-region-council-4-12-2022-local-council",
+      "candidateId": "draft-national-trnavsky-kraj-region-council-4-12",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "four-cities-history-2022-crossballot.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-region-council-4-15-2022-local-council",
+      "candidateId": "draft-national-trnavsky-kraj-region-council-4-15",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314",
+        "piestany-history-2022-official-news",
+        "piestany-history-2022-election-notice"
+      ],
+      "receipts": [
+        "four-cities-history-2022-crossballot.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-city-council-1-33-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-city-council-1-33",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314",
+        "piestany-history-2022-official-news",
+        "piestany-history-2022-election-notice"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-city-council-2-32-2022-compatible-occupation-substitute",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-city-council-2-32",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-jan-smida-district-seat-history-2022",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-jan-smida",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314",
+        "piestany-history-2022-official-news",
+        "piestany-history-2022-election-notice"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "piestany-history-2022-election-notice",
+      "status": 200,
+      "sha256": "6bf70b4b7c934538d614d4881a294c5e00d31404fe2a051ec36a7e8502d2559a"
+    },
+    {
+      "id": "piestany-history-2022-official-news",
+      "status": 200,
+      "sha256": "ae44b14d566936402f7e12ca235536d57248c461661ecb1afc9c104cdb109e70"
+    },
+    {
+      "id": "statistics-2022-council-registration-wayback-20241201",
+      "status": 200,
+      "sha256": "2fc93023e5787de713da79acd8f74b21b7deab0f159d046e29b3db9903249bc2"
+    },
+    {
+      "id": "statistics-2022-council-results-wayback-20230314",
+      "status": 200,
+      "sha256": "b12fcaf8c3ce3aac36cb5adceb29ef6b74408e99841fb798ea090bc3145150a0"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/piestany/2026/kandidat/alzbeta-svorcova/",
+    "/piestany/2026/kandidat/andrej-klapica/",
+    "/piestany/2026/kandidat/eva-rohonova/",
+    "/piestany/2026/kandidat/iveta-babicova/",
+    "/piestany/2026/kandidat/jan-smida/",
+    "/piestany/2026/kandidat/marian-seitler/",
+    "/piestany/2026/kandidat/martin-cifra/",
+    "/piestany/2026/kandidat/milan-kicin/",
+    "/piestany/2026/kandidat/peter-jancovic/",
+    "/piestany/2026/kandidat/remo-cicutto/",
+    "/piestany/2026/kandidat/roman-chudy/",
+    "/piestany/2026/kandidat/veronika-schmidtova/"
+  ]
+}
