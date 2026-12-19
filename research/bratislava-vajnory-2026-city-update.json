@@ -1,0 +1,166 @@
+{
+  "citySlug": "bratislava-vajnory",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 26,
+  "method": "Schválené tvrdenia sú priradené k aktuálnym kandidátom podľa ID a kontrolované proti pôvodným dokladom o totožnosti. Nedostupné tabuľky boli nahradené iba dokladmi, ktoré podporujú zaznamenané tvrdenie.",
+  "receiptDigests": {
+    "bratislava-vajnory-inaugural-oaths-2026.json": "b6074922cddf923cbcd28cfe4f1ad284881233cf9c2e53b44906741d765ebdde"
+  },
+  "sources": [
+    {
+      "id": "bratislava-vajnory-inaugural-oaths-2026",
+      "status": 200,
+      "sha256": "dd4eb8fc60afc8e51f05e587be11e3ce628b113c9f5720b42be9e6fb9cbb322f"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-bsk-city-council-6-11-vajnory-inaugural-oath-2026",
+      "candidateId": "draft-bsk-city-council-6-11",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-vajnory-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-vajnory-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-vajnory-city-council-1-5-vajnory-inaugural-oath-2026",
+      "candidateId": "draft-bsk-vajnory-city-council-1-5",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-vajnory-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-vajnory-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-vajnory-city-council-1-6-vajnory-inaugural-oath-2026",
+      "candidateId": "draft-bsk-vajnory-city-council-1-6",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-vajnory-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-vajnory-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-vajnory-city-council-1-11-vajnory-inaugural-oath-2026",
+      "candidateId": "draft-bsk-vajnory-city-council-1-11",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-vajnory-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-vajnory-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-vajnory-city-council-1-15-vajnory-inaugural-oath-2026",
+      "candidateId": "draft-bsk-vajnory-city-council-1-15",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-vajnory-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-vajnory-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-vajnory-city-council-1-17-vajnory-inaugural-oath-2026",
+      "candidateId": "draft-bsk-vajnory-city-council-1-17",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-vajnory-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-vajnory-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-vajnory-city-council-1-20-vajnory-inaugural-oath-2026",
+      "candidateId": "draft-bsk-vajnory-city-council-1-20",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-vajnory-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-vajnory-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-vajnory-city-council-1-22-vajnory-inaugural-oath-2026",
+      "candidateId": "draft-bsk-vajnory-city-council-1-22",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-vajnory-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-vajnory-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-vajnory-city-council-1-23-vajnory-inaugural-oath-2026",
+      "candidateId": "draft-bsk-vajnory-city-council-1-23",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-vajnory-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-vajnory-inaugural-oaths-2026"
+      ]
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-vajnory-ondruska-council-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-vajnory-ondruska-office-2024",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bsk-vajnory-city-council-1-22-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-bsk-vajnory-city-council-1-20-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-bsk-vajnory-city-council-1-8-substitute-history-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-bsk-vajnory-city-council-1-13-2022-same-occupation-substitute",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    }
+  ],
+  "profiles": [
+    "/bratislava-vajnory/2026/kandidat/igor-hrasko/",
+    "/bratislava-vajnory/2026/kandidat/jana-besedova/",
+    "/bratislava-vajnory/2026/kandidat/katarina-pokrivcakova/",
+    "/bratislava-vajnory/2026/kandidat/lubica-meskova/",
+    "/bratislava-vajnory/2026/kandidat/monika-debnarova/",
+    "/bratislava-vajnory/2026/kandidat/robert-vajda/",
+    "/bratislava-vajnory/2026/kandidat/sona-kukuckova/",
+    "/bratislava-vajnory/2026/kandidat/stanislav-uhlar/",
+    "/bratislavsky-kraj/2026/kandidat/michal-vlcek/"
+  ]
+}
