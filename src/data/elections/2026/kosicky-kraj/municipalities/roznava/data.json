@@ -1243,6 +1243,23 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-ksk-roznava-michal-domik-office-declaration-2023",
+      "candidateId": "draft-ksk-roznava-michal-domik",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Verejná funkcia v oznámení za rok 2023"
+      },
+      "text": {
+        "sk": "V oznámení za rok 2023 je ako verejná funkcia Michala Domika uvedený poslanec Zastupiteľstva Košického samosprávneho kraja."
+      },
+      "period": "2023",
+      "sourceIds": [
+        "ksk-public-officials-declarations-2023"
+      ],
+      "checkedAt": "2026-12-19"
     }
   ],
   "researchCoverage": [
@@ -1441,6 +1458,16 @@
       "sourceIds": [
         "roznava-history-2022-city-roster",
         "roznava-history-2022-city-minutes"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-ksk-roznava-michal-domik-public_office",
+      "candidateId": "draft-ksk-roznava-michal-domik",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "ksk-public-officials-declarations-2023"
       ],
       "checkedAt": "2026-12-19"
     }

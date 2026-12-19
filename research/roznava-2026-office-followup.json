@@ -1,0 +1,44 @@
+{
+  "citySlug": "roznava",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Nezávislé overenie výkonu verejnej funkcie podľa úradných uznesení, zápisníc a oznámení mesta alebo kraja.",
+  "municipalCandidates": 43,
+  "receiptDigests": {
+    "kosicky-kraj-four-2023-declarations-and-2022-results.json": "8fec98a723037a0e23ad4737d13b33f0433e4f824c849c7288817069c468ce52"
+  },
+  "claims": [
+    {
+      "id": "draft-ksk-roznava-michal-domik-office-declaration-2023",
+      "candidateId": "draft-ksk-roznava-michal-domik",
+      "category": "public_office",
+      "sourceIds": [
+        "ksk-public-officials-declarations-2023"
+      ],
+      "receipts": [
+        "kosicky-kraj-four-2023-declarations-and-2022-results.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ksk-public-officials-declarations-2023",
+      "status": 200,
+      "sha256": "76e93c3cc02f2636a396d72f980cceb5b430dec50c4140f3b6f015b674122b6d"
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-ksk-roznava-michal-domik-regional-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    }
+  ],
+  "profiles": [
+    "/roznava/2026/kandidat/michal-domik/"
+  ]
+}

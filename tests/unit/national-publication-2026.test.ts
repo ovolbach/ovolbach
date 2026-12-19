@@ -198,6 +198,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['partizanske', 2],
   ];
   const releases = [
+    { city: 'roznava', count: 1, receipt: 'roznava-2026-office-followup.json' },
     { city: 'kezmarok', count: 1, receipt: 'kezmarok-2026-office-followup.json' },
     { city: 'namestovo', count: 1, receipt: 'namestovo-2026-office-followup.json' },
     { city: 'medzilaborce', count: 1, receipt: 'medzilaborce-2026-history-archive-followup.json' },
