@@ -1,0 +1,44 @@
+{
+  "citySlug": "namestovo",
+  "regionSlug": "zilinsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Nezávislé overenie výkonu verejnej funkcie podľa úradných uznesení, zápisníc a oznámení mesta alebo kraja.",
+  "municipalCandidates": 43,
+  "receiptDigests": {
+    "namestovo-two-editorial-2026.json": "5ee9717cb3bcf349f8fe69992e25a30b8775ac42f53474ac7453c837f795587c"
+  },
+  "claims": [
+    {
+      "id": "claim-draft-national-zilinsky-kraj-namestovo-mayor-0-2-city-controller",
+      "candidateId": "draft-national-zilinsky-kraj-namestovo-mayor-0-2",
+      "category": "public_office",
+      "sourceIds": [
+        "namestovo-mayor-roster-2026",
+        "finance-namestovo-tomovcik-candidate-site-2026"
+      ],
+      "receipts": [
+        "namestovo-two-editorial-2026.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "finance-namestovo-tomovcik-candidate-site-2026",
+      "status": 200,
+      "sha256": "032f5debcdef171fe3f4b9a52476147262b7a3fd87a0146d7fa437ebf3d8fef1"
+    },
+    {
+      "id": "namestovo-mayor-roster-2026",
+      "status": 200,
+      "sha256": "084f9ed56c5a181df13e4d87727d98a4fdaf72a602403ac55fecc627baf3e878"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/namestovo/2026/kandidat/tibor-tomovcik/"
+  ]
+}
