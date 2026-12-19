@@ -199,6 +199,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['krupina', 8],
   ];
   const releases = [
+    { city: 'turcianske-teplice', count: 1, receipt: 'turcianske-teplice-2026-history-archive-followup.json' },
     { city: 'pezinok', count: 7, receipt: 'pezinok-2026-office-followup.json' },
     { city: 'bratislava-vajnory', count: 1, receipt: 'bratislava-vajnory-2026-office-followup.json' },
     { city: 'puchov', count: 5, receipt: 'puchov-2026-history-archive-followup.json' },

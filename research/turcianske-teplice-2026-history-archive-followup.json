@@ -1,0 +1,38 @@
+{
+  "citySlug": "turcianske-teplice",
+  "regionSlug": "zilinsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 34,
+  "receiptDigests": {
+    "levoca-turcianske-teplice-three-2018-elections.json": "b77444cd478d44fb80967f01735211a820ad0730de0b3a9d652ceb5b85b3c25e"
+  },
+  "claims": [
+    {
+      "id": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-21-history-2018-municipal_council",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-21",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2018-municipal-elected-wayback-20190324"
+      ],
+      "receipts": [
+        "levoca-turcianske-teplice-three-2018-elections.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "statistics-2018-municipal-elected-wayback-20190324",
+      "status": 200,
+      "sha256": "9a0b4aec1976a2576c34be8683875701d0f2939eb756b24c285143661d78ab11"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/turcianske-teplice/2026/kandidat/marta-malikova/"
+  ]
+}
