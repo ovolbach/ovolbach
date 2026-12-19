@@ -526,7 +526,25 @@
       ]
     }
   ],
-  "claims": [],
+  "claims": [
+    {
+      "id": "draft-ksk-barca-mayor-0-1-local-oath-2026",
+      "candidateId": "draft-ksk-barca-mayor-0-1",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Gabriel Krištof zložil 19. novembra 2026 sľub starostu."
+      },
+      "sourceIds": [
+        "kosice-constituent-oaths-nov19-tasr-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-19"
+    }
+  ],
   "researchCoverage": [
     {
       "id": "coverage-draft-ksk-barca-mayor-0-1-basic",
@@ -683,6 +701,16 @@
         "finance-national-councillors-2026"
       ],
       "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "coverage-draft-ksk-barca-mayor-0-1-local-oath-2026",
+      "candidateId": "draft-ksk-barca-mayor-0-1",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-constituent-oaths-nov19-tasr-2026"
+      ]
     }
   ]
 }

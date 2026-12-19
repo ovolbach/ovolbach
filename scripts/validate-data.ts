@@ -22,10 +22,14 @@ let issueCount = 0;
 function checkPublicSupplement(region: string, data: GuideData, base: GuideData) {
   const fullResearch = new Set(base.researchCoverage.filter((row) => row.category !== 'basic').map((row) => row.candidateId));
   const sectionKey = (candidateId: string, category: string) => `${candidateId}/${category}`;
-  const approvedSections = new Map(approvals.additionalSections.flatMap((row) =>
-    row.region === region && row.candidateId
-      ? [[sectionKey(row.candidateId, row.category), new Set(row.claimIds)] as const]
-      : []));
+  const approvedSections = new Map<string, Set<string>>();
+  for (const row of approvals.additionalSections) {
+    if (row.region !== region || !row.candidateId) continue;
+    const key = sectionKey(row.candidateId, row.category);
+    const approvedClaims = approvedSections.get(key) ?? new Set<string>();
+    for (const claimId of row.claimIds ?? []) approvedClaims.add(claimId);
+    approvedSections.set(key, approvedClaims);
+  }
   const report = (issue: string, id: string) => {
     console.error(region, issue, id);
     issueCount++;
