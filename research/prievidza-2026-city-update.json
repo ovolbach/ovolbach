@@ -1,0 +1,373 @@
+{
+  "citySlug": "prievidza",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 98,
+  "method": "Schválené tvrdenia sú priradené k aktuálnym kandidátom podľa ID a kontrolované proti pôvodným dokladom o totožnosti. Nedostupné tabuľky boli nahradené iba dokladmi, ktoré podporujú zaznamenané tvrdenie.",
+  "receiptDigests": {
+    "prievidza-2026-basic-coverage-reconciliation.json": "bde0400ce981bf78129ba95977f2c53a315665cfa44fdb5fe4728e1edb127583"
+  },
+  "sources": [
+    {
+      "id": "prievidza-election-results-2026",
+      "status": 200,
+      "sha256": "9bb605bab5871432c72afdfecf83ef4368ddaf67aeefd3f6525494299409341e"
+    },
+    {
+      "id": "prievidza-inaugural-resolution-2026",
+      "status": 200,
+      "sha256": "c64d90a547ee1dcabc813741d4131920ba43a54f66c1e174b263ba6674df3422"
+    },
+    {
+      "id": "prievidza-municipal-candidates-2026",
+      "status": 200,
+      "sha256": "435842049f3a7ec83454d6c242f390aa82958bd2292860541ea51e6f6e62df9c"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-prievidza-mayor-0-3-prievidza-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-prievidza-mayor-0-3",
+      "category": "public_office",
+      "receipts": [
+        "prievidza-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "prievidza-inaugural-resolution-2026",
+        "prievidza-election-results-2026",
+        "prievidza-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-prievidza-city-council-1-2-prievidza-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-prievidza-city-council-1-2",
+      "category": "public_office",
+      "receipts": [
+        "prievidza-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "prievidza-inaugural-resolution-2026",
+        "prievidza-election-results-2026",
+        "prievidza-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-prievidza-city-council-1-3-prievidza-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-prievidza-city-council-1-3",
+      "category": "public_office",
+      "receipts": [
+        "prievidza-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "prievidza-inaugural-resolution-2026",
+        "prievidza-election-results-2026",
+        "prievidza-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-prievidza-city-council-1-14-prievidza-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-prievidza-city-council-1-14",
+      "category": "public_office",
+      "receipts": [
+        "prievidza-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "prievidza-inaugural-resolution-2026",
+        "prievidza-election-results-2026",
+        "prievidza-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-prievidza-city-council-1-18-prievidza-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-prievidza-city-council-1-18",
+      "category": "public_office",
+      "receipts": [
+        "prievidza-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "prievidza-inaugural-resolution-2026",
+        "prievidza-election-results-2026",
+        "prievidza-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-prievidza-city-council-1-24-prievidza-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-prievidza-city-council-1-24",
+      "category": "public_office",
+      "receipts": [
+        "prievidza-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "prievidza-inaugural-resolution-2026",
+        "prievidza-election-results-2026",
+        "prievidza-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-prievidza-city-council-1-28-prievidza-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-prievidza-city-council-1-28",
+      "category": "public_office",
+      "receipts": [
+        "prievidza-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "prievidza-inaugural-resolution-2026",
+        "prievidza-election-results-2026",
+        "prievidza-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-prievidza-city-council-2-1-prievidza-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-prievidza-city-council-2-1",
+      "category": "public_office",
+      "receipts": [
+        "prievidza-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "prievidza-inaugural-resolution-2026",
+        "prievidza-election-results-2026",
+        "prievidza-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-prievidza-city-council-2-6-prievidza-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-prievidza-city-council-2-6",
+      "category": "public_office",
+      "receipts": [
+        "prievidza-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "prievidza-inaugural-resolution-2026",
+        "prievidza-election-results-2026",
+        "prievidza-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-prievidza-city-council-2-11-prievidza-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-prievidza-city-council-2-11",
+      "category": "public_office",
+      "receipts": [
+        "prievidza-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "prievidza-inaugural-resolution-2026",
+        "prievidza-election-results-2026",
+        "prievidza-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-prievidza-city-council-2-18-prievidza-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-prievidza-city-council-2-18",
+      "category": "public_office",
+      "receipts": [
+        "prievidza-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "prievidza-inaugural-resolution-2026",
+        "prievidza-election-results-2026",
+        "prievidza-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-prievidza-city-council-3-2-prievidza-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-prievidza-city-council-3-2",
+      "category": "public_office",
+      "receipts": [
+        "prievidza-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "prievidza-inaugural-resolution-2026",
+        "prievidza-election-results-2026",
+        "prievidza-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-prievidza-city-council-3-5-prievidza-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-prievidza-city-council-3-5",
+      "category": "public_office",
+      "receipts": [
+        "prievidza-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "prievidza-inaugural-resolution-2026",
+        "prievidza-election-results-2026",
+        "prievidza-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-prievidza-city-council-3-6-prievidza-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-prievidza-city-council-3-6",
+      "category": "public_office",
+      "receipts": [
+        "prievidza-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "prievidza-inaugural-resolution-2026",
+        "prievidza-election-results-2026",
+        "prievidza-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-prievidza-city-council-3-12-prievidza-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-prievidza-city-council-3-12",
+      "category": "public_office",
+      "receipts": [
+        "prievidza-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "prievidza-inaugural-resolution-2026",
+        "prievidza-election-results-2026",
+        "prievidza-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-prievidza-city-council-4-3-prievidza-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-prievidza-city-council-4-3",
+      "category": "public_office",
+      "receipts": [
+        "prievidza-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "prievidza-inaugural-resolution-2026",
+        "prievidza-election-results-2026",
+        "prievidza-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-prievidza-city-council-4-7-prievidza-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-prievidza-city-council-4-7",
+      "category": "public_office",
+      "receipts": [
+        "prievidza-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "prievidza-inaugural-resolution-2026",
+        "prievidza-election-results-2026",
+        "prievidza-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-prievidza-city-council-4-11-prievidza-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-prievidza-city-council-4-11",
+      "category": "public_office",
+      "receipts": [
+        "prievidza-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "prievidza-inaugural-resolution-2026",
+        "prievidza-election-results-2026",
+        "prievidza-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-prievidza-city-council-4-15-prievidza-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-prievidza-city-council-4-15",
+      "category": "public_office",
+      "receipts": [
+        "prievidza-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "prievidza-inaugural-resolution-2026",
+        "prievidza-election-results-2026",
+        "prievidza-municipal-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-prievidza-city-council-5-1-prievidza-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-prievidza-city-council-5-1",
+      "category": "public_office",
+      "receipts": [
+        "prievidza-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "prievidza-inaugural-resolution-2026",
+        "prievidza-election-results-2026",
+        "prievidza-municipal-candidates-2026"
+      ]
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-national-trenciansky-kraj-prievidza-city-council-2-6-strict-history-2022-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-prievidza-city-council-3-15-strict-history-2022-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-prievidza-city-council-5-3-strict-history-2022-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-prievidza-city-council-1-9-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-prievidza-city-council-3-19-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-prievidza-city-council-1-3-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-prievidza-city-council-3-2-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-prievidza-city-council-4-7-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-prievidza-city-council-2-1-2022-compatible-occupation-elected",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-prievidza-city-council-4-11-changed-nomination-history-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-prievidza-city-council-1-22-changed-nomination-history-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    }
+  ],
+  "profiles": [
+    "/prievidza/2026/kandidat/branislav-bucak/",
+    "/prievidza/2026/kandidat/branislav-gigac-1/",
+    "/prievidza/2026/kandidat/dalibor-cvopa-1/",
+    "/prievidza/2026/kandidat/dominika-mokra/",
+    "/prievidza/2026/kandidat/eleonora-porubcova-1/",
+    "/prievidza/2026/kandidat/iveta-laukova/",
+    "/prievidza/2026/kandidat/ivica-certikova/",
+    "/prievidza/2026/kandidat/julius-galis/",
+    "/prievidza/2026/kandidat/juraj-leporis-1/",
+    "/prievidza/2026/kandidat/juraj-svitok-1/",
+    "/prievidza/2026/kandidat/katarina-cicmancova/",
+    "/prievidza/2026/kandidat/kvetoslava-durcova/",
+    "/prievidza/2026/kandidat/lukas-zelenik-1/",
+    "/prievidza/2026/kandidat/michal-dobias-1/",
+    "/prievidza/2026/kandidat/natalia-svitkova-1/",
+    "/prievidza/2026/kandidat/norbert-turanovic-1/",
+    "/prievidza/2026/kandidat/olga-kurbelova/",
+    "/prievidza/2026/kandidat/peter-domanicky/",
+    "/prievidza/2026/kandidat/veronika-drabikova-1/",
+    "/prievidza/2026/kandidat/vladimir-petras-2/"
+  ]
+}
