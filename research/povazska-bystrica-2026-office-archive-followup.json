@@ -1,0 +1,115 @@
+{
+  "citySlug": "povazska-bystrica",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Nezávislé overenie výkonu verejnej funkcie podľa úradných uznesení, zápisníc a oznámení mesta alebo kraja.",
+  "municipalCandidates": 92,
+  "receiptDigests": {
+    "povazska-bystrica-2026-local-roster-reconciliation.json": "acaeeea3a4610b2489fb7dc5fd106012a757f17380cc0c1a442579cb22c10505"
+  },
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-1-2-povazska-oath-2022",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-1-2",
+      "category": "public_office",
+      "sourceIds": [
+        "povazska-history-2022-municipal-oaths"
+      ],
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-3-povazska-declared-office-2025",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-3",
+      "category": "public_office",
+      "sourceIds": [
+        "povazska-declaration-2025-matos"
+      ],
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-8-povazska-oath-2022",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-8",
+      "category": "public_office",
+      "sourceIds": [
+        "povazska-history-2022-municipal-oaths"
+      ],
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-4-povazska-oath-2022",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-4",
+      "category": "public_office",
+      "sourceIds": [
+        "povazska-history-2022-municipal-oaths"
+      ],
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-5-15-povazska-oath-2022",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-5-15",
+      "category": "public_office",
+      "sourceIds": [
+        "povazska-history-2022-municipal-oaths"
+      ],
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-7-3-povazska-oath-2022",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-7-3",
+      "category": "public_office",
+      "sourceIds": [
+        "povazska-history-2022-municipal-oaths"
+      ],
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-8-1-povazska-oath-2022",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-8-1",
+      "category": "public_office",
+      "sourceIds": [
+        "povazska-history-2022-municipal-oaths"
+      ],
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "povazska-declaration-2025-matos",
+      "status": 200,
+      "sha256": "3535a9880dda47416ae8d47b0ec80f792d3a1b63e77c92545eb8f428b8c0c9d3"
+    },
+    {
+      "id": "povazska-history-2022-municipal-oaths",
+      "status": 200,
+      "sha256": "bf101624868a5a355c1d9733cf734a78f521ed29f2b2004ea9727138327737ca"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/povazska-bystrica/2026/kandidat/frantisek-matusik-1/",
+    "/povazska-bystrica/2026/kandidat/igor-steiner-1/",
+    "/povazska-bystrica/2026/kandidat/pavol-bazala/",
+    "/povazska-bystrica/2026/kandidat/peter-matos-1/",
+    "/povazska-bystrica/2026/kandidat/peter-zvak/",
+    "/povazska-bystrica/2026/kandidat/rudolf-karas/",
+    "/povazska-bystrica/2026/kandidat/tomas-boruta-1/"
+  ]
+}
