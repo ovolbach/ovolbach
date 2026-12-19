@@ -959,6 +959,126 @@
       "sourceIds": [
         "vajnory-annual-account-2024"
       ]
+    },
+    {
+      "id": "draft-vajnory-ondruska-council-2022",
+      "candidateId": "draft-bsk-bratislava-vajnory-juraj-ondruska",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "V roku 2022 bol zvolený za poslanca miestneho zastupiteľstva Bratislava-Vajnory so ziskom 833 hlasov."
+      },
+      "period": "2022",
+      "election": {
+        "contestId": "oso-council-vajnory-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      },
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314",
+        "vajnory-history-2022-municipal-newspaper"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bsk-vajnory-city-council-1-22-local-council-election-2022",
+      "candidateId": "draft-bsk-vajnory-city-council-1-22",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Vajnory, obvod č. 1: 1103 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314",
+        "vajnory-history-2022-municipal-newspaper"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-vajnory-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-bsk-vajnory-city-council-1-20-local-council-election-2022",
+      "candidateId": "draft-bsk-vajnory-city-council-1-20",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Vajnory, obvod č. 1: 1038 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314",
+        "vajnory-history-2022-municipal-newspaper"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-vajnory-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-bsk-vajnory-city-council-1-8-substitute-history-2022",
+      "candidateId": "draft-bsk-vajnory-city-council-1-8",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Vajnory, obvod č. 1: 732 hlasov; výsledok: náhradník."
+      },
+      "period": "2022-10-29",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314",
+        "vajnory-history-2022-municipal-newspaper"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-bratislava-vajnory-city-council",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-bsk-vajnory-city-council-1-13-2022-same-occupation-substitute",
+      "candidateId": "draft-bsk-vajnory-city-council-1-13",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Vajnory, obvod č. 1: 308 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314",
+        "vajnory-history-2022-municipal-newspaper"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-vajnory-2022",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
     }
   ],
   "researchCoverage": [
@@ -1325,6 +1445,66 @@
       "status": "found",
       "sourceIds": [
         "vajnory-annual-account-2024"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-bsk-bratislava-vajnory-juraj-ondruska-previous_elections",
+      "candidateId": "draft-bsk-bratislava-vajnory-juraj-ondruska",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314",
+        "vajnory-history-2022-municipal-newspaper"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-bsk-vajnory-city-council-1-22-previous_elections",
+      "candidateId": "draft-bsk-vajnory-city-council-1-22",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314",
+        "vajnory-history-2022-municipal-newspaper"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-bsk-vajnory-city-council-1-20-previous_elections",
+      "candidateId": "draft-bsk-vajnory-city-council-1-20",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314",
+        "vajnory-history-2022-municipal-newspaper"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-bsk-vajnory-city-council-1-8-previous_elections",
+      "candidateId": "draft-bsk-vajnory-city-council-1-8",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314",
+        "vajnory-history-2022-municipal-newspaper"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-bsk-vajnory-city-council-1-13-previous_elections",
+      "candidateId": "draft-bsk-vajnory-city-council-1-13",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314",
+        "vajnory-history-2022-municipal-newspaper"
       ],
       "checkedAt": "2026-12-19"
     }
