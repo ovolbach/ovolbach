@@ -2910,6 +2910,120 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-bytca-minarcik-regional_council-2009",
+      "candidateId": "draft-bytca-miroslav-minarcik",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Krajské voľby 2009"
+      },
+      "text": {
+        "sk": "V krajských voľbách 2009 bol zvolený za poslanca Žilinského samosprávneho kraja v obvode Bytča so ziskom 1 324 hlasov."
+      },
+      "period": "2009",
+      "election": {
+        "contestId": "osk-council-2009",
+        "office": "regional_council",
+        "outcome": "elected"
+      },
+      "sourceIds": [
+        "bytca-history-2009-regional-district-results"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bytca-minarcik-regional_council-2017",
+      "candidateId": "draft-bytca-miroslav-minarcik",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Krajské voľby 2017"
+      },
+      "text": {
+        "sk": "V krajských voľbách 2017 bol zvolený za poslanca Žilinského samosprávneho kraja vo volebnom obvode č. 1 so ziskom 2 610 hlasov (20,54 % podľa výsledkovej tabuľky ŠÚ SR)."
+      },
+      "period": "2017",
+      "election": {
+        "contestId": "osk-council-2017",
+        "office": "regional_council",
+        "outcome": "elected"
+      },
+      "sourceIds": [
+        "levice-history-2017-regional-results",
+        "bytca-history-2017-official-regional-winners"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bytca-razdik-election-2022",
+      "candidateId": "draft-bytca-city-council-1-25",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Komunálne voľby 2022"
+      },
+      "text": {
+        "sk": "V komunálnych voľbách 2022 bol zvolený za poslanca Mestského zastupiteľstva v Bytči so ziskom 579 hlasov."
+      },
+      "period": "2022",
+      "election": {
+        "contestId": "2022-bytca-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      },
+      "sourceIds": [
+        "bytca-history-2022-municipal-results",
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bytca-peter-weber-region-2017",
+      "candidateId": "draft-bytca-peter-weber",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Krajské voľby 2017"
+      },
+      "text": {
+        "sk": "V krajských voľbách 2017 bol zvolený za poslanca Žilinského samosprávneho kraja vo volebnom obvode č. 1 so ziskom 1 846 hlasov."
+      },
+      "period": "2017",
+      "election": {
+        "contestId": "osk-council-2017",
+        "office": "regional_council",
+        "outcome": "elected"
+      },
+      "sourceIds": [
+        "levice-history-2017-regional-results",
+        "bytca-history-2017-official-regional-winners"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bytca-peter-weber-region-2009",
+      "candidateId": "draft-bytca-peter-weber",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Krajské voľby 2009"
+      },
+      "text": {
+        "sk": "V krajských voľbách 2009 bol zvolený za poslanca Žilinského samosprávneho kraja v obvode Bytča so ziskom 1 274 hlasov."
+      },
+      "period": "2009",
+      "election": {
+        "contestId": "osk-council-2009",
+        "office": "regional_council",
+        "outcome": "elected"
+      },
+      "sourceIds": [
+        "bytca-history-2009-regional-district-results"
+      ],
+      "checkedAt": "2026-12-19"
     }
   ],
   "researchCoverage": [
@@ -3860,6 +3974,18 @@
       "category": "previous_elections",
       "status": "found",
       "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-bytca-city-council-1-25-previous_elections",
+      "candidateId": "draft-bytca-city-council-1-25",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "bytca-history-2022-municipal-results",
         "statistics-2022-council-registration-wayback-20241201",
         "statistics-2022-council-results-wayback-20230314"
       ],

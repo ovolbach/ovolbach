@@ -1,0 +1,148 @@
+{
+  "citySlug": "bytca",
+  "regionSlug": "zilinsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 46,
+  "receiptDigests": {
+    "bytca-minarcik-overlay-history-reconciliation.json": "2d6ba9c11abf29e543b9970e835786271b0356f1de0fba78b704503ff9ced549",
+    "bytca-razdik-2022-2025-observations.json": "5f2aa7e61399eb2eafad91dd94eebf3272f3520d556a529559d205a71a1b6952",
+    "bytca-razdik-2026-identity-review.json": "7370a4db2ca02b7d89d4ac3a2694ac6a0def46017b1da09db3f625edc0efb282",
+    "bytca-verified-history-overlay.json": "01a419a301550d557db06fb6a2005bc84f8fe6c71bd02adcf2e4a2eebae45e52"
+  },
+  "claims": [
+    {
+      "id": "draft-bytca-minarcik-regional_council-2009",
+      "candidateId": "draft-bytca-miroslav-minarcik",
+      "category": "previous_elections",
+      "sourceIds": [
+        "bytca-history-2009-regional-district-results"
+      ],
+      "receipts": [
+        "bytca-minarcik-overlay-history-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-bytca-minarcik-regional_council-2017",
+      "candidateId": "draft-bytca-miroslav-minarcik",
+      "category": "previous_elections",
+      "sourceIds": [
+        "levice-history-2017-regional-results",
+        "bytca-history-2017-official-regional-winners"
+      ],
+      "receipts": [
+        "bytca-minarcik-overlay-history-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-bytca-razdik-election-2022",
+      "candidateId": "draft-bytca-city-council-1-25",
+      "category": "previous_elections",
+      "sourceIds": [
+        "bytca-history-2022-municipal-results",
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "bytca-razdik-2022-2025-observations.json",
+        "bytca-razdik-2026-identity-review.json"
+      ]
+    },
+    {
+      "id": "draft-bytca-peter-weber-region-2017",
+      "candidateId": "draft-bytca-peter-weber",
+      "category": "previous_elections",
+      "sourceIds": [
+        "levice-history-2017-regional-results",
+        "bytca-history-2017-official-regional-winners"
+      ],
+      "receipts": [
+        "bytca-verified-history-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-bytca-peter-weber-region-2009",
+      "candidateId": "draft-bytca-peter-weber",
+      "category": "previous_elections",
+      "sourceIds": [
+        "bytca-history-2009-regional-district-results"
+      ],
+      "receipts": [
+        "bytca-verified-history-overlay.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "bytca-history-2009-regional-district-results",
+      "status": 200,
+      "sha256": "a19fb0f81368e542d2b6dbc61a3c623514b374094d234bf4038528caaa7e0dc0"
+    },
+    {
+      "id": "bytca-history-2017-official-regional-winners",
+      "status": 200,
+      "sha256": "a1c8b2cbbda1144c5edaef60fefa64d24a12ed010c9e1e124ab651485d36ceb7"
+    },
+    {
+      "id": "bytca-history-2022-municipal-results",
+      "status": 200,
+      "sha256": "2c8276557b38c3147405327eb02478a8a20eac2fc0169b47ed538e0819b487cc"
+    },
+    {
+      "id": "levice-history-2017-regional-results",
+      "status": 200,
+      "sha256": "fbffb3873b79c8d52372e9a7c254943cb993f0666593d279da0da9517a53b1c4"
+    },
+    {
+      "id": "statistics-2022-council-registration-wayback-20241201",
+      "status": 200,
+      "sha256": "2fc93023e5787de713da79acd8f74b21b7deab0f159d046e29b3db9903249bc2"
+    },
+    {
+      "id": "statistics-2022-council-results-wayback-20230314",
+      "status": 200,
+      "sha256": "b12fcaf8c3ce3aac36cb5adceb29ef6b74408e99841fb798ea090bc3145150a0"
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-bytca-minarcik-public-office",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bytca-razdik-office-2025",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bytca-branislav-susolik-city-office-2024",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bytca-martin-gacik-city-office-2024",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bytca-damian-gloser-city-office-2024",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-bytca-peter-weber-city-office-2024",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    }
+  ],
+  "profiles": [
+    "/bytca/2026/kandidat/miroslav-minarcik/",
+    "/bytca/2026/kandidat/peter-weber/",
+    "/bytca/2026/kandidat/roman-razdik/"
+  ]
+}
