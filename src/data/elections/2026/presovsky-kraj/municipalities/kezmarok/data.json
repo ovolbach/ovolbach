@@ -1703,6 +1703,75 @@
         "psk-declarations-2025"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-mayor-0-6-council-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-mayor-0-6",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Kežmarok, obvod č. 1: 495 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "kezmarok-history-2022-protocol",
+        "kezmarok-council-candidates-2022",
+        "kezmarok-mayor-candidates-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-kezmarok-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-1-15-council-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-1-15",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Kežmarok, obvod č. 1: 633 hlasov; výsledok: zvolenie. Krajský zoznam kandidátov z roku 2026 používa zápis priezviska Zreľák."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "kezmarok-history-2022-protocol",
+        "kezmarok-council-candidates-2022",
+        "kezmarok-council-1-candidates-2026",
+        "psk-council-3-candidates-2026-kezmarok-copy"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-kezmarok-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-mayor-0-6-council-meeting-2026-05-21",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-mayor-0-6",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zasadnutie mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Zápisnica zo zasadnutia Mestského zastupiteľstva v Kežmarku zaznamenáva jej účasť na hlasovaní 21. mája 2026."
+      },
+      "period": "2026-05-21",
+      "sourceIds": [
+        "kezmarok-council-minutes-2026-05-21",
+        "kezmarok-history-2022-protocol",
+        "kezmarok-council-candidates-2022",
+        "kezmarok-mayor-candidates-2026"
+      ],
+      "checkedAt": "2026-12-19"
     }
   ],
   "researchCoverage": [
@@ -1953,6 +2022,44 @@
       "status": "found",
       "sourceIds": [
         "psk-declarations-2025"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-kezmarok-mayor-0-6-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-mayor-0-6",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "kezmarok-history-2022-protocol",
+        "kezmarok-council-candidates-2022",
+        "kezmarok-mayor-candidates-2026"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-kezmarok-city-council-1-15-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-1-15",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "kezmarok-history-2022-protocol",
+        "kezmarok-council-candidates-2022",
+        "kezmarok-council-1-candidates-2026",
+        "psk-council-3-candidates-2026-kezmarok-copy"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-kezmarok-mayor-0-6-public_office",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-mayor-0-6",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "kezmarok-council-minutes-2026-05-21",
+        "kezmarok-history-2022-protocol",
+        "kezmarok-council-candidates-2022",
+        "kezmarok-mayor-candidates-2026"
       ],
       "checkedAt": "2026-12-19"
     }

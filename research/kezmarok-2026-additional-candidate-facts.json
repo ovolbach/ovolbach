@@ -1,0 +1,101 @@
+{
+  "citySlug": "kezmarok",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 62,
+  "method": "Kontrola identifikácie kandidátov podľa mien, titulov, veku, zamestnania a mestských zoznamov. Výsledky sú z protokolu volebnej komisie; účasť na hlasovaní je zo zápisnice mesta.",
+  "identityChecks": [
+    {
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-mayor-0-6",
+      "evidence": "Zoznam kandidátov 2022 uvádza Gabrielu Karabinošovú, Mgr., 41 rokov, zdravotnú sestru; zoznam kandidátov na primátora 2026 uvádza rovnaké meno, titul Mgr., vek 45 rokov a povolanie zdravotná sestra. Volebný protokol 2022 ju uvádza medzi zvolenými; zápisnica z mája 2026 uvádza pri hlasovaní iba priezvisko Karabinošová.",
+      "sourceIds": [
+        "kezmarok-council-candidates-2022",
+        "kezmarok-history-2022-protocol",
+        "kezmarok-mayor-candidates-2026",
+        "kezmarok-council-minutes-2026-05-21"
+      ],
+      "limits": "Zápisnica neuvádza krstné meno; nepreukazuje celé funkčné obdobie."
+    },
+    {
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-1-15",
+      "evidence": "Zoznam 2022 uvádza Andreja Zreľaka, PhDr., 32 rokov, KDH; pôvodne zapísaná mestská kandidatúra 2026 uvádza Andreja Zreľaka, PhDr., 36 rokov, KDH a pozíciu vedúceho odboru. Krajský zoznam 2026 uvádza Andreja Zreľáka, PhDr., 36 rokov, vedúceho odboru mestského úradu, Kežmarok, s KDH v koalícii.",
+      "sourceIds": [
+        "kezmarok-council-candidates-2022",
+        "kezmarok-history-2022-protocol",
+        "kezmarok-council-1-candidates-2026",
+        "psk-council-3-candidates-2026-kezmarok-copy"
+      ],
+      "limits": "V krajskom zozname je priezvisko Zreľák namiesto Zreľak. Mestský zoznam 2026 bol použitý z už evidovanej kandidatúry; pri tejto kontrole sa ho nepodarilo znovu otvoriť."
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-mayor-0-6-council-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-mayor-0-6",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kezmarok-history-2022-protocol",
+        "kezmarok-council-candidates-2022",
+        "kezmarok-mayor-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-1-15-council-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-1-15",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kezmarok-history-2022-protocol",
+        "kezmarok-council-candidates-2022",
+        "kezmarok-council-1-candidates-2026",
+        "psk-council-3-candidates-2026-kezmarok-copy"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-mayor-0-6-council-meeting-2026-05-21",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-mayor-0-6",
+      "category": "public_office",
+      "sourceIds": [
+        "kezmarok-council-minutes-2026-05-21",
+        "kezmarok-history-2022-protocol",
+        "kezmarok-council-candidates-2022",
+        "kezmarok-mayor-candidates-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "kezmarok-council-candidates-2022",
+      "reviewedEvidence": "Úradný zdroj prečítaný cez webový nástroj 2026-12-19; stav HTTP a hash neboli merané."
+    },
+    {
+      "id": "kezmarok-council-minutes-2026-05-21",
+      "reviewedEvidence": "Úradný zdroj prečítaný cez webový nástroj 2026-12-19; stav HTTP a hash neboli merané."
+    },
+    {
+      "id": "psk-council-3-candidates-2026-kezmarok-copy",
+      "reviewedEvidence": "Úradný zdroj prečítaný cez webový nástroj 2026-12-19; stav HTTP a hash neboli merané."
+    },
+    {
+      "id": "kezmarok-history-2022-protocol",
+      "reviewedEvidence": "Úradný protokol, str. 2, zoznam zvolených, obvod č. 1."
+    },
+    {
+      "id": "kezmarok-mayor-candidates-2026",
+      "reviewedEvidence": "Úradný zoznam kandidátov, položka č. 6."
+    },
+    {
+      "id": "kezmarok-council-1-candidates-2026",
+      "reviewedEvidence": "Existujúca mestská kandidatúra v data.json; pôvodný PDF nebol pri tejto kontrole znovu dostupný."
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/kezmarok/2026/kandidat/gabriela-karabinosova/",
+    "/kezmarok/2026/kandidat/andrej-zrelak-1/"
+  ]
+}
