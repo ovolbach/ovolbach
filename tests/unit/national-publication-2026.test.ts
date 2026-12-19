@@ -67,6 +67,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['snina', 23],
     ['levoca', 53],
     ['sobrance', 14],
+    ['ziar-nad-hronom', 20],
   ]);
   for (const [city, claimCount] of cityUpdates) {
     const context = contexts.find((row) => row.citySlug === city)!;
