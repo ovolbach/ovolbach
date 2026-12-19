@@ -1,0 +1,387 @@
+{
+  "citySlug": "bardejov",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Nezávislé overenie výkonu verejnej funkcie podľa úradných uznesení, zápisníc a oznámení mesta alebo kraja.",
+  "municipalCandidates": 108,
+  "receiptDigests": {
+    "bardejov-2026-basic-coverage-reconciliation.json": "ac479e26f1c6238bbf249e1b414ffca3bf8135aafe2b14adbf258d63916f2f63",
+    "bardejov-simco-2026-candidacy-status.json": "164a104e0ed0a36b018e77aca71b9295983a97236bc713115f030226fbe0f86d",
+    "presovsky-2026-regional-roster-reconciliation.json": "aa3d3aaffb42c08d22597c376284a2bdb0101d7a386c9265ef0babdf2ab47256",
+    "presovsky-kraj-five-linked-declarations-and-elections.json": "df9302492c3041824081b9a4a59247c02804c12682d43989a0ea9a86f67a8a06",
+    "presovsky-kraj-three-more-linked-declarations-and-elections.json": "2f85b9f2dfc80fb6d2a2fdd526fa50bab119b557ce286464cc7b3dcb6ee292cb",
+    "psk-regional-oaths-for-joint-release.json": "7ab18bf777e8fb27d4e6542edebf59ef1b3b18ffda59b99ed44a5281e1c06dc0"
+  },
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-patrik-mihal-declared-office-2025",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-patrik-mihal",
+      "category": "public_office",
+      "sourceIds": [
+        "psk-declarations-2025"
+      ],
+      "receipts": [
+        "presovsky-kraj-five-linked-declarations-and-elections.json",
+        "psk-regional-oaths-for-joint-release.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-juraj-bochna-declared-office-2025",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-juraj-bochna",
+      "category": "public_office",
+      "sourceIds": [
+        "psk-declarations-2025"
+      ],
+      "receipts": [
+        "presovsky-kraj-three-more-linked-declarations-and-elections.json",
+        "psk-regional-oaths-for-joint-release.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-juraj-bochna-psk-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-juraj-bochna",
+      "category": "public_office",
+      "sourceIds": [
+        "psk-oath-meeting-material-2026",
+        "psk-second-council-minutes-2026"
+      ],
+      "receipts": [
+        "presovsky-2026-regional-roster-reconciliation.json",
+        "psk-regional-oaths-for-joint-release.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-region-council-1-19-psk-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-region-council-1-19",
+      "category": "public_office",
+      "sourceIds": [
+        "psk-oath-meeting-material-2026",
+        "psk-second-council-minutes-2026"
+      ],
+      "receipts": [
+        "presovsky-2026-regional-roster-reconciliation.json",
+        "psk-regional-oaths-for-joint-release.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-patrik-mihal-psk-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-patrik-mihal",
+      "category": "public_office",
+      "sourceIds": [
+        "psk-oath-meeting-material-2026",
+        "psk-second-council-minutes-2026"
+      ],
+      "receipts": [
+        "presovsky-2026-regional-roster-reconciliation.json",
+        "psk-regional-oaths-for-joint-release.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-miloslav-olejar-psk-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-miloslav-olejar",
+      "category": "public_office",
+      "sourceIds": [
+        "psk-oath-meeting-material-2026",
+        "psk-second-council-minutes-2026"
+      ],
+      "receipts": [
+        "presovsky-2026-regional-roster-reconciliation.json",
+        "psk-regional-oaths-for-joint-release.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-marek-simco-bardejov-councillor-roster-2022-2026",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-marek-simco",
+      "category": "public_office",
+      "sourceIds": [
+        "bardejov-councillor-roster-2022-2026"
+      ],
+      "receipts": [
+        "bardejov-simco-2026-candidacy-status.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-marek-simco-bardejov-councillor-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-marek-simco",
+      "category": "public_office",
+      "sourceIds": [
+        "bardejov-inaugural-oath-vote-2026"
+      ],
+      "receipts": [
+        "bardejov-simco-2026-candidacy-status.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-city-council-1-2-bardejov-councillor-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-1-2",
+      "category": "public_office",
+      "sourceIds": [
+        "bardejov-inaugural-oath-vote-2026"
+      ],
+      "receipts": [
+        "bardejov-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-city-council-1-10-bardejov-councillor-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-1-10",
+      "category": "public_office",
+      "sourceIds": [
+        "bardejov-inaugural-oath-vote-2026"
+      ],
+      "receipts": [
+        "bardejov-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-city-council-2-8-bardejov-councillor-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-2-8",
+      "category": "public_office",
+      "sourceIds": [
+        "bardejov-inaugural-oath-vote-2026"
+      ],
+      "receipts": [
+        "bardejov-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-region-council-1-29-bardejov-councillor-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-region-council-1-29",
+      "category": "public_office",
+      "sourceIds": [
+        "bardejov-inaugural-oath-vote-2026"
+      ],
+      "receipts": [
+        "bardejov-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-city-council-3-5-bardejov-councillor-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-3-5",
+      "category": "public_office",
+      "sourceIds": [
+        "bardejov-inaugural-oath-vote-2026"
+      ],
+      "receipts": [
+        "bardejov-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-stanislav-soroka-bardejov-councillor-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-stanislav-soroka",
+      "category": "public_office",
+      "sourceIds": [
+        "bardejov-inaugural-oath-vote-2026"
+      ],
+      "receipts": [
+        "bardejov-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-vladislav-novak-bardejov-councillor-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-vladislav-novak",
+      "category": "public_office",
+      "sourceIds": [
+        "bardejov-inaugural-oath-vote-2026"
+      ],
+      "receipts": [
+        "bardejov-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-oliver-polyak-bardejov-councillor-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-oliver-polyak",
+      "category": "public_office",
+      "sourceIds": [
+        "bardejov-inaugural-oath-vote-2026"
+      ],
+      "receipts": [
+        "bardejov-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-city-council-7-16-bardejov-councillor-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-7-16",
+      "category": "public_office",
+      "sourceIds": [
+        "bardejov-inaugural-oath-vote-2026"
+      ],
+      "receipts": [
+        "bardejov-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-region-council-1-25-bardejov-council-vote-2026-06-18",
+      "candidateId": "draft-national-presovsky-kraj-region-council-1-25",
+      "category": "public_office",
+      "sourceIds": [
+        "bardejov-council-vote-2026-06-18"
+      ],
+      "receipts": [
+        "bardejov-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-city-council-2-11-bardejov-council-vote-2026-06-18",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-2-11",
+      "category": "public_office",
+      "sourceIds": [
+        "bardejov-council-vote-2026-06-18"
+      ],
+      "receipts": [
+        "bardejov-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-city-council-2-17-bardejov-council-vote-2026-06-18",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-2-17",
+      "category": "public_office",
+      "sourceIds": [
+        "bardejov-council-vote-2026-06-18"
+      ],
+      "receipts": [
+        "bardejov-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-city-council-2-19-bardejov-council-vote-2026-06-18",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-2-19",
+      "category": "public_office",
+      "sourceIds": [
+        "bardejov-council-vote-2026-06-18"
+      ],
+      "receipts": [
+        "bardejov-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-city-council-4-4-bardejov-council-vote-2026-06-18",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-4-4",
+      "category": "public_office",
+      "sourceIds": [
+        "bardejov-council-vote-2026-06-18"
+      ],
+      "receipts": [
+        "bardejov-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-city-council-6-2-bardejov-council-vote-2026-06-18",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-6-2",
+      "category": "public_office",
+      "sourceIds": [
+        "bardejov-council-vote-2026-06-18"
+      ],
+      "receipts": [
+        "bardejov-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-natasa-milistenferova-bardejov-council-vote-2026-06-18",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-natasa-milistenferova",
+      "category": "public_office",
+      "sourceIds": [
+        "bardejov-council-vote-2026-06-18"
+      ],
+      "receipts": [
+        "bardejov-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-city-council-7-8-bardejov-council-vote-2026-06-18",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-7-8",
+      "category": "public_office",
+      "sourceIds": [
+        "bardejov-council-vote-2026-06-18"
+      ],
+      "receipts": [
+        "bardejov-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-city-council-7-9-bardejov-council-vote-2026-06-18",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-7-9",
+      "category": "public_office",
+      "sourceIds": [
+        "bardejov-council-vote-2026-06-18"
+      ],
+      "receipts": [
+        "bardejov-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-city-council-7-14-bardejov-council-vote-2026-06-18",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-7-14",
+      "category": "public_office",
+      "sourceIds": [
+        "bardejov-council-vote-2026-06-18"
+      ],
+      "receipts": [
+        "bardejov-2026-basic-coverage-reconciliation.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "bardejov-council-vote-2026-06-18",
+      "status": 200,
+      "sha256": "2c86e7c290c0b869d892c34dcc3fc55df8e59dcca3676f8f27caddf2b3cd1e5e"
+    },
+    {
+      "id": "bardejov-councillor-roster-2022-2026",
+      "status": 200,
+      "sha256": "5697e5558a4918ad56ddcd415055f2164532b2b78adeaa48739ade89bf081936"
+    },
+    {
+      "id": "bardejov-inaugural-oath-vote-2026",
+      "status": 200,
+      "sha256": "806d0242a813c44c5e061e8c2176732e1f8449e7057583da5d63385651d11e4a"
+    },
+    {
+      "id": "psk-declarations-2025",
+      "status": 200,
+      "sha256": "a17eb6e464c4ab43b81a95108af9432cee8fd3131e9a2e46c3ed3eb80a146398"
+    },
+    {
+      "id": "psk-oath-meeting-material-2026",
+      "status": 200,
+      "sha256": "bf0f36b11e60336344b3d0e098180ed2346c312b8e9a0474fcf2bd5a8f071d8f"
+    },
+    {
+      "id": "psk-second-council-minutes-2026",
+      "status": 200,
+      "sha256": "c501d7e8541f2481bea22b3ae7878378e87edace771d5b0a67ff87da06e0d476"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/bardejov/2026/kandidat/daniel-rohal/",
+    "/bardejov/2026/kandidat/daniela-tkacova/",
+    "/bardejov/2026/kandidat/dominik-fotta/",
+    "/bardejov/2026/kandidat/eva-hudakova/",
+    "/bardejov/2026/kandidat/ivan-lescisin/",
+    "/bardejov/2026/kandidat/jan-gursky/",
+    "/bardejov/2026/kandidat/jan-manik/",
+    "/bardejov/2026/kandidat/jaroslav-terpitko/",
+    "/bardejov/2026/kandidat/juraj-bochna/",
+    "/bardejov/2026/kandidat/lukas-ondecek/",
+    "/bardejov/2026/kandidat/marek-simco/",
+    "/bardejov/2026/kandidat/michal-hanko/",
+    "/bardejov/2026/kandidat/miloslav-olejar/",
+    "/bardejov/2026/kandidat/natasa-milistenferova/",
+    "/bardejov/2026/kandidat/oliver-polyak/",
+    "/bardejov/2026/kandidat/patrik-mihal/",
+    "/bardejov/2026/kandidat/peter-demjanovic/",
+    "/bardejov/2026/kandidat/peter-petrus/",
+    "/bardejov/2026/kandidat/peter-simko/",
+    "/bardejov/2026/kandidat/stanislav-soroka/",
+    "/bardejov/2026/kandidat/vladislav-novak/",
+    "/presovsky-kraj/2026/kandidat/frantisek-mihal/",
+    "/presovsky-kraj/2026/kandidat/marek-hudak/",
+    "/presovsky-kraj/2026/kandidat/slavomir-krok/"
+  ]
+}
