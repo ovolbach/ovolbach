@@ -117,6 +117,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['sala', 16],
     ['vranov-nad-toplou', 25],
     ['topolcany', 21],
+    ['velky-krtis', 11],
   ]);
   for (const [city, claimCount] of cityUpdates) {
     const context = contexts.find((row) => row.citySlug === city)!;
