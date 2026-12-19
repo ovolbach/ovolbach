@@ -1,0 +1,259 @@
+{
+  "citySlug": "stara-lubovna",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 58,
+  "receiptDigests": {
+    "national-2022-single-substitute-results.json": "dca8b1989eeec43381665cd12744e94008a5099f7569ed56b6686ce862487232",
+    "national-2026-strict-2022-election-reconciliation.json": "c1176cf61bfe8be9a8857125f90fda0acd0b543c997ba63954c625f5d08b0573",
+    "stara-lubovna-2026-local-roster-reconciliation.json": "e0a6d5c025611ef79656d90c273a8c77e5798e2cadc121d00da3e963b0260498"
+  },
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-city-council-1-28-local-council-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-1-28",
+      "category": "previous_elections",
+      "sourceIds": [
+        "stara-lubovna-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-city-council-1-12-local-council-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-1-12",
+      "category": "previous_elections",
+      "sourceIds": [
+        "stara-lubovna-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-city-council-2-8-local-council-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-2-8",
+      "category": "previous_elections",
+      "sourceIds": [
+        "stara-lubovna-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-city-council-2-17-local-council-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-2-17",
+      "category": "previous_elections",
+      "sourceIds": [
+        "stara-lubovna-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-city-council-1-5-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-1-5",
+      "category": "previous_elections",
+      "sourceIds": [
+        "stara-lubovna-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-city-council-2-10-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-2-10",
+      "category": "previous_elections",
+      "sourceIds": [
+        "stara-lubovna-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-city-council-2-18-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-2-18",
+      "category": "previous_elections",
+      "sourceIds": [
+        "stara-lubovna-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-city-council-1-8-2022-compatible-occupation-substitute",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-1-8",
+      "category": "previous_elections",
+      "sourceIds": [
+        "stara-lubovna-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-city-council-2-22-2022-compatible-occupation-substitute",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-2-22",
+      "category": "previous_elections",
+      "sourceIds": [
+        "stara-lubovna-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-city-council-2-12-2022-compatible-occupation-substitute",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-2-12",
+      "category": "previous_elections",
+      "sourceIds": [
+        "stara-lubovna-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-city-council-2-25-2022-compatible-occupation-substitute",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-2-25",
+      "category": "previous_elections",
+      "sourceIds": [
+        "stara-lubovna-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-city-council-2-13-2022-compatible-occupation-elected",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-2-13",
+      "category": "previous_elections",
+      "sourceIds": [
+        "stara-lubovna-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-city-council-1-11-stara-lubovna-history-2022",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-1-11",
+      "category": "previous_elections",
+      "sourceIds": [
+        "stara-lubovna-city-election-protocol-2022",
+        "stara-lubovna-city-ballot-2022-d1"
+      ],
+      "receipts": [
+        "stara-lubovna-2026-local-roster-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-city-council-1-19-stara-lubovna-history-2022",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-1-19",
+      "category": "previous_elections",
+      "sourceIds": [
+        "stara-lubovna-city-election-protocol-2022",
+        "stara-lubovna-city-ballot-2022-d1"
+      ],
+      "receipts": [
+        "stara-lubovna-2026-local-roster-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-city-council-1-24-stara-lubovna-history-2022",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-1-24",
+      "category": "previous_elections",
+      "sourceIds": [
+        "stara-lubovna-city-election-protocol-2022",
+        "stara-lubovna-city-ballot-2022-d1"
+      ],
+      "receipts": [
+        "stara-lubovna-2026-local-roster-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-city-council-1-22-changed-nomination-history-2022",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-1-22",
+      "category": "previous_elections",
+      "sourceIds": [
+        "stara-lubovna-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "stara-lubovna-city-ballot-2022-d1",
+      "status": 200,
+      "sha256": "54f98fa9d917b14379f270f181fd8d47080dc48143174d8ad9e02b1ab42a4b06"
+    },
+    {
+      "id": "stara-lubovna-city-election-protocol-2022",
+      "status": 200,
+      "sha256": "2805a2b033a562372fc68490ce11db8e435da2c1caa414a945e0a6248a6e79eb"
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-national-presovsky-kraj-stara-lubovna-peter-bizovsky-declared-office-2025",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-stara-lubovna-peter-bizovsky-regional-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-stara-lubovna-frantisek-orlovsky-declared-office-2025",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-stara-lubovna-frantisek-orlovsky-regional-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-stara-lubovna-peter-bizovsky-psk-inaugural-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-stara-lubovna-frantisek-orlovsky-psk-inaugural-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    }
+  ],
+  "profiles": [
+    "/stara-lubovna/2026/kandidat/alena-konevalova/",
+    "/stara-lubovna/2026/kandidat/ales-solar-2/",
+    "/stara-lubovna/2026/kandidat/alexandra-salakova-2/",
+    "/stara-lubovna/2026/kandidat/daniel-vorobel/",
+    "/stara-lubovna/2026/kandidat/filip-lampart/",
+    "/stara-lubovna/2026/kandidat/frantisek-tokarcik/",
+    "/stara-lubovna/2026/kandidat/jan-nemergut/",
+    "/stara-lubovna/2026/kandidat/karol-spes/",
+    "/stara-lubovna/2026/kandidat/klaudia-satkeova/",
+    "/stara-lubovna/2026/kandidat/martin-martak/",
+    "/stara-lubovna/2026/kandidat/pavol-koneval/",
+    "/stara-lubovna/2026/kandidat/peter-hrebik/",
+    "/stara-lubovna/2026/kandidat/rastislav-stasak-2/",
+    "/stara-lubovna/2026/kandidat/stefan-lazorcak/",
+    "/stara-lubovna/2026/kandidat/stefan-pruzinsky/",
+    "/stara-lubovna/2026/kandidat/vladimir-macuga-2/"
+  ]
+}
