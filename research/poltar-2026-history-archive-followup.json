@@ -1,0 +1,50 @@
+{
+  "citySlug": "poltar",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 34,
+  "receiptDigests": {
+    "national-2022-single-substitute-results.json": "dca8b1989eeec43381665cd12744e94008a5099f7569ed56b6686ce862487232"
+  },
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-17-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-17",
+      "category": "previous_elections",
+      "sourceIds": [
+        "poltar-city-oath-protocol-2022",
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "poltar-city-oath-protocol-2022",
+      "status": 200,
+      "sha256": "41c0601a59018a4551c446caabf68004b28109ed7f3af404790e3271339f184b"
+    },
+    {
+      "id": "statistics-2022-council-registration-wayback-20241201",
+      "status": 200,
+      "sha256": "2fc93023e5787de713da79acd8f74b21b7deab0f159d046e29b3db9903249bc2"
+    },
+    {
+      "id": "statistics-2022-council-results-wayback-20230314",
+      "status": 200,
+      "sha256": "b12fcaf8c3ce3aac36cb5adceb29ef6b74408e99841fb798ea090bc3145150a0"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/poltar/2026/kandidat/jan-kromholc/"
+  ]
+}

@@ -1172,6 +1172,30 @@
         "poltar-inaugural-oaths-2026"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-17-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-17",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Vo voľbách do Mestského zastupiteľstva v Poltári v roku 2022 získal v obvode č. 3 48 hlasov. Podľa zápisnice bol po žrebovaní pri rovnosti hlasov prvým náhradníkom."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "poltar-city-oath-protocol-2022",
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-poltar-2022",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
     }
   ],
   "researchCoverage": [
@@ -1437,6 +1461,18 @@
       "sourceIds": [
         "poltar-inaugural-oaths-2026"
       ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-poltar-city-council-1-17-previous_elections",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-17",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "poltar-city-oath-protocol-2022",
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19"
     }
   ]
 }
