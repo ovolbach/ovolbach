@@ -1,0 +1,110 @@
+{
+  "citySlug": "pezinok",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Nezávislé overenie výkonu verejnej funkcie podľa úradných uznesení, zápisníc a oznámení mesta alebo kraja.",
+  "municipalCandidates": 74,
+  "receiptDigests": {
+    "pezinok-2026-basic-coverage-reconciliation.json": "cf31349032550d6c1fd86708428c984e1e66fc0089855e2926eafbfb0b149ab5"
+  },
+  "claims": [
+    {
+      "id": "draft-national-bratislavsky-kraj-pezinok-city-council-1-14-pezinok-oath-2022",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-1-14",
+      "category": "public_office",
+      "sourceIds": [
+        "pezinok-council-inaugural-minutes-2022"
+      ],
+      "receipts": [
+        "pezinok-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-pezinok-city-council-3-3-pezinok-oath-2022",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-3-3",
+      "category": "public_office",
+      "sourceIds": [
+        "pezinok-council-inaugural-minutes-2022"
+      ],
+      "receipts": [
+        "pezinok-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-pezinok-city-council-3-14-pezinok-oath-2022",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-3-14",
+      "category": "public_office",
+      "sourceIds": [
+        "pezinok-council-inaugural-minutes-2022"
+      ],
+      "receipts": [
+        "pezinok-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-pezinok-city-council-3-17-pezinok-oath-2022",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-3-17",
+      "category": "public_office",
+      "sourceIds": [
+        "pezinok-council-inaugural-minutes-2022"
+      ],
+      "receipts": [
+        "pezinok-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-pezinok-city-council-3-19-pezinok-oath-2022",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-3-19",
+      "category": "public_office",
+      "sourceIds": [
+        "pezinok-council-inaugural-minutes-2022"
+      ],
+      "receipts": [
+        "pezinok-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-pezinok-city-council-4-12-pezinok-oath-2022",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-4-12",
+      "category": "public_office",
+      "sourceIds": [
+        "pezinok-council-inaugural-minutes-2022"
+      ],
+      "receipts": [
+        "pezinok-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-pezinok-city-council-4-17-pezinok-oath-2022",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-4-17",
+      "category": "public_office",
+      "sourceIds": [
+        "pezinok-council-inaugural-minutes-2022"
+      ],
+      "receipts": [
+        "pezinok-2026-basic-coverage-reconciliation.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "pezinok-council-inaugural-minutes-2022",
+      "status": 200,
+      "sha256": "04bb2b5e86dec4268c1e8cdc83198991af79f016604c44521d647526c26d0033"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/pezinok/2026/kandidat/jozef-chynoransky/",
+    "/pezinok/2026/kandidat/justin-sedlak/",
+    "/pezinok/2026/kandidat/marian-sipos/",
+    "/pezinok/2026/kandidat/ondrej-prostrednik/",
+    "/pezinok/2026/kandidat/pavel-alexy/",
+    "/pezinok/2026/kandidat/roman-sipos/",
+    "/pezinok/2026/kandidat/tomas-tahotny/"
+  ]
+}
