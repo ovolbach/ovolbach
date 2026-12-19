@@ -155,12 +155,19 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['kosice-krasna', 8],
     ['kosice-lorincik', 1],
   ]);
-  for (const [city, claimCount] of cityUpdates) {
+  const historyFollowups: [string, number][] = [
+    ['snina', 10],
+  ];
+  const releases = [
+    ...[...cityUpdates].map(([city, count]) => ({ city, count, receipt: `${city}-2026-city-update.json` })),
+    ...historyFollowups.map(([city, count]) => ({ city, count, receipt: `${city}-2026-history-followup.json` })),
+  ];
+  for (const { city, count: claimCount, receipt } of releases) {
     const context = contexts.find((row) => row.citySlug === city)!;
     const municipal = new Set(context.data.candidacies
       .filter((row) => row.electionId === 'mayor' || row.electionId === 'city-council')
       .map((row) => row.candidateId));
-    const citySections = approvals.additionalSections.filter((row) => row.receipt === `${city}-2026-city-update.json`);
+    const citySections = approvals.additionalSections.filter((row) => row.receipt === receipt);
     const cityClaimIds = new Set(citySections.flatMap((row) => row.claimIds ?? []));
     const cityKeys = new Set(citySections.map((row) => `${row.candidateId}/${row.category}`));
     const publicClaims = context.data.claims.filter((row) => cityClaimIds.has(row.id));
