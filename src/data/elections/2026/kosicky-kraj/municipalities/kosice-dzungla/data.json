@@ -444,6 +444,52 @@
       ],
       "checkedAt": "2026-12-19",
       "period": "2026-11-19"
+    },
+    {
+      "id": "draft-ksk-dzungla-city-council-1-5-local-council-election-2022",
+      "candidateId": "draft-ksk-dzungla-city-council-1-5",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Košice - Džungľa, obvod č. 1: 66 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-kosice-dzungla-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-ksk-dzungla-city-council-1-9-local-council-election-2022",
+      "candidateId": "draft-ksk-dzungla-city-council-1-9",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Košice - Džungľa, obvod č. 1: 84 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-kosice-dzungla-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
     }
   ],
   "researchCoverage": [
@@ -588,6 +634,28 @@
       "sourceIds": [
         "kosice-constituent-oaths-nov19-tasr-2026"
       ]
+    },
+    {
+      "id": "coverage-draft-ksk-dzungla-city-council-1-5-previous_elections",
+      "candidateId": "draft-ksk-dzungla-city-council-1-5",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-ksk-dzungla-city-council-1-9-previous_elections",
+      "candidateId": "draft-ksk-dzungla-city-council-1-9",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19"
     }
   ]
 }
