@@ -1,0 +1,60 @@
+{
+  "citySlug": "bratislava-vajnory",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Nezávislé overenie výkonu verejnej funkcie podľa úradných uznesení, zápisníc a oznámení mesta alebo kraja.",
+  "municipalCandidates": 26,
+  "receiptDigests": {},
+  "claims": [
+    {
+      "id": "draft-vajnory-ondruska-office-2024",
+      "candidateId": "draft-bsk-bratislava-vajnory-juraj-ondruska",
+      "category": "public_office",
+      "sourceIds": [
+        "vajnory-annual-account-2024"
+      ],
+      "receipts": []
+    }
+  ],
+  "sources": [
+    {
+      "id": "vajnory-annual-account-2024",
+      "status": 200,
+      "sha256": "46daa569e6476181a9e24831b95c9a1ce487302798eb2c88577b072dc9acd741"
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-vajnory-ondruska-council-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-bsk-vajnory-city-council-1-22-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-bsk-vajnory-city-council-1-20-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-bsk-vajnory-city-council-1-8-substitute-history-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-bsk-vajnory-city-council-1-13-2022-same-occupation-substitute",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    }
+  ],
+  "profiles": [
+    "/bratislava-vajnory/2026/kandidat/juraj-ondruska/"
+  ]
+}

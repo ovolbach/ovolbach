@@ -942,6 +942,23 @@
       "sourceIds": [
         "bratislava-vajnory-inaugural-oaths-2026"
       ]
+    },
+    {
+      "id": "draft-vajnory-ondruska-office-2024",
+      "candidateId": "draft-bsk-bratislava-vajnory-juraj-ondruska",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Miestne zastupiteľstvo"
+      },
+      "text": {
+        "sk": "Mestská časť Bratislava-Vajnory uvádza Juraja Ondrušku medzi poslancami miestneho zastupiteľstva v záverečnom účte za rok 2024."
+      },
+      "period": "2024",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "vajnory-annual-account-2024"
+      ]
     }
   ],
   "researchCoverage": [
@@ -1300,6 +1317,16 @@
         "bratislava-vajnory-inaugural-oaths-2026"
       ],
       "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-bsk-bratislava-vajnory-juraj-ondruska-public_office",
+      "candidateId": "draft-bsk-bratislava-vajnory-juraj-ondruska",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "vajnory-annual-account-2024"
+      ],
+      "checkedAt": "2026-12-19"
     }
   ]
 }
