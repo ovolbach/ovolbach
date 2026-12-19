@@ -934,6 +934,52 @@
         "draft-kosice-sidlisko-kvp-mayor-2026"
       ],
       "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "draft-ksk-sidlisko-kvp-city-council-1-4-local-council-election-2022",
+      "candidateId": "draft-ksk-sidlisko-kvp-city-council-1-4",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Košice - Sídlisko KVP, obvod č. 1: 460 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-kosice-sidlisko-kvp-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-ksk-sidlisko-kvp-city-council-4-4-local-council-election-2022",
+      "candidateId": "draft-ksk-sidlisko-kvp-city-council-4-4",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Košice - Sídlisko KVP, obvod č. 4: 542 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-kosice-sidlisko-kvp-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
     }
   ],
   "researchCoverage": [
@@ -1082,6 +1128,28 @@
         "draft-kosice-sidlisko-kvp-mayor-2026"
       ],
       "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "coverage-draft-ksk-sidlisko-kvp-city-council-1-4-previous_elections",
+      "candidateId": "draft-ksk-sidlisko-kvp-city-council-1-4",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-ksk-sidlisko-kvp-city-council-4-4-previous_elections",
+      "candidateId": "draft-ksk-sidlisko-kvp-city-council-4-4",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19"
     }
   ]
 }

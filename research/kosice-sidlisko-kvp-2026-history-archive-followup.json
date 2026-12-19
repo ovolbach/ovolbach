@@ -1,0 +1,123 @@
+{
+  "citySlug": "kosice-sidlisko-kvp",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 33,
+  "receiptDigests": {
+    "kosice-twentyeight-2022-local-election-results.json": "1f51b51768a6023667931ecca6316b81f689da8b3d333f210614c510aeceb729"
+  },
+  "claims": [
+    {
+      "id": "draft-ksk-sidlisko-kvp-city-council-1-4-local-council-election-2022",
+      "candidateId": "draft-ksk-sidlisko-kvp-city-council-1-4",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "kosice-twentyeight-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-sidlisko-kvp-city-council-4-4-local-council-election-2022",
+      "candidateId": "draft-ksk-sidlisko-kvp-city-council-4-4",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "kosice-twentyeight-2022-local-election-results.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "statistics-2022-council-registration-wayback-20241201",
+      "status": 200,
+      "sha256": "2fc93023e5787de713da79acd8f74b21b7deab0f159d046e29b3db9903249bc2"
+    },
+    {
+      "id": "statistics-2022-council-results-wayback-20230314",
+      "status": 200,
+      "sha256": "b12fcaf8c3ce3aac36cb5adceb29ef6b74408e99841fb798ea090bc3145150a0"
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-ksk-city-council-6-25-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-kosice-kvp-zdeno-bartok-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-kosice-kvp-matej-kepic-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-kosice-kvp-iveta-adamcikova-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-kosice-kvp-marian-horensky-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-city-council-6-20-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-city-council-6-27-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-sidlisko-kvp-city-council-1-1-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-sidlisko-kvp-city-council-1-4-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-sidlisko-kvp-city-council-2-2-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-sidlisko-kvp-city-council-3-2-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-kosice-kvp-marian-koszoru-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-sidlisko-kvp-city-council-4-4-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    }
+  ],
+  "profiles": [
+    "/kosice-sidlisko-kvp/2026/kandidat/erika-liptakova/",
+    "/kosice-sidlisko-kvp/2026/kandidat/peter-korim/"
+  ]
+}
