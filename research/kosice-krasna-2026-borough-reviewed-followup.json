@@ -1,0 +1,88 @@
+{
+  "citySlug": "kosice-krasna",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie historických výsledkov a verejných funkcií. Každé tvrdenie má vlastný záznam o overení a oficiálne zdroje.",
+  "municipalCandidates": 30,
+  "receiptDigests": {
+    "kosice-twentyeight-2022-local-election-results.json": "1f51b51768a6023667931ecca6316b81f689da8b3d333f210614c510aeceb729",
+    "national-2026-strict-2022-election-reconciliation.json": "c1176cf61bfe8be9a8857125f90fda0acd0b543c997ba63954c625f5d08b0573"
+  },
+  "claims": [
+    {
+      "id": "draft-ksk-krasna-city-council-1-10-local-council-election-2022",
+      "candidateId": "draft-ksk-krasna-city-council-1-10",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "reviewedEvidence": "Predchádzajúca nezávislá kontrola presného identifikátora; zachované odkazy na totožnú oficiálnu registráciu a výsledok.",
+      "receipts": [
+        "kosice-twentyeight-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-krasna-city-council-1-15-local-council-election-2022",
+      "candidateId": "draft-ksk-krasna-city-council-1-15",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "reviewedEvidence": "Predchádzajúca nezávislá kontrola presného identifikátora; zachované odkazy na totožnú oficiálnu registráciu a výsledok.",
+      "receipts": [
+        "kosice-twentyeight-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-krasna-city-council-1-26-local-council-election-2022",
+      "candidateId": "draft-ksk-krasna-city-council-1-26",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "reviewedEvidence": "Predchádzajúca nezávislá kontrola presného identifikátora; zachované odkazy na totožnú oficiálnu registráciu a výsledok.",
+      "receipts": [
+        "kosice-twentyeight-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-krasna-city-council-1-17-2022-same-occupation-substitute",
+      "candidateId": "draft-ksk-krasna-city-council-1-17",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "reviewedEvidence": "Nová nezávislá kontrola pôvodných riadkov: registrácia 2022 35173, výsledok 2022 35052, registrácia 2026 33573. Zhodné celé meno, mestská časť, vekový posun o štyri roky a zhodné alebo bližšie uvedené povolanie.",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "statistics-2022-council-registration-wayback-20241201",
+      "status": 200,
+      "sha256": "2fc93023e5787de713da79acd8f74b21b7deab0f159d046e29b3db9903249bc2"
+    },
+    {
+      "id": "statistics-2022-council-results-wayback-20230314",
+      "status": 200,
+      "sha256": "b12fcaf8c3ce3aac36cb5adceb29ef6b74408e99841fb798ea090bc3145150a0"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/kosice-krasna/2026/kandidat/andrea-medve/",
+    "/kosice-krasna/2026/kandidat/frantisek-jurco/",
+    "/kosice-krasna/2026/kandidat/jarmila-matisova/",
+    "/kosice-krasna/2026/kandidat/lucia-studencova/"
+  ]
+}

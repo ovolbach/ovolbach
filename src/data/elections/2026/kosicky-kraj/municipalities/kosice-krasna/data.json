@@ -1038,6 +1038,98 @@
       ],
       "checkedAt": "2026-12-19",
       "period": "2026-11-18"
+    },
+    {
+      "id": "draft-ksk-krasna-city-council-1-10-local-council-election-2022",
+      "candidateId": "draft-ksk-krasna-city-council-1-10",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Košice - Krásna, obvod č. 1: 638 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-kosice-krasna-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-ksk-krasna-city-council-1-15-local-council-election-2022",
+      "candidateId": "draft-ksk-krasna-city-council-1-15",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Košice - Krásna, obvod č. 1: 727 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-kosice-krasna-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-ksk-krasna-city-council-1-26-local-council-election-2022",
+      "candidateId": "draft-ksk-krasna-city-council-1-26",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Košice - Krásna, obvod č. 1: 758 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-kosice-krasna-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-ksk-krasna-city-council-1-17-2022-same-occupation-substitute",
+      "candidateId": "draft-ksk-krasna-city-council-1-17",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Košice - Krásna, obvod č. 1: 463 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-kosice-krasna-2022",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
     }
   ],
   "researchCoverage": [
@@ -1385,6 +1477,50 @@
       "sourceIds": [
         "kosice-krasna-inaugural-resolution-2026"
       ]
+    },
+    {
+      "id": "coverage-draft-ksk-krasna-city-council-1-10-previous_elections",
+      "candidateId": "draft-ksk-krasna-city-council-1-10",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-ksk-krasna-city-council-1-15-previous_elections",
+      "candidateId": "draft-ksk-krasna-city-council-1-15",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-ksk-krasna-city-council-1-26-previous_elections",
+      "candidateId": "draft-ksk-krasna-city-council-1-26",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-ksk-krasna-city-council-1-17-previous_elections",
+      "candidateId": "draft-ksk-krasna-city-council-1-17",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19"
     }
   ]
 }
