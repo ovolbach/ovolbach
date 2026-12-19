@@ -1713,6 +1713,397 @@
         "puchov-campaign-candidate-list-2026"
       ],
       "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "draft-puchov-katarina-henekova-mayor-2022",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-katarina-henekova",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby primátorky 2022"
+      },
+      "text": {
+        "sk": "V roku 2022 bola zvolená za primátorku mesta Púchov so ziskom 2 380 hlasov."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-puchov-mayor",
+        "office": "mayor",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-puchov-roman-hvizdak-mayor-2022",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-roman-hvizdak",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby primátora 2022"
+      },
+      "text": {
+        "sk": "V roku 2022 kandidoval na primátora mesta Púchov a získal 1 791 hlasov; nebol zvolený."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-puchov-mayor",
+        "office": "mayor",
+        "outcome": "not_elected"
+      }
+    },
+    {
+      "id": "draft-puchov-marian-michalec-mayor-2022",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-marian-michalec",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby primátora 2022"
+      },
+      "text": {
+        "sk": "V roku 2022 kandidoval na primátora mesta Púchov a získal 1 845 hlasov; nebol zvolený."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-puchov-mayor",
+        "office": "mayor",
+        "outcome": "not_elected"
+      }
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-3-8-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-3-8",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Púchov, obvod č. 3: 221 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-puchov-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-5-6-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-5-6",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Púchov, obvod č. 7: 279 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-puchov-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-4-1-local-council-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-4-1",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Púchov, obvod č. 5: 208 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-puchov-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-1-4-local-council-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-1-4",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Púchov, obvod č. 1: 81 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-puchov-2022",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-3-4-local-council-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-3-4",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Púchov, obvod č. 4: 265 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-puchov-2022",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-3-1-local-council-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-3-1",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Púchov, obvod č. 4: 242 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-puchov-2022",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-3-5-local-council-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-3-5",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Púchov, obvod č. 4: 129 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-puchov-2022",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-4-4-local-council-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-4-4",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Púchov, obvod č. 5: 178 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-puchov-2022",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-miroslav-kubicar-local-council-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-miroslav-kubicar",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Púchov, obvod č. 4: 669 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-puchov-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-1-2-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-1-2",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Púchov, obvod č. 1: 253 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-puchov-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-1-6-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-1-6",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Púchov, obvod č. 1: 235 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-puchov-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-2-1-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-2-1",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Púchov, obvod č. 2: 407 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-puchov-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-4-2-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-4-2",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Púchov, obvod č. 6: 218 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-puchov-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-5-5-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-5-5",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Púchov, obvod č. 7: 250 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-puchov-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
     }
   ],
   "researchCoverage": [
@@ -1934,6 +2325,193 @@
         "puchov-campaign-candidate-list-2026"
       ],
       "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-puchov-katarina-henekova-previous_elections",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-katarina-henekova",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-puchov-roman-hvizdak-previous_elections",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-roman-hvizdak",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-puchov-marian-michalec-previous_elections",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-marian-michalec",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-puchov-city-council-3-8-previous_elections",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-3-8",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-puchov-city-council-5-6-previous_elections",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-5-6",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-puchov-city-council-4-1-previous_elections",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-4-1",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-puchov-city-council-1-4-previous_elections",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-1-4",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-puchov-city-council-3-4-previous_elections",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-3-4",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-puchov-city-council-3-1-previous_elections",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-3-1",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-puchov-city-council-3-5-previous_elections",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-3-5",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-puchov-city-council-4-4-previous_elections",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-4-4",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-puchov-miroslav-kubicar-previous_elections",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-miroslav-kubicar",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-puchov-city-council-1-2-previous_elections",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-1-2",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-puchov-city-council-1-6-previous_elections",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-1-6",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-puchov-city-council-2-1-previous_elections",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-2-1",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-puchov-city-council-4-2-previous_elections",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-4-2",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-puchov-city-council-5-5-previous_elections",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-5-5",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "puchov-history-2022-official-results",
+        "puchov-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-19"
     }
   ]
 }
