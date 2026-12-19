@@ -528,7 +528,54 @@
       ]
     }
   ],
-  "claims": [],
+  "claims": [
+    {
+      "id": "draft-bsk-lamac-city-council-1-5-local-council-election-2022",
+      "candidateId": "draft-bsk-lamac-city-council-1-5",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Lamač, obvod č. 1: 462 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "lamac-results-2022-official",
+        "lamac-district-2022-official"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-lamac-2022",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-bsk-lamac-city-council-1-9-2022-compatible-occupation-elected",
+      "candidateId": "draft-bsk-lamac-city-council-1-9",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Lamač, obvod č. 1: 1101 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "lamac-results-2022-official",
+        "lamac-district-2022-official"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-lamac-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    }
+  ],
   "researchCoverage": [
     {
       "id": "coverage-draft-bsk-bratislava-lamac-maria-simoncicova-basic",
@@ -663,6 +710,28 @@
         "finance-national-councillors-2026"
       ],
       "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "coverage-draft-bsk-lamac-city-council-1-5-local-council-election-2022",
+      "candidateId": "draft-bsk-lamac-city-council-1-5",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "lamac-results-2022-official",
+        "lamac-district-2022-official"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-lamac-city-council-1-9-2022-compatible-occupation-elected",
+      "candidateId": "draft-bsk-lamac-city-council-1-9",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "lamac-results-2022-official",
+        "lamac-district-2022-official"
+      ]
     }
   ]
 }

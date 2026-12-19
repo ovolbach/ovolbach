@@ -1,0 +1,54 @@
+{
+  "citySlug": "bratislava-lamac",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "municipalCandidates": 16,
+  "method": "Nezávislá kontrola verejných uznesení, zápisníc a očitých správ o zložení sľubu. Identita bola priradená ku kandidátovi podľa konkrétnej kandidatúry a obvodu.",
+  "sources": [
+    {
+      "id": "lamac-district-2022-official",
+      "status": 200,
+      "originalReviewLog": "independent-borough-history-2022"
+    },
+    {
+      "id": "lamac-results-2022-official",
+      "status": 200,
+      "originalReviewLog": "independent-borough-history-2022"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-bsk-lamac-city-council-1-5-local-council-election-2022",
+      "candidateId": "draft-bsk-lamac-city-council-1-5",
+      "category": "previous_elections",
+      "sourceIds": [
+        "lamac-results-2022-official",
+        "lamac-district-2022-official"
+      ],
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-lamac-city-council-1-9-2022-compatible-occupation-elected",
+      "candidateId": "draft-bsk-lamac-city-council-1-9",
+      "category": "previous_elections",
+      "sourceIds": [
+        "lamac-results-2022-official",
+        "lamac-district-2022-official"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/bratislava-lamac/2026/kandidat/ladislav-kern/",
+    "/bratislava-lamac/2026/kandidat/petra-mitasikova/"
+  ]
+}
