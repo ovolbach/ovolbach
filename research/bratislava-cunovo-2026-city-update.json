@@ -1,0 +1,93 @@
+{
+  "citySlug": "bratislava-cunovo",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "public_office"
+  ],
+  "municipalCandidates": 19,
+  "method": "Nezávislá kontrola verejných uznesení, zápisníc a očitých správ o zložení sľubu. Identita bola priradená ku kandidátovi podľa konkrétnej kandidatúry a obvodu.",
+  "sources": [
+    {
+      "id": "bratislava-cunovo-inaugural-minutes-2026",
+      "status": 200,
+      "originalReviewLog": "82338"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-bsk-cunovo-mayor-0-2-local-oath-2026",
+      "candidateId": "draft-bsk-cunovo-mayor-0-2",
+      "category": "public_office",
+      "municipalCandidacyId": "draft-bsk-cunovo-mayor-0-2",
+      "sourceIds": [
+        "bratislava-cunovo-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-cunovo-city-council-1-2-local-oath-2026",
+      "candidateId": "draft-bsk-cunovo-city-council-1-2",
+      "category": "public_office",
+      "municipalCandidacyId": "draft-bsk-cunovo-city-council-1-2",
+      "sourceIds": [
+        "bratislava-cunovo-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-cunovo-city-council-1-4-local-oath-2026",
+      "candidateId": "draft-bsk-cunovo-city-council-1-4",
+      "category": "public_office",
+      "municipalCandidacyId": "draft-bsk-cunovo-city-council-1-4",
+      "sourceIds": [
+        "bratislava-cunovo-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-cunovo-city-council-1-8-local-oath-2026",
+      "candidateId": "draft-bsk-bratislava-cunovo-marian-krist",
+      "category": "public_office",
+      "municipalCandidacyId": "draft-bsk-cunovo-city-council-1-8",
+      "sourceIds": [
+        "bratislava-cunovo-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-cunovo-city-council-1-10-local-oath-2026",
+      "candidateId": "draft-bsk-cunovo-city-council-1-10",
+      "category": "public_office",
+      "municipalCandidacyId": "draft-bsk-cunovo-city-council-1-10",
+      "sourceIds": [
+        "bratislava-cunovo-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-cunovo-city-council-1-11-local-oath-2026",
+      "candidateId": "draft-bsk-cunovo-city-council-1-11",
+      "category": "public_office",
+      "municipalCandidacyId": "draft-bsk-cunovo-city-council-1-11",
+      "sourceIds": [
+        "bratislava-cunovo-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-cunovo-city-council-1-12-local-oath-2026",
+      "candidateId": "draft-bsk-cunovo-city-council-1-12",
+      "category": "public_office",
+      "municipalCandidacyId": "draft-bsk-cunovo-city-council-1-12",
+      "sourceIds": [
+        "bratislava-cunovo-inaugural-minutes-2026"
+      ]
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/bratislava-cunovo/2026/kandidat/daniela-stejskalova/",
+    "/bratislava-cunovo/2026/kandidat/gabriela-ferencakova/",
+    "/bratislava-cunovo/2026/kandidat/maria-broszova/",
+    "/bratislava-cunovo/2026/kandidat/marian-krist/",
+    "/bratislava-cunovo/2026/kandidat/martin-puhovich/",
+    "/bratislava-cunovo/2026/kandidat/pavol-rendek/",
+    "/bratislava-cunovo/2026/kandidat/richard-ban/"
+  ]
+}

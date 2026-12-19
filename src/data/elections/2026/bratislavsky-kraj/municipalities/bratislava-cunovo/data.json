@@ -641,7 +641,127 @@
       ]
     }
   ],
-  "claims": [],
+  "claims": [
+    {
+      "id": "draft-bsk-cunovo-mayor-0-2-local-oath-2026",
+      "candidateId": "draft-bsk-cunovo-mayor-0-2",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Gabriela Ferenčáková zložila 23. novembra 2026 sľub starostky."
+      },
+      "sourceIds": [
+        "bratislava-cunovo-inaugural-minutes-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-23"
+    },
+    {
+      "id": "draft-bsk-cunovo-city-council-1-2-local-oath-2026",
+      "candidateId": "draft-bsk-cunovo-city-council-1-2",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Richard Bán zložil 23. novembra 2026 sľub poslanca miestneho zastupiteľstva."
+      },
+      "sourceIds": [
+        "bratislava-cunovo-inaugural-minutes-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-23"
+    },
+    {
+      "id": "draft-bsk-cunovo-city-council-1-4-local-oath-2026",
+      "candidateId": "draft-bsk-cunovo-city-council-1-4",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Mária Broszová zložila 23. novembra 2026 sľub poslankyne miestneho zastupiteľstva."
+      },
+      "sourceIds": [
+        "bratislava-cunovo-inaugural-minutes-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-23"
+    },
+    {
+      "id": "draft-bsk-cunovo-city-council-1-8-local-oath-2026",
+      "candidateId": "draft-bsk-bratislava-cunovo-marian-krist",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Marián Krist zložil 23. novembra 2026 sľub poslanca miestneho zastupiteľstva."
+      },
+      "sourceIds": [
+        "bratislava-cunovo-inaugural-minutes-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-23"
+    },
+    {
+      "id": "draft-bsk-cunovo-city-council-1-10-local-oath-2026",
+      "candidateId": "draft-bsk-cunovo-city-council-1-10",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Martin Puhovich zložil 23. novembra 2026 sľub poslanca miestneho zastupiteľstva."
+      },
+      "sourceIds": [
+        "bratislava-cunovo-inaugural-minutes-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-23"
+    },
+    {
+      "id": "draft-bsk-cunovo-city-council-1-11-local-oath-2026",
+      "candidateId": "draft-bsk-cunovo-city-council-1-11",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Pavol Rendek zložil 23. novembra 2026 sľub poslanca miestneho zastupiteľstva."
+      },
+      "sourceIds": [
+        "bratislava-cunovo-inaugural-minutes-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-23"
+    },
+    {
+      "id": "draft-bsk-cunovo-city-council-1-12-local-oath-2026",
+      "candidateId": "draft-bsk-cunovo-city-council-1-12",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Daniela Stejskalová zložila 23. novembra 2026 sľub poslankyne miestneho zastupiteľstva."
+      },
+      "sourceIds": [
+        "bratislava-cunovo-inaugural-minutes-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-23"
+    }
+  ],
   "researchCoverage": [
     {
       "id": "coverage-draft-bsk-cunovo-mayor-0-1-basic",
@@ -858,6 +978,76 @@
         "finance-national-councillors-2026"
       ],
       "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "coverage-draft-bsk-cunovo-mayor-0-2-local-oath-2026",
+      "candidateId": "draft-bsk-cunovo-mayor-0-2",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "bratislava-cunovo-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-cunovo-city-council-1-2-local-oath-2026",
+      "candidateId": "draft-bsk-cunovo-city-council-1-2",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "bratislava-cunovo-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-cunovo-city-council-1-4-local-oath-2026",
+      "candidateId": "draft-bsk-cunovo-city-council-1-4",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "bratislava-cunovo-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-cunovo-city-council-1-8-local-oath-2026",
+      "candidateId": "draft-bsk-bratislava-cunovo-marian-krist",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "bratislava-cunovo-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-cunovo-city-council-1-10-local-oath-2026",
+      "candidateId": "draft-bsk-cunovo-city-council-1-10",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "bratislava-cunovo-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-cunovo-city-council-1-11-local-oath-2026",
+      "candidateId": "draft-bsk-cunovo-city-council-1-11",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "bratislava-cunovo-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-cunovo-city-council-1-12-local-oath-2026",
+      "candidateId": "draft-bsk-cunovo-city-council-1-12",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "bratislava-cunovo-inaugural-minutes-2026"
+      ]
     }
   ]
 }
