@@ -3253,6 +3253,92 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-3-4-povazska-oath-2022",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-3-4",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie poslaneckého sľubu"
+      },
+      "text": {
+        "sk": "Zápisnica Mestského zastupiteľstva v Považskej Bystrici z 21. novembra 2022 uvádza Františka Martausa medzi poslancami, ktorí zložili poslanecký sľub."
+      },
+      "period": "2022-11-21",
+      "sourceIds": [
+        "povazska-history-2022-municipal-oaths"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-5-povazska-oath-2022",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-5",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie poslaneckého sľubu"
+      },
+      "text": {
+        "sk": "Zápisnica Mestského zastupiteľstva v Považskej Bystrici z 21. novembra 2022 uvádza Stanislava Kardoša medzi poslancami, ktorí zložili poslanecký sľub."
+      },
+      "period": "2022-11-21",
+      "sourceIds": [
+        "povazska-history-2022-municipal-oaths"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-5-4-povazska-oath-2022",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-5-4",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie poslaneckého sľubu"
+      },
+      "text": {
+        "sk": "Zápisnica Mestského zastupiteľstva v Považskej Bystrici z 21. novembra 2022 uvádza Ľudmilu Čičkovú medzi poslancami, ktorí zložili poslanecký sľub."
+      },
+      "period": "2022-11-21",
+      "sourceIds": [
+        "povazska-history-2022-municipal-oaths"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-13-povazska-oath-2022",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-13",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie poslaneckého sľubu"
+      },
+      "text": {
+        "sk": "Zápisnica Mestského zastupiteľstva v Považskej Bystrici z 21. novembra 2022 uvádza Taťjanu Žikavskú medzi poslancami, ktorí zložili poslanecký sľub."
+      },
+      "period": "2022-11-21",
+      "sourceIds": [
+        "povazska-history-2022-municipal-oaths"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-region-council-6-11-tsk-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-6-11",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslancov kraja"
+      },
+      "text": {
+        "sk": "Na prezenčnej listine medzi 43 prítomnými: Andrej PÉLI. Trenčiansky samosprávny kraj uviedol, že prítomní poslanci zložili 16. novembra 2026 sľub."
+      },
+      "period": "2026-11-16",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "tsk-inaugural-official-news",
+        "tsk-inaugural-attendance"
+      ]
     }
   ],
   "researchCoverage": [
@@ -3875,6 +3961,36 @@
       "status": "found",
       "sourceIds": [
         "povazska-city-results-2022-protocol"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-povazska-bystrica-city-council-3-4-public_office",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-3-4",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "povazska-history-2022-municipal-oaths"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-5-public_office",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-5",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "povazska-history-2022-municipal-oaths"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-13-public_office",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-13",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "povazska-history-2022-municipal-oaths"
       ],
       "checkedAt": "2026-12-19"
     }

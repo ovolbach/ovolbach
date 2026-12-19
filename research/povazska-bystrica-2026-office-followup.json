@@ -1,0 +1,134 @@
+{
+  "citySlug": "povazska-bystrica",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Nezávislé overenie výkonu verejnej funkcie podľa úradných uznesení, zápisníc a oznámení mesta alebo kraja.",
+  "municipalCandidates": 92,
+  "receiptDigests": {
+    "povazska-bystrica-2026-local-roster-reconciliation.json": "acaeeea3a4610b2489fb7dc5fd106012a757f17380cc0c1a442579cb22c10505",
+    "tsk-regional-inaugural-oaths-2026.json": "a346b6c99a84e9f6865c7da01f2facc0ae2328ee868cfc8665a1634c631cecdc"
+  },
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-3-4-povazska-oath-2022",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-3-4",
+      "category": "public_office",
+      "sourceIds": [
+        "povazska-history-2022-municipal-oaths"
+      ],
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-5-povazska-oath-2022",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-5",
+      "category": "public_office",
+      "sourceIds": [
+        "povazska-history-2022-municipal-oaths"
+      ],
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-5-4-povazska-oath-2022",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-5-4",
+      "category": "public_office",
+      "sourceIds": [
+        "povazska-history-2022-municipal-oaths"
+      ],
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-13-povazska-oath-2022",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-13",
+      "category": "public_office",
+      "sourceIds": [
+        "povazska-history-2022-municipal-oaths"
+      ],
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-region-council-6-11-tsk-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-6-11",
+      "category": "public_office",
+      "sourceIds": [
+        "tsk-inaugural-official-news",
+        "tsk-inaugural-attendance"
+      ],
+      "receipts": [
+        "tsk-regional-inaugural-oaths-2026.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "povazska-history-2022-municipal-oaths",
+      "status": 200,
+      "sha256": "bf101624868a5a355c1d9733cf734a78f521ed29f2b2004ea9727138327737ca"
+    },
+    {
+      "id": "tsk-inaugural-attendance",
+      "status": 200,
+      "sha256": "431392450ea8285e94d5acdc57524b53766b0b004d87c4482f6f3313f00f6185"
+    },
+    {
+      "id": "tsk-inaugural-official-news",
+      "status": 200,
+      "sha256": "a7e29acf587d5ad844b772c283b864981cd7dad4f61a61fe9979a2810ad008f0"
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-1-2-povazska-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-3-povazska-declared-office-2025",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-8-povazska-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-4-povazska-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-5-15-povazska-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-7-3-povazska-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-8-1-povazska-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    }
+  ],
+  "profiles": [
+    "/povazska-bystrica/2026/kandidat/andrej-peli/",
+    "/povazska-bystrica/2026/kandidat/frantisek-martaus/",
+    "/povazska-bystrica/2026/kandidat/ludmila-cickova/",
+    "/povazska-bystrica/2026/kandidat/stanislav-kardos/",
+    "/povazska-bystrica/2026/kandidat/tatjana-zikavska/"
+  ]
+}
