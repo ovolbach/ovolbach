@@ -3024,6 +3024,108 @@
         "bytca-history-2009-regional-district-results"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Primátor mesta"
+      },
+      "text": {
+        "sk": "Mesto Bytča uvádza Miroslava Minárčika ako svojho primátora."
+      },
+      "period": "2026-12-09",
+      "checkedAt": "2026-12-19",
+      "id": "draft-bytca-minarcik-public-office",
+      "candidateId": "draft-bytca-miroslav-minarcik",
+      "sourceIds": [
+        "bytca-minarcik-mayor-profile-2026"
+      ]
+    },
+    {
+      "id": "draft-bytca-razdik-office-2025",
+      "candidateId": "draft-bytca-city-council-1-25",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Okresný úrad Bytča"
+      },
+      "text": {
+        "sk": "V propozíciách súťaže z roku 2025 bol uvedený ako prednosta Okresného úradu Bytča."
+      },
+      "period": "2025",
+      "sourceIds": [
+        "bytca-razdik-district-office-2025"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bytca-branislav-susolik-city-office-2024",
+      "candidateId": "draft-bytca-branislav-susolik",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Mestské zastupiteľstvo"
+      },
+      "text": {
+        "sk": "Kronika mesta Bytča ho uvádza medzi poslancami mestského zastupiteľstva v roku 2024."
+      },
+      "period": "2024",
+      "sourceIds": [
+        "bytca-chronicle-2024"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bytca-martin-gacik-city-office-2024",
+      "candidateId": "draft-bytca-martin-gacik",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Mestské zastupiteľstvo"
+      },
+      "text": {
+        "sk": "Kronika mesta Bytča ho uvádza medzi poslancami mestského zastupiteľstva v roku 2024."
+      },
+      "period": "2024",
+      "sourceIds": [
+        "bytca-chronicle-2024"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bytca-damian-gloser-city-office-2024",
+      "candidateId": "draft-bytca-damian-gloser",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Mestské zastupiteľstvo"
+      },
+      "text": {
+        "sk": "Kronika mesta Bytča ho uvádza medzi poslancami mestského zastupiteľstva v roku 2024."
+      },
+      "period": "2024",
+      "sourceIds": [
+        "bytca-chronicle-2024"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bytca-peter-weber-city-office-2024",
+      "candidateId": "draft-bytca-peter-weber",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Mestské zastupiteľstvo"
+      },
+      "text": {
+        "sk": "Kronika mesta Bytča ho uvádza medzi poslancami mestského zastupiteľstva v roku 2024."
+      },
+      "period": "2024",
+      "sourceIds": [
+        "bytca-chronicle-2024"
+      ],
+      "checkedAt": "2026-12-19"
     }
   ],
   "researchCoverage": [
@@ -3988,6 +4090,66 @@
         "bytca-history-2022-municipal-results",
         "statistics-2022-council-registration-wayback-20241201",
         "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-bytca-miroslav-minarcik-public_office",
+      "candidateId": "draft-bytca-miroslav-minarcik",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "bytca-minarcik-mayor-profile-2026"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-bytca-city-council-1-25-public_office",
+      "candidateId": "draft-bytca-city-council-1-25",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "bytca-razdik-district-office-2025"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-bytca-branislav-susolik-public_office",
+      "candidateId": "draft-bytca-branislav-susolik",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "bytca-chronicle-2024"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-bytca-martin-gacik-public_office",
+      "candidateId": "draft-bytca-martin-gacik",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "bytca-chronicle-2024"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-bytca-damian-gloser-public_office",
+      "candidateId": "draft-bytca-damian-gloser",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "bytca-chronicle-2024"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-bytca-peter-weber-public_office",
+      "candidateId": "draft-bytca-peter-weber",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "bytca-chronicle-2024"
       ],
       "checkedAt": "2026-12-19"
     }

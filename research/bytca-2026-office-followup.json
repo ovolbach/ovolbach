@@ -1,0 +1,98 @@
+{
+  "citySlug": "bytca",
+  "regionSlug": "zilinsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Nezávislé overenie výkonu verejnej funkcie podľa úradných uznesení, zápisníc a oznámení mesta alebo kraja.",
+  "municipalCandidates": 46,
+  "receiptDigests": {
+    "bytca-minarcik-overlay-claims-reconciliation.json": "aa10ff6777378e8e576660225d4bc8ed5d3d3ba11ad7cfeb8ae25c1b2da421ad"
+  },
+  "claims": [
+    {
+      "id": "draft-bytca-minarcik-public-office",
+      "candidateId": "draft-bytca-miroslav-minarcik",
+      "category": "public_office",
+      "sourceIds": [
+        "bytca-minarcik-mayor-profile-2026"
+      ],
+      "receipts": [
+        "bytca-minarcik-overlay-claims-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-bytca-razdik-office-2025",
+      "candidateId": "draft-bytca-city-council-1-25",
+      "category": "public_office",
+      "sourceIds": [
+        "bytca-razdik-district-office-2025"
+      ],
+      "receipts": []
+    },
+    {
+      "id": "draft-bytca-branislav-susolik-city-office-2024",
+      "candidateId": "draft-bytca-branislav-susolik",
+      "category": "public_office",
+      "sourceIds": [
+        "bytca-chronicle-2024"
+      ],
+      "receipts": []
+    },
+    {
+      "id": "draft-bytca-martin-gacik-city-office-2024",
+      "candidateId": "draft-bytca-martin-gacik",
+      "category": "public_office",
+      "sourceIds": [
+        "bytca-chronicle-2024"
+      ],
+      "receipts": []
+    },
+    {
+      "id": "draft-bytca-damian-gloser-city-office-2024",
+      "candidateId": "draft-bytca-damian-gloser",
+      "category": "public_office",
+      "sourceIds": [
+        "bytca-chronicle-2024"
+      ],
+      "receipts": []
+    },
+    {
+      "id": "draft-bytca-peter-weber-city-office-2024",
+      "candidateId": "draft-bytca-peter-weber",
+      "category": "public_office",
+      "sourceIds": [
+        "bytca-chronicle-2024"
+      ],
+      "receipts": []
+    }
+  ],
+  "sources": [
+    {
+      "id": "bytca-chronicle-2024",
+      "status": 200,
+      "sha256": "5939c4b1637ac3fc01d18ff51079f2bdcd7667f136304266e0177b9980cb60a4"
+    },
+    {
+      "id": "bytca-minarcik-mayor-profile-2026",
+      "status": 200,
+      "sha256": "3af197e03904ec4a9a291f5dd3e78c3eeb721559f748c7d74847f20257b13f1a"
+    },
+    {
+      "id": "bytca-razdik-district-office-2025",
+      "status": 200,
+      "sha256": "5c96cf133605114e991eeaea57b628f9e6e9cc499aef731f23d77a4ace41fc09"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/bytca/2026/kandidat/branislav-susolik/",
+    "/bytca/2026/kandidat/damian-gloser/",
+    "/bytca/2026/kandidat/martin-gacik/",
+    "/bytca/2026/kandidat/miroslav-minarcik/",
+    "/bytca/2026/kandidat/peter-weber/",
+    "/bytca/2026/kandidat/roman-razdik/"
+  ]
+}
