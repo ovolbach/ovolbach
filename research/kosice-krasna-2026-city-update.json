@@ -1,0 +1,103 @@
+{
+  "citySlug": "kosice-krasna",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "public_office"
+  ],
+  "municipalCandidates": 30,
+  "method": "Nezávislá kontrola verejných uznesení, zápisníc a očitých správ o zložení sľubu. Identita bola priradená ku kandidátovi podľa konkrétnej kandidatúry a obvodu.",
+  "sources": [
+    {
+      "id": "kosice-krasna-inaugural-resolution-2026",
+      "status": 200,
+      "sha256": "08189553faf7e6c9cfedd9a240c63bbe4a034ca6f57914b84c50d0e61ab3c0b8"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-ksk-krasna-mayor-0-5-local-oath-2026",
+      "candidateId": "draft-ksk-city-council-13-16",
+      "category": "public_office",
+      "municipalCandidacyId": "draft-ksk-krasna-mayor-0-5",
+      "sourceIds": [
+        "kosice-krasna-inaugural-resolution-2026"
+      ]
+    },
+    {
+      "id": "draft-ksk-krasna-city-council-1-1-local-oath-2026",
+      "candidateId": "draft-ksk-krasna-city-council-1-1",
+      "category": "public_office",
+      "municipalCandidacyId": "draft-ksk-krasna-city-council-1-1",
+      "sourceIds": [
+        "kosice-krasna-inaugural-resolution-2026"
+      ]
+    },
+    {
+      "id": "draft-ksk-krasna-city-council-1-10-local-oath-2026",
+      "candidateId": "draft-ksk-krasna-city-council-1-10",
+      "category": "public_office",
+      "municipalCandidacyId": "draft-ksk-krasna-city-council-1-10",
+      "sourceIds": [
+        "kosice-krasna-inaugural-resolution-2026"
+      ]
+    },
+    {
+      "id": "draft-ksk-krasna-city-council-1-11-local-oath-2026",
+      "candidateId": "draft-ksk-krasna-city-council-1-11",
+      "category": "public_office",
+      "municipalCandidacyId": "draft-ksk-krasna-city-council-1-11",
+      "sourceIds": [
+        "kosice-krasna-inaugural-resolution-2026"
+      ]
+    },
+    {
+      "id": "draft-ksk-krasna-city-council-1-13-local-oath-2026",
+      "candidateId": "draft-ksk-city-council-13-9",
+      "category": "public_office",
+      "municipalCandidacyId": "draft-ksk-krasna-city-council-1-13",
+      "sourceIds": [
+        "kosice-krasna-inaugural-resolution-2026"
+      ]
+    },
+    {
+      "id": "draft-ksk-krasna-city-council-1-15-local-oath-2026",
+      "candidateId": "draft-ksk-krasna-city-council-1-15",
+      "category": "public_office",
+      "municipalCandidacyId": "draft-ksk-krasna-city-council-1-15",
+      "sourceIds": [
+        "kosice-krasna-inaugural-resolution-2026"
+      ]
+    },
+    {
+      "id": "draft-ksk-krasna-city-council-1-21-local-oath-2026",
+      "candidateId": "draft-ksk-krasna-city-council-1-21",
+      "category": "public_office",
+      "municipalCandidacyId": "draft-ksk-krasna-city-council-1-21",
+      "sourceIds": [
+        "kosice-krasna-inaugural-resolution-2026"
+      ]
+    },
+    {
+      "id": "draft-ksk-krasna-city-council-1-26-local-oath-2026",
+      "candidateId": "draft-ksk-krasna-city-council-1-26",
+      "category": "public_office",
+      "municipalCandidacyId": "draft-ksk-krasna-city-council-1-26",
+      "sourceIds": [
+        "kosice-krasna-inaugural-resolution-2026"
+      ]
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/kosice-krasna/2026/kandidat/dominika-petrikova/",
+    "/kosice-krasna/2026/kandidat/frantisek-jurco/",
+    "/kosice-krasna/2026/kandidat/jan-kubicka/",
+    "/kosice-krasna/2026/kandidat/jarmila-matisova/",
+    "/kosice-krasna/2026/kandidat/lucia-studencova/",
+    "/kosice-krasna/2026/kandidat/michal-balint/",
+    "/kosicky-kraj/2026/kandidat/lukas-kunca/",
+    "/kosicky-kraj/2026/kandidat/peter-tomko/"
+  ]
+}

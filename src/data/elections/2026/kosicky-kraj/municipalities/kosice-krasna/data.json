@@ -902,7 +902,144 @@
       ]
     }
   ],
-  "claims": [],
+  "claims": [
+    {
+      "id": "draft-ksk-krasna-mayor-0-5-local-oath-2026",
+      "candidateId": "draft-ksk-city-council-13-16",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Peter Tomko zložil 18. novembra 2026 sľub starostu."
+      },
+      "sourceIds": [
+        "kosice-krasna-inaugural-resolution-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-18"
+    },
+    {
+      "id": "draft-ksk-krasna-city-council-1-1-local-oath-2026",
+      "candidateId": "draft-ksk-krasna-city-council-1-1",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Michal Balint zložil 18. novembra 2026 sľub poslanca miestneho zastupiteľstva."
+      },
+      "sourceIds": [
+        "kosice-krasna-inaugural-resolution-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-18"
+    },
+    {
+      "id": "draft-ksk-krasna-city-council-1-10-local-oath-2026",
+      "candidateId": "draft-ksk-krasna-city-council-1-10",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "František Jurčo zložil 18. novembra 2026 sľub poslanca miestneho zastupiteľstva."
+      },
+      "sourceIds": [
+        "kosice-krasna-inaugural-resolution-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-18"
+    },
+    {
+      "id": "draft-ksk-krasna-city-council-1-11-local-oath-2026",
+      "candidateId": "draft-ksk-krasna-city-council-1-11",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Ján Kubička zložil 18. novembra 2026 sľub poslanca miestneho zastupiteľstva."
+      },
+      "sourceIds": [
+        "kosice-krasna-inaugural-resolution-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-18"
+    },
+    {
+      "id": "draft-ksk-krasna-city-council-1-13-local-oath-2026",
+      "candidateId": "draft-ksk-city-council-13-9",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Lukáš Kunca zložil 18. novembra 2026 sľub poslanca miestneho zastupiteľstva."
+      },
+      "sourceIds": [
+        "kosice-krasna-inaugural-resolution-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-18"
+    },
+    {
+      "id": "draft-ksk-krasna-city-council-1-15-local-oath-2026",
+      "candidateId": "draft-ksk-krasna-city-council-1-15",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Jarmila Matisová zložila 18. novembra 2026 sľub poslankyne miestneho zastupiteľstva."
+      },
+      "sourceIds": [
+        "kosice-krasna-inaugural-resolution-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-18"
+    },
+    {
+      "id": "draft-ksk-krasna-city-council-1-21-local-oath-2026",
+      "candidateId": "draft-ksk-krasna-city-council-1-21",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Dominika Petriková zložila 18. novembra 2026 sľub poslankyne miestneho zastupiteľstva."
+      },
+      "sourceIds": [
+        "kosice-krasna-inaugural-resolution-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-18"
+    },
+    {
+      "id": "draft-ksk-krasna-city-council-1-26-local-oath-2026",
+      "candidateId": "draft-ksk-krasna-city-council-1-26",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Lucia Študencová zložila 18. novembra 2026 sľub poslankyne miestneho zastupiteľstva."
+      },
+      "sourceIds": [
+        "kosice-krasna-inaugural-resolution-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-18"
+    }
+  ],
   "researchCoverage": [
     {
       "id": "coverage-draft-ksk-krasna-mayor-0-4-basic",
@@ -1178,6 +1315,76 @@
         "finance-national-councillors-2026"
       ],
       "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "coverage-draft-ksk-krasna-mayor-0-5-local-oath-2026",
+      "candidateId": "draft-ksk-city-council-13-16",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-krasna-inaugural-resolution-2026"
+      ]
+    },
+    {
+      "id": "coverage-draft-ksk-krasna-city-council-1-1-local-oath-2026",
+      "candidateId": "draft-ksk-krasna-city-council-1-1",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-krasna-inaugural-resolution-2026"
+      ]
+    },
+    {
+      "id": "coverage-draft-ksk-krasna-city-council-1-10-local-oath-2026",
+      "candidateId": "draft-ksk-krasna-city-council-1-10",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-krasna-inaugural-resolution-2026"
+      ]
+    },
+    {
+      "id": "coverage-draft-ksk-krasna-city-council-1-11-local-oath-2026",
+      "candidateId": "draft-ksk-krasna-city-council-1-11",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-krasna-inaugural-resolution-2026"
+      ]
+    },
+    {
+      "id": "coverage-draft-ksk-krasna-city-council-1-15-local-oath-2026",
+      "candidateId": "draft-ksk-krasna-city-council-1-15",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-krasna-inaugural-resolution-2026"
+      ]
+    },
+    {
+      "id": "coverage-draft-ksk-krasna-city-council-1-21-local-oath-2026",
+      "candidateId": "draft-ksk-krasna-city-council-1-21",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-krasna-inaugural-resolution-2026"
+      ]
+    },
+    {
+      "id": "coverage-draft-ksk-krasna-city-council-1-26-local-oath-2026",
+      "candidateId": "draft-ksk-krasna-city-council-1-26",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-krasna-inaugural-resolution-2026"
+      ]
     }
   ]
 }
