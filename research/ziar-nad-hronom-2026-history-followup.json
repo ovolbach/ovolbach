@@ -1,0 +1,272 @@
+{
+  "citySlug": "ziar-nad-hronom",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 44,
+  "receiptDigests": {
+    "national-2022-crossballot-history-results.json": "1f437400bb5b4d21dd321c08080dd60098c7c8fd74fc6998cd111f133d8ec841",
+    "national-2022-single-substitute-results.json": "dca8b1989eeec43381665cd12744e94008a5099f7569ed56b6686ce862487232",
+    "national-2026-strict-2022-election-reconciliation.json": "c1176cf61bfe8be9a8857125f90fda0acd0b543c997ba63954c625f5d08b0573",
+    "national-seventeen-substitute-results-2022.json": "6f6599528191ce66f63b6c4276b66d7b3a23be23d63a99240803de3a1d6b3f33",
+    "ziar-nad-hronom-two-2018-elections.json": "3c1da1b0ec80ffad367993c7b45d8f76cb7bd11fc416051c57622d724f568044",
+    "ziar-nad-hronom-two-more-2018-elections.json": "1332f68d23f6b6c26c4763c38b26feb7b2a923a247e029b1efee9480be36b9fa"
+  },
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-1-2-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-1-2",
+      "category": "previous_elections",
+      "sourceIds": [
+        "ziar-council-registration-2022",
+        "ziar-city-election-results-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-2-6-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-2-6",
+      "category": "previous_elections",
+      "sourceIds": [
+        "ziar-council-registration-2022",
+        "ziar-city-election-results-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-3-1-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-3-1",
+      "category": "previous_elections",
+      "sourceIds": [
+        "ziar-council-registration-2022",
+        "ziar-city-election-results-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-3-4-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-3-4",
+      "category": "previous_elections",
+      "sourceIds": [
+        "ziar-council-registration-2022",
+        "ziar-city-election-results-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-4-7-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-4-7",
+      "category": "previous_elections",
+      "sourceIds": [
+        "ziar-council-registration-2022",
+        "ziar-city-election-results-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-1-2-history-2018-municipal_council",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-1-2",
+      "category": "previous_elections",
+      "sourceIds": [
+        "ziar-council-minutes-2018"
+      ],
+      "receipts": [
+        "ziar-nad-hronom-two-2018-elections.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-3-1-history-2018-municipal_council",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-3-1",
+      "category": "previous_elections",
+      "sourceIds": [
+        "ziar-council-minutes-2018"
+      ],
+      "receipts": [
+        "ziar-nad-hronom-two-2018-elections.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-3-4-history-2018-municipal_council",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-3-4",
+      "category": "previous_elections",
+      "sourceIds": [
+        "ziar-council-minutes-2018"
+      ],
+      "receipts": [
+        "ziar-nad-hronom-two-more-2018-elections.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-4-7-history-2018-municipal_council",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-4-7",
+      "category": "previous_elections",
+      "sourceIds": [
+        "ziar-council-minutes-2018"
+      ],
+      "receipts": [
+        "ziar-nad-hronom-two-more-2018-elections.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-4-6-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-4-6",
+      "category": "previous_elections",
+      "sourceIds": [
+        "ziar-council-registration-2022",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-ladislav-kukolik-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-ladislav-kukolik",
+      "category": "previous_elections",
+      "sourceIds": [
+        "ziar-council-registration-2022",
+        "ziar-city-election-results-2022"
+      ],
+      "receipts": [
+        "national-2022-crossballot-history-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-2-1-substitute-history-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-2-1",
+      "category": "previous_elections",
+      "sourceIds": [
+        "ziar-council-registration-2022",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-seventeen-substitute-results-2022.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-1-5-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-1-5",
+      "category": "previous_elections",
+      "sourceIds": [
+        "ziar-council-registration-2022",
+        "ziar-city-election-results-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-1-6-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-1-6",
+      "category": "previous_elections",
+      "sourceIds": [
+        "ziar-council-registration-2022",
+        "ziar-city-election-results-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-2-5-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-2-5",
+      "category": "previous_elections",
+      "sourceIds": [
+        "ziar-council-registration-2022",
+        "ziar-city-election-results-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-3-9-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-3-9",
+      "category": "previous_elections",
+      "sourceIds": [
+        "ziar-council-registration-2022",
+        "ziar-city-election-results-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-1-7-2022-compatible-occupation-elected",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-1-7",
+      "category": "previous_elections",
+      "sourceIds": [
+        "ziar-council-registration-2022",
+        "ziar-city-election-results-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-5-2-changed-nomination-history-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-5-2",
+      "category": "previous_elections",
+      "sourceIds": [
+        "ziar-council-registration-2022",
+        "ziar-city-election-results-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "statistics-2022-council-results-wayback-20230314",
+      "status": 200,
+      "sha256": "b12fcaf8c3ce3aac36cb5adceb29ef6b74408e99841fb798ea090bc3145150a0"
+    },
+    {
+      "id": "ziar-city-election-results-2022",
+      "status": 200,
+      "sha256": "341f4706e9a0ace7da9f6bfb30b1811c2a0f2d44f0595db2c83b4d2808f89806"
+    },
+    {
+      "id": "ziar-council-minutes-2018",
+      "status": 200,
+      "sha256": "9fb2bc9c52e2b76aa4ab115d178dff88a0e38253a502f7945f223630ef109a50"
+    },
+    {
+      "id": "ziar-council-registration-2022",
+      "status": 200,
+      "sha256": "a42bb0e878a13200ee8dc911de4aa9559c7a987f8b5244a15eeb6c41ec4287cc"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/banskobystricky-kraj/2026/kandidat/ladislav-kukolik/",
+    "/ziar-nad-hronom/2026/kandidat/adriana-tatarova/",
+    "/ziar-nad-hronom/2026/kandidat/branislav-stastny/",
+    "/ziar-nad-hronom/2026/kandidat/gabriela-hajdoniova/",
+    "/ziar-nad-hronom/2026/kandidat/jela-sulekova/",
+    "/ziar-nad-hronom/2026/kandidat/juraj-kratky/",
+    "/ziar-nad-hronom/2026/kandidat/maria-biesova/",
+    "/ziar-nad-hronom/2026/kandidat/miroslav-rybarsky/",
+    "/ziar-nad-hronom/2026/kandidat/monika-salayova/",
+    "/ziar-nad-hronom/2026/kandidat/rastislav-uhrovic/",
+    "/ziar-nad-hronom/2026/kandidat/renata-stancekova/",
+    "/ziar-nad-hronom/2026/kandidat/stanislav-bazalik/",
+    "/ziar-nad-hronom/2026/kandidat/stella-vitazkova/",
+    "/ziar-nad-hronom/2026/kandidat/tomas-fabry/"
+  ]
+}
