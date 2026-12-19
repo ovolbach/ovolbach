@@ -97,6 +97,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['puchov', 18],
     ['levice', 9],
     ['michalovce', 2],
+    ['hlohovec', 30],
   ]);
   for (const [city, claimCount] of cityUpdates) {
     const context = contexts.find((row) => row.citySlug === city)!;

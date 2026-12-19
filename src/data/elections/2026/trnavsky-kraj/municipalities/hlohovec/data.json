@@ -1290,6 +1290,891 @@
       ]
     }
   ],
-  "claims": [],
-  "researchCoverage": []
+  "claims": [
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-7-2-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-7-2",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Hlohovec, obvod č. 7: 445 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "hlohovec-history-2022-roster",
+        "hlohovec-history-2022-protocol"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-hlohovec-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-7-2-history-2018-municipal_council",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-7-2",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2018"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2018, Hlohovec, obvod č. 7: 311 hlasov; výsledok: zvolenie."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "hlohovec-city-council-candidates-2018",
+        "hlohovec-history-2018-protocol"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2018-hlohovec-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-7-4-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-7-4",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Hlohovec, obvod č. 7: 442 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "hlohovec-history-2022-roster",
+        "hlohovec-history-2022-protocol"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-hlohovec-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-7-4-history-2018-municipal_council",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-7-4",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2018"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2018, Hlohovec, obvod č. 7: 323 hlasov; výsledok: zvolenie."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "hlohovec-city-council-candidates-2018",
+        "hlohovec-history-2018-protocol"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2018-hlohovec-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-3-3-local-council-election-2022",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-3-3",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Hlohovec, obvod č. 3: 349 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "hlohovec-history-2022-roster",
+        "hlohovec-history-2022-protocol"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-hlohovec-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-4-7-local-council-election-2022",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-4-7",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Hlohovec, obvod č. 4: 159 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "hlohovec-history-2022-roster",
+        "hlohovec-history-2022-protocol"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-hlohovec-2022",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-jan-breza-local-council-election-2022",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-jan-breza",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Hlohovec, obvod č. 3: 368 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "hlohovec-history-2022-roster",
+        "hlohovec-history-2022-protocol"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-hlohovec-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-4-6-substitute-history-2022",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-4-6",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Hlohovec, obvod č. 2: 290 hlasov; výsledok: náhradník."
+      },
+      "period": "2022-10-29",
+      "sourceIds": [
+        "hlohovec-history-2022-roster",
+        "hlohovec-history-2022-protocol"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-hlohovec-city-council",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-1-1-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-1-1",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Hlohovec, obvod č. 1: 265 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "hlohovec-history-2022-roster",
+        "hlohovec-history-2022-protocol"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-hlohovec-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-5-2-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-5-2",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Hlohovec, obvod č. 5: 468 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "hlohovec-history-2022-roster",
+        "hlohovec-history-2022-protocol"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-hlohovec-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-5-8-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-5-8",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Hlohovec, obvod č. 5: 380 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "hlohovec-history-2022-roster",
+        "hlohovec-history-2022-protocol"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-hlohovec-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-6-10-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-6-10",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Hlohovec, obvod č. 6: 564 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "hlohovec-history-2022-roster",
+        "hlohovec-history-2022-protocol"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-hlohovec-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-3-5-2022-compatible-occupation-substitute",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-3-5",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Hlohovec, obvod č. 4: 150 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "hlohovec-history-2022-roster",
+        "hlohovec-history-2022-protocol"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-hlohovec-city-council",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-1-1-hlohovec-council-oath-2026",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-1-1",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Dňa 23. novembra 2026 zložil sľub poslanca Mestského zastupiteľstva mesta Hlohovec."
+      },
+      "period": "2026-11-23",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-lucia-loskotova-hlohovec-council-oath-2026",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-lucia-loskotova",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslankyne mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Dňa 23. novembra 2026 zložila sľub poslankyne Mestského zastupiteľstva mesta Hlohovec."
+      },
+      "period": "2026-11-23",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-2-6-hlohovec-council-oath-2026",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-2-6",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslankyne mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Dňa 23. novembra 2026 zložila sľub poslankyne Mestského zastupiteľstva mesta Hlohovec."
+      },
+      "period": "2026-11-23",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-2-8-hlohovec-council-oath-2026",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-2-8",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Dňa 23. novembra 2026 zložil sľub poslanca Mestského zastupiteľstva mesta Hlohovec."
+      },
+      "period": "2026-11-23",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-2-10-hlohovec-council-oath-2026",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-2-10",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Dňa 23. novembra 2026 zložil sľub poslanca Mestského zastupiteľstva mesta Hlohovec."
+      },
+      "period": "2026-11-23",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-jan-breza-hlohovec-council-oath-2026",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-jan-breza",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Dňa 23. novembra 2026 zložil sľub poslanca Mestského zastupiteľstva mesta Hlohovec."
+      },
+      "period": "2026-11-23",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-3-3-hlohovec-council-oath-2026",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-3-3",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Dňa 23. novembra 2026 zložil sľub poslanca Mestského zastupiteľstva mesta Hlohovec."
+      },
+      "period": "2026-11-23",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-4-3-hlohovec-council-oath-2026",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-4-3",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Dňa 23. novembra 2026 zložil sľub poslanca Mestského zastupiteľstva mesta Hlohovec."
+      },
+      "period": "2026-11-23",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-4-6-hlohovec-council-oath-2026",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-4-6",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Dňa 23. novembra 2026 zložil sľub poslanca Mestského zastupiteľstva mesta Hlohovec."
+      },
+      "period": "2026-11-23",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-5-2-hlohovec-council-oath-2026",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-5-2",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslankyne mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Dňa 23. novembra 2026 zložila sľub poslankyne Mestského zastupiteľstva mesta Hlohovec."
+      },
+      "period": "2026-11-23",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-henrich-patalas-hlohovec-council-oath-2026",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-henrich-patalas",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Dňa 23. novembra 2026 zložil sľub poslanca Mestského zastupiteľstva mesta Hlohovec."
+      },
+      "period": "2026-11-23",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-5-8-hlohovec-council-oath-2026",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-5-8",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslankyne mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Dňa 23. novembra 2026 zložila sľub poslankyne Mestského zastupiteľstva mesta Hlohovec."
+      },
+      "period": "2026-11-23",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-6-8-hlohovec-council-oath-2026",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-6-8",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Dňa 23. novembra 2026 zložil sľub poslanca Mestského zastupiteľstva mesta Hlohovec."
+      },
+      "period": "2026-11-23",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-6-9-hlohovec-council-oath-2026",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-6-9",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Dňa 23. novembra 2026 zložil sľub poslanca Mestského zastupiteľstva mesta Hlohovec."
+      },
+      "period": "2026-11-23",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-6-10-hlohovec-council-oath-2026",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-6-10",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Dňa 23. novembra 2026 zložil sľub poslanca Mestského zastupiteľstva mesta Hlohovec."
+      },
+      "period": "2026-11-23",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-7-2-hlohovec-council-oath-2026",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-7-2",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Dňa 23. novembra 2026 zložil sľub poslanca Mestského zastupiteľstva mesta Hlohovec."
+      },
+      "period": "2026-11-23",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-7-4-hlohovec-council-oath-2026",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-7-4",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslankyne mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Dňa 23. novembra 2026 zložila sľub poslankyne Mestského zastupiteľstva mesta Hlohovec."
+      },
+      "period": "2026-11-23",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ]
+    }
+  ],
+  "researchCoverage": [
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-city-council-7-2-previous_elections",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-7-2",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-history-2022-roster",
+        "hlohovec-history-2022-protocol",
+        "hlohovec-city-council-candidates-2018",
+        "hlohovec-history-2018-protocol"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-city-council-7-4-previous_elections",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-7-4",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-history-2022-roster",
+        "hlohovec-history-2022-protocol",
+        "hlohovec-city-council-candidates-2018",
+        "hlohovec-history-2018-protocol"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-city-council-3-3-previous_elections",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-3-3",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-history-2022-roster",
+        "hlohovec-history-2022-protocol"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-city-council-4-7-previous_elections",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-4-7",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-history-2022-roster",
+        "hlohovec-history-2022-protocol"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-jan-breza-previous_elections",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-jan-breza",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-history-2022-roster",
+        "hlohovec-history-2022-protocol"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-city-council-4-6-previous_elections",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-4-6",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-history-2022-roster",
+        "hlohovec-history-2022-protocol"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-city-council-1-1-previous_elections",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-1-1",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-history-2022-roster",
+        "hlohovec-history-2022-protocol"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-city-council-5-2-previous_elections",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-5-2",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-history-2022-roster",
+        "hlohovec-history-2022-protocol"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-city-council-5-8-previous_elections",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-5-8",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-history-2022-roster",
+        "hlohovec-history-2022-protocol"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-city-council-6-10-previous_elections",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-6-10",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-history-2022-roster",
+        "hlohovec-history-2022-protocol"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-city-council-3-5-previous_elections",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-3-5",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-history-2022-roster",
+        "hlohovec-history-2022-protocol"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-city-council-1-1-public_office",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-1-1",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-lucia-loskotova-public_office",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-lucia-loskotova",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-city-council-2-6-public_office",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-2-6",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-city-council-2-8-public_office",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-2-8",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-city-council-2-10-public_office",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-2-10",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-jan-breza-public_office",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-jan-breza",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-city-council-3-3-public_office",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-3-3",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-city-council-4-3-public_office",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-4-3",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-city-council-4-6-public_office",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-4-6",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-city-council-5-2-public_office",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-5-2",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-henrich-patalas-public_office",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-henrich-patalas",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-city-council-5-8-public_office",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-5-8",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-city-council-6-8-public_office",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-6-8",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-city-council-6-9-public_office",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-6-9",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-city-council-6-10-public_office",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-6-10",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-city-council-7-2-public_office",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-7-2",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-city-council-7-4-public_office",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-7-4",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-council-inaugural-minutes-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    }
+  ]
 }
