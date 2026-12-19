@@ -1,0 +1,300 @@
+{
+  "citySlug": "levice",
+  "regionSlug": "nitriansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 73,
+  "method": "Schválené tvrdenia sú priradené k aktuálnym kandidátom podľa ID a kontrolované proti pôvodným dokladom o totožnosti. Nedostupné tabuľky boli nahradené iba dokladmi, ktoré podporujú zaznamenané tvrdenie.",
+  "receiptDigests": {
+    "municipal-2026-office-december-follow-up.json": "189acc5040ec4ec9e1e865fa11e862b1ad138c6806611f036243fd16061ddf77"
+  },
+  "sources": [
+    {
+      "id": "levice-city-council-inauguration-2026",
+      "status": 200,
+      "sha256": "543cb50675284ea27d1cd0b6c5c51645e6d45d0daad792a4f11d9c34400ec7c7"
+    },
+    {
+      "id": "levice-city-councillor-directory-2026",
+      "status": 200,
+      "sha256": "ba54fa67f28b81772c929f4466e18977e397727956ba15c282f93ffcf6916621"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-nitriansky-kraj-levice-city-council-1-5-levice-council-office-december-2026",
+      "candidateId": "draft-national-nitriansky-kraj-levice-city-council-1-5",
+      "category": "public_office",
+      "receipts": [
+        "municipal-2026-office-december-follow-up.json"
+      ],
+      "sourceIds": [
+        "levice-city-councillor-directory-2026",
+        "levice-city-council-inauguration-2026"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-levice-city-council-1-29-levice-council-office-december-2026",
+      "candidateId": "draft-national-nitriansky-kraj-levice-city-council-1-29",
+      "category": "public_office",
+      "receipts": [
+        "municipal-2026-office-december-follow-up.json"
+      ],
+      "sourceIds": [
+        "levice-city-councillor-directory-2026",
+        "levice-city-council-inauguration-2026"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-levice-city-council-1-35-levice-council-office-december-2026",
+      "candidateId": "draft-national-nitriansky-kraj-levice-city-council-1-35",
+      "category": "public_office",
+      "receipts": [
+        "municipal-2026-office-december-follow-up.json"
+      ],
+      "sourceIds": [
+        "levice-city-councillor-directory-2026",
+        "levice-city-council-inauguration-2026"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-levice-city-council-1-18-levice-council-office-december-2026",
+      "candidateId": "draft-national-nitriansky-kraj-levice-city-council-1-18",
+      "category": "public_office",
+      "receipts": [
+        "municipal-2026-office-december-follow-up.json"
+      ],
+      "sourceIds": [
+        "levice-city-councillor-directory-2026",
+        "levice-city-council-inauguration-2026"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-levice-city-council-2-1-levice-council-office-december-2026",
+      "candidateId": "draft-national-nitriansky-kraj-levice-city-council-2-1",
+      "category": "public_office",
+      "receipts": [
+        "municipal-2026-office-december-follow-up.json"
+      ],
+      "sourceIds": [
+        "levice-city-councillor-directory-2026",
+        "levice-city-council-inauguration-2026"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-levice-city-council-2-4-levice-council-office-december-2026",
+      "candidateId": "draft-national-nitriansky-kraj-levice-city-council-2-4",
+      "category": "public_office",
+      "receipts": [
+        "municipal-2026-office-december-follow-up.json"
+      ],
+      "sourceIds": [
+        "levice-city-councillor-directory-2026",
+        "levice-city-council-inauguration-2026"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-levice-city-council-2-34-levice-council-office-december-2026",
+      "candidateId": "draft-national-nitriansky-kraj-levice-city-council-2-34",
+      "category": "public_office",
+      "receipts": [
+        "municipal-2026-office-december-follow-up.json"
+      ],
+      "sourceIds": [
+        "levice-city-councillor-directory-2026",
+        "levice-city-council-inauguration-2026"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-levice-city-council-2-31-levice-council-office-december-2026",
+      "candidateId": "draft-national-nitriansky-kraj-levice-city-council-2-31",
+      "category": "public_office",
+      "receipts": [
+        "municipal-2026-office-december-follow-up.json"
+      ],
+      "sourceIds": [
+        "levice-city-councillor-directory-2026",
+        "levice-city-council-inauguration-2026"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-levice-city-council-2-21-levice-council-office-december-2026",
+      "candidateId": "draft-national-nitriansky-kraj-levice-city-council-2-21",
+      "category": "public_office",
+      "receipts": [
+        "municipal-2026-office-december-follow-up.json"
+      ],
+      "sourceIds": [
+        "levice-city-councillor-directory-2026",
+        "levice-city-council-inauguration-2026"
+      ]
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-national-nitriansky-kraj-levice-city-council-2-17-strict-history-2022-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-levice-city-council-1-5-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-levice-city-council-2-1-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-levice-city-council-2-4-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-levice-city-council-2-21-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-levice-city-council-2-17-city-election-2018",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-levice-city-council-2-17-regional-election-2017",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-levice-city-council-2-17-regional-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-levice-city-council-1-17-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-levice-city-council-1-18-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-levice-city-council-1-9-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-levice-city-council-2-27-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-levice-city-council-1-2-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-levice-ervin-szalma-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-levice-gabriel-foldi-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-levice-marek-foldesi-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-levice-ladislav-vincze-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-levice-martin-drdos-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-levice-milos-zaujec-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-levice-jan-krtik-office-history-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-levice-city-council-1-12-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-levice-city-council-1-14-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-levice-city-council-2-8-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-levice-city-council-2-24-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-levice-city-council-2-25-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-levice-city-council-1-12-levice-office-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-levice-city-council-1-14-levice-office-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-levice-city-council-2-8-levice-office-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-levice-city-council-2-24-levice-office-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-levice-city-council-2-25-levice-office-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    }
+  ],
+  "profiles": [
+    "/levice/2026/kandidat/alexandra-toth-dobrovolna/",
+    "/levice/2026/kandidat/ivan-murin/",
+    "/levice/2026/kandidat/juraj-braun/",
+    "/levice/2026/kandidat/libor-kmet/",
+    "/levice/2026/kandidat/peter-polak/",
+    "/levice/2026/kandidat/peter-vrecnik/",
+    "/levice/2026/kandidat/radka-zilkova/",
+    "/levice/2026/kandidat/roderik-baltazar/",
+    "/levice/2026/kandidat/zoltan-csendes/"
+  ]
+}

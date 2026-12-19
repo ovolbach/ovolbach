@@ -95,6 +95,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['povazska-bystrica', 26],
     ['prievidza', 20],
     ['puchov', 18],
+    ['levice', 9],
   ]);
   for (const [city, claimCount] of cityUpdates) {
     const context = contexts.find((row) => row.citySlug === city)!;
