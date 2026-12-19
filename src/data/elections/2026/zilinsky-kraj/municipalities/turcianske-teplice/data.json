@@ -913,6 +913,78 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-2-teplice-oath-2026",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-2",
+      "kind": "fact",
+      "category": "public_office",
+      "label": {
+        "sk": "Sľub poslankyne mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí Mestského zastupiteľstva v Turčianskych Tepliciach 18. novembra 2026 zložila a podpisom potvrdila poslanecký sľub."
+      },
+      "period": "2026-11-18",
+      "sourceIds": [
+        "turcianske-teplice-inaugural-resolution-2026",
+        "turcianske-teplice-inaugural-minutes-2026"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-3-teplice-oath-2026",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-3",
+      "kind": "fact",
+      "category": "public_office",
+      "label": {
+        "sk": "Sľub poslanca mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí Mestského zastupiteľstva v Turčianskych Tepliciach 18. novembra 2026 zložil a podpisom potvrdil poslanecký sľub."
+      },
+      "period": "2026-11-18",
+      "sourceIds": [
+        "turcianske-teplice-inaugural-resolution-2026",
+        "turcianske-teplice-inaugural-minutes-2026"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-10-teplice-oath-2026",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-10",
+      "kind": "fact",
+      "category": "public_office",
+      "label": {
+        "sk": "Sľub poslanca mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí Mestského zastupiteľstva v Turčianskych Tepliciach 18. novembra 2026 zložil a podpisom potvrdil poslanecký sľub."
+      },
+      "period": "2026-11-18",
+      "sourceIds": [
+        "turcianske-teplice-inaugural-resolution-2026",
+        "turcianske-teplice-inaugural-minutes-2026"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-13-teplice-oath-2026",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-13",
+      "kind": "fact",
+      "category": "public_office",
+      "label": {
+        "sk": "Sľub poslankyne mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí Mestského zastupiteľstva v Turčianskych Tepliciach 18. novembra 2026 zložila a podpisom potvrdila poslanecký sľub."
+      },
+      "period": "2026-11-18",
+      "sourceIds": [
+        "turcianske-teplice-inaugural-resolution-2026",
+        "turcianske-teplice-inaugural-minutes-2026"
+      ],
+      "checkedAt": "2026-12-19"
     }
   ],
   "researchCoverage": [
@@ -990,6 +1062,50 @@
         "turcianske-teplice-local-rosters-2026"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-2-public_office",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-2",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "turcianske-teplice-inaugural-resolution-2026",
+        "turcianske-teplice-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-3-public_office",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-3",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "turcianske-teplice-inaugural-resolution-2026",
+        "turcianske-teplice-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-10-public_office",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-10",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "turcianske-teplice-inaugural-resolution-2026",
+        "turcianske-teplice-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-13-public_office",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-13",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "turcianske-teplice-inaugural-resolution-2026",
+        "turcianske-teplice-inaugural-minutes-2026"
+      ]
     }
   ]
 }
