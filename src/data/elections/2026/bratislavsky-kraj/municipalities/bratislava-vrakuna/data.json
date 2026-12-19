@@ -1011,7 +1011,25 @@
       ]
     }
   ],
-  "claims": [],
+  "claims": [
+    {
+      "id": "draft-bsk-vrakuna-mayor-0-2-local-oath-2026",
+      "candidateId": "draft-bsk-region-council-3-5",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Martin Kuruc zložil 2. novembra 2026 sľub starostu."
+      },
+      "sourceIds": [
+        "bratislava-vrakuna-mayoral-office-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-02"
+    }
+  ],
   "researchCoverage": [
     {
       "id": "coverage-draft-bsk-vrakuna-mayor-0-1-basic",
@@ -1277,6 +1295,16 @@
         "finance-national-councillors-2026"
       ],
       "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "coverage-draft-bsk-vrakuna-mayor-0-2-local-oath-2026",
+      "candidateId": "draft-bsk-region-council-3-5",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "bratislava-vrakuna-mayoral-office-2026"
+      ]
     }
   ]
 }
