@@ -2218,6 +2218,218 @@
       ]
     }
   ],
-  "claims": [],
-  "researchCoverage": []
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-patrik-mihal-regional-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-patrik-mihal",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Krajské voľby 2022"
+      },
+      "text": {
+        "sk": "Voľby do zastupiteľstva Prešovského samosprávneho kraja 2022, obvod č. 1: 7318 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "psk-bardejov-regional-roster-2022",
+        "psk-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-psk-region-council-1",
+        "office": "regional_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-juraj-bochna-regional-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-juraj-bochna",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Krajské voľby 2022"
+      },
+      "text": {
+        "sk": "Voľby do zastupiteľstva Prešovského samosprávneho kraja 2022, obvod č. 1: 6429 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "psk-bardejov-regional-roster-2022",
+        "psk-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-psk-region-council-1",
+        "office": "regional_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-marek-simco-presovsky-council-result-2022",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-marek-simco",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby do zastupiteľstva kraja 2022"
+      },
+      "text": {
+        "sk": "Voľby do Zastupiteľstva Prešovského samosprávneho kraja 2022, obvod č. 1: 2 684 hlasov (2,37 %); výsledok: náhradník."
+      },
+      "period": "2022-10-29",
+      "sourceIds": [
+        "psk-bardejov-regional-roster-2022",
+        "psk-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-psk-region-council",
+        "office": "regional_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-city-council-4-3-bardejov-councillor-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-4-3",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí Mestského zastupiteľstva v Bardejove 20. novembra 2026 zložil sľub poslanca."
+      },
+      "period": "2026-11-20",
+      "sourceIds": [
+        "bardejov-inaugural-oath-vote-2026"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-city-council-7-3-bardejov-councillor-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-7-3",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí Mestského zastupiteľstva v Bardejove 20. novembra 2026 zložil sľub poslanca."
+      },
+      "period": "2026-11-20",
+      "sourceIds": [
+        "bardejov-inaugural-oath-vote-2026"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-city-council-7-4-bardejov-councillor-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-7-4",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí Mestského zastupiteľstva v Bardejove 20. novembra 2026 zložil sľub poslanca."
+      },
+      "period": "2026-11-20",
+      "sourceIds": [
+        "bardejov-inaugural-oath-vote-2026"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-city-council-9-4-bardejov-councillor-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-9-4",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí Mestského zastupiteľstva v Bardejove 20. novembra 2026 zložil sľub poslanca."
+      },
+      "period": "2026-11-20",
+      "sourceIds": [
+        "bardejov-inaugural-oath-vote-2026"
+      ],
+      "checkedAt": "2026-12-12"
+    }
+  ],
+  "researchCoverage": [
+    {
+      "id": "coverage-draft-national-presovsky-kraj-bardejov-patrik-mihal-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-patrik-mihal",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "psk-bardejov-regional-roster-2022",
+        "psk-results-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-bardejov-juraj-bochna-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-juraj-bochna",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "psk-bardejov-regional-roster-2022",
+        "psk-results-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-bardejov-marek-simco-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-marek-simco",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "psk-bardejov-regional-roster-2022",
+        "psk-results-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-bardejov-city-council-4-3-public_office",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-4-3",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "bardejov-inaugural-oath-vote-2026"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-bardejov-city-council-7-3-public_office",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-7-3",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "bardejov-inaugural-oath-vote-2026"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-bardejov-city-council-7-4-public_office",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-7-4",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "bardejov-inaugural-oath-vote-2026"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-bardejov-city-council-9-4-public_office",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-9-4",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "bardejov-inaugural-oath-vote-2026"
+      ],
+      "checkedAt": "2026-12-12"
+    }
+  ]
 }

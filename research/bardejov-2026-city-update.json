@@ -1,0 +1,341 @@
+{
+  "citySlug": "bardejov",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 108,
+  "method": "Schválené tvrdenia sú priradené k aktuálnym kandidátom podľa ID a kontrolované proti pôvodným dokladom o totožnosti. Nedostupné tabuľky boli nahradené iba dokladmi, ktoré podporujú zaznamenané tvrdenie.",
+  "receiptDigests": {
+    "bardejov-four-additional-oaths-2026.json": "0c72ce8ac69a0b2966ca37a420cc865596b00c5042b0a3c1a5a3e308427f001e",
+    "bardejov-simco-2026-candidacy-status.json": "164a104e0ed0a36b018e77aca71b9295983a97236bc713115f030226fbe0f86d",
+    "presovsky-kraj-five-linked-declarations-and-elections.json": "df9302492c3041824081b9a4a59247c02804c12682d43989a0ea9a86f67a8a06",
+    "presovsky-kraj-three-more-linked-declarations-and-elections.json": "2f85b9f2dfc80fb6d2a2fdd526fa50bab119b557ce286464cc7b3dcb6ee292cb"
+  },
+  "sources": [
+    {
+      "id": "bardejov-inaugural-oath-vote-2026",
+      "status": 200,
+      "sha256": "806d0242a813c44c5e061e8c2176732e1f8449e7057583da5d63385651d11e4a"
+    },
+    {
+      "id": "psk-bardejov-regional-roster-2022",
+      "status": 200,
+      "sha256": "4dba27e4a8c80fb8dd0391344b493c02ca4c7601531df9b8456196f56ff164ed"
+    },
+    {
+      "id": "psk-results-2022",
+      "status": 200,
+      "sha256": "401b979e712ccc6ccd06fd449a3bd8bde254658fdd0e448a261ec9b725870464"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-patrik-mihal-regional-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-patrik-mihal",
+      "category": "previous_elections",
+      "receipts": [
+        "presovsky-kraj-five-linked-declarations-and-elections.json"
+      ],
+      "sourceIds": [
+        "psk-bardejov-regional-roster-2022",
+        "psk-results-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-regional-candidates-2022",
+        "statistics-regional-results-2022",
+        "statistics-regional-elected-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-juraj-bochna-regional-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-juraj-bochna",
+      "category": "previous_elections",
+      "receipts": [
+        "presovsky-kraj-three-more-linked-declarations-and-elections.json"
+      ],
+      "sourceIds": [
+        "psk-bardejov-regional-roster-2022",
+        "psk-results-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-regional-candidates-2022",
+        "statistics-regional-results-2022",
+        "statistics-regional-elected-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-marek-simco-presovsky-council-result-2022",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-marek-simco",
+      "category": "previous_elections",
+      "receipts": [
+        "bardejov-simco-2026-candidacy-status.json"
+      ],
+      "sourceIds": [
+        "psk-bardejov-regional-roster-2022",
+        "psk-results-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-regional-results-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-city-council-4-3-bardejov-councillor-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-4-3",
+      "category": "public_office",
+      "receipts": [
+        "bardejov-four-additional-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bardejov-inaugural-oath-vote-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-city-council-7-3-bardejov-councillor-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-7-3",
+      "category": "public_office",
+      "receipts": [
+        "bardejov-four-additional-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bardejov-inaugural-oath-vote-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-city-council-7-4-bardejov-councillor-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-7-4",
+      "category": "public_office",
+      "receipts": [
+        "bardejov-four-additional-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bardejov-inaugural-oath-vote-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-city-council-9-4-bardejov-councillor-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-9-4",
+      "category": "public_office",
+      "receipts": [
+        "bardejov-four-additional-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bardejov-inaugural-oath-vote-2026"
+      ]
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-patrik-mihal-declared-office-2025",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-juraj-bochna-declared-office-2025",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-city-council-6-3-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-marta-mochnacka-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-vladislav-novak-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-city-council-5-6-substitute-history-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-city-council-1-10-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-city-council-3-5-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-city-council-6-2-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-city-council-7-8-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-city-council-7-9-2022-compatible-occupation-substitute",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-city-council-4-4-2022-compatible-occupation-elected",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-juraj-bochna-psk-inaugural-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-region-council-1-19-psk-inaugural-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-patrik-mihal-psk-inaugural-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-miloslav-olejar-psk-inaugural-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-marek-simco-bardejov-council-result-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-marek-simco-bardejov-councillor-roster-2022-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-marek-simco-bardejov-councillor-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-city-council-1-2-bardejov-councillor-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-city-council-1-10-bardejov-councillor-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-city-council-2-8-bardejov-councillor-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-region-council-1-29-bardejov-councillor-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-city-council-3-5-bardejov-councillor-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-stanislav-soroka-bardejov-councillor-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-vladislav-novak-bardejov-councillor-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-oliver-polyak-bardejov-councillor-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-city-council-7-16-bardejov-councillor-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-region-council-1-25-district-seat-history-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-mayor-0-1-changed-nomination-history-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-region-council-1-25-bardejov-council-vote-2026-06-18",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-city-council-2-11-bardejov-council-vote-2026-06-18",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-city-council-2-17-bardejov-council-vote-2026-06-18",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-city-council-2-19-bardejov-council-vote-2026-06-18",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-city-council-4-4-bardejov-council-vote-2026-06-18",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-city-council-6-2-bardejov-council-vote-2026-06-18",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-natasa-milistenferova-bardejov-council-vote-2026-06-18",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-city-council-7-8-bardejov-council-vote-2026-06-18",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-city-council-7-9-bardejov-council-vote-2026-06-18",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-bardejov-city-council-7-14-bardejov-council-vote-2026-06-18",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    }
+  ],
+  "profiles": [
+    "/bardejov/2026/kandidat/juraj-bochna/",
+    "/bardejov/2026/kandidat/marek-simco/",
+    "/bardejov/2026/kandidat/marian-cech/",
+    "/bardejov/2026/kandidat/maros-divulit/",
+    "/bardejov/2026/kandidat/martin-juricek/",
+    "/bardejov/2026/kandidat/patrik-mihal/",
+    "/bardejov/2026/kandidat/rudolf-hudak/"
+  ]
+}
