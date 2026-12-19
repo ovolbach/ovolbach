@@ -1,0 +1,269 @@
+{
+  "citySlug": "rimavska-sobota",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 74,
+  "receiptDigests": {
+    "four-cities-history-2022-crossballot.json": "f38c1d41d040b90d49226333041d25599ea7df68701a68406eca26f7f60d1afc",
+    "national-2022-crossballot-history-results.json": "1f437400bb5b4d21dd321c08080dd60098c7c8fd74fc6998cd111f133d8ec841",
+    "national-2022-single-substitute-results.json": "dca8b1989eeec43381665cd12744e94008a5099f7569ed56b6686ce862487232",
+    "national-2026-strict-2022-election-reconciliation.json": "c1176cf61bfe8be9a8857125f90fda0acd0b543c997ba63954c625f5d08b0573",
+    "rimavska-sobota-four-2022-local-election-results.json": "dd25e8b34d1e1595d80afd0d839cc3eda176d8b3aa54cb1c75b3a47a98f3e233"
+  },
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-1-2-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-1-2",
+      "category": "previous_elections",
+      "sourceIds": [
+        "rimavska-sobota-history-2022-results",
+        "statistics-2022-council-registration-wayback-20241201",
+        "rimavska-sobota-history-2022-roster"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-1-5-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-1-5",
+      "category": "previous_elections",
+      "sourceIds": [
+        "rimavska-sobota-history-2022-results",
+        "statistics-2022-council-registration-wayback-20241201",
+        "rimavska-sobota-history-2022-roster"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-1-3-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-1-3",
+      "category": "previous_elections",
+      "sourceIds": [
+        "rimavska-sobota-history-2022-results",
+        "statistics-2022-council-registration-wayback-20241201",
+        "rimavska-sobota-history-2022-roster"
+      ],
+      "receipts": [
+        "rimavska-sobota-four-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-1-1-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-1-1",
+      "category": "previous_elections",
+      "sourceIds": [
+        "rimavska-sobota-history-2022-results",
+        "statistics-2022-council-registration-wayback-20241201",
+        "rimavska-sobota-history-2022-roster"
+      ],
+      "receipts": [
+        "rimavska-sobota-four-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-3-2-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-3-2",
+      "category": "previous_elections",
+      "sourceIds": [
+        "rimavska-sobota-history-2022-results",
+        "statistics-2022-council-registration-wayback-20241201",
+        "rimavska-sobota-history-2022-roster"
+      ],
+      "receipts": [
+        "rimavska-sobota-four-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-5-9-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-5-9",
+      "category": "previous_elections",
+      "sourceIds": [
+        "rimavska-sobota-history-2022-results",
+        "statistics-2022-council-registration-wayback-20241201",
+        "rimavska-sobota-history-2022-roster"
+      ],
+      "receipts": [
+        "rimavska-sobota-four-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-1-8-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-1-8",
+      "category": "previous_elections",
+      "sourceIds": [
+        "rimavska-sobota-history-2022-results",
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-2-9-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-2-9",
+      "category": "previous_elections",
+      "sourceIds": [
+        "rimavska-sobota-history-2022-results",
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-3-17-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-3-17",
+      "category": "previous_elections",
+      "sourceIds": [
+        "rimavska-sobota-history-2022-results",
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-rimavska-sobota-drahomir-sirucka-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-drahomir-sirucka",
+      "category": "previous_elections",
+      "sourceIds": [
+        "rimavska-sobota-history-2022-results",
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-2022-crossballot-history-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-region-council-9-13-2022-local-council",
+      "candidateId": "draft-national-banskobystricky-kraj-region-council-9-13",
+      "category": "previous_elections",
+      "sourceIds": [
+        "rimavska-sobota-history-2022-results",
+        "statistics-2022-council-registration-wayback-20241201",
+        "rimavska-sobota-history-2022-roster"
+      ],
+      "receipts": [
+        "four-cities-history-2022-crossballot.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-region-council-9-7-2022-local-council",
+      "candidateId": "draft-national-banskobystricky-kraj-region-council-9-7",
+      "category": "previous_elections",
+      "sourceIds": [
+        "rimavska-sobota-history-2022-results",
+        "statistics-2022-council-registration-wayback-20241201",
+        "rimavska-sobota-history-2022-roster"
+      ],
+      "receipts": [
+        "four-cities-history-2022-crossballot.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-2-6-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-2-6",
+      "category": "previous_elections",
+      "sourceIds": [
+        "rimavska-sobota-history-2022-results",
+        "statistics-2022-council-registration-wayback-20241201",
+        "rimavska-sobota-history-2022-roster"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-2-7-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-2-7",
+      "category": "previous_elections",
+      "sourceIds": [
+        "rimavska-sobota-history-2022-results",
+        "statistics-2022-council-registration-wayback-20241201",
+        "rimavska-sobota-history-2022-roster"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-2-13-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-2-13",
+      "category": "previous_elections",
+      "sourceIds": [
+        "rimavska-sobota-history-2022-results",
+        "statistics-2022-council-registration-wayback-20241201",
+        "rimavska-sobota-history-2022-roster"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-4-19-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-4-19",
+      "category": "previous_elections",
+      "sourceIds": [
+        "rimavska-sobota-history-2022-results",
+        "statistics-2022-council-registration-wayback-20241201",
+        "rimavska-sobota-history-2022-roster"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "rimavska-sobota-history-2022-results",
+      "status": 200,
+      "reviewedEvidence": "Rimavská Sobota independent review, pp. 2, 4 and 5"
+    },
+    {
+      "id": "rimavska-sobota-history-2022-roster",
+      "status": 200,
+      "reviewedEvidence": "Rimavská Sobota municipal results, individual rows"
+    },
+    {
+      "id": "statistics-2022-council-registration-wayback-20241201",
+      "status": 200,
+      "sha256": "2fc93023e5787de713da79acd8f74b21b7deab0f159d046e29b3db9903249bc2"
+    },
+    {
+      "id": "statistics-2022-council-results-wayback-20230314",
+      "status": 200,
+      "sha256": "b12fcaf8c3ce3aac36cb5adceb29ef6b74408e99841fb798ea090bc3145150a0"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/rimavska-sobota/2026/kandidat/attila-halasz/",
+    "/rimavska-sobota/2026/kandidat/drahomir-sirucka/",
+    "/rimavska-sobota/2026/kandidat/erika-juhaszova/",
+    "/rimavska-sobota/2026/kandidat/eva-bornayova/",
+    "/rimavska-sobota/2026/kandidat/ferenc-auxt/",
+    "/rimavska-sobota/2026/kandidat/jaroslav-matzenauer/",
+    "/rimavska-sobota/2026/kandidat/krisztian-szabo/",
+    "/rimavska-sobota/2026/kandidat/michal-demeter/",
+    "/rimavska-sobota/2026/kandidat/peter-gulik/",
+    "/rimavska-sobota/2026/kandidat/robert-kuvik/",
+    "/rimavska-sobota/2026/kandidat/stefan-balaz/",
+    "/rimavska-sobota/2026/kandidat/stefan-tanko/",
+    "/rimavska-sobota/2026/kandidat/tomas-sliva/",
+    "/rimavska-sobota/2026/kandidat/viliam-vas/",
+    "/rimavska-sobota/2026/kandidat/zoltan-cziprusz/",
+    "/rimavska-sobota/2026/kandidat/zsolt-fozo/"
+  ]
+}
