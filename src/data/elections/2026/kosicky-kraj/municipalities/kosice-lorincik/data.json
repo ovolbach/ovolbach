@@ -385,6 +385,178 @@
       ],
       "checkedAt": "2026-12-19",
       "period": "2026-11-20"
+    },
+    {
+      "id": "draft-ksk-lorincik-mayor-0-1-local-mayor-election-2022",
+      "candidateId": "draft-ksk-lorincik-mayor-0-1",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby starostu 2022"
+      },
+      "text": {
+        "sk": "Vo voľbe starostu mestskej časti Košice – Lorinčík v roku 2022 získal 348 hlasov a bol zvolený."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "kosice-lorincik-registered-candidates-mayor-2022",
+        "kosice-official-election-results-2022",
+        "kosice-lorincik-results-2022-chcemvolit",
+        "kosice-lorincik-results-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-kosice-lorincik-mayor",
+        "office": "mayor",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-ksk-lorincik-city-council-1-8-local-mayor-election-2022",
+      "candidateId": "draft-ksk-lorincik-city-council-1-8",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby starostu 2022"
+      },
+      "text": {
+        "sk": "Vo voľbe starostu mestskej časti Košice – Lorinčík v roku 2022 získal 147 hlasov a nebol zvolený."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "kosice-lorincik-registered-candidates-mayor-2022",
+        "kosice-lorincik-results-2022-chcemvolit",
+        "kosice-lorincik-results-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-kosice-lorincik-mayor",
+        "office": "mayor",
+        "outcome": "not_elected"
+      }
+    },
+    {
+      "id": "draft-ksk-lorincik-city-council-1-1-local-council-election-2022",
+      "candidateId": "draft-ksk-lorincik-city-council-1-1",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Vo voľbách do miestneho zastupiteľstva mestskej časti Košice – Lorinčík v roku 2022, vo volebnom obvode č. 1, získal 349 hlasov a bol zvolený."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "kosice-lorincik-registered-candidates-council-2022",
+        "kosice-lorincik-results-2022-chcemvolit",
+        "kosice-lorincik-results-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-kosice-lorincik-local-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-ksk-lorincik-mayor-0-2-local-council-election-2022",
+      "candidateId": "draft-ksk-lorincik-mayor-0-2",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Vo voľbách do miestneho zastupiteľstva mestskej časti Košice – Lorinčík v roku 2022, vo volebnom obvode č. 1, získal 341 hlasov a bol zvolený."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "kosice-lorincik-registered-candidates-council-2022",
+        "kosice-lorincik-results-2022-chcemvolit",
+        "kosice-lorincik-results-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-kosice-lorincik-local-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-ksk-lorincik-city-council-1-6-local-council-election-2022",
+      "candidateId": "draft-ksk-lorincik-city-council-1-6",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Vo voľbách do miestneho zastupiteľstva mestskej časti Košice – Lorinčík v roku 2022, vo volebnom obvode č. 1, získal 229 hlasov a bol zvolený."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "kosice-lorincik-registered-candidates-council-2022",
+        "kosice-lorincik-results-2022-chcemvolit",
+        "kosice-lorincik-results-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-kosice-lorincik-local-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-ksk-lorincik-mayor-0-1-local-office-roster-2018-2022",
+      "candidateId": "draft-ksk-lorincik-mayor-0-1",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Verejné funkcie"
+      },
+      "text": {
+        "sk": "V prehľade samosprávy mestskej časti Košice – Lorinčík pre volebné obdobie 2018–2022 je uvedený ako starosta."
+      },
+      "period": "2018–2022",
+      "sourceIds": [
+        "kosice-lorincik-council-roster-2018-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-ksk-lorincik-city-council-1-1-local-office-roster-2018-2022",
+      "candidateId": "draft-ksk-lorincik-city-council-1-1",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Verejné funkcie"
+      },
+      "text": {
+        "sk": "V prehľade samosprávy mestskej časti Košice – Lorinčík pre volebné obdobie 2018–2022 je uvedený ako poslanec miestneho zastupiteľstva."
+      },
+      "period": "2018–2022",
+      "sourceIds": [
+        "kosice-lorincik-council-roster-2018-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-ksk-lorincik-mayor-0-2-local-office-roster-2018-2022",
+      "candidateId": "draft-ksk-lorincik-mayor-0-2",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Verejné funkcie"
+      },
+      "text": {
+        "sk": "V prehľade samosprávy mestskej časti Košice – Lorinčík pre volebné obdobie 2018–2022 je uvedený ako poslanec miestneho zastupiteľstva a zástupca starostu."
+      },
+      "period": "2018–2022",
+      "sourceIds": [
+        "kosice-lorincik-council-roster-2018-2022"
+      ],
+      "checkedAt": "2026-12-19"
     }
   ],
   "researchCoverage": [
@@ -516,7 +688,89 @@
       "status": "found",
       "checkedAt": "2026-12-19",
       "sourceIds": [
-        "kosice-lorincik-interview-november-2026"
+        "kosice-lorincik-interview-november-2026",
+        "kosice-lorincik-council-roster-2018-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-ksk-lorincik-mayor-0-1-local-mayor-election-2022",
+      "candidateId": "draft-ksk-lorincik-mayor-0-1",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-lorincik-registered-candidates-mayor-2022",
+        "kosice-official-election-results-2022",
+        "kosice-lorincik-results-2022-chcemvolit",
+        "kosice-lorincik-results-2022-postoj"
+      ]
+    },
+    {
+      "id": "coverage-draft-ksk-lorincik-city-council-1-8-local-mayor-election-2022",
+      "candidateId": "draft-ksk-lorincik-city-council-1-8",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-lorincik-registered-candidates-mayor-2022",
+        "kosice-lorincik-results-2022-chcemvolit",
+        "kosice-lorincik-results-2022-postoj"
+      ]
+    },
+    {
+      "id": "coverage-draft-ksk-lorincik-city-council-1-1-local-council-election-2022",
+      "candidateId": "draft-ksk-lorincik-city-council-1-1",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-lorincik-registered-candidates-council-2022",
+        "kosice-lorincik-results-2022-chcemvolit",
+        "kosice-lorincik-results-2022-postoj"
+      ]
+    },
+    {
+      "id": "coverage-draft-ksk-lorincik-mayor-0-2-local-council-election-2022",
+      "candidateId": "draft-ksk-lorincik-mayor-0-2",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-lorincik-registered-candidates-council-2022",
+        "kosice-lorincik-results-2022-chcemvolit",
+        "kosice-lorincik-results-2022-postoj"
+      ]
+    },
+    {
+      "id": "coverage-draft-ksk-lorincik-city-council-1-6-local-council-election-2022",
+      "candidateId": "draft-ksk-lorincik-city-council-1-6",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-lorincik-registered-candidates-council-2022",
+        "kosice-lorincik-results-2022-chcemvolit",
+        "kosice-lorincik-results-2022-postoj"
+      ]
+    },
+    {
+      "id": "coverage-draft-ksk-lorincik-city-council-1-1-local-office-roster-2018-2022",
+      "candidateId": "draft-ksk-lorincik-city-council-1-1",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-lorincik-council-roster-2018-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-ksk-lorincik-mayor-0-2-local-office-roster-2018-2022",
+      "candidateId": "draft-ksk-lorincik-mayor-0-2",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-lorincik-council-roster-2018-2022"
       ]
     }
   ]

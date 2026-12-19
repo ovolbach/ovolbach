@@ -1,0 +1,146 @@
+{
+  "citySlug": "kosice-lorincik",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 11,
+  "method": "Historická registrácia bola porovnaná podľa mena, miesta, titulov, primeraného posunu veku a povolania s predtým schválenými lokálnymi kandidátmi 2026. Posledné nominácie v 2022 a 2026 sa neprenášajú medzi voľbami. Oficiálny prehľad miestneho zastupiteľstva pre 2018–2022 dokladá uvedené funkcie, nie ich nepretržité zastávanie.",
+  "independentReview": {
+    "checkedAt": "2026-12-19",
+    "method": "Nezávislá kontrola vedúcim: úradné zoznamy registrácií 2022 a zloženia samosprávy 2018–2022; počty hlasov a výsledok porovnané v chcemvolit.sk a Postoj. Už predtým schválené kandidátne údaje 2026 použité bez opakovanej kontroly podľa pokynu používateľa.",
+    "sources": [
+      "https://www.lorincik.eu/index.php/volby-a-referenda/volby-do-organov-samospravy-obci-2022",
+      "https://www.lorincik.eu/index.php/samosprava/miestne-zastupitelstvo/251-miestne-zastupitelstvo-2018-2022",
+      "https://www.chcemvolit.sk/vysledky/2022/obec/kosice-lorincik-598194",
+      "https://www.postoj.sk/volby/komunalne-volby-2022/obec/598194/kosice-lorincik"
+    ]
+  },
+  "claims": [
+    {
+      "id": "draft-ksk-lorincik-mayor-0-1-local-mayor-election-2022",
+      "candidateId": "draft-ksk-lorincik-mayor-0-1",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-lorincik-registered-candidates-mayor-2022",
+        "kosice-official-election-results-2022",
+        "kosice-lorincik-results-2022-chcemvolit",
+        "kosice-lorincik-results-2022-postoj"
+      ],
+      "reviewedEvidence": "Oficiálna lokálna registrácia a porovnanie s predtým schválenými údajmi 2026; výsledky podľa dvoch redakčných zobrazení dát ŠÚ SR."
+    },
+    {
+      "id": "draft-ksk-lorincik-city-council-1-8-local-mayor-election-2022",
+      "candidateId": "draft-ksk-lorincik-city-council-1-8",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-lorincik-registered-candidates-mayor-2022",
+        "kosice-lorincik-results-2022-chcemvolit",
+        "kosice-lorincik-results-2022-postoj"
+      ],
+      "reviewedEvidence": "Oficiálna lokálna registrácia a porovnanie s predtým schválenými údajmi 2026; výsledky podľa dvoch redakčných zobrazení dát ŠÚ SR."
+    },
+    {
+      "id": "draft-ksk-lorincik-city-council-1-1-local-council-election-2022",
+      "candidateId": "draft-ksk-lorincik-city-council-1-1",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-lorincik-registered-candidates-council-2022",
+        "kosice-lorincik-results-2022-chcemvolit",
+        "kosice-lorincik-results-2022-postoj"
+      ],
+      "reviewedEvidence": "Oficiálna lokálna registrácia a porovnanie s predtým schválenými údajmi 2026; výsledky podľa dvoch redakčných zobrazení dát ŠÚ SR."
+    },
+    {
+      "id": "draft-ksk-lorincik-mayor-0-2-local-council-election-2022",
+      "candidateId": "draft-ksk-lorincik-mayor-0-2",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-lorincik-registered-candidates-council-2022",
+        "kosice-lorincik-results-2022-chcemvolit",
+        "kosice-lorincik-results-2022-postoj"
+      ],
+      "reviewedEvidence": "Oficiálna lokálna registrácia a porovnanie s predtým schválenými údajmi 2026; výsledky podľa dvoch redakčných zobrazení dát ŠÚ SR."
+    },
+    {
+      "id": "draft-ksk-lorincik-city-council-1-6-local-council-election-2022",
+      "candidateId": "draft-ksk-lorincik-city-council-1-6",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-lorincik-registered-candidates-council-2022",
+        "kosice-lorincik-results-2022-chcemvolit",
+        "kosice-lorincik-results-2022-postoj"
+      ],
+      "reviewedEvidence": "Oficiálna lokálna registrácia a porovnanie s predtým schválenými údajmi 2026; výsledky podľa dvoch redakčných zobrazení dát ŠÚ SR."
+    },
+    {
+      "id": "draft-ksk-lorincik-mayor-0-1-local-office-roster-2018-2022",
+      "candidateId": "draft-ksk-lorincik-mayor-0-1",
+      "category": "public_office",
+      "sourceIds": [
+        "kosice-lorincik-council-roster-2018-2022"
+      ],
+      "reviewedEvidence": "Oficiálny prehľad mestskej časti pre volebné obdobie 2018–2022."
+    },
+    {
+      "id": "draft-ksk-lorincik-city-council-1-1-local-office-roster-2018-2022",
+      "candidateId": "draft-ksk-lorincik-city-council-1-1",
+      "category": "public_office",
+      "sourceIds": [
+        "kosice-lorincik-council-roster-2018-2022"
+      ],
+      "reviewedEvidence": "Oficiálny prehľad mestskej časti pre volebné obdobie 2018–2022."
+    },
+    {
+      "id": "draft-ksk-lorincik-mayor-0-2-local-office-roster-2018-2022",
+      "candidateId": "draft-ksk-lorincik-mayor-0-2",
+      "category": "public_office",
+      "sourceIds": [
+        "kosice-lorincik-council-roster-2018-2022"
+      ],
+      "reviewedEvidence": "Oficiálny prehľad mestskej časti pre volebné obdobie 2018–2022."
+    }
+  ],
+  "limitations": [
+    "Počty hlasov a zvolenie okrem Exnerovho výsledku sú prevzaté z dvoch redakčných zobrazení tých istých údajov ŠÚ SR; nejde o dva nezávislé primárne dátové súbory. Exnerov výsledok navyše potvrdzuje správa mesta Košice.",
+    "Neuvádzajú sa percentá hlasov, členstvo v stranách ani neprerušené vykonávanie verejnej funkcie.",
+    "Pri porovnaní 2022 a 2026 sa povolania opisujú podľa príslušných registrácií; politické nominácie sa môžu líšiť."
+  ],
+  "sources": [
+    {
+      "id": "kosice-lorincik-registered-candidates-mayor-2022",
+      "status": 200
+    },
+    {
+      "id": "kosice-lorincik-registered-candidates-council-2022",
+      "status": 200
+    },
+    {
+      "id": "kosice-lorincik-results-2022-chcemvolit",
+      "status": 200
+    },
+    {
+      "id": "kosice-lorincik-results-2022-postoj",
+      "status": 200
+    },
+    {
+      "id": "kosice-lorincik-council-roster-2018-2022",
+      "status": 200
+    },
+    {
+      "id": "kosice-official-election-results-2022",
+      "status": 200
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/kosice-lorincik/2026/kandidat/damian-exner/",
+    "/kosice-lorincik/2026/kandidat/tomas-liba/",
+    "/kosice-lorincik/2026/kandidat/radoslav-bajus/",
+    "/kosice-lorincik/2026/kandidat/stefan-kender/",
+    "/kosice-lorincik/2026/kandidat/marek-kandra/"
+  ]
+}
