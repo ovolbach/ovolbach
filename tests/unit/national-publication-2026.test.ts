@@ -199,6 +199,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['krupina', 8],
   ];
   const releases = [
+    { city: 'stara-lubovna', count: 4, receipt: 'stara-lubovna-2026-office-followup.json' },
     { city: 'humenne', count: 6, receipt: 'humenne-2026-office-followup.json' },
     { city: 'partizanske', count: 4, receipt: 'partizanske-2026-history-archive-followup.json' },
     { city: 'krupina', count: 1, receipt: 'krupina-2026-history-archive-followup.json' },

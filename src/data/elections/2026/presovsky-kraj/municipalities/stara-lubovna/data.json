@@ -1836,6 +1836,76 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-peter-bizovsky-declared-office-2025",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-peter-bizovsky",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Verejná funkcia podľa oznámenia"
+      },
+      "text": {
+        "sk": "V oznámení za rok 2025 uviedol funkciu poslanca zastupiteľstva Prešovského samosprávneho kraja."
+      },
+      "period": "2025",
+      "sourceIds": [
+        "psk-declarations-2025"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-frantisek-orlovsky-declared-office-2025",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-frantisek-orlovsky",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Verejná funkcia podľa oznámenia"
+      },
+      "text": {
+        "sk": "V oznámení za rok 2025 uviedol funkciu poslanca zastupiteľstva Prešovského samosprávneho kraja."
+      },
+      "period": "2025",
+      "sourceIds": [
+        "psk-declarations-2025"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-peter-bizovsky-psk-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-peter-bizovsky",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie poslaneckého sľubu"
+      },
+      "text": {
+        "sk": "Podklad na druhé zasadnutie Zastupiteľstva Prešovského samosprávneho kraja uvádza medzi poslancami, ktorí 9. novembra 2026 zložili sľub, aj meno Peter Bizovský."
+      },
+      "period": "2026-11-09",
+      "sourceIds": [
+        "psk-oath-meeting-material-2026",
+        "psk-second-council-minutes-2026"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-frantisek-orlovsky-psk-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-frantisek-orlovsky",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie poslaneckého sľubu"
+      },
+      "text": {
+        "sk": "Podklad na druhé zasadnutie Zastupiteľstva Prešovského samosprávneho kraja uvádza medzi poslancami, ktorí 9. novembra 2026 zložili sľub, aj meno František Orlovský."
+      },
+      "period": "2026-11-09",
+      "sourceIds": [
+        "psk-oath-meeting-material-2026",
+        "psk-second-council-minutes-2026"
+      ],
+      "checkedAt": "2026-12-19"
     }
   ],
   "researchCoverage": [
@@ -2169,6 +2239,30 @@
       "status": "found",
       "sourceIds": [
         "stara-lubovna-city-election-protocol-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-stara-lubovna-peter-bizovsky-public_office",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-peter-bizovsky",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "psk-declarations-2025",
+        "psk-oath-meeting-material-2026",
+        "psk-second-council-minutes-2026"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-stara-lubovna-frantisek-orlovsky-public_office",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-frantisek-orlovsky",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "psk-declarations-2025",
+        "psk-oath-meeting-material-2026",
+        "psk-second-council-minutes-2026"
       ],
       "checkedAt": "2026-12-19"
     }
