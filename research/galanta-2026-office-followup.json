@@ -1,0 +1,164 @@
+{
+  "citySlug": "galanta",
+  "regionSlug": "trnavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Nezávislé overenie výkonu verejnej funkcie podľa úradných uznesení, zápisníc a oznámení mesta alebo kraja.",
+  "municipalCandidates": 51,
+  "receiptDigests": {
+    "galanta-2022-council-history-overlay.json": "6db0f08d6514a03bc8544ae55aa6f7c50c65bf99aca793d663a4c507c6a05f02",
+    "galanta-popluhar-2026-substitute-overlay.json": "60ba5ce5fd13c941dbab49fe49c5a31755219ad9a0c37ec9d4fc61a7d3475acd",
+    "galanta-wolf-2022-oath-overlay.json": "b825ef8fe66951efeef8c3a2d689e4e2cc10494c0dc4fd9c228caf5d5bae60f6"
+  },
+  "claims": [
+    {
+      "id": "draft-galanta-zuzana-morovicova-handover-2026",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-zuzana-morovicova",
+      "category": "public_office",
+      "sourceIds": [
+        "galanta-mayoral-handover-2026",
+        "galanta-inaugural-resolution-2026"
+      ],
+      "receipts": []
+    },
+    {
+      "id": "draft-galanta-peter-kolek-handover-2026",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-peter-kolek",
+      "category": "public_office",
+      "sourceIds": [
+        "galanta-mayoral-handover-2026"
+      ],
+      "receipts": []
+    },
+    {
+      "id": "draft-galanta-augustin-popluhar-substitute-2026",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-2-23",
+      "category": "public_office",
+      "sourceIds": [
+        "galanta-substitute-popluhar-2026"
+      ],
+      "receipts": [
+        "galanta-popluhar-2026-substitute-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-galanta-mikulas-horvath-oath-2022",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-1-6",
+      "category": "public_office",
+      "sourceIds": [
+        "galanta-inaugural-resolution-2022"
+      ],
+      "receipts": [
+        "galanta-2022-council-history-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-galanta-tomas-horvath-oath-2022",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-2-10",
+      "category": "public_office",
+      "sourceIds": [
+        "galanta-inaugural-resolution-2022"
+      ],
+      "receipts": [
+        "galanta-2022-council-history-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-galanta-valeria-mytnikova-oath-2022",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-valeria-mytnikova",
+      "category": "public_office",
+      "sourceIds": [
+        "galanta-inaugural-resolution-2022"
+      ],
+      "receipts": [
+        "galanta-2022-council-history-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-galanta-augustin-popluhar-oath-2022",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-2-23",
+      "category": "public_office",
+      "sourceIds": [
+        "galanta-inaugural-resolution-2022"
+      ],
+      "receipts": [
+        "galanta-2022-council-history-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-galanta-peter-zavodsky-oath-2022",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-2-30",
+      "category": "public_office",
+      "sourceIds": [
+        "galanta-inaugural-resolution-2022"
+      ],
+      "receipts": [
+        "galanta-2022-council-history-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-galanta-marta-vajdova-oath-2022",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-marta-vajdova",
+      "category": "public_office",
+      "sourceIds": [
+        "galanta-inaugural-resolution-2022"
+      ],
+      "receipts": [
+        "galanta-2022-council-history-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-galanta-peter-wolf-oath-2022-12",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-1-9",
+      "category": "public_office",
+      "sourceIds": [
+        "galanta-newspaper-wolf-oath-2022"
+      ],
+      "receipts": [
+        "galanta-wolf-2022-oath-overlay.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "galanta-inaugural-resolution-2022",
+      "status": 200,
+      "sha256": "0c7a92d560f558d4ffb6aafbda7e3c8ba9d360646ce37acc565508aa05e3b776"
+    },
+    {
+      "id": "galanta-inaugural-resolution-2026",
+      "status": 200,
+      "sha256": "635458a9006346dd07af4700ec53af23ca6d3af9bf99f4a837369f8e20bcf575"
+    },
+    {
+      "id": "galanta-mayoral-handover-2026",
+      "status": 200,
+      "sha256": "8e07e502c8da46a2e21f5db4d9b4973acb74bd2d7c8b9995a2bee44ae5970c28"
+    },
+    {
+      "id": "galanta-newspaper-wolf-oath-2022",
+      "status": 200,
+      "sha256": "d306e28678745a2cebcc2dd96fdf43f0322746cb0915dabb9f0db3a5221b6510"
+    },
+    {
+      "id": "galanta-substitute-popluhar-2026",
+      "status": 200,
+      "sha256": "db3eb3fb655ae3af639b9eec31593954ef2c3e02d72cdeaff4048b62ac7577a1"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/galanta/2026/kandidat/augustin-popluhar/",
+    "/galanta/2026/kandidat/marta-vajdova/",
+    "/galanta/2026/kandidat/mikulas-horvath/",
+    "/galanta/2026/kandidat/peter-kolek/",
+    "/galanta/2026/kandidat/peter-wolf/",
+    "/galanta/2026/kandidat/peter-zavodsky/",
+    "/galanta/2026/kandidat/tomas-horvath/",
+    "/galanta/2026/kandidat/valeria-mytnikova/",
+    "/galanta/2026/kandidat/zuzana-morovicova/"
+  ]
+}

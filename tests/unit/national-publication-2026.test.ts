@@ -197,6 +197,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['kosice', 31],
   ];
   const releases = [
+    { city: 'galanta', count: 10, receipt: 'galanta-2026-office-followup.json' },
     { city: 'skalica', count: 3, receipt: 'skalica-2026-office-followup.json' },
     { city: 'turcianske-teplice', count: 4, receipt: 'turcianske-teplice-2026-office-followup.json' },
     { city: 'poltar', count: 8, receipt: 'poltar-2026-office-followup.json' },
