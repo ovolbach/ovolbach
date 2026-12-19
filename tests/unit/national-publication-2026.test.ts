@@ -199,6 +199,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['krupina', 8],
   ];
   const releases = [
+    { city: 'skalica', count: 1, receipt: 'skalica-2026-history-archive-followup.json' },
     { city: 'povazska-bystrica', count: 7, receipt: 'povazska-bystrica-2026-office-archive-followup.json' },
     { city: 'humenne', count: 3, receipt: 'humenne-2026-history-archive-followup.json' },
     { city: 'topolcany', count: 1, receipt: 'topolcany-2026-history-archive-followup.json' },
