@@ -1,0 +1,225 @@
+{
+  "citySlug": "tvrdosin",
+  "regionSlug": "zilinsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 43,
+  "receiptDigests": {
+    "national-2022-crossballot-history-results.json": "1f437400bb5b4d21dd321c08080dd60098c7c8fd74fc6998cd111f133d8ec841",
+    "national-2022-single-substitute-results.json": "dca8b1989eeec43381665cd12744e94008a5099f7569ed56b6686ce862487232",
+    "national-2026-six-people-2018-reconciliation.json": "01bab3cab51b99e1fe8dd9826f1d56f76f69a1455329ccd2f634c54c420192f1",
+    "national-2026-strict-2022-election-reconciliation.json": "c1176cf61bfe8be9a8857125f90fda0acd0b543c997ba63954c625f5d08b0573",
+    "ten-cities-2022-local-election-results.json": "b8eb23fd1c65a77c862f6ac9268d7cb2638a31425d148b4d30384bca5fbd3c41",
+    "three-cities-retired-candidates-2018-elections.json": "a8ae05307c599f5166a077d337c4d4cbb337ba217612534f73a0b3f8b97e739a",
+    "tvrdosin-plevik-two-2018-elections.json": "18419729f011b4391b5993c20df53f34300aa8a7f03c61eb61d69cc88b044c46",
+    "tvrdosin-two-2018-elections.json": "08587107cf0f8035240832b5fa4e5dbe3328de0dd4c3ab5348d76e64fddbb213"
+  },
+  "claims": [
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-mayor-0-3-strict-history-2022-mayor",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-mayor-0-3",
+      "category": "previous_elections",
+      "sourceIds": [
+        "tvrdosin-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-city-council-2-2-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-2-2",
+      "category": "previous_elections",
+      "sourceIds": [
+        "tvrdosin-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-city-council-2-5-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-2-5",
+      "category": "previous_elections",
+      "sourceIds": [
+        "tvrdosin-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-city-council-5-4-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-5-4",
+      "category": "previous_elections",
+      "sourceIds": [
+        "tvrdosin-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "three-cities-retired-candidates-2018-elections.json"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-city-council-6-4-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-6-4",
+      "category": "previous_elections",
+      "sourceIds": [
+        "tvrdosin-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-mayor-0-3-history-2018-mayor",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-mayor-0-3",
+      "category": "previous_elections",
+      "sourceIds": [
+        "tvrdosin-history-2018-official-protocol"
+      ],
+      "receipts": [
+        "national-2026-six-people-2018-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-city-council-2-2-history-2018-municipal_council",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-2-2",
+      "category": "previous_elections",
+      "sourceIds": [
+        "tvrdosin-history-2018-official-protocol"
+      ],
+      "receipts": [
+        "tvrdosin-two-2018-elections.json"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-city-council-6-4-history-2018-municipal_council",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-6-4",
+      "category": "previous_elections",
+      "sourceIds": [
+        "tvrdosin-history-2018-official-protocol"
+      ],
+      "receipts": [
+        "tvrdosin-two-2018-elections.json"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-city-council-2-5-history-2018-mayor",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-2-5",
+      "category": "previous_elections",
+      "sourceIds": [
+        "tvrdosin-history-2018-official-protocol"
+      ],
+      "receipts": [
+        "tvrdosin-plevik-two-2018-elections.json"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-city-council-2-5-history-2018-municipal_council",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-2-5",
+      "category": "previous_elections",
+      "sourceIds": [
+        "tvrdosin-history-2018-official-protocol"
+      ],
+      "receipts": [
+        "tvrdosin-plevik-two-2018-elections.json"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-city-council-4-2-local-council-election-2022",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-4-2",
+      "category": "previous_elections",
+      "sourceIds": [
+        "tvrdosin-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "ten-cities-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-city-council-5-4-city-election-2018",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-5-4",
+      "category": "previous_elections",
+      "sourceIds": [
+        "tvrdosin-history-2018-official-protocol"
+      ],
+      "receipts": [
+        "three-cities-retired-candidates-2018-elections.json"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-city-council-3-1-local-council-election-2022",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-3-1",
+      "category": "previous_elections",
+      "sourceIds": [
+        "tvrdosin-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-roman-mojs-local-council-election-2022",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-roman-mojs",
+      "category": "previous_elections",
+      "sourceIds": [
+        "tvrdosin-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "national-2022-crossballot-history-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-city-council-3-2-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-3-2",
+      "category": "previous_elections",
+      "sourceIds": [
+        "tvrdosin-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-city-council-3-5-changed-nomination-history-2022",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-3-5",
+      "category": "previous_elections",
+      "sourceIds": [
+        "tvrdosin-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "tvrdosin-history-2018-official-protocol",
+      "status": 200,
+      "reviewedEvidence": "Tvrdošín prior independent review; official 2018 PDF and subsequent correction concerned district 4"
+    },
+    {
+      "id": "tvrdosin-history-2022-official-protocol",
+      "status": 200,
+      "sha256": "e0dd3d88e413b6739fe32f5645333dea254e5087d5ad3ab8b3f9d133babaf0fc"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/tvrdosin/2026/kandidat/ivan-plevik/",
+    "/tvrdosin/2026/kandidat/ivan-sasko/",
+    "/tvrdosin/2026/kandidat/jan-jelencik/",
+    "/tvrdosin/2026/kandidat/lubica-bokova/",
+    "/tvrdosin/2026/kandidat/marta-skurcakova/",
+    "/tvrdosin/2026/kandidat/martin-tomaga/",
+    "/tvrdosin/2026/kandidat/peter-sasko-2/",
+    "/tvrdosin/2026/kandidat/roman-mojs/",
+    "/tvrdosin/2026/kandidat/stanislav-fukas/",
+    "/tvrdosin/2026/kandidat/tomas-ballek/"
+  ]
+}
