@@ -92,6 +92,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['humenne', 18],
     ['cadca', 24],
     ['svidnik', 10],
+    ['povazska-bystrica', 26],
   ]);
   for (const [city, claimCount] of cityUpdates) {
     const context = contexts.find((row) => row.citySlug === city)!;

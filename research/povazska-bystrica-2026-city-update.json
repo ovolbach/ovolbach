@@ -1,0 +1,640 @@
+{
+  "citySlug": "povazska-bystrica",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 92,
+  "method": "Schválené tvrdenia sú priradené k aktuálnym kandidátom podľa ID a kontrolované proti pôvodným dokladom o totožnosti. Nedostupné tabuľky boli nahradené iba dokladmi, ktoré podporujú zaznamenané tvrdenie.",
+  "receiptDigests": {
+    "povazska-bystrica-2026-local-roster-reconciliation.json": "acaeeea3a4610b2489fb7dc5fd106012a757f17380cc0c1a442579cb22c10505"
+  },
+  "sources": [
+    {
+      "id": "draft-tsk-region-6-roster-2026",
+      "status": 200,
+      "sha256": "ea6b9bd7cb49fb83efe62f58ef4bfd210d08ffb53fc6bd0fe573ebe2854cb88a"
+    },
+    {
+      "id": "povazska-bystrica-council-candidates-2026",
+      "status": 200,
+      "sha256": "8d67935d29da0656e2f8be969fb02427001770caef80d0416e321324728fe076"
+    },
+    {
+      "id": "povazska-bystrica-mayor-candidates-2026",
+      "status": 200,
+      "sha256": "68987ba9d19119e91c9e55231929886071fcc810ec7baf1a9c572631ff2e013f"
+    },
+    {
+      "id": "povazska-city-election-protocol-2026",
+      "status": 200,
+      "sha256": "a43236ee670e53962559d865d06a242cd884ae31b85704bcea9fbb93d3db4ec7"
+    },
+    {
+      "id": "povazska-city-inaugural-minutes-2026",
+      "status": 200,
+      "sha256": "d39da5a2569cb52d722e5773553d5a17354c8762c85aababfab976fbcf27d5a3"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-mayor-0-1-povazska-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-mayor-0-1",
+      "category": "public_office",
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ],
+      "sourceIds": [
+        "povazska-city-inaugural-minutes-2026",
+        "povazska-city-election-protocol-2026",
+        "povazska-bystrica-mayor-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-1-7-povazska-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-1-7",
+      "category": "public_office",
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ],
+      "sourceIds": [
+        "povazska-city-inaugural-minutes-2026",
+        "povazska-city-election-protocol-2026",
+        "povazska-bystrica-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-2-3-povazska-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-2-3",
+      "category": "public_office",
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ],
+      "sourceIds": [
+        "povazska-city-inaugural-minutes-2026",
+        "povazska-city-election-protocol-2026",
+        "povazska-bystrica-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-3-1-povazska-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-3-1",
+      "category": "public_office",
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ],
+      "sourceIds": [
+        "povazska-city-inaugural-minutes-2026",
+        "povazska-city-election-protocol-2026",
+        "povazska-bystrica-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-3-6-povazska-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-3-6",
+      "category": "public_office",
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ],
+      "sourceIds": [
+        "povazska-city-inaugural-minutes-2026",
+        "povazska-city-election-protocol-2026",
+        "povazska-bystrica-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-2-povazska-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-2",
+      "category": "public_office",
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ],
+      "sourceIds": [
+        "povazska-city-inaugural-minutes-2026",
+        "povazska-city-election-protocol-2026",
+        "povazska-bystrica-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-7-povazska-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-7",
+      "category": "public_office",
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ],
+      "sourceIds": [
+        "povazska-city-inaugural-minutes-2026",
+        "povazska-city-election-protocol-2026",
+        "povazska-bystrica-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-12-povazska-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-12",
+      "category": "public_office",
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ],
+      "sourceIds": [
+        "povazska-city-inaugural-minutes-2026",
+        "povazska-city-election-protocol-2026",
+        "povazska-bystrica-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-13-povazska-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-13",
+      "category": "public_office",
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ],
+      "sourceIds": [
+        "povazska-city-inaugural-minutes-2026",
+        "povazska-city-election-protocol-2026",
+        "povazska-bystrica-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-5-8-povazska-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-5-8",
+      "category": "public_office",
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ],
+      "sourceIds": [
+        "povazska-city-inaugural-minutes-2026",
+        "povazska-city-election-protocol-2026",
+        "povazska-bystrica-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-5-12-povazska-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-5-12",
+      "category": "public_office",
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ],
+      "sourceIds": [
+        "povazska-city-inaugural-minutes-2026",
+        "povazska-city-election-protocol-2026",
+        "povazska-bystrica-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-region-council-6-11-povazska-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-6-11",
+      "category": "public_office",
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ],
+      "sourceIds": [
+        "povazska-city-inaugural-minutes-2026",
+        "povazska-city-election-protocol-2026",
+        "povazska-bystrica-council-candidates-2026",
+        "draft-tsk-region-6-roster-2026",
+        "povazska-bystrica-mayor-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-1-povazska-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-1",
+      "category": "public_office",
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ],
+      "sourceIds": [
+        "povazska-city-inaugural-minutes-2026",
+        "povazska-city-election-protocol-2026",
+        "povazska-bystrica-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-5-povazska-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-5",
+      "category": "public_office",
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ],
+      "sourceIds": [
+        "povazska-city-inaugural-minutes-2026",
+        "povazska-city-election-protocol-2026",
+        "povazska-bystrica-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-region-council-6-13-povazska-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-6-13",
+      "category": "public_office",
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ],
+      "sourceIds": [
+        "povazska-city-inaugural-minutes-2026",
+        "povazska-city-election-protocol-2026",
+        "povazska-bystrica-council-candidates-2026",
+        "draft-tsk-region-6-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-9-povazska-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-9",
+      "category": "public_office",
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ],
+      "sourceIds": [
+        "povazska-city-inaugural-minutes-2026",
+        "povazska-city-election-protocol-2026",
+        "povazska-bystrica-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-7-1-povazska-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-7-1",
+      "category": "public_office",
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ],
+      "sourceIds": [
+        "povazska-city-inaugural-minutes-2026",
+        "povazska-city-election-protocol-2026",
+        "povazska-bystrica-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-8-5-povazska-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-8-5",
+      "category": "public_office",
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ],
+      "sourceIds": [
+        "povazska-city-inaugural-minutes-2026",
+        "povazska-city-election-protocol-2026",
+        "povazska-bystrica-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-9-4-povazska-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-9-4",
+      "category": "public_office",
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ],
+      "sourceIds": [
+        "povazska-city-inaugural-minutes-2026",
+        "povazska-city-election-protocol-2026",
+        "povazska-bystrica-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-1-2-povazska-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-1-2",
+      "category": "public_office",
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ],
+      "sourceIds": [
+        "povazska-city-inaugural-minutes-2026",
+        "povazska-city-election-protocol-2026",
+        "povazska-bystrica-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-5-4-povazska-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-5-4",
+      "category": "public_office",
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ],
+      "sourceIds": [
+        "povazska-city-inaugural-minutes-2026",
+        "povazska-city-election-protocol-2026",
+        "povazska-bystrica-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-5-15-povazska-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-5-15",
+      "category": "public_office",
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ],
+      "sourceIds": [
+        "povazska-city-inaugural-minutes-2026",
+        "povazska-city-election-protocol-2026",
+        "povazska-bystrica-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-8-povazska-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-8",
+      "category": "public_office",
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ],
+      "sourceIds": [
+        "povazska-city-inaugural-minutes-2026",
+        "povazska-city-election-protocol-2026",
+        "povazska-bystrica-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-5-19-povazska-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-5-19",
+      "category": "public_office",
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ],
+      "sourceIds": [
+        "povazska-city-inaugural-minutes-2026",
+        "povazska-city-election-protocol-2026",
+        "povazska-bystrica-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-8-4-povazska-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-8-4",
+      "category": "public_office",
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ],
+      "sourceIds": [
+        "povazska-city-inaugural-minutes-2026",
+        "povazska-city-election-protocol-2026",
+        "povazska-bystrica-council-candidates-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-10-2-povazska-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-10-2",
+      "category": "public_office",
+      "receipts": [
+        "povazska-bystrica-2026-local-roster-reconciliation.json"
+      ],
+      "sourceIds": [
+        "povazska-city-inaugural-minutes-2026",
+        "povazska-city-election-protocol-2026",
+        "povazska-bystrica-council-candidates-2026"
+      ]
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-3-4-strict-history-2022-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-5-strict-history-2022-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-5-4-strict-history-2022-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-13-strict-history-2022-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-7-3-strict-history-2022-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-5-history-2018-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-5-4-history-2018-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-13-history-2018-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-3-4-history-2018-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-7-3-history-2018-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-8-1-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-2-1-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-11-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-5-17-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-5-24-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-12-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-8-2-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-9-5-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-region-council-6-7-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-region-council-6-4-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-1-6-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-2-2-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-1-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-10-3-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-12-2022-compatible-occupation-substitute",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-3-10-2022-compatible-occupation-substitute",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-3-2022-compatible-occupation-substitute",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-1-2-povazska-history-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-3-povazska-history-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-8-povazska-history-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-4-povazska-history-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-5-15-povazska-history-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-1-2-povazska-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-3-povazska-declared-office-2025",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-8-povazska-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-4-povazska-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-5-15-povazska-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-3-4-povazska-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-5-povazska-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-5-4-povazska-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-13-povazska-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-7-3-povazska-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-8-1-povazska-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-povazska-bystrica-mayor-0-2-district-seat-history-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trenciansky-kraj-region-council-6-11-tsk-inaugural-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    }
+  ],
+  "profiles": [
+    "/povazska-bystrica/2026/kandidat/andrej-firit/",
+    "/povazska-bystrica/2026/kandidat/andrej-peli/",
+    "/povazska-bystrica/2026/kandidat/daniela-barbosova/",
+    "/povazska-bystrica/2026/kandidat/frantisek-matusik-1/",
+    "/povazska-bystrica/2026/kandidat/frantisek-suraba/",
+    "/povazska-bystrica/2026/kandidat/igor-steiner-1/",
+    "/povazska-bystrica/2026/kandidat/iveta-pospisilova-1/",
+    "/povazska-bystrica/2026/kandidat/katarina-zboranova/",
+    "/povazska-bystrica/2026/kandidat/lenka-krizko-veresova/",
+    "/povazska-bystrica/2026/kandidat/ludmila-cickova/",
+    "/povazska-bystrica/2026/kandidat/maros-chudovsky/",
+    "/povazska-bystrica/2026/kandidat/martin-lieskovsky/",
+    "/povazska-bystrica/2026/kandidat/matus-bandur-1/",
+    "/povazska-bystrica/2026/kandidat/mikulas-prokop/",
+    "/povazska-bystrica/2026/kandidat/miroslav-bubak/",
+    "/povazska-bystrica/2026/kandidat/pavol-smatana/",
+    "/povazska-bystrica/2026/kandidat/peter-lengyel/",
+    "/povazska-bystrica/2026/kandidat/peter-truchly/",
+    "/povazska-bystrica/2026/kandidat/radka-besedova/",
+    "/povazska-bystrica/2026/kandidat/tereza-rusnakova/",
+    "/povazska-bystrica/2026/kandidat/tomas-boruta-1/",
+    "/povazska-bystrica/2026/kandidat/tomas-kukucka/",
+    "/povazska-bystrica/2026/kandidat/veronika-pauer/",
+    "/povazska-bystrica/2026/kandidat/veronika-seliga-pilatova/",
+    "/povazska-bystrica/2026/kandidat/veronika-vranakova/",
+    "/povazska-bystrica/2026/kandidat/vladimir-seben/"
+  ]
+}
