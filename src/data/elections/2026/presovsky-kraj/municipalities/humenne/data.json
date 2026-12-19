@@ -2793,6 +2793,72 @@
         "psk-second-council-minutes-2026"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-humenne-michal-babin-regional-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-humenne-michal-babin",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Krajské voľby 2022"
+      },
+      "text": {
+        "sk": "Voľby do zastupiteľstva Prešovského samosprávneho kraja 2022, obvod č. 2: 4005 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "psk-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-psk-region-council-2",
+        "office": "regional_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-humenne-luciana-hoptova-regional-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-humenne-luciana-hoptova",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Krajské voľby 2022"
+      },
+      "text": {
+        "sk": "Voľby do zastupiteľstva Prešovského samosprávneho kraja 2022, obvod č. 2: 4809 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "psk-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-psk-region-council-2",
+        "office": "regional_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-humenne-ondrej-mudry-regional-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-humenne-ondrej-mudry",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Krajské voľby 2022"
+      },
+      "text": {
+        "sk": "Voľby do zastupiteľstva Prešovského samosprávneho kraja 2022, obvod č. 2: 3617 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "psk-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-psk-region-council-2",
+        "office": "regional_council",
+        "outcome": "elected"
+      }
     }
   ],
   "researchCoverage": [
@@ -3250,6 +3316,36 @@
       "sourceIds": [
         "psk-oath-meeting-material-2026",
         "psk-second-council-minutes-2026"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-humenne-michal-babin-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-humenne-michal-babin",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "psk-results-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-humenne-luciana-hoptova-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-humenne-luciana-hoptova",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "psk-results-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-humenne-ondrej-mudry-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-humenne-ondrej-mudry",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "psk-results-2022"
       ],
       "checkedAt": "2026-12-19"
     }
