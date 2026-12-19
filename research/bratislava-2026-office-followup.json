@@ -1,0 +1,274 @@
+{
+  "citySlug": "bratislava",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Nezávislé overenie výkonu verejnej funkcie podľa úradných uznesení, zápisníc a oznámení mesta alebo kraja.",
+  "municipalCandidates": 222,
+  "receiptDigests": {
+    "bratislava-biskupice-dilik-2022-2025.json": "d2863fb87d971e2e7503b5f2dfe955ab5ed9e412e1e8bc8eb999d9198e4e24ab",
+    "bratislava-biskupice-lamos-oath-declaration.json": "6cd9883efd6af8af540eb345fac44e07e068b41d39eb878d8b932d48ca9e76fb",
+    "bratislava-city27-two-dated-offices-2026.json": "4cba25a4b3663eda5248f6d03e2e0b4623d9bcb15b7e3cb81ab94290d7bccbb8",
+    "bratislava-four-chair-answers-2026.json": "81eebaef771497bb59a4f127da981fd15215e555f1e1641e7cc629483b19de9e",
+    "bratislava-staremesto-two-2022-substitute-results.json": "21f2241c4693330ab53380c06834a4134dd82b0f16d0e08990e9f5bbdd8f4e24"
+  },
+  "claims": [
+    {
+      "id": "draft-bsk-bratislava-podunajske-biskupice-roman-lamos-oath-2022",
+      "candidateId": "draft-bsk-bratislava-podunajske-biskupice-roman-lamos",
+      "category": "public_office",
+      "sourceIds": [
+        "biskupice-council-resolutions-2022-11-28"
+      ],
+      "receipts": [
+        "bratislava-biskupice-lamos-oath-declaration.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-city-council-2-1-oath-2024",
+      "candidateId": "draft-bsk-city-council-2-1",
+      "category": "public_office",
+      "sourceIds": [
+        "biskupice-council-resolutions-2024-02-13"
+      ],
+      "receipts": [
+        "bratislava-biskupice-dilik-2022-2025.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-region-council-3-5-office-2026-11-02",
+      "candidateId": "draft-bsk-region-council-3-5",
+      "category": "public_office",
+      "sourceIds": [
+        "vrakuna-official-mayor-office-kuruc-2026"
+      ],
+      "receipts": [
+        "bratislava-city27-two-dated-offices-2026.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-region-council-7-3-office-2026-06-01",
+      "candidateId": "draft-bsk-region-council-7-3",
+      "category": "public_office",
+      "sourceIds": [
+        "karlova-ves-budget-measure-1-2026",
+        "karlova-ves-current-signatory-profile"
+      ],
+      "receipts": [
+        "bratislava-city27-two-dated-offices-2026.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-region-council-2-9-government-gazette-office-2025",
+      "candidateId": "draft-bsk-region-council-2-9",
+      "category": "public_office",
+      "sourceIds": [
+        "bsk-gajarsky-office-2025-gazette"
+      ],
+      "receipts": [
+        "bratislava-four-chair-answers-2026.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-region-council-1-20-public_office-staremesto-index-followup",
+      "candidateId": "draft-bsk-region-council-1-20",
+      "category": "public_office",
+      "sourceIds": [
+        "bratislava-stare-mesto-council-voting-2023-02-07"
+      ],
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-city-council-1-21-public_office-staremesto-index-followup",
+      "candidateId": "draft-bsk-city-council-1-21",
+      "category": "public_office",
+      "sourceIds": [
+        "bratislava-stare-mesto-council-voting-2023-02-07"
+      ],
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-bratislava-staremesto-petra-hitkova-office-vote-2023-followup",
+      "candidateId": "draft-bsk-bratislava-staremesto-petra-hitkova",
+      "category": "public_office",
+      "sourceIds": [
+        "bratislava-stare-mesto-council-voting-2023-02-07"
+      ],
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-region-council-1-17-office-vote-2023-occupation-followup",
+      "candidateId": "draft-bsk-region-council-1-17",
+      "category": "public_office",
+      "sourceIds": [
+        "bratislava-stare-mesto-council-voting-2023-02-07"
+      ],
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-city-council-1-8-office-vote-2023-illes",
+      "candidateId": "draft-bsk-city-council-1-8",
+      "category": "public_office",
+      "sourceIds": [
+        "bratislava-stare-mesto-council-voting-2023-02-07"
+      ],
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-city-council-1-8-office-announcement-2024-illes",
+      "candidateId": "draft-bsk-city-council-1-8",
+      "category": "public_office",
+      "sourceIds": [
+        "bratislava-stare-mesto-illes-deputy-announcement-2024"
+      ],
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-region-council-2-32-local-council-oath-2022",
+      "candidateId": "draft-bsk-region-council-2-32",
+      "category": "public_office",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ],
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-bratislava-ruzinov-michal-palenik-local-council-oath-2022",
+      "candidateId": "draft-bsk-bratislava-ruzinov-michal-palenik",
+      "category": "public_office",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ],
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-region-council-2-7-local-council-oath-2022",
+      "candidateId": "draft-bsk-region-council-2-7",
+      "category": "public_office",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ],
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-bratislava-ruzinov-matus-mehes-local-council-oath-2022",
+      "candidateId": "draft-bsk-bratislava-ruzinov-matus-mehes",
+      "category": "public_office",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ],
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-bratislava-ruzinov-martin-patoprsty-local-council-oath-2022",
+      "candidateId": "draft-bsk-bratislava-ruzinov-martin-patoprsty",
+      "category": "public_office",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ],
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-bratislava-ruzinov-jana-polacikova-local-council-oath-2022",
+      "candidateId": "draft-bsk-bratislava-ruzinov-jana-polacikova",
+      "category": "public_office",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ],
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "biskupice-council-resolutions-2022-11-28",
+      "status": 200,
+      "sha256": "b1fc34d7621eb5fd9f500c8adae378f4d116c2479d625b1e304cf926e56a8dec"
+    },
+    {
+      "id": "biskupice-council-resolutions-2024-02-13",
+      "status": 200,
+      "sha256": "02e9f7b21f9614df512f70a0d8c419683ddf3c35ddf31385399cb5fe303c414c"
+    },
+    {
+      "id": "bratislava-stare-mesto-council-voting-2023-02-07",
+      "status": 200,
+      "sha256": "d37dc2a4324e62a1fa505ca38e090e815f382248a99a8aa6597043aa5ad66bdf"
+    },
+    {
+      "id": "bratislava-stare-mesto-illes-deputy-announcement-2024",
+      "status": 200,
+      "sha256": "48b8cb780c49a05a9f6e171fd112d8dcfadcf06005d34d4593c26f2a5e566a54"
+    },
+    {
+      "id": "bsk-gajarsky-office-2025-gazette",
+      "status": 200,
+      "sha256": "72489d4d6608f2c999ab58fa033971a8cd4c05e6a5bdf12e37233b12b6fa4ae3"
+    },
+    {
+      "id": "karlova-ves-budget-measure-1-2026",
+      "status": 200,
+      "sha256": "eb394c5cccda6bc4f3a7f2b7a8e81d2c70ca1e6d822172e0e1cefdf687139930"
+    },
+    {
+      "id": "karlova-ves-current-signatory-profile",
+      "status": 200,
+      "reviewedEvidence": "Public municipal profile corroborates the office shown in the previously captured official budget measure dated 1 June 2026; the PDF is currently retrievable through the public search index"
+    },
+    {
+      "id": "ruzinov-inaugural-meeting-minutes-2022",
+      "status": 200,
+      "sha256": "1921ccf98f707817b877ebe9e8d0261a20d06d51e815adaadb21a636fd7dd81a"
+    },
+    {
+      "id": "vrakuna-official-mayor-office-kuruc-2026",
+      "status": 200,
+      "sha256": "12627d3207b97f635ffa58acf75d90ff8556fe8fee40ca59d46ad21a0d8fc41d"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/bratislavsky-kraj/2026/kandidat/dana-cahojova/",
+    "/bratislavsky-kraj/2026/kandidat/david-staruch/",
+    "/bratislavsky-kraj/2026/kandidat/erik-illes/",
+    "/bratislavsky-kraj/2026/kandidat/jana-polacikova/",
+    "/bratislavsky-kraj/2026/kandidat/martin-kuruc/",
+    "/bratislavsky-kraj/2026/kandidat/martin-patoprsty/",
+    "/bratislavsky-kraj/2026/kandidat/matus-mehes/",
+    "/bratislavsky-kraj/2026/kandidat/michal-palenik/",
+    "/bratislavsky-kraj/2026/kandidat/monika-durajkova/",
+    "/bratislavsky-kraj/2026/kandidat/peter-dilik/",
+    "/bratislavsky-kraj/2026/kandidat/petr-skalnik/",
+    "/bratislavsky-kraj/2026/kandidat/petra-hitkova/",
+    "/bratislavsky-kraj/2026/kandidat/radoslav-stevcik/",
+    "/bratislavsky-kraj/2026/kandidat/rastislav-gajarsky/",
+    "/bratislavsky-kraj/2026/kandidat/roman-lamos/",
+    "/bratislavsky-kraj/2026/kandidat/sven-sovcik/"
+  ]
+}
