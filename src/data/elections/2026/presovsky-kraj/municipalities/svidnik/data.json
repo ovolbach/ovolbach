@@ -1549,6 +1549,119 @@
         "psk-second-council-minutes-2026"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-city-council-1-7-history-2018-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-1-7",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2018"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2018, Svidník, obvod č. 1: 655 hlasov; výsledok: zvolenie."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "svidnik-history-2018-municipal-elected",
+        "statistics-2018-municipal-elected-wayback-20190324"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2018-svidnik-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-city-council-1-11-history-2018-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-1-11",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2018"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2018, Svidník, obvod č. 1: 519 hlasov; výsledok: zvolenie."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "svidnik-history-2018-municipal-elected",
+        "statistics-2018-municipal-elected-wayback-20190324"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2018-svidnik-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-michal-ilkanin-regional-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-michal-ilkanin",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Krajské voľby 2022"
+      },
+      "text": {
+        "sk": "Voľby do zastupiteľstva Prešovského samosprávneho kraja 2022, obvod č. 12: 3727 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "stara-lubovna-history-2022-regional-commission"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-psk-region-council-12",
+        "office": "regional_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-jan-vook-regional-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-jan-vook",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Krajské voľby 2022"
+      },
+      "text": {
+        "sk": "Voľby do zastupiteľstva Prešovského samosprávneho kraja 2022, obvod č. 12: 4342 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "stara-lubovna-history-2022-regional-commission"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-psk-region-council-12",
+        "office": "regional_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-city-council-3-3-history-2018-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-3-3",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2018"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2018, Svidník, obvod č. 3: 698 hlasov; výsledok: zvolenie."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "svidnik-history-2018-municipal-elected",
+        "statistics-2018-municipal-elected-wayback-20190324"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2018-svidnik-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
     }
   ],
   "researchCoverage": [
@@ -1816,6 +1929,26 @@
         "psk-declarations-2025",
         "psk-oath-meeting-material-2026",
         "psk-second-council-minutes-2026"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-svidnik-michal-ilkanin-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-michal-ilkanin",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "stara-lubovna-history-2022-regional-commission"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-svidnik-jan-vook-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-jan-vook",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "stara-lubovna-history-2022-regional-commission"
       ],
       "checkedAt": "2026-12-19"
     }

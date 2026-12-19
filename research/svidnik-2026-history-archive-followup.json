@@ -1,0 +1,101 @@
+{
+  "citySlug": "svidnik",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 50,
+  "receiptDigests": {
+    "presovsky-kraj-linked-six-declarations-and-elections.json": "81fe8ebfcfef5307f7ad21f6e57376b74f07fc7347ac657b487edf42b9ef2fcf",
+    "svidnik-nmnv-two-2018-elections.json": "fb929b055349bebcd6b10318cb3420662521d608f8a881fe0d453b651cbc1d4f",
+    "three-cities-six-2018-elections.json": "9ca5aee49859e6f4fb95492e49a22e3ba5e4d17df48dbf2c20a8caa15f746d59"
+  },
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-city-council-1-7-history-2018-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-1-7",
+      "category": "previous_elections",
+      "sourceIds": [
+        "svidnik-history-2018-municipal-elected",
+        "statistics-2018-municipal-elected-wayback-20190324"
+      ],
+      "receipts": [
+        "three-cities-six-2018-elections.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-city-council-1-11-history-2018-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-1-11",
+      "category": "previous_elections",
+      "sourceIds": [
+        "svidnik-history-2018-municipal-elected",
+        "statistics-2018-municipal-elected-wayback-20190324"
+      ],
+      "receipts": [
+        "three-cities-six-2018-elections.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-michal-ilkanin-regional-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-michal-ilkanin",
+      "category": "previous_elections",
+      "sourceIds": [
+        "stara-lubovna-history-2022-regional-commission"
+      ],
+      "receipts": [
+        "presovsky-kraj-linked-six-declarations-and-elections.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-jan-vook-regional-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-jan-vook",
+      "category": "previous_elections",
+      "sourceIds": [
+        "stara-lubovna-history-2022-regional-commission"
+      ],
+      "receipts": [
+        "presovsky-kraj-linked-six-declarations-and-elections.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-city-council-3-3-history-2018-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-3-3",
+      "category": "previous_elections",
+      "sourceIds": [
+        "svidnik-history-2018-municipal-elected",
+        "statistics-2018-municipal-elected-wayback-20190324"
+      ],
+      "receipts": [
+        "svidnik-nmnv-two-2018-elections.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "stara-lubovna-history-2022-regional-commission",
+      "status": 200,
+      "sha256": "401b979e712ccc6ccd06fd449a3bd8bde254658fdd0e448a261ec9b725870464"
+    },
+    {
+      "id": "statistics-2018-municipal-elected-wayback-20190324",
+      "status": 200,
+      "sha256": "9a0b4aec1976a2576c34be8683875701d0f2939eb756b24c285143661d78ab11"
+    },
+    {
+      "id": "svidnik-history-2018-municipal-elected",
+      "status": 200,
+      "sha256": "0f66929e9bd057aeaf5d642c168b6c3675759fddefc58e4c5601b93a7f7df2eb"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/svidnik/2026/kandidat/jan-vook/",
+    "/svidnik/2026/kandidat/kamil-benko/",
+    "/svidnik/2026/kandidat/martin-zdinak/",
+    "/svidnik/2026/kandidat/michal-ilkanin/",
+    "/svidnik/2026/kandidat/vladimir-kalinak/"
+  ]
+}
