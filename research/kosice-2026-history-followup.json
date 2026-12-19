@@ -1,0 +1,658 @@
+{
+  "citySlug": "kosice",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 277,
+  "receiptDigests": {
+    "kosice-kravcik-history-declaration.json": "91604dfda2a5bacac02044d56365dc4830756ffa38b5a046c1650f8c4bdc6d6d",
+    "kosice-kundrat-history-declaration.json": "9f486116d517b0a3dd9f02cc8e1239822a8a5dd33c83f883630b9c0c029c5a6c",
+    "kosice-polacek-blaskovicova-history-2018-2022.json": "675d0604dd4dbdb4cc3631b212083b470c3a769f927bcf6a00dbd3c18091d705",
+    "kosice-sever-three-city-election-history-2022.json": "4c7f54076a7b5308a408dd35b081f2c62da2fc6dc5bad7ebd707ad78f227b6f7",
+    "kosice-sever-three-city-substitutes-2022.json": "7471325d1b5600a19e9f2adb1a47257b02faf8a85b6fd9e0402c35cc49a4d02f",
+    "kosice-sever-two-local-election-results-2022.json": "c35f2b8170e8e39f3bd72d41c690e43bb434c153a2acdf695faf6e2f7fd17cff",
+    "kosice-sever-two-substitutes-and-occupation.json": "2812eb7e7ba2258add28012dda9d32240e3e09c5ac17e17895c027b9e2c869eb",
+    "kosice-two-2024-declaration-indexes.json": "e4380c9cfb87c41a3c59762c28e7a896efd21fea1ed696ac0cdad309ae08eb9f",
+    "kosicky-kraj-four-2023-declarations-and-2022-results.json": "8fec98a723037a0e23ad4737d13b33f0433e4f824c849c7288817069c468ce52",
+    "national-2022-crossballot-history-results.json": "1f437400bb5b4d21dd321c08080dd60098c7c8fd74fc6998cd111f133d8ec841"
+  },
+  "claims": [
+    {
+      "id": "draft-ksk-city-council-1-21-city-election-2022",
+      "candidateId": "draft-ksk-city-council-1-21",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-history-2022-official-city-winners",
+        "kosice-city-council-registration-2022-local-copy",
+        "statistics-metro-council-results-2022-xlsx"
+      ],
+      "receipts": [
+        "kosice-sever-three-city-election-history-2022.json",
+        "kosice-two-2024-declaration-indexes.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-city-council-1-21-sever-mayor-election-2022",
+      "candidateId": "draft-ksk-city-council-1-21",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-sever-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "kosice-sever-three-city-election-history-2022.json",
+        "kosice-two-2024-declaration-indexes.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-city-council-1-4-city-election-2022",
+      "candidateId": "draft-ksk-city-council-1-4",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-history-2022-official-city-winners",
+        "kosice-city-council-registration-2022-local-copy",
+        "statistics-metro-council-results-2022-xlsx"
+      ],
+      "receipts": [
+        "kosice-sever-three-city-election-history-2022.json",
+        "kosice-two-2024-declaration-indexes.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-city-council-1-24-city-election-2022",
+      "candidateId": "draft-ksk-city-council-1-24",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-history-2022-official-city-winners",
+        "kosice-city-council-registration-2022-local-copy",
+        "statistics-metro-council-results-2022-xlsx"
+      ],
+      "receipts": [
+        "kosice-sever-three-city-election-history-2022.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-kosice-sever-matej-kundrat-mayor-election-2022",
+      "candidateId": "draft-ksk-kosice-sever-matej-kundrat",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-sever-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "kosice-kundrat-history-declaration.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-kosice-sever-matej-kundrat-local-election-2022",
+      "candidateId": "draft-ksk-kosice-sever-matej-kundrat",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-sever-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "kosice-kundrat-history-declaration.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-kosice-sever-matej-kundrat-city-election-2022",
+      "candidateId": "draft-ksk-kosice-sever-matej-kundrat",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-history-2022-official-city-winners",
+        "kosice-city-council-registration-2022-local-copy",
+        "statistics-metro-council-results-2022-xlsx"
+      ],
+      "receipts": [
+        "kosice-kundrat-history-declaration.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-city-council-1-3-city-election-2022",
+      "candidateId": "draft-ksk-city-council-1-3",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-city-council-registration-2022-local-copy",
+        "kosice-history-2022-metro-postoj",
+        "statistics-metro-council-results-2022-xlsx"
+      ],
+      "receipts": [
+        "kosice-sever-three-city-substitutes-2022.json",
+        "kosice-sever-two-local-election-results-2022.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-city-council-1-17-city-election-2022",
+      "candidateId": "draft-ksk-city-council-1-17",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-city-council-registration-2022-local-copy",
+        "kosice-history-2022-metro-postoj",
+        "statistics-metro-council-results-2022-xlsx"
+      ],
+      "receipts": [
+        "kosice-sever-three-city-substitutes-2022.json",
+        "kosice-sever-two-local-election-results-2022.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-city-council-1-10-city-election-2022",
+      "candidateId": "draft-ksk-city-council-1-10",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-city-council-registration-2022-local-copy",
+        "kosice-history-2022-metro-postoj",
+        "statistics-metro-council-results-2022-xlsx"
+      ],
+      "receipts": [
+        "kosice-sever-three-city-substitutes-2022.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-city-council-1-3-sever-local-election-2022",
+      "candidateId": "draft-ksk-city-council-1-3",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-sever-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "kosice-sever-two-local-election-results-2022.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-city-council-1-17-sever-local-election-2022",
+      "candidateId": "draft-ksk-city-council-1-17",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-sever-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "kosice-sever-two-local-election-results-2022.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-city-council-1-8-city-election-2022",
+      "candidateId": "draft-ksk-city-council-1-8",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-city-council-registration-2022-local-copy",
+        "kosice-history-2022-metro-postoj",
+        "statistics-metro-council-results-2022-xlsx"
+      ],
+      "receipts": [
+        "kosice-sever-two-substitutes-and-occupation.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-city-council-1-8-sever-local-election-2022",
+      "candidateId": "draft-ksk-city-council-1-8",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-sever-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "kosice-sever-two-substitutes-and-occupation.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-city-council-1-23-city-election-2022",
+      "candidateId": "draft-ksk-city-council-1-23",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-city-council-registration-2022-local-copy",
+        "kosice-history-2022-metro-postoj",
+        "statistics-metro-council-results-2022-xlsx"
+      ],
+      "receipts": [
+        "kosice-sever-two-substitutes-and-occupation.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-city-council-1-23-sever-local-election-2022",
+      "candidateId": "draft-ksk-city-council-1-23",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-sever-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "kosice-sever-two-substitutes-and-occupation.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-city-council-1-6-city-election-2022",
+      "candidateId": "draft-ksk-city-council-1-6",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-city-council-registration-2022-local-copy",
+        "kosice-history-2022-metro-postoj",
+        "statistics-metro-council-results-2022-xlsx"
+      ],
+      "receipts": [
+        "kosice-kravcik-history-declaration.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-city-council-1-6-regional-election-2022",
+      "candidateId": "draft-ksk-city-council-1-6",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-history-2022-kraj-obvod-one",
+        "kosice-history-2022-regional-postoj"
+      ],
+      "receipts": [
+        "kosice-kravcik-history-declaration.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-kosice-sidlisko-tahanovce-marek-fedorocko-local-council-election-2022",
+      "candidateId": "draft-ksk-kosice-sidlisko-tahanovce-marek-fedorocko",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-tahanovce-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "national-2022-crossballot-history-results.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-kosice-stare-mesto-magdalena-galdunova-local-council-election-2022",
+      "candidateId": "draft-ksk-kosice-stare-mesto-magdalena-galdunova",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-stare-mesto-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "national-2022-crossballot-history-results.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-kosice-stare-mesto-igor-petrovcik-local-council-election-2022",
+      "candidateId": "draft-ksk-kosice-stare-mesto-igor-petrovcik",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-stare-mesto-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "national-2022-crossballot-history-results.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-kosice-peres-lukas-narozny-local-council-election-2022",
+      "candidateId": "draft-ksk-kosice-peres-lukas-narozny",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-peres-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "national-2022-crossballot-history-results.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-kosice-kvp-marian-horensky-local-council-election-2022",
+      "candidateId": "draft-ksk-kosice-kvp-marian-horensky",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-kvp-history-2022-official-protocol",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-2022-crossballot-history-results.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-kosice-nad-jazerom-robert-schwarcz-local-council-election-2022",
+      "candidateId": "draft-ksk-kosice-nad-jazerom-robert-schwarcz",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-results-wayback-20230314",
+        "kosice-nad-jazerom-history-2022-postoj"
+      ],
+      "receipts": [
+        "kosicky-kraj-four-2023-declarations-and-2022-results.json",
+        "national-2022-crossballot-history-results.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-kosice-nad-jazerom-michal-capcara-local-council-election-2022",
+      "candidateId": "draft-ksk-kosice-nad-jazerom-michal-capcara",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-results-wayback-20230314",
+        "kosice-nad-jazerom-history-2022-postoj"
+      ],
+      "receipts": [
+        "national-2022-crossballot-history-results.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-kosice-nad-jazerom-jozef-skonc-local-council-election-2022",
+      "candidateId": "draft-ksk-kosice-nad-jazerom-jozef-skonc",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-results-wayback-20230314",
+        "kosice-nad-jazerom-history-2022-postoj"
+      ],
+      "receipts": [
+        "national-2022-crossballot-history-results.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-kosice-nad-jazerom-lucia-kleinova-local-council-election-2022",
+      "candidateId": "draft-ksk-kosice-nad-jazerom-lucia-kleinova",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-results-wayback-20230314",
+        "kosice-nad-jazerom-history-2022-postoj"
+      ],
+      "receipts": [
+        "national-2022-crossballot-history-results.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-kosice-nad-jazerom-robert-schwarcz-regional-election-2022",
+      "candidateId": "draft-ksk-kosice-nad-jazerom-robert-schwarcz",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-history-2022-official-region-winners",
+        "kosice-history-2022-regional-aktuality"
+      ],
+      "receipts": [
+        "kosicky-kraj-four-2023-declarations-and-2022-results.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-region-council-1-29-mayor-election-2018",
+      "candidateId": "draft-ksk-region-council-1-29",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-official-mayor-results-2018"
+      ],
+      "receipts": [
+        "kosice-polacek-blaskovicova-history-2018-2022.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-region-council-1-29-mayor-election-2022",
+      "candidateId": "draft-ksk-region-council-1-29",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-official-election-results-2022"
+      ],
+      "receipts": [
+        "kosice-polacek-blaskovicova-history-2018-2022.json"
+      ]
+    },
+    {
+      "id": "draft-ksk-city-council-4-3-city-council-election-2022",
+      "candidateId": "draft-ksk-city-council-4-3",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-history-2022-official-city-winners",
+        "kosice-city-council-registration-2022-local-copy",
+        "statistics-metro-council-results-2022-xlsx"
+      ],
+      "receipts": [
+        "kosice-polacek-blaskovicova-history-2018-2022.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "kosice-city-council-registration-2022-local-copy",
+      "status": 200,
+      "sha256": "b508851784a3d84345287850c79ef83979cff44657b752d72ed27005f0099eff"
+    },
+    {
+      "id": "kosice-history-2022-kraj-obvod-one",
+      "status": 200,
+      "reviewedEvidence": "Official district protocol p. 3 records 1318 votes and substitute designation. Alternate vote table linked"
+    },
+    {
+      "id": "kosice-history-2022-metro-postoj",
+      "status": 200,
+      "reviewedEvidence": "Independent review: citywide vote counts cross-read against the previously downloaded official table; official table records substitute designation"
+    },
+    {
+      "id": "kosice-history-2022-official-city-winners",
+      "status": 200,
+      "sha256": "2ea8928095791c7beaba464372a8f0a2a938dbbdd3f1df5d3f7752284af023ba"
+    },
+    {
+      "id": "kosice-history-2022-official-region-winners",
+      "status": 200,
+      "sha256": "45abe5587e0010803626f96d669bd1dd868e98530d08ec843e07a07076a9bb27"
+    },
+    {
+      "id": "kosice-history-2022-regional-aktuality",
+      "status": 200,
+      "reviewedEvidence": "Public election-results table, candidate 28, 2934 votes, matched to official published elected list"
+    },
+    {
+      "id": "kosice-history-2022-regional-postoj",
+      "status": 200,
+      "reviewedEvidence": "Public election-results table, constituency 801, 1318 votes"
+    },
+    {
+      "id": "kosice-kvp-history-2022-official-protocol",
+      "status": 200,
+      "sha256": "20e7ff353979fa0bfe047502068a6fa7fd1155672c4e6fb6828fc62b695725d0"
+    },
+    {
+      "id": "kosice-nad-jazerom-history-2022-postoj",
+      "status": 200,
+      "reviewedEvidence": "Independent review: public republication of vote counts and elected lists, with exact official outcomes separately archived"
+    },
+    {
+      "id": "kosice-official-election-results-2022",
+      "status": 200,
+      "sha256": "b31069413e6cf1f78d3267edb806e417ac782ad0bf42dcc2d7f4e0ad1694e075"
+    },
+    {
+      "id": "kosice-official-mayor-results-2018",
+      "status": 200,
+      "sha256": "5b686b0eecb7780e3a64ee683cda356dbd8520c1bf0c501b38de574440c48947"
+    },
+    {
+      "id": "kosice-peres-history-2022-official-protocol",
+      "status": 200,
+      "sha256": "02088bf4fd6197751b34d2b33df6e34d39b905ceed1c4c985d1393203732449b"
+    },
+    {
+      "id": "kosice-sever-history-2022-official-protocol",
+      "status": 200,
+      "sha256": "d17bd19d7e537f02598da2a3ab551b7836243a041fa8e0cf6648638dc3a6d4bb"
+    },
+    {
+      "id": "kosice-stare-mesto-history-2022-official-protocol",
+      "status": 200,
+      "sha256": "f5deca58aadec0ab2b2e67ccc47fd60d48ccc974b8a35cb5c6c17895c7223941"
+    },
+    {
+      "id": "kosice-tahanovce-history-2022-official-protocol",
+      "status": 200,
+      "sha256": "5e39a17aa782aa4ad59efd9e14c2876ef5de38a9ecc28f843dd1449211e5331c"
+    },
+    {
+      "id": "statistics-2022-council-results-wayback-20230314",
+      "status": 200,
+      "sha256": "b12fcaf8c3ce3aac36cb5adceb29ef6b74408e99841fb798ea090bc3145150a0"
+    },
+    {
+      "id": "statistics-metro-council-results-2022-xlsx",
+      "status": 200,
+      "sha256": "5fba336c40b6ba7e5cb325835a99bf9fde7b99399ea68f7c4771190e88a554a1"
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-ksk-city-council-1-24-city-council-profile-2022-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-city-council-1-4-city-council-profile-2022-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-city-council-1-21-city-council-profile-2022-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-kosice-sever-matej-kundrat-city-council-profile-2022-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-city-council-1-6-office-declaration-2016",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-kosice-nad-jazerom-robert-schwarcz-office-declaration-2023",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-region-council-1-29-mayor-office-2019-03-26",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-city-council-6-25-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-kosice-kvp-zdeno-bartok-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-kosice-kvp-matej-kepic-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-kosice-kvp-iveta-adamcikova-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-kosice-kvp-marian-horensky-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-city-council-6-20-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-city-council-6-27-kvp-committee-election-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-kosice-kvp-roman-matousek-kvp-mayor-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-kosice-nad-jazerom-martin-seman-kosice-inaugural-office-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-city-council-4-1-kosice-inaugural-office-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-city-council-5-3-kosice-inaugural-office-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-city-council-11-3-kosice-inaugural-office-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-region-council-4-20-kosice-inaugural-office-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-region-council-1-12-kosice-inaugural-office-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-city-council-5-32-kosice-inaugural-office-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-region-council-2-13-kosice-inaugural-office-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-city-council-14-5-kosice-inaugural-office-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-kosice-dargovskych-hrdinov-dominik-babusik-kosice-inaugural-office-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-kosice-martin-mudrak-kosice-inaugural-office-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-city-council-5-30-kosice-inaugural-office-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-city-council-5-45-kosice-inaugural-office-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-ksk-mayor-0-2-kosice-inaugural-office-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    }
+  ],
+  "profiles": [
+    "/kosicky-kraj/2026/kandidat/erik-weiss/",
+    "/kosicky-kraj/2026/kandidat/frantisek-tenai/",
+    "/kosicky-kraj/2026/kandidat/igor-kupec/",
+    "/kosicky-kraj/2026/kandidat/igor-petrovcik/",
+    "/kosicky-kraj/2026/kandidat/jaroslav-polacek/",
+    "/kosicky-kraj/2026/kandidat/jozef-filipko/",
+    "/kosicky-kraj/2026/kandidat/jozef-skonc/",
+    "/kosicky-kraj/2026/kandidat/lubica-blaskovicova-1/",
+    "/kosicky-kraj/2026/kandidat/lucia-kleinova/",
+    "/kosicky-kraj/2026/kandidat/lukas-narozny/",
+    "/kosicky-kraj/2026/kandidat/magdalena-galdunova/",
+    "/kosicky-kraj/2026/kandidat/marcel-giboda/",
+    "/kosicky-kraj/2026/kandidat/marek-fedorocko/",
+    "/kosicky-kraj/2026/kandidat/maria-sadovska/",
+    "/kosicky-kraj/2026/kandidat/marian-horensky/",
+    "/kosicky-kraj/2026/kandidat/matej-kundrat/",
+    "/kosicky-kraj/2026/kandidat/michal-capcara/",
+    "/kosicky-kraj/2026/kandidat/michal-kravcik/",
+    "/kosicky-kraj/2026/kandidat/rastislav-masnyk/",
+    "/kosicky-kraj/2026/kandidat/robert-schwarcz/",
+    "/kosicky-kraj/2026/kandidat/vladimir-vagasi/"
+  ]
+}
