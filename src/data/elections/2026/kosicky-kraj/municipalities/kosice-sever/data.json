@@ -1310,6 +1310,29 @@
       ],
       "checkedAt": "2026-12-19",
       "period": "2026-11-23"
+    },
+    {
+      "id": "draft-ksk-sever-city-council-1-19-2022-compatible-occupation-elected",
+      "candidateId": "draft-ksk-sever-city-council-1-19",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Košice - Sever, obvod č. 1: 544 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-kosice-sever-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
     }
   ],
   "researchCoverage": [
@@ -1565,6 +1588,17 @@
       "sourceIds": [
         "kosice-sever-constituent-resolutions-2026"
       ]
+    },
+    {
+      "id": "coverage-draft-ksk-sever-city-council-1-19-previous_elections",
+      "candidateId": "draft-ksk-sever-city-council-1-19",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19"
     }
   ]
 }
