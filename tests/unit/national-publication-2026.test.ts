@@ -149,6 +149,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['bratislava-lamac', 2],
     ['bratislava-jarovce', 3],
     ['bratislava-podunajske-biskupice', 16],
+    ['bratislava-ruzinov', 33],
   ]);
   for (const [city, claimCount] of cityUpdates) {
     const context = contexts.find((row) => row.citySlug === city)!;

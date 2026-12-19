@@ -2055,7 +2055,659 @@
       ]
     }
   ],
-  "claims": [],
+  "claims": [
+    {
+      "id": "draft-bsk-ruzinov-city-council-1-22-local-council-election-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-1-22",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Ružinov, obvod č. 1: 2007 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-ruzinov-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-bsk-ruzinov-city-council-3-3-local-council-election-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-3-3",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Ružinov, obvod č. 6: 1114 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-ruzinov-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-bsk-ruzinov-city-council-4-23-local-council-election-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-4-23",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Ružinov, obvod č. 8: 1679 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-ruzinov-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-bsk-ruzinov-city-council-4-8-local-council-election-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-4-8",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Ružinov, obvod č. 5: 207 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-ruzinov-2022",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-bsk-ruzinov-city-council-1-10-2022-compatible-occupation-substitute",
+      "candidateId": "draft-bsk-ruzinov-city-council-1-10",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Ružinov, obvod č. 2: 218 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-ruzinov-2022",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-bsk-ruzinov-city-council-2-1-2022-compatible-occupation-elected",
+      "candidateId": "draft-bsk-ruzinov-city-council-2-1",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Ružinov, obvod č. 4: 1824 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-ruzinov-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-bsk-ruzinov-city-council-2-5-2022-compatible-occupation-elected",
+      "candidateId": "draft-bsk-ruzinov-city-council-2-5",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Ružinov, obvod č. 4: 1330 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-ruzinov-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-bsk-ruzinov-city-council-4-9-2022-compatible-occupation-elected",
+      "candidateId": "draft-bsk-ruzinov-city-council-4-9",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Ružinov, obvod č. 5: 781 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-ruzinov-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-bsk-ruzinov-city-council-1-2-local-council-election-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-1-2",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Ružinov, obvod č. 2: 1027 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-ruzinov-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-bsk-ruzinov-city-council-1-2-local-council-oath-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-1-2",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca miestneho zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí miestneho zastupiteľstva Bratislava-Ružinov 23. novembra 2022 zložil sľub poslanca."
+      },
+      "period": "2022-11-23",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bsk-ruzinov-city-council-1-5-local-council-election-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-1-5",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Ružinov, obvod č. 7: 1176 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-ruzinov-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-bsk-ruzinov-city-council-1-5-local-council-oath-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-1-5",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca miestneho zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí miestneho zastupiteľstva Bratislava-Ružinov 23. novembra 2022 zložil sľub poslanca."
+      },
+      "period": "2022-11-23",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bsk-ruzinov-city-council-2-4-local-council-election-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-2-4",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Ružinov, obvod č. 7: 1256 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-ruzinov-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-bsk-ruzinov-city-council-2-4-local-council-oath-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-2-4",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca miestneho zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí miestneho zastupiteľstva Bratislava-Ružinov 23. novembra 2022 zložil sľub poslanca."
+      },
+      "period": "2022-11-23",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bsk-ruzinov-city-council-3-8-local-council-election-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-3-8",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Ružinov, obvod č. 6: 1263 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-ruzinov-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-bsk-ruzinov-city-council-3-8-local-council-oath-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-3-8",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca miestneho zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí miestneho zastupiteľstva Bratislava-Ružinov 23. novembra 2022 zložil sľub poslanca."
+      },
+      "period": "2022-11-23",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bsk-ruzinov-city-council-4-12-local-council-election-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-4-12",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Ružinov, obvod č. 8: 1400 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-ruzinov-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-bsk-ruzinov-city-council-4-12-local-council-oath-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-4-12",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca miestneho zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí miestneho zastupiteľstva Bratislava-Ružinov 23. novembra 2022 zložil sľub poslanca."
+      },
+      "period": "2022-11-23",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bsk-bratislava-ruzinov-peter-strapak-local-council-election-2022",
+      "candidateId": "draft-bsk-bratislava-ruzinov-peter-strapak",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Ružinov, obvod č. 9: 1066 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-ruzinov-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-bsk-ruzinov-city-council-1-3-local-council-election-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-1-3",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Ružinov, obvod č. 3: 684 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-ruzinov-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-bsk-ruzinov-city-council-1-3-local-council-oath-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-1-3",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca miestneho zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí miestneho zastupiteľstva Bratislava-Ružinov 23. novembra 2022 zložil sľub poslanca."
+      },
+      "period": "2022-11-23",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bsk-ruzinov-city-council-1-8-local-council-election-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-1-8",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Ružinov, obvod č. 1: 1530 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-ruzinov-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-bsk-ruzinov-city-council-1-8-local-council-oath-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-1-8",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca miestneho zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí miestneho zastupiteľstva Bratislava-Ružinov 23. novembra 2022 zložil sľub poslanca."
+      },
+      "period": "2022-11-23",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bsk-ruzinov-city-council-2-10-local-council-election-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-2-10",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Ružinov, obvod č. 7: 1534 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-ruzinov-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-bsk-ruzinov-city-council-2-10-local-council-oath-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-2-10",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslankyne miestneho zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí miestneho zastupiteľstva Bratislava-Ružinov 23. novembra 2022 zložila sľub poslankyne."
+      },
+      "period": "2022-11-23",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bsk-ruzinov-city-council-4-13-local-council-election-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-4-13",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Ružinov, obvod č. 9: 1009 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-ruzinov-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-bsk-ruzinov-city-council-4-13-local-council-oath-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-4-13",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca miestneho zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí miestneho zastupiteľstva Bratislava-Ružinov 23. novembra 2022 zložil sľub poslanca."
+      },
+      "period": "2022-11-23",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bsk-ruzinov-city-council-1-22-local-council-oath-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-1-22",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslankyne miestneho zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí miestneho zastupiteľstva Bratislava-Ružinov 23. novembra 2022 zložila sľub poslankyne."
+      },
+      "period": "2022-11-23",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bsk-ruzinov-city-council-2-1-local-council-oath-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-2-1",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslankyne miestneho zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí miestneho zastupiteľstva Bratislava-Ružinov 23. novembra 2022 zložila sľub poslankyne."
+      },
+      "period": "2022-11-23",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bsk-ruzinov-city-council-2-5-local-council-oath-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-2-5",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca miestneho zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí miestneho zastupiteľstva Bratislava-Ružinov 23. novembra 2022 zložil sľub poslanca."
+      },
+      "period": "2022-11-23",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bsk-ruzinov-city-council-3-3-local-council-oath-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-3-3",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca miestneho zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí miestneho zastupiteľstva Bratislava-Ružinov 23. novembra 2022 zložil sľub poslanca."
+      },
+      "period": "2022-11-23",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bsk-ruzinov-city-council-4-9-local-council-oath-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-4-9",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca miestneho zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí miestneho zastupiteľstva Bratislava-Ružinov 23. novembra 2022 zložil sľub poslanca."
+      },
+      "period": "2022-11-23",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bsk-ruzinov-city-council-4-23-local-council-oath-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-4-23",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca miestneho zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí miestneho zastupiteľstva Bratislava-Ružinov 23. novembra 2022 zložil sľub poslanca."
+      },
+      "period": "2022-11-23",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    }
+  ],
   "researchCoverage": [
     {
       "id": "coverage-draft-bsk-ruzinov-city-council-1-2-basic",
@@ -2449,6 +3101,336 @@
         "finance-national-councillors-2026"
       ],
       "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "coverage-draft-bsk-ruzinov-city-council-1-22-local-council-election-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-1-22",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-ruzinov-city-council-3-3-local-council-election-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-3-3",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-ruzinov-city-council-4-23-local-council-election-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-4-23",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-ruzinov-city-council-4-8-local-council-election-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-4-8",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-ruzinov-city-council-1-10-2022-compatible-occupation-substitute",
+      "candidateId": "draft-bsk-ruzinov-city-council-1-10",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-ruzinov-city-council-2-1-2022-compatible-occupation-elected",
+      "candidateId": "draft-bsk-ruzinov-city-council-2-1",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-ruzinov-city-council-2-5-2022-compatible-occupation-elected",
+      "candidateId": "draft-bsk-ruzinov-city-council-2-5",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-ruzinov-city-council-4-9-2022-compatible-occupation-elected",
+      "candidateId": "draft-bsk-ruzinov-city-council-4-9",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-ruzinov-city-council-1-2-local-council-election-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-1-2",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-ruzinov-city-council-1-2-local-council-oath-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-1-2",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-ruzinov-city-council-1-5-local-council-election-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-1-5",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-ruzinov-city-council-1-5-local-council-oath-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-1-5",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-ruzinov-city-council-2-4-local-council-election-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-2-4",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-ruzinov-city-council-2-4-local-council-oath-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-2-4",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-ruzinov-city-council-3-8-local-council-election-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-3-8",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-ruzinov-city-council-3-8-local-council-oath-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-3-8",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-ruzinov-city-council-4-12-local-council-election-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-4-12",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-ruzinov-city-council-4-12-local-council-oath-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-4-12",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-bratislava-ruzinov-peter-strapak-local-council-election-2022",
+      "candidateId": "draft-bsk-bratislava-ruzinov-peter-strapak",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-ruzinov-city-council-1-3-local-council-election-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-1-3",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-ruzinov-city-council-1-3-local-council-oath-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-1-3",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-ruzinov-city-council-1-8-local-council-election-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-1-8",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-ruzinov-city-council-1-8-local-council-oath-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-1-8",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-ruzinov-city-council-2-10-local-council-election-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-2-10",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-ruzinov-city-council-2-10-local-council-oath-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-2-10",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-ruzinov-city-council-4-13-local-council-election-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-4-13",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-election-commission-results-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-ruzinov-city-council-4-13-local-council-oath-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-4-13",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-ruzinov-city-council-1-22-local-council-oath-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-1-22",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-ruzinov-city-council-2-1-local-council-oath-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-2-1",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-ruzinov-city-council-2-5-local-council-oath-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-2-5",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-ruzinov-city-council-3-3-local-council-oath-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-3-3",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-ruzinov-city-council-4-9-local-council-oath-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-4-9",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-ruzinov-city-council-4-23-local-council-oath-2022",
+      "candidateId": "draft-bsk-ruzinov-city-council-4-23",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "ruzinov-inaugural-meeting-minutes-2022"
+      ]
     }
   ]
 }
