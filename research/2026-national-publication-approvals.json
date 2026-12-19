@@ -11674,6 +11674,15 @@
         "draft-bsk-cunovo-mayor-0-2-local-oath-2026"
       ],
       "receipt": "bratislava-cunovo-2026-city-update.json"
+    },
+    {
+      "region": "kosicky-kraj",
+      "candidateId": "draft-ksk-peres-mayor-0-1",
+      "category": "public_office",
+      "claimIds": [
+        "draft-ksk-peres-mayor-0-1-local-office-2026"
+      ],
+      "receipt": "kosice-peres-2026-city-update.json"
     }
   ],
   "withheldBallotNumbers": [
@@ -11783,7 +11792,8 @@
     "bratislava-vrakuna-2026-city-update.json": "de608adddb46876a8aa9ef7e90fcebe8551c7b10e2940ab787250d1f59c48b7e",
     "kosice-dargovskych-hrdinov-2026-city-update.json": "c418a9904788402c22d773c86a20b198d4ae28bc5af288b18e04222b76689fbe",
     "kosice-sidlisko-tahanovce-2026-city-update.json": "0cf5249c407c1b02ff9742d49282e4c5cd32e48406b5c33f63634e74b3890747",
-    "bratislava-cunovo-2026-city-update.json": "5092229e84f552e03639182b9601c86ef1e1b8d18e2a3d061f317c9643d2e54e"
+    "bratislava-cunovo-2026-city-update.json": "5092229e84f552e03639182b9601c86ef1e1b8d18e2a3d061f317c9643d2e54e",
+    "kosice-peres-2026-city-update.json": "73427d7a8943806126ab4b70b0d0e36047e315c42b49270f3015a49c3702da3e"
   },
   "officialArchives": {
     "oso": "85f96834885989cf2baed6942618decbf51de80e90e4bb6bfd6883a5d11702e2",

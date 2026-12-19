@@ -416,7 +416,25 @@
       ]
     }
   ],
-  "claims": [],
+  "claims": [
+    {
+      "id": "draft-ksk-peres-mayor-0-1-local-office-2026",
+      "candidateId": "draft-ksk-peres-mayor-0-1",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Verejná funkcia"
+      },
+      "text": {
+        "sk": "V registri objednávok z 10. decembra 2026 je Peter Kavuľa uvedený ako starosta mestskej časti Košice – Pereš."
+      },
+      "sourceIds": [
+        "kosice-peres-orders-december-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-12-10"
+    }
+  ],
   "researchCoverage": [
     {
       "id": "coverage-draft-ksk-peres-mayor-0-1-basic",
@@ -517,6 +535,16 @@
         "finance-national-councillors-2026"
       ],
       "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "coverage-draft-ksk-peres-mayor-0-1-local-office-2026",
+      "candidateId": "draft-ksk-peres-mayor-0-1",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-peres-orders-december-2026"
+      ]
     }
   ]
 }
