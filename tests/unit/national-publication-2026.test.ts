@@ -199,6 +199,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['krupina', 8],
   ];
   const releases = [
+    { city: 'trebisov', count: 15, receipt: 'trebisov-2026-office-followup.json' },
     { city: 'bardejov', count: 13, receipt: 'bardejov-2026-history-archive-followup.json' },
     { city: 'bytca', count: 5, receipt: 'bytca-2026-history-final-followup.json' },
     { city: 'bratislava-petrzalka', count: 8, receipt: 'bratislava-petrzalka-2026-history-archive-followup.json' },
