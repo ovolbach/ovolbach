@@ -829,7 +829,25 @@
       ]
     }
   ],
-  "claims": [],
+  "claims": [
+    {
+      "id": "draft-ksk-saca-mayor-0-4-local-oath-2026",
+      "candidateId": "draft-ksk-kosice-saca-lucia-ilascikova",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Lucia Iľaščíková zložila 20. novembra 2026 sľub starostky."
+      },
+      "sourceIds": [
+        "kosice-constituent-oaths-nov20-tasr-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-20"
+    }
+  ],
   "researchCoverage": [
     {
       "id": "coverage-draft-ksk-saca-mayor-0-1-basic",
