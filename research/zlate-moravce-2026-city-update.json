@@ -1,0 +1,170 @@
+{
+  "citySlug": "zlate-moravce",
+  "regionSlug": "nitriansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 66,
+  "method": "Schválené tvrdenia sú priradené k aktuálnym kandidátom podľa ID a kontrolované proti pôvodným dokladom o totožnosti. Nedostupné tabuľky boli nahradené iba dokladmi, ktoré podporujú zaznamenané tvrdenie.",
+  "receiptDigests": {
+    "national-2022-single-substitute-results.json": "dca8b1989eeec43381665cd12744e94008a5099f7569ed56b6686ce862487232",
+    "national-2026-strict-2022-election-reconciliation.json": "c1176cf61bfe8be9a8857125f90fda0acd0b543c997ba63954c625f5d08b0573",
+    "zlate-moravce-two-2022-local-election-results.json": "11d8b406221198bbe444c6b39c447113f96e1ebb31578c6076a1dff9a6506d7a"
+  },
+  "sources": [
+    {
+      "id": "zlate-moravce-council-registration-2022",
+      "status": 200,
+      "sha256": "2f47261b4c7c6eff14542f4e1739b45a0560824760d1c486ead00132a90cd98f"
+    },
+    {
+      "id": "zlate-moravce-election-protocol-2022",
+      "status": 200,
+      "sha256": "125575ad6e554b2fe57d14dfb30e5af32b87b031a493aa52f9bf213adee8e69e"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-nitriansky-kraj-zlate-moravce-city-council-1-20-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-city-council-1-20",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "zlate-moravce-election-protocol-2022",
+        "zlate-moravce-council-registration-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-zlate-moravce-city-council-1-10-local-council-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-city-council-1-10",
+      "category": "previous_elections",
+      "receipts": [
+        "zlate-moravce-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "zlate-moravce-election-protocol-2022",
+        "zlate-moravce-council-registration-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-zlate-moravce-city-council-2-18-local-council-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-city-council-2-18",
+      "category": "previous_elections",
+      "receipts": [
+        "zlate-moravce-two-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "zlate-moravce-election-protocol-2022",
+        "zlate-moravce-council-registration-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-zlate-moravce-city-council-1-11-local-council-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-city-council-1-11",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ],
+      "sourceIds": [
+        "zlate-moravce-election-protocol-2022",
+        "zlate-moravce-council-registration-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-zlate-moravce-city-council-1-22-local-council-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-city-council-1-22",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ],
+      "sourceIds": [
+        "zlate-moravce-election-protocol-2022",
+        "zlate-moravce-council-registration-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-zlate-moravce-city-council-1-4-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-city-council-1-4",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "zlate-moravce-election-protocol-2022",
+        "zlate-moravce-council-registration-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-zlate-moravce-city-council-1-7-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-city-council-1-7",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "zlate-moravce-election-protocol-2022",
+        "zlate-moravce-council-registration-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-zlate-moravce-city-council-3-7-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-city-council-3-7",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "zlate-moravce-election-protocol-2022",
+        "zlate-moravce-council-registration-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/zlate-moravce/2026/kandidat/anna-pacalajova/",
+    "/zlate-moravce/2026/kandidat/ivan-madola/",
+    "/zlate-moravce/2026/kandidat/lubos-orolin/",
+    "/zlate-moravce/2026/kandidat/marta-eckhardtova/",
+    "/zlate-moravce/2026/kandidat/milan-galaba/",
+    "/zlate-moravce/2026/kandidat/pavol-petrovic/",
+    "/zlate-moravce/2026/kandidat/stefan-halgas/",
+    "/zlate-moravce/2026/kandidat/vladimir-cerveny/"
+  ]
+}
