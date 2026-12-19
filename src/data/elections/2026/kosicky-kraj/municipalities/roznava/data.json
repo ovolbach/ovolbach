@@ -1128,6 +1128,121 @@
         "roznava-inaugural-oaths-2026",
         "roznava-inaugural-minutes-2026"
       ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-roznava-city-council-2-8-local-council-election-2022",
+      "candidateId": "draft-national-kosicky-kraj-roznava-city-council-2-8",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Rožňava, obvod č. 1: 223 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "roznava-history-2022-city-roster",
+        "roznava-history-2022-city-minutes"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-roznava-2022",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-national-kosicky-kraj-roznava-city-council-2-1-local-council-election-2022",
+      "candidateId": "draft-national-kosicky-kraj-roznava-city-council-2-1",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Rožňava, obvod č. 2: 278 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "roznava-history-2022-city-roster",
+        "roznava-history-2022-city-minutes"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-roznava-2022",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-national-kosicky-kraj-roznava-city-council-1-5-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-kosicky-kraj-roznava-city-council-1-5",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Rožňava, obvod č. 1: 781 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "roznava-history-2022-city-roster",
+        "roznava-history-2022-city-minutes"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-roznava-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-kosicky-kraj-roznava-city-council-1-10-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-kosicky-kraj-roznava-city-council-1-10",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Rožňava, obvod č. 1: 864 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "roznava-history-2022-city-roster",
+        "roznava-history-2022-city-minutes"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-roznava-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-kosicky-kraj-roznava-city-council-2-17-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-kosicky-kraj-roznava-city-council-2-17",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Rožňava, obvod č. 2: 613 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "roznava-history-2022-city-roster",
+        "roznava-history-2022-city-minutes"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-roznava-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
     }
   ],
   "researchCoverage": [
@@ -1273,6 +1388,61 @@
         "roznava-inaugural-minutes-2026"
       ],
       "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-roznava-city-council-2-8-previous_elections",
+      "candidateId": "draft-national-kosicky-kraj-roznava-city-council-2-8",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "roznava-history-2022-city-roster",
+        "roznava-history-2022-city-minutes"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-roznava-city-council-2-1-previous_elections",
+      "candidateId": "draft-national-kosicky-kraj-roznava-city-council-2-1",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "roznava-history-2022-city-roster",
+        "roznava-history-2022-city-minutes"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-roznava-city-council-1-5-previous_elections",
+      "candidateId": "draft-national-kosicky-kraj-roznava-city-council-1-5",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "roznava-history-2022-city-roster",
+        "roznava-history-2022-city-minutes"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-roznava-city-council-1-10-previous_elections",
+      "candidateId": "draft-national-kosicky-kraj-roznava-city-council-1-10",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "roznava-history-2022-city-roster",
+        "roznava-history-2022-city-minutes"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-roznava-city-council-2-17-previous_elections",
+      "candidateId": "draft-national-kosicky-kraj-roznava-city-council-2-17",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "roznava-history-2022-city-roster",
+        "roznava-history-2022-city-minutes"
+      ],
+      "checkedAt": "2026-12-19"
     }
   ]
 }
