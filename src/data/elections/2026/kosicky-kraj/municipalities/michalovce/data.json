@@ -2167,6 +2167,66 @@
       ]
     }
   ],
-  "claims": [],
-  "researchCoverage": []
+  "claims": [
+    {
+      "id": "draft-national-kosicky-kraj-michalovce-city-council-3-4-november-mandate-notice-2026",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-city-council-3-4",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zánik mandátu poslanca"
+      },
+      "text": {
+        "sk": "Miroslav Dufinec sa vzdal mandátu poslanca Mestského zastupiteľstva v Michalovciach, na ktorý bol zvolený 24. októbra 2026. Podľa oznámenia mesta mandát zanikol 3. novembra 2026."
+      },
+      "period": "2026-11-03",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "michalovce-dufinec-council-resignation-2026",
+        "michalovce-council-mandate-replacement-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-michalovce-city-council-3-5-november-mandate-notice-2026",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-city-council-3-5",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Oznámenie o nastúpení náhradníka"
+      },
+      "text": {
+        "sk": "V oznámení z 10. novembra 2026 mesto Michalovce uviedlo Maroša Eľka ako náhradníka na uvoľnené miesto poslanca vo volebnom obvode č. 3."
+      },
+      "period": "2026-11-10",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "michalovce-dufinec-council-resignation-2026",
+        "michalovce-council-mandate-replacement-2026"
+      ]
+    }
+  ],
+  "researchCoverage": [
+    {
+      "id": "coverage-draft-national-kosicky-kraj-michalovce-city-council-3-4-public_office",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-city-council-3-4",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "michalovce-dufinec-council-resignation-2026",
+        "michalovce-council-mandate-replacement-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-michalovce-city-council-3-5-public_office",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-city-council-3-5",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "michalovce-dufinec-council-resignation-2026",
+        "michalovce-council-mandate-replacement-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    }
+  ]
 }

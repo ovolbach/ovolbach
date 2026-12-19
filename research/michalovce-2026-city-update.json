@@ -1,0 +1,149 @@
+{
+  "citySlug": "michalovce",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 107,
+  "method": "Schválené tvrdenia sú priradené k aktuálnym kandidátom podľa ID a kontrolované proti pôvodným dokladom o totožnosti. Nedostupné tabuľky boli nahradené iba dokladmi, ktoré podporujú zaznamenané tvrdenie.",
+  "receiptDigests": {
+    "michalovce-2026-council-mandate-notices.json": "11c2a9e72a3be166b40789a75515d494ce5c86a46d637dec14ad0b9fe1513dcf"
+  },
+  "sources": [
+    {
+      "id": "michalovce-council-mandate-replacement-2026",
+      "status": 200,
+      "sha256": "77ae04b6d925bdc0b6954e103df31f99dec7bae9f88d2fdab688ae5518836e54"
+    },
+    {
+      "id": "michalovce-dufinec-council-resignation-2026",
+      "status": 200,
+      "sha256": "08fe2790dfeed455f96ce6a3c8fc0f496f7d2f7bfca7527f71047029efc175c2"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-kosicky-kraj-michalovce-city-council-3-4-november-mandate-notice-2026",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-city-council-3-4",
+      "category": "public_office",
+      "receipts": [
+        "michalovce-2026-council-mandate-notices.json"
+      ],
+      "sourceIds": [
+        "michalovce-dufinec-council-resignation-2026",
+        "michalovce-council-mandate-replacement-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-michalovce-city-council-3-5-november-mandate-notice-2026",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-city-council-3-5",
+      "category": "public_office",
+      "receipts": [
+        "michalovce-2026-council-mandate-notices.json"
+      ],
+      "sourceIds": [
+        "michalovce-dufinec-council-resignation-2026",
+        "michalovce-council-mandate-replacement-2026"
+      ]
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-national-kosicky-kraj-michalovce-city-council-4-6-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-michalovce-city-council-6-7-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-michalovce-city-council-2-23-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-michalovce-city-council-5-20-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-michalovce-city-council-1-5-elected-history-2018",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-michalovce-city-council-3-5-elected-history-2018",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-michalovce-city-council-5-11-elected-history-2018",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-michalovce-city-council-3-1-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-michalovce-city-council-3-3-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-michalovce-city-council-1-7-2022-compatible-occupation-substitute",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-michalovce-city-council-5-1-michalovce-council-result-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-michalovce-city-council-1-5-michalovce-council-result-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-michalovce-city-council-5-11-michalovce-council-result-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-michalovce-city-council-2-14-district-seat-history-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-michalovce-city-council-5-19-district-seat-history-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-michalovce-city-council-1-2-changed-nomination-history-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-michalovce-city-council-2-5-changed-nomination-history-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-kosicky-kraj-michalovce-city-council-4-17-changed-nomination-history-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    }
+  ],
+  "profiles": [
+    "/michalovce/2026/kandidat/maros-elko/",
+    "/michalovce/2026/kandidat/miroslav-dufinec-2/"
+  ]
+}
