@@ -1,0 +1,496 @@
+{
+  "citySlug": "komarno",
+  "regionSlug": "nitriansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 71,
+  "method": "Schválené tvrdenia sú priradené k aktuálnym kandidátom podľa ID a kontrolované proti pôvodným dokladom o totožnosti. Nedostupné tabuľky boli nahradené iba dokladmi, ktoré podporujú zaznamenané tvrdenie.",
+  "receiptDigests": {
+    "komarno-2026-inaugural-oaths-overlay.json": "42d158ae400012a1c17ee9f86caa0678923bbe9bb2a4aca216a0a4cdf726d3eb"
+  },
+  "sources": [
+    {
+      "id": "komarno-city-election-minutes-2026",
+      "status": 200,
+      "sha256": "e428b26f899baf1e908c24617bdf029a2f7b9e0d37e9caa71b4262da2c3644a7"
+    },
+    {
+      "id": "komarno-inaugural-resolution-2026",
+      "status": 200,
+      "sha256": "0847647f9d65769ffc66c34c5206cd8acb6241ea05961ccac91dc3ccd8b13c00"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-draft-national-nitriansky-kraj-komarno-mayor-0-3-oath-2026",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-mayor-0-3",
+      "category": "public_office",
+      "receipts": [
+        "komarno-2026-inaugural-oaths-overlay.json"
+      ],
+      "sourceIds": [
+        "komarno-inaugural-resolution-2026",
+        "komarno-city-election-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-draft-national-nitriansky-kraj-komarno-city-council-1-2-oath-2026",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-city-council-1-2",
+      "category": "public_office",
+      "receipts": [
+        "komarno-2026-inaugural-oaths-overlay.json"
+      ],
+      "sourceIds": [
+        "komarno-inaugural-resolution-2026",
+        "komarno-city-election-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-draft-national-nitriansky-kraj-komarno-imre-andrusko-oath-2026",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-imre-andrusko",
+      "category": "public_office",
+      "receipts": [
+        "komarno-2026-inaugural-oaths-overlay.json"
+      ],
+      "sourceIds": [
+        "komarno-inaugural-resolution-2026",
+        "komarno-city-election-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-draft-national-nitriansky-kraj-komarno-city-council-2-2-oath-2026",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-city-council-2-2",
+      "category": "public_office",
+      "receipts": [
+        "komarno-2026-inaugural-oaths-overlay.json"
+      ],
+      "sourceIds": [
+        "komarno-inaugural-resolution-2026",
+        "komarno-city-election-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-draft-national-nitriansky-kraj-komarno-city-council-2-3-oath-2026",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-city-council-2-3",
+      "category": "public_office",
+      "receipts": [
+        "komarno-2026-inaugural-oaths-overlay.json"
+      ],
+      "sourceIds": [
+        "komarno-inaugural-resolution-2026",
+        "komarno-city-election-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-draft-national-nitriansky-kraj-komarno-city-council-2-5-oath-2026",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-city-council-2-5",
+      "category": "public_office",
+      "receipts": [
+        "komarno-2026-inaugural-oaths-overlay.json"
+      ],
+      "sourceIds": [
+        "komarno-inaugural-resolution-2026",
+        "komarno-city-election-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-draft-national-nitriansky-kraj-komarno-city-council-2-10-oath-2026",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-city-council-2-10",
+      "category": "public_office",
+      "receipts": [
+        "komarno-2026-inaugural-oaths-overlay.json"
+      ],
+      "sourceIds": [
+        "komarno-inaugural-resolution-2026",
+        "komarno-city-election-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-draft-national-nitriansky-kraj-komarno-city-council-2-22-oath-2026",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-city-council-2-22",
+      "category": "public_office",
+      "receipts": [
+        "komarno-2026-inaugural-oaths-overlay.json"
+      ],
+      "sourceIds": [
+        "komarno-inaugural-resolution-2026",
+        "komarno-city-election-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-draft-national-nitriansky-kraj-komarno-city-council-2-23-oath-2026",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-city-council-2-23",
+      "category": "public_office",
+      "receipts": [
+        "komarno-2026-inaugural-oaths-overlay.json"
+      ],
+      "sourceIds": [
+        "komarno-inaugural-resolution-2026",
+        "komarno-city-election-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-draft-national-nitriansky-kraj-komarno-city-council-2-25-oath-2026",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-city-council-2-25",
+      "category": "public_office",
+      "receipts": [
+        "komarno-2026-inaugural-oaths-overlay.json"
+      ],
+      "sourceIds": [
+        "komarno-inaugural-resolution-2026",
+        "komarno-city-election-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-draft-national-nitriansky-kraj-komarno-city-council-2-26-oath-2026",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-city-council-2-26",
+      "category": "public_office",
+      "receipts": [
+        "komarno-2026-inaugural-oaths-overlay.json"
+      ],
+      "sourceIds": [
+        "komarno-inaugural-resolution-2026",
+        "komarno-city-election-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-draft-national-nitriansky-kraj-komarno-city-council-2-28-oath-2026",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-city-council-2-28",
+      "category": "public_office",
+      "receipts": [
+        "komarno-2026-inaugural-oaths-overlay.json"
+      ],
+      "sourceIds": [
+        "komarno-inaugural-resolution-2026",
+        "komarno-city-election-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-draft-national-nitriansky-kraj-komarno-city-council-2-29-oath-2026",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-city-council-2-29",
+      "category": "public_office",
+      "receipts": [
+        "komarno-2026-inaugural-oaths-overlay.json"
+      ],
+      "sourceIds": [
+        "komarno-inaugural-resolution-2026",
+        "komarno-city-election-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-draft-national-nitriansky-kraj-komarno-city-council-2-30-oath-2026",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-city-council-2-30",
+      "category": "public_office",
+      "receipts": [
+        "komarno-2026-inaugural-oaths-overlay.json"
+      ],
+      "sourceIds": [
+        "komarno-inaugural-resolution-2026",
+        "komarno-city-election-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-draft-national-nitriansky-kraj-komarno-ildiko-bauer-oath-2026",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-ildiko-bauer",
+      "category": "public_office",
+      "receipts": [
+        "komarno-2026-inaugural-oaths-overlay.json"
+      ],
+      "sourceIds": [
+        "komarno-inaugural-resolution-2026",
+        "komarno-city-election-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-draft-national-nitriansky-kraj-komarno-city-council-3-11-oath-2026",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-city-council-3-11",
+      "category": "public_office",
+      "receipts": [
+        "komarno-2026-inaugural-oaths-overlay.json"
+      ],
+      "sourceIds": [
+        "komarno-inaugural-resolution-2026",
+        "komarno-city-election-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-draft-national-nitriansky-kraj-komarno-city-council-3-13-oath-2026",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-city-council-3-13",
+      "category": "public_office",
+      "receipts": [
+        "komarno-2026-inaugural-oaths-overlay.json"
+      ],
+      "sourceIds": [
+        "komarno-inaugural-resolution-2026",
+        "komarno-city-election-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-draft-national-nitriansky-kraj-komarno-city-council-3-15-oath-2026",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-city-council-3-15",
+      "category": "public_office",
+      "receipts": [
+        "komarno-2026-inaugural-oaths-overlay.json"
+      ],
+      "sourceIds": [
+        "komarno-inaugural-resolution-2026",
+        "komarno-city-election-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-draft-national-nitriansky-kraj-komarno-city-council-3-20-oath-2026",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-city-council-3-20",
+      "category": "public_office",
+      "receipts": [
+        "komarno-2026-inaugural-oaths-overlay.json"
+      ],
+      "sourceIds": [
+        "komarno-inaugural-resolution-2026",
+        "komarno-city-election-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-draft-national-nitriansky-kraj-komarno-ors-orosz-oath-2026",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-ors-orosz",
+      "category": "public_office",
+      "receipts": [
+        "komarno-2026-inaugural-oaths-overlay.json"
+      ],
+      "sourceIds": [
+        "komarno-inaugural-resolution-2026",
+        "komarno-city-election-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-draft-national-nitriansky-kraj-komarno-city-council-3-26-oath-2026",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-city-council-3-26",
+      "category": "public_office",
+      "receipts": [
+        "komarno-2026-inaugural-oaths-overlay.json"
+      ],
+      "sourceIds": [
+        "komarno-inaugural-resolution-2026",
+        "komarno-city-election-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-draft-national-nitriansky-kraj-komarno-city-council-3-29-oath-2026",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-city-council-3-29",
+      "category": "public_office",
+      "receipts": [
+        "komarno-2026-inaugural-oaths-overlay.json"
+      ],
+      "sourceIds": [
+        "komarno-inaugural-resolution-2026",
+        "komarno-city-election-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-draft-national-nitriansky-kraj-komarno-city-council-3-31-oath-2026",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-city-council-3-31",
+      "category": "public_office",
+      "receipts": [
+        "komarno-2026-inaugural-oaths-overlay.json"
+      ],
+      "sourceIds": [
+        "komarno-inaugural-resolution-2026",
+        "komarno-city-election-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-draft-national-nitriansky-kraj-komarno-vojtech-szullo-oath-2026",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-vojtech-szullo",
+      "category": "public_office",
+      "receipts": [
+        "komarno-2026-inaugural-oaths-overlay.json"
+      ],
+      "sourceIds": [
+        "komarno-inaugural-resolution-2026",
+        "komarno-city-election-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-draft-national-nitriansky-kraj-komarno-city-council-3-34-oath-2026",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-city-council-3-34",
+      "category": "public_office",
+      "receipts": [
+        "komarno-2026-inaugural-oaths-overlay.json"
+      ],
+      "sourceIds": [
+        "komarno-inaugural-resolution-2026",
+        "komarno-city-election-minutes-2026"
+      ]
+    },
+    {
+      "id": "draft-draft-national-nitriansky-kraj-komarno-city-council-3-35-oath-2026",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-city-council-3-35",
+      "category": "public_office",
+      "receipts": [
+        "komarno-2026-inaugural-oaths-overlay.json"
+      ],
+      "sourceIds": [
+        "komarno-inaugural-resolution-2026",
+        "komarno-city-election-minutes-2026"
+      ]
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-national-nitriansky-kraj-komarno-city-council-2-2-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-komarno-city-council-2-26-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-komarno-city-council-2-30-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-komarno-city-council-3-13-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-komarno-city-council-3-19-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-komarno-city-council-3-20-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-komarno-city-council-2-18-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-komarno-city-council-2-32-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-komarno-ildiko-bauer-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-komarno-mayor-0-3-office-history-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-komarno-city-council-2-3-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-komarno-city-council-2-23-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-komarno-city-council-2-28-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-komarno-city-council-3-15-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-komarno-city-council-3-26-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-komarno-city-council-3-31-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-komarno-imre-andrusko-recovered-history-2018-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-komarno-city-council-2-3-recovered-history-2018-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-komarno-karoly-less-recovered-history-2018-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-komarno-city-council-2-23-recovered-history-2018-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-komarno-city-council-2-24-recovered-history-2018-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-komarno-city-council-2-25-recovered-history-2018-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-komarno-city-council-2-28-recovered-history-2018-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-komarno-city-council-3-15-recovered-history-2018-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-komarno-city-council-3-17-recovered-history-2018-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    }
+  ],
+  "profiles": [
+    "/komarno/2026/kandidat/attila-horvath/",
+    "/komarno/2026/kandidat/attila-szabo/",
+    "/komarno/2026/kandidat/bela-keszegh/",
+    "/komarno/2026/kandidat/csilla-szabo/",
+    "/komarno/2026/kandidat/david-kovacs/",
+    "/komarno/2026/kandidat/eniko-radi/",
+    "/komarno/2026/kandidat/gabriela-valacsai-filkoova/",
+    "/komarno/2026/kandidat/ildiko-bauer/",
+    "/komarno/2026/kandidat/imre-andrusko/",
+    "/komarno/2026/kandidat/jan-vetter/",
+    "/komarno/2026/kandidat/ladislav-urban/",
+    "/komarno/2026/kandidat/laszlo-stubendek/",
+    "/komarno/2026/kandidat/magdalena-tarnok/",
+    "/komarno/2026/kandidat/margit-keszegh/",
+    "/komarno/2026/kandidat/marian-molnar/",
+    "/komarno/2026/kandidat/ondrej-gajdac/",
+    "/komarno/2026/kandidat/ors-orosz/",
+    "/komarno/2026/kandidat/patrik-ruman/",
+    "/komarno/2026/kandidat/robert-szayka/",
+    "/komarno/2026/kandidat/stefan-bende/",
+    "/komarno/2026/kandidat/szilard-ipoth/",
+    "/komarno/2026/kandidat/tamas-varga/",
+    "/komarno/2026/kandidat/timea-szenassy/",
+    "/komarno/2026/kandidat/vojtech-szullo/",
+    "/komarno/2026/kandidat/zoltan-bujna/",
+    "/komarno/2026/kandidat/zoltan-kollar/"
+  ]
+}
