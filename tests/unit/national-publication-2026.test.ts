@@ -199,6 +199,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['krupina', 8],
   ];
   const releases = [
+    { city: 'bratislava-devin', count: 3, receipt: 'bratislava-devin-2026-borough-reviewed-followup.json' },
     { city: 'bratislava-cunovo', count: 3, receipt: 'bratislava-cunovo-2026-borough-reviewed-followup.json' },
     { city: 'bratislava', count: 17, receipt: 'bratislava-2026-office-followup.json' },
     { city: 'kosice', count: 21, receipt: 'kosice-2026-office-followup.json' },
