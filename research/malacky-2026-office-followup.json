@@ -1,0 +1,86 @@
+{
+  "citySlug": "malacky",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Nezávislé overenie výkonu verejnej funkcie podľa úradných uznesení, zápisníc a oznámení mesta alebo kraja.",
+  "municipalCandidates": 49,
+  "receiptDigests": {
+    "malacky-2026-basic-coverage-reconciliation.json": "1c17964a0a1fe8335cc29201031fff86f338aa8e7f672e2cf6edf93a512c2b9d"
+  },
+  "claims": [
+    {
+      "id": "draft-national-bratislavsky-kraj-malacky-city-council-2-2-malacky-office-2022",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-2-2",
+      "category": "public_office",
+      "sourceIds": [
+        "malacky-council-inaugural-resolution-2022"
+      ],
+      "receipts": [
+        "malacky-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-malacky-city-council-2-4-malacky-office-2022",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-2-4",
+      "category": "public_office",
+      "sourceIds": [
+        "malacky-council-inaugural-resolution-2022"
+      ],
+      "receipts": [
+        "malacky-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-malacky-city-council-3-6-malacky-office-2022",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-3-6",
+      "category": "public_office",
+      "sourceIds": [
+        "malacky-council-inaugural-resolution-2022"
+      ],
+      "receipts": [
+        "malacky-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-malacky-city-council-5-1-malacky-office-2022",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-5-1",
+      "category": "public_office",
+      "sourceIds": [
+        "malacky-council-inaugural-resolution-2022"
+      ],
+      "receipts": [
+        "malacky-2026-basic-coverage-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-malacky-city-council-5-6-malacky-office-2022",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-5-6",
+      "category": "public_office",
+      "sourceIds": [
+        "malacky-council-inaugural-resolution-2022"
+      ],
+      "receipts": [
+        "malacky-2026-basic-coverage-reconciliation.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "malacky-council-inaugural-resolution-2022",
+      "status": 200,
+      "sha256": "321202fbad1c06e12387c99c9e81a23ae3bae527262930994c1264f121263735"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/malacky/2026/kandidat/adam-janik/",
+    "/malacky/2026/kandidat/daniel-masarovic/",
+    "/malacky/2026/kandidat/marian-haramia/",
+    "/malacky/2026/kandidat/pavel-spusta/",
+    "/malacky/2026/kandidat/pavol-tedla/"
+  ]
+}

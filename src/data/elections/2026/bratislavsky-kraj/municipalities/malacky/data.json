@@ -1638,6 +1638,91 @@
         "office": "municipal_council",
         "outcome": "substitute"
       }
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-malacky-city-council-2-2-malacky-office-2022",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-2-2",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí Mestského zastupiteľstva v Malackách 16. novembra 2022 zložil poslanecký sľub."
+      },
+      "period": "2022-11-16",
+      "sourceIds": [
+        "malacky-council-inaugural-resolution-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-malacky-city-council-2-4-malacky-office-2022",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-2-4",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí Mestského zastupiteľstva v Malackách 16. novembra 2022 zložil poslanecký sľub."
+      },
+      "period": "2022-11-16",
+      "sourceIds": [
+        "malacky-council-inaugural-resolution-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-malacky-city-council-3-6-malacky-office-2022",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-3-6",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí Mestského zastupiteľstva v Malackách 16. novembra 2022 zložil poslanecký sľub."
+      },
+      "period": "2022-11-16",
+      "sourceIds": [
+        "malacky-council-inaugural-resolution-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-malacky-city-council-5-1-malacky-office-2022",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-5-1",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí Mestského zastupiteľstva v Malackách 16. novembra 2022 zložil poslanecký sľub."
+      },
+      "period": "2022-11-16",
+      "sourceIds": [
+        "malacky-council-inaugural-resolution-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-malacky-city-council-5-6-malacky-office-2022",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-5-6",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí Mestského zastupiteľstva v Malackách 16. novembra 2022 zložil poslanecký sľub."
+      },
+      "period": "2022-11-16",
+      "sourceIds": [
+        "malacky-council-inaugural-resolution-2022"
+      ],
+      "checkedAt": "2026-12-19"
     }
   ],
   "researchCoverage": [
@@ -1929,6 +2014,56 @@
         "malacky-election-2022-official-roster",
         "malacky-election-2022-chronicle",
         "malacky-election-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-bratislavsky-kraj-malacky-city-council-2-2-public_office",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-2-2",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "malacky-council-inaugural-resolution-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-bratislavsky-kraj-malacky-city-council-2-4-public_office",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-2-4",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "malacky-council-inaugural-resolution-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-bratislavsky-kraj-malacky-city-council-3-6-public_office",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-3-6",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "malacky-council-inaugural-resolution-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-bratislavsky-kraj-malacky-city-council-5-1-public_office",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-5-1",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "malacky-council-inaugural-resolution-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-bratislavsky-kraj-malacky-city-council-5-6-public_office",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-5-6",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "malacky-council-inaugural-resolution-2022"
       ],
       "checkedAt": "2026-12-19"
     }
