@@ -1,0 +1,383 @@
+{
+  "citySlug": "detva",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 61,
+  "method": "Schválené tvrdenia sú priradené k aktuálnym kandidátom podľa ID a kontrolované proti pôvodným dokladom o totožnosti. Nedostupné tabuľky boli nahradené iba dokladmi, ktoré podporujú zaznamenané tvrdenie.",
+  "receiptDigests": {
+    "detva-inaugural-oaths-2026.json": "964b387a162f8601486ae91283bdd67f88b846733427b245b76f3401f970a09b",
+    "national-2022-crossballot-history-results.json": "1f437400bb5b4d21dd321c08080dd60098c7c8fd74fc6998cd111f133d8ec841",
+    "national-2022-single-substitute-results.json": "dca8b1989eeec43381665cd12744e94008a5099f7569ed56b6686ce862487232",
+    "national-2026-strict-2022-election-reconciliation.json": "c1176cf61bfe8be9a8857125f90fda0acd0b543c997ba63954c625f5d08b0573",
+    "ten-cities-2022-local-election-results.json": "b8eb23fd1c65a77c862f6ac9268d7cb2638a31425d148b4d30384bca5fbd3c41"
+  },
+  "sources": [
+    {
+      "id": "detva-2026-oath-attendance-by-district",
+      "status": 200,
+      "sha256": "eaa03932f6f28400eff7c18498709dc9494e5cfac8d7b1ce961c484ae1f80820"
+    },
+    {
+      "id": "detva-election-protocol-2022",
+      "status": 200,
+      "sha256": "84e9003dc47c42148ef8ae12ea6bfa72706fb0cce7c7fe4761247bfbf4394f1b"
+    },
+    {
+      "id": "detva-inaugural-resolutions-2026",
+      "status": 200,
+      "sha256": "a976315f78a6cb5164b0f916bbc5e709335dc6e176f7c3b1bdc7b24c860df78c"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-2-6-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-2-6",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "detva-election-protocol-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-3-8-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-3-8",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "detva-election-protocol-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-4-7-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-4-7",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "detva-election-protocol-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-5-1-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-5-1",
+      "category": "previous_elections",
+      "receipts": [
+        "ten-cities-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "detva-election-protocol-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-5-9-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-5-9",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ],
+      "sourceIds": [
+        "detva-election-protocol-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-mariana-klimova-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-mariana-klimova",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2022-crossballot-history-results.json"
+      ],
+      "sourceIds": [
+        "detva-election-protocol-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-3-6-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-3-6",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "detva-election-protocol-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-4-3-2022-same-occupation-substitute",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-4-3",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "detva-election-protocol-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-1-1-detva-inaugural-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-1-1",
+      "category": "public_office",
+      "receipts": [
+        "detva-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "detva-inaugural-resolutions-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-region-council-4-4-detva-inaugural-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-region-council-4-4",
+      "category": "public_office",
+      "receipts": [
+        "detva-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "detva-inaugural-resolutions-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-mariana-klimova-detva-inaugural-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-mariana-klimova",
+      "category": "public_office",
+      "receipts": [
+        "detva-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "detva-inaugural-resolutions-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-2-7-detva-inaugural-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-2-7",
+      "category": "public_office",
+      "receipts": [
+        "detva-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "detva-inaugural-resolutions-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-3-3-detva-inaugural-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-3-3",
+      "category": "public_office",
+      "receipts": [
+        "detva-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "detva-inaugural-resolutions-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-3-6-detva-inaugural-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-3-6",
+      "category": "public_office",
+      "receipts": [
+        "detva-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "detva-inaugural-resolutions-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-3-7-detva-inaugural-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-3-7",
+      "category": "public_office",
+      "receipts": [
+        "detva-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "detva-inaugural-resolutions-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-3-10-detva-inaugural-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-3-10",
+      "category": "public_office",
+      "receipts": [
+        "detva-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "detva-inaugural-resolutions-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-4-2-detva-inaugural-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-4-2",
+      "category": "public_office",
+      "receipts": [
+        "detva-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "detva-inaugural-resolutions-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-4-7-detva-inaugural-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-4-7",
+      "category": "public_office",
+      "receipts": [
+        "detva-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "detva-inaugural-resolutions-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-4-8-detva-inaugural-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-4-8",
+      "category": "public_office",
+      "receipts": [
+        "detva-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "detva-inaugural-resolutions-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-4-12-detva-inaugural-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-4-12",
+      "category": "public_office",
+      "receipts": [
+        "detva-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "detva-inaugural-resolutions-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-4-15-detva-inaugural-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-4-15",
+      "category": "public_office",
+      "receipts": [
+        "detva-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "detva-inaugural-resolutions-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-veronika-kvietkova-detva-inaugural-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-veronika-kvietkova",
+      "category": "public_office",
+      "receipts": [
+        "detva-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "detva-inaugural-resolutions-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-jozef-pavlov-detva-inaugural-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-jozef-pavlov",
+      "category": "public_office",
+      "receipts": [
+        "detva-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "detva-inaugural-resolutions-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-5-12-detva-inaugural-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-5-12",
+      "category": "public_office",
+      "receipts": [
+        "detva-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "detva-inaugural-resolutions-2026",
+        "detva-2026-oath-attendance-by-district"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-mayor-0-7-detva-inaugural-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-mayor-0-7",
+      "category": "public_office",
+      "receipts": [
+        "detva-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "detva-inaugural-resolutions-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-branislav-baran-detva-inaugural-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-branislav-baran",
+      "category": "public_office",
+      "receipts": [
+        "detva-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "detva-inaugural-resolutions-2026"
+      ]
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/banskobystricky-kraj/2026/kandidat/branislav-baran/",
+    "/banskobystricky-kraj/2026/kandidat/imrich-guzmer/",
+    "/banskobystricky-kraj/2026/kandidat/jozef-pavlov/",
+    "/banskobystricky-kraj/2026/kandidat/veronika-kvietkova/",
+    "/detva/2026/kandidat/darina-labakova/",
+    "/detva/2026/kandidat/imrich-murin/",
+    "/detva/2026/kandidat/jan-durcov/",
+    "/detva/2026/kandidat/jan-sufliarsky/",
+    "/detva/2026/kandidat/jana-kuzarova/",
+    "/detva/2026/kandidat/jana-lalikova/",
+    "/detva/2026/kandidat/jozef-kulisiak-1/",
+    "/detva/2026/kandidat/jozef-strapko/",
+    "/detva/2026/kandidat/jozef-vybostok-1/",
+    "/detva/2026/kandidat/jozef-vybostok-2/",
+    "/detva/2026/kandidat/katarina-krekanova/",
+    "/detva/2026/kandidat/mariana-klimova/",
+    "/detva/2026/kandidat/michal-marunciak/",
+    "/detva/2026/kandidat/milan-durica/",
+    "/detva/2026/kandidat/richard-chamula/",
+    "/detva/2026/kandidat/slavomir-ciglan/",
+    "/detva/2026/kandidat/tomas-ostrihon/",
+    "/detva/2026/kandidat/vladimir-dado/",
+    "/detva/2026/kandidat/zuzana-muckova/"
+  ]
+}

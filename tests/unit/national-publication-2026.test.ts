@@ -73,6 +73,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['stropkov', 21],
     ['medzilaborce', 13],
     ['skalica', 15],
+    ['detva', 26],
   ]);
   for (const [city, claimCount] of cityUpdates) {
     const context = contexts.find((row) => row.citySlug === city)!;
