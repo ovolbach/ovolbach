@@ -1733,7 +1733,25 @@
       ]
     }
   ],
-  "claims": [],
+  "claims": [
+    {
+      "id": "draft-ksk-stare-mesto-mayor-0-2-local-oath-2026",
+      "candidateId": "draft-ksk-region-council-1-12",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Igor Holéczy zložil 23. novembra 2026 sľub starostu."
+      },
+      "sourceIds": [
+        "kosice-constituent-oaths-nov23-tasr-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-23"
+    }
+  ],
   "researchCoverage": [
     {
       "id": "coverage-draft-ksk-stare-mesto-mayor-0-1-basic",
@@ -2075,6 +2093,16 @@
         "finance-national-councillors-2026"
       ],
       "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "coverage-draft-ksk-stare-mesto-mayor-0-2-local-oath-2026",
+      "candidateId": "draft-ksk-region-council-1-12",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-constituent-oaths-nov23-tasr-2026"
+      ]
     }
   ]
 }
