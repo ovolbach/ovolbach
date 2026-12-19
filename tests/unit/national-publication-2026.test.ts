@@ -153,6 +153,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['bratislava-rusovce', 1],
     ['kosice-sebastovce', 1],
     ['kosice-krasna', 8],
+    ['kosice-lorincik', 1],
   ]);
   for (const [city, claimCount] of cityUpdates) {
     const context = contexts.find((row) => row.citySlug === city)!;
