@@ -1,0 +1,344 @@
+{
+  "citySlug": "kezmarok",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 62,
+  "method": "Schválené tvrdenia sú priradené k aktuálnym kandidátom podľa ID a kontrolované proti pôvodným dokladom o totožnosti. Nedostupné tabuľky boli nahradené iba dokladmi, ktoré podporujú zaznamenané tvrdenie.",
+  "receiptDigests": {
+    "kezmarok-inaugural-oaths-2026.json": "8465f4025c76aa025e13d6e9f6ec0e30a980f81d9d0c80150f9aff5485608834",
+    "national-2022-crossballot-history-results.json": "1f437400bb5b4d21dd321c08080dd60098c7c8fd74fc6998cd111f133d8ec841",
+    "national-2026-strict-2022-election-reconciliation.json": "c1176cf61bfe8be9a8857125f90fda0acd0b543c997ba63954c625f5d08b0573",
+    "three-cities-retired-candidates-2018-elections.json": "a8ae05307c599f5166a077d337c4d4cbb337ba217612534f73a0b3f8b97e739a"
+  },
+  "sources": [
+    {
+      "id": "kezmarok-history-2022-protocol",
+      "status": 200,
+      "sha256": "ed7a2c992317efc42c8e3feb70b0785b01fe8d08c39712a9fbb00b1976b7d872"
+    },
+    {
+      "id": "kezmarok-inaugural-oaths-2026",
+      "status": 200,
+      "sha256": "32098c1e72b7bfa2bb9d3035f20e9f1f22121c3e7cc52d7c181bde405ca68105"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-3-1-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-3-1",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "kezmarok-history-2022-protocol"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-3-12-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-3-12",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "three-cities-retired-candidates-2018-elections.json"
+      ],
+      "sourceIds": [
+        "kezmarok-history-2022-protocol"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-ondrej-jankura-local-council-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-ondrej-jankura",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2022-crossballot-history-results.json"
+      ],
+      "sourceIds": [
+        "kezmarok-history-2022-protocol"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-2-14-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-2-14",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "kezmarok-history-2022-protocol"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-2-18-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-2-18",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "kezmarok-history-2022-protocol"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-1-15-kezmarok-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-1-15",
+      "category": "public_office",
+      "receipts": [
+        "kezmarok-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "kezmarok-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-1-7-kezmarok-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-1-7",
+      "category": "public_office",
+      "receipts": [
+        "kezmarok-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "kezmarok-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-vladimir-skara-kezmarok-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-vladimir-skara",
+      "category": "public_office",
+      "receipts": [
+        "kezmarok-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "kezmarok-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-1-10-kezmarok-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-1-10",
+      "category": "public_office",
+      "receipts": [
+        "kezmarok-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "kezmarok-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-1-12-kezmarok-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-1-12",
+      "category": "public_office",
+      "receipts": [
+        "kezmarok-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "kezmarok-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-2-20-kezmarok-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-2-20",
+      "category": "public_office",
+      "receipts": [
+        "kezmarok-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "kezmarok-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-2-14-kezmarok-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-2-14",
+      "category": "public_office",
+      "receipts": [
+        "kezmarok-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "kezmarok-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-2-11-kezmarok-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-2-11",
+      "category": "public_office",
+      "receipts": [
+        "kezmarok-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "kezmarok-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-2-1-kezmarok-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-2-1",
+      "category": "public_office",
+      "receipts": [
+        "kezmarok-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "kezmarok-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-ondrej-jankura-kezmarok-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-ondrej-jankura",
+      "category": "public_office",
+      "receipts": [
+        "kezmarok-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "kezmarok-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-2-15-kezmarok-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-2-15",
+      "category": "public_office",
+      "receipts": [
+        "kezmarok-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "kezmarok-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-3-17-kezmarok-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-3-17",
+      "category": "public_office",
+      "receipts": [
+        "kezmarok-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "kezmarok-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-3-1-kezmarok-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-3-1",
+      "category": "public_office",
+      "receipts": [
+        "kezmarok-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "kezmarok-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-3-12-kezmarok-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-3-12",
+      "category": "public_office",
+      "receipts": [
+        "kezmarok-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "kezmarok-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-3-13-kezmarok-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-3-13",
+      "category": "public_office",
+      "receipts": [
+        "kezmarok-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "kezmarok-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-3-4-kezmarok-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-3-4",
+      "category": "public_office",
+      "receipts": [
+        "kezmarok-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "kezmarok-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-3-5-kezmarok-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-3-5",
+      "category": "public_office",
+      "receipts": [
+        "kezmarok-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "kezmarok-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-marek-hovanak-kezmarok-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-marek-hovanak",
+      "category": "public_office",
+      "receipts": [
+        "kezmarok-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "kezmarok-inaugural-oaths-2026"
+      ]
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-national-presovsky-kraj-kezmarok-jan-ferencak-declared-office-2025",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-kezmarok-jan-ferencak-regional-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-kezmarok-city-council-3-12-city-election-2018",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    }
+  ],
+  "profiles": [
+    "/kezmarok/2026/kandidat/andrej-zrelak-1/",
+    "/kezmarok/2026/kandidat/beata-oravcova/",
+    "/kezmarok/2026/kandidat/edmund-horansky-1/",
+    "/kezmarok/2026/kandidat/eleonora-levicka/",
+    "/kezmarok/2026/kandidat/jana-majorova-garstkova-1/",
+    "/kezmarok/2026/kandidat/jaroslav-bozon/",
+    "/kezmarok/2026/kandidat/jaroslav-maitner/",
+    "/kezmarok/2026/kandidat/katarina-siskova/",
+    "/kezmarok/2026/kandidat/lubomir-potok/",
+    "/kezmarok/2026/kandidat/luboslav-kovalsky/",
+    "/kezmarok/2026/kandidat/marek-hovanak/",
+    "/kezmarok/2026/kandidat/marta-sabolova/",
+    "/kezmarok/2026/kandidat/matej-gaborcik/",
+    "/kezmarok/2026/kandidat/michal-dluhy/",
+    "/kezmarok/2026/kandidat/milan-pavlik/",
+    "/kezmarok/2026/kandidat/ondrej-jankura/",
+    "/kezmarok/2026/kandidat/pavol-fejercak/",
+    "/kezmarok/2026/kandidat/roman-poruban/",
+    "/kezmarok/2026/kandidat/vladimir-skara/"
+  ]
+}
