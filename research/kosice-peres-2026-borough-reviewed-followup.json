@@ -1,0 +1,51 @@
+{
+  "citySlug": "kosice-peres",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie historických výsledkov a verejných funkcií. Každé tvrdenie má vlastný záznam o overení a oficiálne zdroje.",
+  "municipalCandidates": 13,
+  "receiptDigests": {
+    "kosice-peres-hodermarsky-2022-local-election-result.json": "1d7f3f660352a4636c0160ab4f615bbb99665e15c086aedd73eff146f2780fb4"
+  },
+  "claims": [
+    {
+      "id": "draft-ksk-peres-city-council-1-4-local-council-election-2022",
+      "candidateId": "draft-ksk-peres-city-council-1-4",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314",
+        "peres-hodermarsky-name-variants-register-2022"
+      ],
+      "reviewedEvidence": "Presný identifikátor nezávisle overený v pôvodnom zázname; úradný záznam v Obchodnom vestníku potvrdzuje obidve podoby mena. SHA-256 normalizovaného textu: fa818186abc763296625c7e519b066fcbea96568b2c072980811c0a765069408.",
+      "receipts": [
+        "kosice-peres-hodermarsky-2022-local-election-result.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "peres-hodermarsky-name-variants-register-2022",
+      "status": 200,
+      "reviewedEvidence": "SHA-256 normalizovaného textu z dvoch nezávislých čítaní: fa818186abc763296625c7e519b066fcbea96568b2c072980811c0a765069408."
+    },
+    {
+      "id": "statistics-2022-council-registration-wayback-20241201",
+      "status": 200,
+      "sha256": "2fc93023e5787de713da79acd8f74b21b7deab0f159d046e29b3db9903249bc2"
+    },
+    {
+      "id": "statistics-2022-council-results-wayback-20230314",
+      "status": 200,
+      "sha256": "b12fcaf8c3ce3aac36cb5adceb29ef6b74408e99841fb798ea090bc3145150a0"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/kosice-peres/2026/kandidat/jozef-hodermarsky/"
+  ]
+}
