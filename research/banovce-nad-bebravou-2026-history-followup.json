@@ -1,0 +1,199 @@
+{
+  "citySlug": "banovce-nad-bebravou",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 43,
+  "receiptDigests": {
+    "banovce-2022-election-overlay.json": "5dcaf846113c2567686e9f653b5225a118fcb9427c1726d43230af085d20662b",
+    "banovce-chovanec-2014-election-overlay.json": "d228b24b14edd371b69879a7c668a4e276c20c2aa0e0566017178d345c9573dd",
+    "banovce-more-2022-election-overlay.json": "46aabee005f9cbc61a664d9348f1b03660b4a1654e4002cafca7e8e3dc8d0e21",
+    "national-2022-single-substitute-results.json": "dca8b1989eeec43381665cd12744e94008a5099f7569ed56b6686ce862487232",
+    "national-2026-strict-2022-election-reconciliation.json": "c1176cf61bfe8be9a8857125f90fda0acd0b543c997ba63954c625f5d08b0573"
+  },
+  "claims": [
+    {
+      "id": "draft-banovce-gasparik-mayor-2022",
+      "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-mayor-0-2",
+      "category": "previous_elections",
+      "sourceIds": [
+        "banovce-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "banovce-2022-election-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-banovce-chovanec-mayor-2022",
+      "candidateId": "draft-national-trenciansky-kraj-banovce-marian-chovanec",
+      "category": "previous_elections",
+      "sourceIds": [
+        "banovce-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "banovce-2022-election-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-banovce-chovanec-council-2022",
+      "candidateId": "draft-national-trenciansky-kraj-banovce-marian-chovanec",
+      "category": "previous_elections",
+      "sourceIds": [
+        "banovce-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "banovce-2022-election-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-banovce-david-holy-mayor-2022",
+      "candidateId": "draft-national-trenciansky-kraj-banovce-david-holy",
+      "category": "previous_elections",
+      "sourceIds": [
+        "banovce-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "banovce-more-2022-election-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-banovce-david-holy-municipal_council-2022",
+      "candidateId": "draft-national-trenciansky-kraj-banovce-david-holy",
+      "category": "previous_elections",
+      "sourceIds": [
+        "banovce-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "banovce-more-2022-election-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-banovce-viliam-makovy-mayor-2022",
+      "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-3-9",
+      "category": "previous_elections",
+      "sourceIds": [
+        "banovce-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "banovce-more-2022-election-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-banovce-viliam-makovy-municipal_council-2022",
+      "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-3-9",
+      "category": "previous_elections",
+      "sourceIds": [
+        "banovce-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "banovce-more-2022-election-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-banovce-maria-hajsova-municipal_council-2022",
+      "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-1-2",
+      "category": "previous_elections",
+      "sourceIds": [
+        "banovce-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "banovce-more-2022-election-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-banovce-maria-petovska-municipal_council-2022",
+      "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-4-2",
+      "category": "previous_elections",
+      "sourceIds": [
+        "banovce-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "banovce-more-2022-election-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-banovce-chovanec-mayor-2014",
+      "candidateId": "draft-national-trenciansky-kraj-banovce-marian-chovanec",
+      "category": "previous_elections",
+      "sourceIds": [
+        "banovce-history-2014-municipal-review"
+      ],
+      "receipts": [
+        "banovce-chovanec-2014-election-overlay.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-3-5-local-council-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-3-5",
+      "category": "previous_elections",
+      "sourceIds": [
+        "banovce-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-2-8-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-2-8",
+      "category": "previous_elections",
+      "sourceIds": [
+        "banovce-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-3-1-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-3-1",
+      "category": "previous_elections",
+      "sourceIds": [
+        "banovce-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-3-12-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-3-12",
+      "category": "previous_elections",
+      "sourceIds": [
+        "banovce-history-2022-official-protocol"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "banovce-history-2014-municipal-review",
+      "status": 200,
+      "sha256": "b87f16eb0a3433994e5a309f01f45e67ee73f0a8582b7b232451a3988b4f4fe7"
+    },
+    {
+      "id": "banovce-history-2022-official-protocol",
+      "status": 200,
+      "sha256": "d5131e885069152dd877c4ebb002d66818373757b33105cf11be84774c92d86a"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/banovce-nad-bebravou/2026/kandidat/anna-struharova/",
+    "/banovce-nad-bebravou/2026/kandidat/david-holy/",
+    "/banovce-nad-bebravou/2026/kandidat/lucia-bielikova/",
+    "/banovce-nad-bebravou/2026/kandidat/maria-hajsova/",
+    "/banovce-nad-bebravou/2026/kandidat/maria-petovska/",
+    "/banovce-nad-bebravou/2026/kandidat/marian-chovanec/",
+    "/banovce-nad-bebravou/2026/kandidat/miroslav-koren/",
+    "/banovce-nad-bebravou/2026/kandidat/nada-ondrejkova/",
+    "/banovce-nad-bebravou/2026/kandidat/robert-gasparik/",
+    "/banovce-nad-bebravou/2026/kandidat/viliam-makovy/"
+  ]
+}
