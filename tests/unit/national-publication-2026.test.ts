@@ -134,6 +134,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['kosice-vysne-opatske', 1],
     ['bratislava-devin', 1],
     ['bratislava-dubravka', 1],
+    ['bratislava-zahorska-bystrica', 1],
   ]);
   for (const [city, claimCount] of cityUpdates) {
     const context = contexts.find((row) => row.citySlug === city)!;

@@ -475,7 +475,25 @@
       ]
     }
   ],
-  "claims": [],
+  "claims": [
+    {
+      "id": "draft-bsk-zahorska-bystrica-mayor-0-1-local-oath-2026",
+      "candidateId": "draft-bsk-bratislava-zahorskabystrica-jozef-krupa",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Jozef Krúpa zložil 18. novembra 2026 sľub starostu."
+      },
+      "sourceIds": [
+        "bratislava-zahorska-bystrica-oaths-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-18"
+    }
+  ],
   "researchCoverage": [
     {
       "id": "coverage-draft-bsk-zahorska-bystrica-city-council-1-1-basic",
