@@ -1,0 +1,424 @@
+{
+  "citySlug": "zvolen",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 101,
+  "receiptDigests": {
+    "national-2022-crossballot-history-results.json": "1f437400bb5b4d21dd321c08080dd60098c7c8fd74fc6998cd111f133d8ec841",
+    "national-2022-single-substitute-results.json": "dca8b1989eeec43381665cd12744e94008a5099f7569ed56b6686ce862487232",
+    "national-2026-strict-2022-election-reconciliation.json": "c1176cf61bfe8be9a8857125f90fda0acd0b543c997ba63954c625f5d08b0573",
+    "zvolen-two-2022-local-election-results.json": "17f2f5feee48f3f54217062a809d834b5b1d337eaea5191e0854d49c4b9ea730"
+  },
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-city-council-1-2-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-1-2",
+      "category": "previous_elections",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city",
+        "zvolen-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "zvolen-two-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-city-council-1-19-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-1-19",
+      "category": "previous_elections",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city",
+        "zvolen-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "zvolen-two-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-city-council-3-14-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-3-14",
+      "category": "previous_elections",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city",
+        "zvolen-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "zvolen-two-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-city-council-3-1-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-3-1",
+      "category": "previous_elections",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city",
+        "zvolen-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "zvolen-two-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-city-council-3-24-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-3-24",
+      "category": "previous_elections",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city",
+        "zvolen-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "zvolen-two-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-city-council-2-5-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-2-5",
+      "category": "previous_elections",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city",
+        "zvolen-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2022-single-substitute-results.json",
+        "zvolen-two-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-city-council-4-5-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-4-5",
+      "category": "previous_elections",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city",
+        "zvolen-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2022-single-substitute-results.json",
+        "zvolen-two-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-richard-miartus-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-richard-miartus",
+      "category": "previous_elections",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city",
+        "zvolen-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2022-crossballot-history-results.json",
+        "zvolen-two-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-city-council-1-9-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-1-9",
+      "category": "previous_elections",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city",
+        "zvolen-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "zvolen-two-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-city-council-2-9-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-2-9",
+      "category": "previous_elections",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city",
+        "zvolen-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-city-council-4-22-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-4-22",
+      "category": "previous_elections",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city",
+        "zvolen-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-city-council-3-23-2022-same-occupation-substitute",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-3-23",
+      "category": "previous_elections",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city",
+        "zvolen-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-city-council-2-29-2022-compatible-occupation-substitute",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-2-29",
+      "category": "previous_elections",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city",
+        "zvolen-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "zvolen-two-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-city-council-3-11-2022-compatible-occupation-substitute",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-3-11",
+      "category": "previous_elections",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city",
+        "zvolen-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "zvolen-two-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-city-council-3-26-2022-compatible-occupation-substitute",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-3-26",
+      "category": "previous_elections",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city",
+        "zvolen-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "zvolen-two-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-city-council-4-2-2022-compatible-occupation-substitute",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-4-2",
+      "category": "previous_elections",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city",
+        "zvolen-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "zvolen-two-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-city-council-2-22-2022-compatible-occupation-elected",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-2-22",
+      "category": "previous_elections",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city",
+        "zvolen-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "zvolen-two-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-jozef-jezik-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-jozef-jezik",
+      "category": "previous_elections",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city",
+        "zvolen-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "zvolen-two-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-city-council-3-22-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-3-22",
+      "category": "previous_elections",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city",
+        "zvolen-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "zvolen-two-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-city-council-1-17-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-1-17",
+      "category": "previous_elections",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city",
+        "zvolen-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "zvolen-two-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-city-council-2-25-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-2-25",
+      "category": "previous_elections",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city",
+        "zvolen-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "zvolen-two-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-jan-beljak-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-jan-beljak",
+      "category": "previous_elections",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city",
+        "zvolen-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "zvolen-two-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-city-council-1-23-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-1-23",
+      "category": "previous_elections",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city",
+        "zvolen-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "zvolen-two-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-matej-snopko-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-matej-snopko",
+      "category": "previous_elections",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city",
+        "zvolen-city-election-protocol-2022"
+      ],
+      "receipts": [
+        "zvolen-two-2022-local-election-results.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "zvolen-city-election-protocol-2022",
+      "status": 200,
+      "sha256": "0061eaccdde337a05f00226497d26ec29e33c6130baa02e7db6cc296e030a359"
+    },
+    {
+      "id": "zvolen-council-registration-2022-city",
+      "status": 200,
+      "sha256": "0c7bbfa0a6f7209c97ec0c0cfa08df9b9eb6bea3f467a9dcab708acfe82439da"
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-national-banskobystricky-kraj-zvolen-city-council-1-2-zvolen-meeting-2022-11-28",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-zvolen-city-council-1-19-zvolen-meeting-2026-04-27",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-zvolen-city-council-3-14-zvolen-meeting-2026-04-27",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-zvolen-city-council-3-1-zvolen-meeting-2026-04-27",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-zvolen-city-council-3-24-zvolen-meeting-2026-04-27",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-zvolen-city-council-1-9-zvolen-meeting-2026-04-27",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-zvolen-city-council-2-22-zvolen-meeting-2026-04-27",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-zvolen-jozef-jezik-zvolen-meeting-2022-11-28",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-zvolen-city-council-1-17-zvolen-meeting-2026-04-27",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-zvolen-city-council-2-25-zvolen-meeting-2022-11-28",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-zvolen-jan-beljak-zvolen-meeting-2026-04-27",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-zvolen-city-council-1-23-zvolen-meeting-2026-04-27",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-zvolen-matej-snopko-zvolen-meeting-2026-04-27",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    }
+  ],
+  "profiles": [
+    "/banskobystricky-kraj/2026/kandidat/jan-beljak/",
+    "/banskobystricky-kraj/2026/kandidat/matej-snopko/",
+    "/banskobystricky-kraj/2026/kandidat/richard-miartus/",
+    "/zvolen/2026/kandidat/adriana-zilova/",
+    "/zvolen/2026/kandidat/branislav-husar/",
+    "/zvolen/2026/kandidat/denisa-zachenska/",
+    "/zvolen/2026/kandidat/igor-sufliarsky/",
+    "/zvolen/2026/kandidat/jan-blazsek/",
+    "/zvolen/2026/kandidat/jan-gubco/",
+    "/zvolen/2026/kandidat/jan-jurny/",
+    "/zvolen/2026/kandidat/jozef-jezik/",
+    "/zvolen/2026/kandidat/lenka-vargovska/",
+    "/zvolen/2026/kandidat/lubomir-zdut-stastny/",
+    "/zvolen/2026/kandidat/matej-revay/",
+    "/zvolen/2026/kandidat/michal-hybsky/",
+    "/zvolen/2026/kandidat/milan-bansky/",
+    "/zvolen/2026/kandidat/miroslav-slizik/",
+    "/zvolen/2026/kandidat/rastislav-karczub/",
+    "/zvolen/2026/kandidat/robert-olsiak/",
+    "/zvolen/2026/kandidat/robert-orsag/",
+    "/zvolen/2026/kandidat/stefan-repko/",
+    "/zvolen/2026/kandidat/vladimir-bella/",
+    "/zvolen/2026/kandidat/vladislav-dratva/",
+    "/zvolen/2026/kandidat/zdenka-stankovicova/"
+  ]
+}
