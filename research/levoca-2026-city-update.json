@@ -1,0 +1,857 @@
+{
+  "citySlug": "levoca",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 46,
+  "method": "Schválené tvrdenia sú priradené k aktuálnym kandidátom podľa ID a kontrolované proti pôvodným dokladom o totožnosti. Nedostupné tabuľky boli nahradené iba dokladmi, ktoré podporujú zaznamenané tvrdenie.",
+  "receiptDigests": {
+    "levoca-2026-basic-coverage-reconciliation.json": "f54c1ca335a87188b0f32a70a36e858943d6bb6cf6411c15537e6e4d1fad0db1",
+    "levoca-inaugural-oaths-2026.json": "d68ca138fd654596c13f8aaa650c7d2ba9327d893fd8d6c585751d2f0ba64f29",
+    "levoca-surakova-2022-election-and-declaration-overlay.json": "5321ac9c50714196889e20f894540b85f42280ab9526b0543fc5907fdb18db96",
+    "levoca-turcianske-teplice-three-2018-elections.json": "b77444cd478d44fb80967f01735211a820ad0730de0b3a9d652ceb5b85b3c25e",
+    "national-2022-single-substitute-results.json": "dca8b1989eeec43381665cd12744e94008a5099f7569ed56b6686ce862487232",
+    "national-2026-six-people-2018-reconciliation.json": "01bab3cab51b99e1fe8dd9826f1d56f76f69a1455329ccd2f634c54c420192f1",
+    "national-2026-strict-2022-election-reconciliation.json": "c1176cf61bfe8be9a8857125f90fda0acd0b543c997ba63954c625f5d08b0573",
+    "presovsky-2026-regional-roster-reconciliation.json": "aa3d3aaffb42c08d22597c376284a2bdb0101d7a386c9265ef0babdf2ab47256",
+    "presovsky-kraj-linked-six-declarations-and-elections.json": "81fe8ebfcfef5307f7ad21f6e57376b74f07fc7347ac657b487edf42b9ef2fcf",
+    "psk-regional-oaths-for-joint-release.json": "7ab18bf777e8fb27d4e6542edebf59ef1b3b18ffda59b99ed44a5281e1c06dc0"
+  },
+  "sources": [
+    {
+      "id": "draft-psk-region-4-roster-2026",
+      "status": 200,
+      "sha256": "7c9d6147103a4ed32a0102f6c698ec8957fba7d1045798fc6aaee7515e89cce5"
+    },
+    {
+      "id": "levoca-city-2018-registered-candidates",
+      "status": 200,
+      "sha256": "fc5b9a803a433bd3fc0c52896a53ef056b53d85dbd886e59b55d6633c7e9fd4e"
+    },
+    {
+      "id": "levoca-city-election-results-2022",
+      "status": 200,
+      "sha256": "50615f25a29707ffe29f87bf23657032d5b300a0acaae2fabf5556abc835747f"
+    },
+    {
+      "id": "levoca-city-news-2018-candidates",
+      "status": 200,
+      "sha256": "206ca2a0ff1c3da26d8695c3f5493255dc63db4f98aa08709404c2fe6899bdde"
+    },
+    {
+      "id": "levoca-council-inaugural-minutes-2022",
+      "status": 200,
+      "sha256": "a0420519083bfde977b08ec793fcc70ef963b06a434f72ef21324b4ed2d6d40e"
+    },
+    {
+      "id": "levoca-council-roster-2026",
+      "status": 200,
+      "sha256": "f61c3f24b1c22706fe2b82c2469aee3dbb71402fa098ad6bcd0d5ddd0f934466"
+    },
+    {
+      "id": "levoca-inaugural-minutes",
+      "status": 200,
+      "sha256": "9a752b11ee4594c4b443924802263d5f0879ba99a3c4020df5772aadd62df09c"
+    },
+    {
+      "id": "levoca-inaugural-resolutions",
+      "status": 200,
+      "sha256": "a025ef4b73bef374325b45973519df4d1f281f71973a8451d8a40ea40ab500cb"
+    },
+    {
+      "id": "levoca-limka-election-results-2018",
+      "status": 200,
+      "sha256": "b4b7f47ec2961828d9c57f253af99ce92f499687f05c7293899d152394e97d0e"
+    },
+    {
+      "id": "levoca-mayor-roster-2026",
+      "status": 200,
+      "sha256": "f416fa63fecc99f9ee6adc300e3a197a4fa4554eee61e01df2c5d04d549aa1a0"
+    },
+    {
+      "id": "levoca-signed-commission-results-2022",
+      "status": 200,
+      "sha256": "621c9e753bfd7a425956f34c87133a0ae7fa0a4e62890768ade01b75f8acb6a3"
+    },
+    {
+      "id": "psk-declarations-2025",
+      "status": 200,
+      "sha256": "a17eb6e464c4ab43b81a95108af9432cee8fd3131e9a2e46c3ed3eb80a146398"
+    },
+    {
+      "id": "psk-inaugural-council-report-2026",
+      "status": 200,
+      "sha256": "4732e5b5212f69495ef7ecae99cee44a57d48c62046c1fe9df6763dba8efedfb"
+    },
+    {
+      "id": "psk-oath-meeting-material-2026",
+      "status": 200,
+      "sha256": "bf0f36b11e60336344b3d0e098180ed2346c312b8e9a0474fcf2bd5a8f071d8f"
+    },
+    {
+      "id": "psk-results-2022",
+      "status": 200,
+      "sha256": "401b979e712ccc6ccd06fd449a3bd8bde254658fdd0e448a261ec9b725870464"
+    },
+    {
+      "id": "psk-surakova-declaration-2024",
+      "status": 200,
+      "sha256": "747e2306a168aa9f19bbe953b985e9655e490923f07ef907210e838dc20d282c"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-levoca-jana-surakova-municipal-2022",
+      "candidateId": "draft-national-presovsky-kraj-levoca-jana-surakova",
+      "category": "previous_elections",
+      "receipts": [
+        "levoca-surakova-2022-election-and-declaration-overlay.json"
+      ],
+      "sourceIds": [
+        "levoca-city-election-results-2022",
+        "levoca-signed-commission-results-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022"
+      ]
+    },
+    {
+      "id": "draft-levoca-jana-surakova-regional-2022",
+      "candidateId": "draft-national-presovsky-kraj-levoca-jana-surakova",
+      "category": "previous_elections",
+      "receipts": [
+        "levoca-surakova-2022-election-and-declaration-overlay.json"
+      ],
+      "sourceIds": [
+        "psk-results-2022",
+        "draft-psk-region-4-roster-2026",
+        "psk-surakova-declaration-2024"
+      ],
+      "replacedSourceIds": [
+        "statistics-regional-candidates-2022",
+        "statistics-regional-results-2022"
+      ]
+    },
+    {
+      "id": "draft-levoca-jana-surakova-office-2024",
+      "candidateId": "draft-national-presovsky-kraj-levoca-jana-surakova",
+      "category": "public_office",
+      "receipts": [
+        "psk-regional-oaths-for-joint-release.json"
+      ],
+      "sourceIds": [
+        "psk-surakova-declaration-2024"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-mayor-0-1-strict-history-2022-mayor",
+      "candidateId": "draft-national-presovsky-kraj-levoca-mayor-0-1",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-mayor-candidates-2022",
+        "statistics-mayor-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-7-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-7",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-16-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-16",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-18-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-18",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-13-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-13",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-14-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-14",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-18-strict-history-2022-mayor",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-18",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-mayor-candidates-2022",
+        "statistics-mayor-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-mayor-0-1-history-2018-mayor",
+      "candidateId": "draft-national-presovsky-kraj-levoca-mayor-0-1",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-six-people-2018-reconciliation.json"
+      ],
+      "sourceIds": [
+        "levoca-city-news-2018-candidates",
+        "levoca-limka-election-results-2018"
+      ],
+      "replacedSourceIds": [
+        "statistics-mayor-votes-2018-xlsx"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-mayor-0-1-history-2018-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-mayor-0-1",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-six-people-2018-reconciliation.json"
+      ],
+      "sourceIds": [
+        "levoca-city-news-2018-candidates",
+        "levoca-limka-election-results-2018"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-elected-2018-xlsx"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-7-history-2018-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-7",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-six-people-2018-reconciliation.json"
+      ],
+      "sourceIds": [
+        "levoca-city-news-2018-candidates",
+        "levoca-limka-election-results-2018"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-elected-2018-xlsx"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-18-history-2018-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-18",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-six-people-2018-reconciliation.json"
+      ],
+      "sourceIds": [
+        "levoca-city-news-2018-candidates",
+        "levoca-limka-election-results-2018"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-elected-2018-xlsx"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-13-history-2018-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-13",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-six-people-2018-reconciliation.json"
+      ],
+      "sourceIds": [
+        "levoca-city-news-2018-candidates",
+        "levoca-limka-election-results-2018"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-elected-2018-xlsx"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-16-history-2018-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-16",
+      "category": "previous_elections",
+      "receipts": [
+        "levoca-turcianske-teplice-three-2018-elections.json"
+      ],
+      "sourceIds": [
+        "levoca-city-2018-registered-candidates",
+        "levoca-limka-election-results-2018"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-elected-2018-xlsx"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-14-history-2018-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-14",
+      "category": "previous_elections",
+      "receipts": [
+        "levoca-turcianske-teplice-three-2018-elections.json"
+      ],
+      "sourceIds": [
+        "levoca-city-2018-registered-candidates",
+        "levoca-limka-election-results-2018"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-elected-2018-xlsx"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-jana-surakova-declared-office-2025",
+      "candidateId": "draft-national-presovsky-kraj-levoca-jana-surakova",
+      "category": "public_office",
+      "receipts": [
+        "presovsky-kraj-linked-six-declarations-and-elections.json",
+        "psk-regional-oaths-for-joint-release.json"
+      ],
+      "sourceIds": [
+        "psk-declarations-2025"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-22-local-council-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-22",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ],
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-21-local-council-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-21",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ],
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-3-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-3",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-10-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-10",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-20-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-20",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-2-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-2",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-8-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-8",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-10-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-10",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-3-levoca-oath-2022",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-3",
+      "category": "public_office",
+      "receipts": [
+        "levoca-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "levoca-council-inaugural-minutes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-10-levoca-oath-2022",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-10",
+      "category": "public_office",
+      "receipts": [
+        "levoca-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "levoca-council-inaugural-minutes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-20-levoca-oath-2022",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-20",
+      "category": "public_office",
+      "receipts": [
+        "levoca-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "levoca-council-inaugural-minutes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-2-levoca-oath-2022",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-2",
+      "category": "public_office",
+      "receipts": [
+        "levoca-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "levoca-council-inaugural-minutes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-8-levoca-oath-2022",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-8",
+      "category": "public_office",
+      "receipts": [
+        "levoca-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "levoca-council-inaugural-minutes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-10-levoca-oath-2022",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-10",
+      "category": "public_office",
+      "receipts": [
+        "levoca-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "levoca-council-inaugural-minutes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-jana-surakova-psk-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-jana-surakova",
+      "category": "public_office",
+      "receipts": [
+        "presovsky-2026-regional-roster-reconciliation.json",
+        "psk-regional-oaths-for-joint-release.json"
+      ],
+      "sourceIds": [
+        "psk-oath-meeting-material-2026",
+        "psk-inaugural-council-report-2026",
+        "draft-psk-region-4-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-mayor-0-1-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-mayor-0-1",
+      "category": "public_office",
+      "receipts": [
+        "levoca-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-mayor-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-4-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-4",
+      "category": "public_office",
+      "receipts": [
+        "levoca-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-7-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-7",
+      "category": "public_office",
+      "receipts": [
+        "levoca-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-8-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-8",
+      "category": "public_office",
+      "receipts": [
+        "levoca-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-9-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-9",
+      "category": "public_office",
+      "receipts": [
+        "levoca-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-11-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-11",
+      "category": "public_office",
+      "receipts": [
+        "levoca-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-16-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-16",
+      "category": "public_office",
+      "receipts": [
+        "levoca-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-19-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-19",
+      "category": "public_office",
+      "receipts": [
+        "levoca-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-1-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-1",
+      "category": "public_office",
+      "receipts": [
+        "levoca-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-6-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-6",
+      "category": "public_office",
+      "receipts": [
+        "levoca-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-13-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-13",
+      "category": "public_office",
+      "receipts": [
+        "levoca-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-14-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-14",
+      "category": "public_office",
+      "receipts": [
+        "levoca-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-17-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-17",
+      "category": "public_office",
+      "receipts": [
+        "levoca-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-3-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-3",
+      "category": "public_office",
+      "receipts": [
+        "levoca-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-20-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-20",
+      "category": "public_office",
+      "receipts": [
+        "levoca-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-2-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-2",
+      "category": "public_office",
+      "receipts": [
+        "levoca-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-10-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-10",
+      "category": "public_office",
+      "receipts": [
+        "levoca-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-jana-surakova-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-jana-surakova",
+      "category": "public_office",
+      "receipts": [
+        "levoca-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-19-levoca-municipal-authorisation-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-19",
+      "category": "public_office",
+      "receipts": [
+        "levoca-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "levoca-inaugural-resolutions",
+        "levoca-inaugural-minutes"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-20-levoca-municipal-authorisation-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-20",
+      "category": "public_office",
+      "receipts": [
+        "levoca-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "levoca-inaugural-resolutions",
+        "levoca-inaugural-minutes"
+      ]
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/levoca/2026/kandidat/anna-kravecova/",
+    "/levoca/2026/kandidat/eva-chalupecka/",
+    "/levoca/2026/kandidat/ingrid-dzurnakova/",
+    "/levoca/2026/kandidat/jan-lorko/",
+    "/levoca/2026/kandidat/jana-surakova/",
+    "/levoca/2026/kandidat/jaroslav-kramarcik/",
+    "/levoca/2026/kandidat/lubomir-komara/",
+    "/levoca/2026/kandidat/lubomir-murin/",
+    "/levoca/2026/kandidat/lubomir-repasky/",
+    "/levoca/2026/kandidat/lydia-budzinakova/",
+    "/levoca/2026/kandidat/marek-cimbala/",
+    "/levoca/2026/kandidat/michal-kasper/",
+    "/levoca/2026/kandidat/miroslav-vilkovsky/",
+    "/levoca/2026/kandidat/pavol-kopanicak/",
+    "/levoca/2026/kandidat/pavol-papcun/",
+    "/levoca/2026/kandidat/pavol-scurka/",
+    "/levoca/2026/kandidat/radoslav-kellner/",
+    "/levoca/2026/kandidat/samuel-michal-hric/",
+    "/levoca/2026/kandidat/silvester-hradisky/",
+    "/levoca/2026/kandidat/stefan-placko/",
+    "/levoca/2026/kandidat/vaclav-trnka/",
+    "/levoca/2026/kandidat/vladimir-adamkovic/",
+    "/levoca/2026/kandidat/vladimir-babej/"
+  ]
+}

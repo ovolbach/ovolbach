@@ -969,6 +969,1490 @@
       ]
     }
   ],
-  "claims": [],
-  "researchCoverage": []
+  "claims": [
+    {
+      "id": "draft-levoca-jana-surakova-municipal-2022",
+      "candidateId": "draft-national-presovsky-kraj-levoca-jana-surakova",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Mestské voľby 2022"
+      },
+      "text": {
+        "sk": "V roku 2022 bola zvolená za poslankyňu mestského zastupiteľstva v Levoči so ziskom 803 hlasov."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "levoca-city-election-results-2022",
+        "levoca-signed-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-levoca-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-levoca-jana-surakova-regional-2022",
+      "candidateId": "draft-national-presovsky-kraj-levoca-jana-surakova",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Krajské voľby 2022"
+      },
+      "text": {
+        "sk": "V roku 2022 bola zvolená za poslankyňu Prešovského samosprávneho kraja vo volebnom obvode Levoča so ziskom 3 090 hlasov."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "psk-results-2022",
+        "draft-psk-region-4-roster-2026",
+        "psk-surakova-declaration-2024"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-psk-region-council-4",
+        "office": "regional_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-levoca-jana-surakova-office-2024",
+      "candidateId": "draft-national-presovsky-kraj-levoca-jana-surakova",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Verejné funkcie"
+      },
+      "text": {
+        "sk": "V oznámení za rok 2024 uviedla verejnú funkciu poslankyne Prešovského samosprávneho kraja a popri nej funkciu poslankyne mestského zastupiteľstva v Levoči."
+      },
+      "period": "2024",
+      "sourceIds": [
+        "psk-surakova-declaration-2024"
+      ],
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-jana-surakova-declared-office-2025",
+      "candidateId": "draft-national-presovsky-kraj-levoca-jana-surakova",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Verejná funkcia podľa oznámenia"
+      },
+      "text": {
+        "sk": "V oznámení za rok 2025 uviedla funkciu poslanca zastupiteľstva Prešovského samosprávneho kraja."
+      },
+      "period": "2025",
+      "sourceIds": [
+        "psk-declarations-2025"
+      ],
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-jana-surakova-psk-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-jana-surakova",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie poslaneckého sľubu"
+      },
+      "text": {
+        "sk": "Podklad na druhé zasadnutie Zastupiteľstva Prešovského samosprávneho kraja uvádza medzi poslancami, ktorí 9. novembra 2026 zložili sľub, aj meno Jana Suráková."
+      },
+      "period": "2026-11-09",
+      "sourceIds": [
+        "psk-oath-meeting-material-2026",
+        "psk-inaugural-council-report-2026",
+        "draft-psk-region-4-roster-2026"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-jana-surakova-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-jana-surakova",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslankyne"
+      },
+      "text": {
+        "sk": "Jana Suráková 12. novembra 2026 zložila sľub poslankyne Mestského zastupiteľstva v Levoči."
+      },
+      "period": "2026-11-12",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-mayor-0-1-strict-history-2022-mayor",
+      "candidateId": "draft-national-presovsky-kraj-levoca-mayor-0-1",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby primátora 2022"
+      },
+      "text": {
+        "sk": "Voľba primátora 2022, Levoča: 1823 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-levoca-mayor",
+        "office": "mayor",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-mayor-0-1-history-2018-mayor",
+      "candidateId": "draft-national-presovsky-kraj-levoca-mayor-0-1",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby primátora 2018"
+      },
+      "text": {
+        "sk": "Voľba primátora 2018, Levoča: 1958 hlasov; výsledok: zvolenie."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "levoca-city-news-2018-candidates",
+        "levoca-limka-election-results-2018"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2018-levoca-mayor",
+        "office": "mayor",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-mayor-0-1-history-2018-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-mayor-0-1",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2018"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2018, Levoča, obvod č. 1: 873 hlasov; výsledok: zvolenie."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "levoca-city-news-2018-candidates",
+        "levoca-limka-election-results-2018"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2018-levoca-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-7-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-7",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Levoča, obvod č. 1: 652 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-levoca-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-7-history-2018-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-7",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2018"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2018, Levoča, obvod č. 1: 793 hlasov; výsledok: zvolenie."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "levoca-city-news-2018-candidates",
+        "levoca-limka-election-results-2018"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2018-levoca-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-16-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-16",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Levoča, obvod č. 1: 716 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-levoca-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-16-history-2018-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-16",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2018"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2018, Levoča, obvod č. 1: 555 hlasov; výsledok: zvolenie."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "levoca-city-2018-registered-candidates",
+        "levoca-limka-election-results-2018"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2018-levoca-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-18-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-18",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Levoča, obvod č. 1: 845 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-levoca-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-18-strict-history-2022-mayor",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-18",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby primátora 2022"
+      },
+      "text": {
+        "sk": "Voľba primátora 2022, Levoča: 872 hlasov; výsledok: nezvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-levoca-mayor",
+        "office": "mayor",
+        "outcome": "not_elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-18-history-2018-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-18",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2018"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2018, Levoča, obvod č. 1: 693 hlasov; výsledok: zvolenie."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "levoca-city-news-2018-candidates",
+        "levoca-limka-election-results-2018"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2018-levoca-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-13-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-13",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Levoča, obvod č. 2: 640 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-levoca-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-13-history-2018-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-13",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2018"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2018, Levoča, obvod č. 2: 613 hlasov; výsledok: zvolenie."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "levoca-city-news-2018-candidates",
+        "levoca-limka-election-results-2018"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2018-levoca-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-14-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-14",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Levoča, obvod č. 2: 842 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-levoca-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-14-history-2018-municipal_council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-14",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2018"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2018, Levoča, obvod č. 2: 767 hlasov; výsledok: zvolenie."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "levoca-city-2018-registered-candidates",
+        "levoca-limka-election-results-2018"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2018-levoca-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-22-local-council-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-22",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Levoča, obvod č. 1: 379 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-levoca-2022",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-21-local-council-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-21",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Levoča, obvod č. 2: 559 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-levoca-2022",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-3-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-3",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Levoča, obvod č. 1: 693 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-levoca-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-10-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-10",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Levoča, obvod č. 1: 555 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-levoca-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-20-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-20",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Levoča, obvod č. 1: 1012 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-levoca-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-2-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-2",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Levoča, obvod č. 2: 560 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-levoca-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-8-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-8",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Levoča, obvod č. 2: 630 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-levoca-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-10-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-10",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Levoča, obvod č. 2: 677 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-levoca-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-3-levoca-oath-2022",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-3",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí Mestského zastupiteľstva v Levoči 28. novembra 2022 zložila poslanecký sľub."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "levoca-council-inaugural-minutes-2022"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-3-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-3",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslankyne"
+      },
+      "text": {
+        "sk": "Lýdia Budziňáková 12. novembra 2026 zložila sľub poslankyne Mestského zastupiteľstva v Levoči."
+      },
+      "period": "2026-11-12",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-10-levoca-oath-2022",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-10",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí Mestského zastupiteľstva v Levoči 28. novembra 2022 zložil poslanecký sľub."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "levoca-council-inaugural-minutes-2022"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-20-levoca-oath-2022",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-20",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí Mestského zastupiteľstva v Levoči 28. novembra 2022 zložil poslanecký sľub."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "levoca-council-inaugural-minutes-2022"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-20-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-20",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Ľubomír Repaský 12. novembra 2026 zložil sľub poslanca Mestského zastupiteľstva v Levoči."
+      },
+      "period": "2026-11-12",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-20-levoca-municipal-authorisation-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-20",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zvolávanie a vedenie zasadnutí"
+      },
+      "text": {
+        "sk": "Mestské zastupiteľstvo v Levoči 12. novembra 2026 poverilo Ľubomíra Repaského zvolávaním a vedením zasadnutí v prípadoch ustanovených zákonom."
+      },
+      "period": "2026-11-12",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "levoca-inaugural-resolutions",
+        "levoca-inaugural-minutes"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-2-levoca-oath-2022",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-2",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí Mestského zastupiteľstva v Levoči 28. novembra 2022 zložil poslanecký sľub."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "levoca-council-inaugural-minutes-2022"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-2-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-2",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Vladimír Babej 12. novembra 2026 zložil sľub poslanca Mestského zastupiteľstva v Levoči."
+      },
+      "period": "2026-11-12",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-8-levoca-oath-2022",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-8",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí Mestského zastupiteľstva v Levoči 28. novembra 2022 zložila poslanecký sľub."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "levoca-council-inaugural-minutes-2022"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-10-levoca-oath-2022",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-10",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Na ustanovujúcom zasadnutí Mestského zastupiteľstva v Levoči 28. novembra 2022 zložil poslanecký sľub."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "levoca-council-inaugural-minutes-2022"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-10-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-10",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Michal Kašper 12. novembra 2026 zložil sľub poslanca Mestského zastupiteľstva v Levoči."
+      },
+      "period": "2026-11-12",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-mayor-0-1-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-mayor-0-1",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub primátora"
+      },
+      "text": {
+        "sk": "Miroslav Vilkovský 12. novembra 2026 zložil sľub primátora Levoče."
+      },
+      "period": "2026-11-12",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-mayor-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-4-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-4",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Marek Cimbala 12. novembra 2026 zložil sľub poslanca Mestského zastupiteľstva v Levoči."
+      },
+      "period": "2026-11-12",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-7-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-7",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslankyne"
+      },
+      "text": {
+        "sk": "Ingrid Dzurňáková 12. novembra 2026 zložila sľub poslankyne Mestského zastupiteľstva v Levoči."
+      },
+      "period": "2026-11-12",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-8-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-8",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Silvester Hradiský 12. novembra 2026 zložil sľub poslanca Mestského zastupiteľstva v Levoči."
+      },
+      "period": "2026-11-12",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-9-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-9",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Radoslav Kellner 12. novembra 2026 zložil sľub poslanca Mestského zastupiteľstva v Levoči."
+      },
+      "period": "2026-11-12",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-11-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-11",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Pavol Kopaničák 12. novembra 2026 zložil sľub poslanca Mestského zastupiteľstva v Levoči."
+      },
+      "period": "2026-11-12",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-16-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-16",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Ján Lorko 12. novembra 2026 zložil sľub poslanca Mestského zastupiteľstva v Levoči."
+      },
+      "period": "2026-11-12",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-19-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-19",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Pavol Papcun 12. novembra 2026 zložil sľub poslanca Mestského zastupiteľstva v Levoči."
+      },
+      "period": "2026-11-12",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-19-levoca-municipal-authorisation-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-19",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zastupovanie primátora"
+      },
+      "text": {
+        "sk": "Primátor Levoče poveril Pavla Papcuna zastupovaním primátora od 13. novembra 2026 na celé funkčné obdobie v rozsahu písomného poverenia."
+      },
+      "period": "2026-11-13",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "levoca-inaugural-resolutions",
+        "levoca-inaugural-minutes"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-1-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-1",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Vladimír Adamkovič 12. novembra 2026 zložil sľub poslanca Mestského zastupiteľstva v Levoči."
+      },
+      "period": "2026-11-12",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-6-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-6",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Samuel Michal Hric 12. novembra 2026 zložil sľub poslanca Mestského zastupiteľstva v Levoči."
+      },
+      "period": "2026-11-12",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-13-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-13",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Jaroslav Kramarčík 12. novembra 2026 zložil sľub poslanca Mestského zastupiteľstva v Levoči."
+      },
+      "period": "2026-11-12",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-14-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-14",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslankyne"
+      },
+      "text": {
+        "sk": "Anna Kravecová 12. novembra 2026 zložila sľub poslankyne Mestského zastupiteľstva v Levoči."
+      },
+      "period": "2026-11-12",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-17-levoca-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-17",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Štefan Plačko 12. novembra 2026 zložil sľub poslanca Mestského zastupiteľstva v Levoči."
+      },
+      "period": "2026-11-12",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ]
+    }
+  ],
+  "researchCoverage": [
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-jana-surakova-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-levoca-jana-surakova",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "levoca-city-election-results-2022",
+        "levoca-signed-commission-results-2022",
+        "psk-results-2022",
+        "draft-psk-region-4-roster-2026",
+        "psk-surakova-declaration-2024"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-jana-surakova-public_office",
+      "candidateId": "draft-national-presovsky-kraj-levoca-jana-surakova",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "psk-surakova-declaration-2024",
+        "psk-declarations-2025",
+        "psk-oath-meeting-material-2026",
+        "psk-inaugural-council-report-2026",
+        "draft-psk-region-4-roster-2026",
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-mayor-0-1-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-levoca-mayor-0-1",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "levoca-signed-commission-results-2022",
+        "levoca-city-news-2018-candidates",
+        "levoca-limka-election-results-2018"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-1-7-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-7",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "levoca-signed-commission-results-2022",
+        "levoca-city-news-2018-candidates",
+        "levoca-limka-election-results-2018"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-1-16-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-16",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "levoca-signed-commission-results-2022",
+        "levoca-city-2018-registered-candidates",
+        "levoca-limka-election-results-2018"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-1-18-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-18",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "levoca-signed-commission-results-2022",
+        "levoca-city-news-2018-candidates",
+        "levoca-limka-election-results-2018"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-2-13-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-13",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "levoca-signed-commission-results-2022",
+        "levoca-city-news-2018-candidates",
+        "levoca-limka-election-results-2018"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-2-14-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-14",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "levoca-signed-commission-results-2022",
+        "levoca-city-2018-registered-candidates",
+        "levoca-limka-election-results-2018"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-1-22-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-22",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-2-21-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-21",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-1-3-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-3",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-1-10-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-10",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-1-20-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-20",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-2-2-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-2",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-2-8-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-8",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-2-10-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-10",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "levoca-signed-commission-results-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-1-3-public_office",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-3",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "levoca-council-inaugural-minutes-2022",
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-1-10-public_office",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-10",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "levoca-council-inaugural-minutes-2022"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-1-20-public_office",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-20",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "levoca-council-inaugural-minutes-2022",
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-2-2-public_office",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-2",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "levoca-council-inaugural-minutes-2022",
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-2-8-public_office",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-8",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "levoca-council-inaugural-minutes-2022"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-2-10-public_office",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-10",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "levoca-council-inaugural-minutes-2022",
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-mayor-0-1-public_office",
+      "candidateId": "draft-national-presovsky-kraj-levoca-mayor-0-1",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-mayor-roster-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-1-4-public_office",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-4",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-1-7-public_office",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-7",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-1-8-public_office",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-8",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-1-9-public_office",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-9",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-1-11-public_office",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-11",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-1-16-public_office",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-16",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-1-19-public_office",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-19",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-2-1-public_office",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-1",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-2-6-public_office",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-6",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-2-13-public_office",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-13",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-2-14-public_office",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-14",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-2-17-public_office",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-17",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "levoca-inaugural-minutes",
+        "levoca-inaugural-resolutions",
+        "levoca-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-13"
+    }
+  ]
 }

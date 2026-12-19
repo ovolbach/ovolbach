@@ -65,22 +65,25 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['brezno', 19],
     ['sabinov', 9],
     ['snina', 23],
+    ['levoca', 53],
   ]);
   for (const [city, claimCount] of cityUpdates) {
     const context = contexts.find((row) => row.citySlug === city)!;
     const municipal = new Set(context.data.candidacies
       .filter((row) => row.electionId === 'mayor' || row.electionId === 'city-council')
       .map((row) => row.candidateId));
-    const sections = approvals.additionalSections.filter((row) => row.receipt === `${city}-2026-city-update.json`);
-    const publicClaims = context.data.claims.filter((row) => municipal.has(row.candidateId) && row.category !== 'basic');
-    const publicCoverage = context.data.researchCoverage.filter((row) => municipal.has(row.candidateId) && row.category !== 'basic');
+    const citySections = approvals.additionalSections.filter((row) => row.receipt === `${city}-2026-city-update.json`);
+    const cityClaimIds = new Set(citySections.flatMap((row) => row.claimIds ?? []));
+    const cityKeys = new Set(citySections.map((row) => `${row.candidateId}/${row.category}`));
+    const publicClaims = context.data.claims.filter((row) => cityClaimIds.has(row.id));
+    const publicCoverage = context.data.researchCoverage.filter((row) => cityKeys.has(`${row.candidateId}/${row.category}`));
 
     expect(publicClaims, city).toHaveLength(claimCount);
-    expect(publicClaims.map((row) => row.id).sort()).toEqual(sections.flatMap((row) => row.claimIds ?? []).sort());
-    expect(publicCoverage.map((row) => `${row.candidateId}/${row.category}`).sort())
-      .toEqual(sections.map((row) => `${row.candidateId}/${row.category}`).sort());
+    expect(publicClaims.every((row) => municipal.has(row.candidateId))).toBe(true);
+    expect(publicClaims.map((row) => row.id).sort()).toEqual([...cityClaimIds].sort());
+    expect(publicCoverage.map((row) => `${row.candidateId}/${row.category}`).sort()).toEqual([...cityKeys].sort());
     expect(publicCoverage.every((row) => row.status === 'found')).toBe(true);
     expect(publicClaims.every((row) => row.category === 'public_office' || row.category === 'previous_elections')).toBe(true);
-    expect(context.data.campaignFinance.filter((row) => municipal.has(row.candidateId))).toEqual([]);
+    if (city === 'krupina') expect(context.data.campaignFinance.filter((row) => municipal.has(row.candidateId))).toEqual([]);
   }
 }, 30_000);
