@@ -427,7 +427,25 @@
       ]
     }
   ],
-  "claims": [],
+  "claims": [
+    {
+      "id": "draft-ksk-dzungla-mayor-0-2-local-oath-2026",
+      "candidateId": "draft-ksk-dzungla-mayor-0-2",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Adriana Šebeščáková Balogová zložila 19. novembra 2026 sľub starostky."
+      },
+      "sourceIds": [
+        "kosice-constituent-oaths-nov19-tasr-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-19"
+    }
+  ],
   "researchCoverage": [
     {
       "id": "coverage-draft-ksk-dzungla-mayor-0-1-basic",
@@ -560,6 +578,16 @@
         "finance-national-councillors-2026"
       ],
       "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "coverage-draft-ksk-dzungla-mayor-0-2-local-oath-2026",
+      "candidateId": "draft-ksk-dzungla-mayor-0-2",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-constituent-oaths-nov19-tasr-2026"
+      ]
     }
   ]
 }

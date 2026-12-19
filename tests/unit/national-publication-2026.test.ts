@@ -121,6 +121,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['senica', 18],
     ['banska-stiavnica', 1],
     ['kosice-barca', 1],
+    ['kosice-dzungla', 1],
   ]);
   for (const [city, claimCount] of cityUpdates) {
     const context = contexts.find((row) => row.citySlug === city)!;
