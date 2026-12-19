@@ -2636,6 +2636,55 @@
         "draft-national-banskobystricky-kraj-brezno-tomas-abel-brezno-oath-2026"
       ],
       "receipt": "brezno-2026-city-update.json"
+    },
+    {
+      "region": "presovsky-kraj",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-erik-radacovsky",
+      "category": "public_office",
+      "claimIds": [
+        "draft-national-presovsky-kraj-sabinov-erik-radacovsky-psk-inaugural-oath-2026"
+      ],
+      "receipt": "sabinov-2026-city-update.json"
+    },
+    {
+      "region": "presovsky-kraj",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-marek-hrabcak",
+      "category": "previous_elections",
+      "claimIds": [
+        "draft-sabinov-marek-hrabcak-mayor-2022",
+        "draft-sabinov-marek-hrabcak-regional_council-2022"
+      ],
+      "receipt": "sabinov-2026-city-update.json"
+    },
+    {
+      "region": "presovsky-kraj",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-marek-hrabcak",
+      "category": "public_office",
+      "claimIds": [
+        "draft-national-presovsky-kraj-sabinov-marek-hrabcak-declared-office-2025",
+        "draft-national-presovsky-kraj-sabinov-marek-hrabcak-psk-inaugural-oath-2026"
+      ],
+      "receipt": "sabinov-2026-city-update.json"
+    },
+    {
+      "region": "presovsky-kraj",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-michal-repasky",
+      "category": "previous_elections",
+      "claimIds": [
+        "draft-sabinov-michal-repasky-mayor-2022",
+        "draft-sabinov-michal-repasky-regional_council-2022"
+      ],
+      "receipt": "sabinov-2026-city-update.json"
+    },
+    {
+      "region": "presovsky-kraj",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-michal-repasky",
+      "category": "public_office",
+      "claimIds": [
+        "draft-national-presovsky-kraj-sabinov-michal-repasky-declared-office-2025",
+        "draft-national-presovsky-kraj-sabinov-michal-repasky-psk-inaugural-oath-2026"
+      ],
+      "receipt": "sabinov-2026-city-update.json"
     }
   ],
   "withheldBallotNumbers": [
@@ -2665,7 +2714,8 @@
     "poltar-2026-city-update.json": "37bae21e63090a25682175437da7ddcdbafde5ed791a35ffa0bbdf22d99f9817",
     "myjava-2026-city-update.json": "074eb27f8ff108a9b34c66cdaffe39f10801a9c11f4944255bfaab6fd85d2633",
     "turcianske-teplice-2026-city-update.json": "7ceaa0cdca426a2d6fc7b8a05020b2914ca9698fc52d09e583f68788b3fae9ea",
-    "brezno-2026-city-update.json": "36c7458b5a674e8a393546615f2d4a96988bf5eab9f3759d88d7ed4d9f3d4448"
+    "brezno-2026-city-update.json": "36c7458b5a674e8a393546615f2d4a96988bf5eab9f3759d88d7ed4d9f3d4448",
+    "sabinov-2026-city-update.json": "5685b15f224ab9ddcbf065d65cb130becba96f4f32a38a9d864d49426fd263ce"
   },
   "officialArchives": {
     "oso": "85f96834885989cf2baed6942618decbf51de80e90e4bb6bfd6883a5d11702e2",

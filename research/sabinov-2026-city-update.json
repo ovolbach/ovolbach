@@ -1,0 +1,259 @@
+{
+  "citySlug": "sabinov",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 37,
+  "method": "Schválené tvrdenia sú priradené k aktuálnym kandidátom podľa ID a kontrolované proti pôvodným dokladom o totožnosti. Nedostupné tabuľky boli nahradené iba dokladmi, ktoré podporujú zaznamenané tvrdenie.",
+  "receiptDigests": {
+    "presovsky-2026-regional-roster-reconciliation.json": "aa3d3aaffb42c08d22597c376284a2bdb0101d7a386c9265ef0babdf2ab47256",
+    "presovsky-kraj-linked-six-declarations-and-elections.json": "81fe8ebfcfef5307f7ad21f6e57376b74f07fc7347ac657b487edf42b9ef2fcf",
+    "psk-regional-oaths-for-joint-release.json": "7ab18bf777e8fb27d4e6542edebf59ef1b3b18ffda59b99ed44a5281e1c06dc0",
+    "sabinov-repasky-hrabcak-2022-election-overlay.json": "c359411de0f4f9f9d88a2a017d0a1530c6f39192ed54f93d4790734747b8b22a"
+  },
+  "sources": [
+    {
+      "id": "draft-psk-region-8-roster-2026",
+      "status": 200,
+      "sha256": "cbcf4613b977842b601fd5122037f52fab9389563e0a0f49be455a5a4f315d23"
+    },
+    {
+      "id": "psk-declarations-2025",
+      "status": 200,
+      "sha256": "a17eb6e464c4ab43b81a95108af9432cee8fd3131e9a2e46c3ed3eb80a146398"
+    },
+    {
+      "id": "psk-inaugural-council-report-2026",
+      "status": 200,
+      "sha256": "4732e5b5212f69495ef7ecae99cee44a57d48c62046c1fe9df6763dba8efedfb"
+    },
+    {
+      "id": "psk-oath-meeting-material-2026",
+      "status": 200,
+      "sha256": "bf0f36b11e60336344b3d0e098180ed2346c312b8e9a0474fcf2bd5a8f071d8f"
+    },
+    {
+      "id": "psk-results-2022",
+      "status": 200,
+      "sha256": "401b979e712ccc6ccd06fd449a3bd8bde254658fdd0e448a261ec9b725870464"
+    },
+    {
+      "id": "psk-sabinov-registered-candidates-2022",
+      "status": 200,
+      "sha256": "43e169b5f00e590769932a04c303beb2f353fbe2e97109323d3ffd5bbe6dad55"
+    },
+    {
+      "id": "sabinov-municipal-results-2022-tasr",
+      "status": 200,
+      "sha256": "3efe225c812cc34264335ebbd802991d6adc97d2b5492282c3f81e6e02320edd"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-sabinov-michal-repasky-mayor-2022",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-michal-repasky",
+      "category": "previous_elections",
+      "receipts": [
+        "sabinov-repasky-hrabcak-2022-election-overlay.json"
+      ],
+      "sourceIds": [
+        "sabinov-municipal-results-2022-tasr",
+        "psk-sabinov-registered-candidates-2022"
+      ],
+      "replacedSourceIds": [
+        "sabinov-city-results-2022",
+        "statistics-mayor-candidates-2022",
+        "statistics-mayor-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-sabinov-michal-repasky-regional_council-2022",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-michal-repasky",
+      "category": "previous_elections",
+      "receipts": [
+        "sabinov-repasky-hrabcak-2022-election-overlay.json"
+      ],
+      "sourceIds": [
+        "psk-results-2022",
+        "psk-sabinov-registered-candidates-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-regional-candidates-2022"
+      ]
+    },
+    {
+      "id": "draft-sabinov-marek-hrabcak-mayor-2022",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-marek-hrabcak",
+      "category": "previous_elections",
+      "receipts": [
+        "sabinov-repasky-hrabcak-2022-election-overlay.json"
+      ],
+      "sourceIds": [
+        "sabinov-municipal-results-2022-tasr",
+        "psk-sabinov-registered-candidates-2022"
+      ],
+      "replacedSourceIds": [
+        "sabinov-city-results-2022",
+        "statistics-mayor-candidates-2022",
+        "statistics-mayor-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-sabinov-marek-hrabcak-regional_council-2022",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-marek-hrabcak",
+      "category": "previous_elections",
+      "receipts": [
+        "sabinov-repasky-hrabcak-2022-election-overlay.json"
+      ],
+      "sourceIds": [
+        "psk-results-2022",
+        "psk-sabinov-registered-candidates-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-regional-candidates-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-sabinov-marek-hrabcak-declared-office-2025",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-marek-hrabcak",
+      "category": "public_office",
+      "receipts": [
+        "presovsky-kraj-linked-six-declarations-and-elections.json",
+        "psk-regional-oaths-for-joint-release.json"
+      ],
+      "sourceIds": [
+        "psk-declarations-2025"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-sabinov-michal-repasky-declared-office-2025",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-michal-repasky",
+      "category": "public_office",
+      "receipts": [
+        "presovsky-kraj-linked-six-declarations-and-elections.json",
+        "psk-regional-oaths-for-joint-release.json"
+      ],
+      "sourceIds": [
+        "psk-declarations-2025"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-sabinov-marek-hrabcak-psk-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-marek-hrabcak",
+      "category": "public_office",
+      "receipts": [
+        "presovsky-2026-regional-roster-reconciliation.json",
+        "psk-regional-oaths-for-joint-release.json"
+      ],
+      "sourceIds": [
+        "psk-oath-meeting-material-2026",
+        "psk-inaugural-council-report-2026",
+        "draft-psk-region-8-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-sabinov-erik-radacovsky-psk-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-erik-radacovsky",
+      "category": "public_office",
+      "receipts": [
+        "presovsky-2026-regional-roster-reconciliation.json",
+        "psk-regional-oaths-for-joint-release.json"
+      ],
+      "sourceIds": [
+        "psk-oath-meeting-material-2026",
+        "psk-inaugural-council-report-2026",
+        "draft-psk-region-8-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-sabinov-michal-repasky-psk-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-michal-repasky",
+      "category": "public_office",
+      "receipts": [
+        "presovsky-2026-regional-roster-reconciliation.json",
+        "psk-regional-oaths-for-joint-release.json"
+      ],
+      "sourceIds": [
+        "psk-oath-meeting-material-2026",
+        "psk-inaugural-council-report-2026",
+        "draft-psk-region-8-roster-2026"
+      ]
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-sabinov-marek-hrabcak-municipal_council-2022",
+      "category": "previous_elections",
+      "reason": "Nedostupný rozhodujúci oficiálny zdroj s hlasmi a výsledkom."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-sabinov-city-council-1-5-strict-history-2022-municipal_council",
+      "category": "previous_elections",
+      "reason": "Nedostupný rozhodujúci oficiálny zdroj s hlasmi a výsledkom."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-sabinov-city-council-1-6-strict-history-2022-municipal_council",
+      "category": "previous_elections",
+      "reason": "Nedostupný rozhodujúci oficiálny zdroj s hlasmi a výsledkom."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-sabinov-city-council-2-4-strict-history-2022-municipal_council",
+      "category": "previous_elections",
+      "reason": "Nedostupný rozhodujúci oficiálny zdroj s hlasmi a výsledkom."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-sabinov-city-council-2-6-strict-history-2022-municipal_council",
+      "category": "previous_elections",
+      "reason": "Nedostupný rozhodujúci oficiálny zdroj s hlasmi a výsledkom."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-sabinov-city-council-2-9-strict-history-2022-municipal_council",
+      "category": "previous_elections",
+      "reason": "Nedostupný rozhodujúci oficiálny zdroj s hlasmi a výsledkom."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-sabinov-city-council-3-7-strict-history-2022-municipal_council",
+      "category": "previous_elections",
+      "reason": "Nedostupný rozhodujúci oficiálny zdroj s hlasmi a výsledkom."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-sabinov-city-council-2-4-history-2018-municipal_council",
+      "category": "previous_elections",
+      "reason": "Nedostupný rozhodujúci oficiálny zdroj s hlasmi a výsledkom."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-sabinov-city-council-2-9-history-2018-municipal_council",
+      "category": "previous_elections",
+      "reason": "Nedostupný rozhodujúci oficiálny zdroj s hlasmi a výsledkom."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-sabinov-city-council-2-3-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Nedostupný rozhodujúci oficiálny zdroj s hlasmi a výsledkom."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-sabinov-city-council-1-3-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Nedostupný rozhodujúci oficiálny zdroj s hlasmi a výsledkom."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-sabinov-city-council-1-11-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Nedostupný rozhodujúci oficiálny zdroj s hlasmi a výsledkom."
+    },
+    {
+      "claimId": "draft-national-presovsky-kraj-sabinov-city-council-3-3-2022-same-occupation-substitute",
+      "category": "previous_elections",
+      "reason": "Nedostupný rozhodujúci oficiálny zdroj s hlasmi a výsledkom."
+    }
+  ],
+  "profiles": [
+    "/sabinov/2026/kandidat/erik-radacovsky/",
+    "/sabinov/2026/kandidat/marek-hrabcak/",
+    "/sabinov/2026/kandidat/michal-repasky/"
+  ]
+}

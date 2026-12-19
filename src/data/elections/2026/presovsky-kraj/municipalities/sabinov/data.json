@@ -898,6 +898,253 @@
       ]
     }
   ],
-  "claims": [],
-  "researchCoverage": []
+  "claims": [
+    {
+      "id": "draft-sabinov-michal-repasky-mayor-2022",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-michal-repasky",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby primátora 2022"
+      },
+      "text": {
+        "sk": "V roku 2022 bol zvolený za primátora mesta Sabinov so ziskom 2 897 hlasov."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "sabinov-municipal-results-2022-tasr",
+        "psk-sabinov-registered-candidates-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-sabinov-mayor",
+        "office": "mayor",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-sabinov-michal-repasky-regional_council-2022",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-michal-repasky",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Krajské voľby 2022"
+      },
+      "text": {
+        "sk": "V roku 2022 bol zvolený za poslanca Prešovského samosprávneho kraja vo volebnom obvode Sabinov so ziskom 6 637 hlasov."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "psk-results-2022",
+        "psk-sabinov-registered-candidates-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-psk-region-council-8",
+        "office": "regional_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-sabinov-marek-hrabcak-mayor-2022",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-marek-hrabcak",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby primátora 2022"
+      },
+      "text": {
+        "sk": "V roku 2022 kandidoval na primátora mesta Sabinov a nebol zvolený so ziskom 947 hlasov."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "sabinov-municipal-results-2022-tasr",
+        "psk-sabinov-registered-candidates-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-sabinov-mayor",
+        "office": "mayor",
+        "outcome": "not_elected"
+      }
+    },
+    {
+      "id": "draft-sabinov-marek-hrabcak-regional_council-2022",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-marek-hrabcak",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Krajské voľby 2022"
+      },
+      "text": {
+        "sk": "V roku 2022 bol zvolený za poslanca Prešovského samosprávneho kraja vo volebnom obvode Sabinov so ziskom 4 767 hlasov."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "psk-results-2022",
+        "psk-sabinov-registered-candidates-2022"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-psk-region-council-8",
+        "office": "regional_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-sabinov-marek-hrabcak-declared-office-2025",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-marek-hrabcak",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Verejná funkcia podľa oznámenia"
+      },
+      "text": {
+        "sk": "V oznámení za rok 2025 uviedol funkciu poslanca zastupiteľstva Prešovského samosprávneho kraja."
+      },
+      "period": "2025",
+      "sourceIds": [
+        "psk-declarations-2025"
+      ],
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-sabinov-marek-hrabcak-psk-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-marek-hrabcak",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie poslaneckého sľubu"
+      },
+      "text": {
+        "sk": "Podklad na druhé zasadnutie Zastupiteľstva Prešovského samosprávneho kraja uvádza medzi poslancami, ktorí 9. novembra 2026 zložili sľub, aj meno Marek Hrabčák."
+      },
+      "period": "2026-11-09",
+      "sourceIds": [
+        "psk-oath-meeting-material-2026",
+        "psk-inaugural-council-report-2026",
+        "draft-psk-region-8-roster-2026"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-sabinov-michal-repasky-declared-office-2025",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-michal-repasky",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Verejná funkcia podľa oznámenia"
+      },
+      "text": {
+        "sk": "V oznámení za rok 2025 uviedol funkciu poslanca zastupiteľstva Prešovského samosprávneho kraja."
+      },
+      "period": "2025",
+      "sourceIds": [
+        "psk-declarations-2025"
+      ],
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-sabinov-michal-repasky-psk-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-michal-repasky",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie poslaneckého sľubu"
+      },
+      "text": {
+        "sk": "Podklad na druhé zasadnutie Zastupiteľstva Prešovského samosprávneho kraja uvádza medzi poslancami, ktorí 9. novembra 2026 zložili sľub, aj meno Michal Repaský."
+      },
+      "period": "2026-11-09",
+      "sourceIds": [
+        "psk-oath-meeting-material-2026",
+        "psk-inaugural-council-report-2026",
+        "draft-psk-region-8-roster-2026"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-sabinov-erik-radacovsky-psk-inaugural-oath-2026",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-erik-radacovsky",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie poslaneckého sľubu"
+      },
+      "text": {
+        "sk": "Podklad na druhé zasadnutie Zastupiteľstva Prešovského samosprávneho kraja uvádza medzi poslancami, ktorí 9. novembra 2026 zložili sľub, aj meno Erik Radačovský."
+      },
+      "period": "2026-11-09",
+      "sourceIds": [
+        "psk-oath-meeting-material-2026",
+        "psk-inaugural-council-report-2026",
+        "draft-psk-region-8-roster-2026"
+      ],
+      "checkedAt": "2026-12-12"
+    }
+  ],
+  "researchCoverage": [
+    {
+      "id": "coverage-draft-national-presovsky-kraj-sabinov-michal-repasky-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-michal-repasky",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "sabinov-municipal-results-2022-tasr",
+        "psk-sabinov-registered-candidates-2022",
+        "psk-results-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-sabinov-marek-hrabcak-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-marek-hrabcak",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "sabinov-municipal-results-2022-tasr",
+        "psk-sabinov-registered-candidates-2022",
+        "psk-results-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-sabinov-marek-hrabcak-public_office",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-marek-hrabcak",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "psk-declarations-2025",
+        "psk-oath-meeting-material-2026",
+        "psk-inaugural-council-report-2026",
+        "draft-psk-region-8-roster-2026"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-sabinov-michal-repasky-public_office",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-michal-repasky",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "psk-declarations-2025",
+        "psk-oath-meeting-material-2026",
+        "psk-inaugural-council-report-2026",
+        "draft-psk-region-8-roster-2026"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-sabinov-erik-radacovsky-public_office",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-erik-radacovsky",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "psk-oath-meeting-material-2026",
+        "psk-inaugural-council-report-2026",
+        "draft-psk-region-8-roster-2026"
+      ],
+      "checkedAt": "2026-12-12"
+    }
+  ]
 }
