@@ -11287,6 +11287,24 @@
         "draft-ksk-stare-mesto-mayor-0-2-local-oath-2026"
       ],
       "receipt": "kosice-stare-mesto-2026-city-update.json"
+    },
+    {
+      "region": "kosicky-kraj",
+      "candidateId": "draft-ksk-city-council-1-13",
+      "category": "public_office",
+      "claimIds": [
+        "draft-ksk-sever-city-council-1-29-local-oath-2026"
+      ],
+      "receipt": "kosice-sever-2026-city-update.json"
+    },
+    {
+      "region": "kosicky-kraj",
+      "candidateId": "draft-ksk-kosice-sever-matej-kundrat",
+      "category": "public_office",
+      "claimIds": [
+        "draft-ksk-sever-mayor-0-2-local-oath-2026"
+      ],
+      "receipt": "kosice-sever-2026-city-update.json"
     }
   ],
   "withheldBallotNumbers": [
@@ -11383,7 +11401,8 @@
     "kosice-saca-2026-city-update.json": "23e35ddb96d5b3be8e0e10e009f4876ffbeca3da82c0695b8ecfcada912d5c07",
     "kosice-nad-jazerom-2026-city-update.json": "0454913165436982ca0667a656ed11ea6f83cb0805b58975a2dd963f8c5e5529",
     "kosice-tahanovce-2026-city-update.json": "db8b4ff2d591976dda2d1c2d1efd06e9b1cec6511c564de7a049fa9ddfb09f87",
-    "kosice-stare-mesto-2026-city-update.json": "2b5eb6eab92486a089cba984825c5de29dcd13ddbc6bb0a8b13067d05d4c5284"
+    "kosice-stare-mesto-2026-city-update.json": "2b5eb6eab92486a089cba984825c5de29dcd13ddbc6bb0a8b13067d05d4c5284",
+    "kosice-sever-2026-city-update.json": "d95988ed5c0c4ac78df2a4a28b08d035028df487a0c80e8e6b576b4992d04f2c"
   },
   "officialArchives": {
     "oso": "85f96834885989cf2baed6942618decbf51de80e90e4bb6bfd6883a5d11702e2",

@@ -1276,7 +1276,42 @@
       ]
     }
   ],
-  "claims": [],
+  "claims": [
+    {
+      "id": "draft-ksk-sever-mayor-0-2-local-oath-2026",
+      "candidateId": "draft-ksk-kosice-sever-matej-kundrat",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Matej Kundrát zložil 23. novembra 2026 sľub starostu."
+      },
+      "sourceIds": [
+        "kosice-constituent-oaths-nov23-tasr-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-23"
+    },
+    {
+      "id": "draft-ksk-sever-city-council-1-29-local-oath-2026",
+      "candidateId": "draft-ksk-city-council-1-13",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Martin Pavlov zložil 23. novembra 2026 sľub poslanca miestneho zastupiteľstva."
+      },
+      "sourceIds": [
+        "kosice-sever-constituent-resolutions-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-23"
+    }
+  ],
   "researchCoverage": [
     {
       "id": "coverage-draft-ksk-sever-city-council-1-1-basic",
@@ -1510,6 +1545,26 @@
         "finance-national-councillors-2026"
       ],
       "checkedAt": "2026-12-11"
+    },
+    {
+      "id": "coverage-draft-ksk-sever-mayor-0-2-local-oath-2026",
+      "candidateId": "draft-ksk-kosice-sever-matej-kundrat",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-constituent-oaths-nov23-tasr-2026"
+      ]
+    },
+    {
+      "id": "coverage-draft-ksk-sever-city-council-1-29-local-oath-2026",
+      "candidateId": "draft-ksk-city-council-1-13",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-sever-constituent-resolutions-2026"
+      ]
     }
   ]
 }
