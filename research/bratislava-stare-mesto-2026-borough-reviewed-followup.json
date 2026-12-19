@@ -1,0 +1,316 @@
+{
+  "citySlug": "bratislava-stare-mesto",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "method": "Doplnenie historických výsledkov a verejných funkcií. Každé tvrdenie má vlastný záznam o overení a oficiálne zdroje.",
+  "municipalCandidates": 73,
+  "receiptDigests": {
+    "bratislava-staremesto-two-2022-substitute-results.json": "21f2241c4693330ab53380c06834a4134dd82b0f16d0e08990e9f5bbdd8f4e24",
+    "national-2022-single-substitute-results.json": "dca8b1989eeec43381665cd12744e94008a5099f7569ed56b6686ce862487232",
+    "national-2026-strict-2022-election-reconciliation.json": "c1176cf61bfe8be9a8857125f90fda0acd0b543c997ba63954c625f5d08b0573"
+  },
+  "claims": [
+    {
+      "id": "draft-bsk-stare-mesto-city-council-2-5-local-council-election-2022",
+      "candidateId": "draft-bsk-stare-mesto-city-council-2-5",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "reviewedEvidence": "Predchádzajúca nezávislá kontrola presného identifikátora; zachované odkazy na totožnú oficiálnu registráciu a výsledok.",
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-stare-mesto-city-council-5-2-local-council-election-2022",
+      "candidateId": "draft-bsk-stare-mesto-city-council-5-2",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "reviewedEvidence": "Predchádzajúca nezávislá kontrola presného identifikátora; zachované odkazy na totožnú oficiálnu registráciu a výsledok.",
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-stare-mesto-city-council-6-3-public_office-staremesto-index-followup",
+      "candidateId": "draft-bsk-stare-mesto-city-council-6-3",
+      "category": "public_office",
+      "sourceIds": [
+        "bratislava-stare-mesto-council-voting-2023-02-07"
+      ],
+      "reviewedEvidence": "Hlasovanie č. 6, 7. februára 2023, obsahuje meno medzi hlasujúcimi poslancami. Nezávislá kontrola registrácií potvrdila meno, mestskú časť, povolanie a vekový posun.",
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-stare-mesto-city-council-3-5-office-vote-2023-followup",
+      "candidateId": "draft-bsk-stare-mesto-city-council-3-5",
+      "category": "public_office",
+      "sourceIds": [
+        "bratislava-stare-mesto-council-voting-2023-02-07"
+      ],
+      "reviewedEvidence": "Hlasovanie č. 6, 7. februára 2023, obsahuje meno medzi hlasujúcimi poslancami. Nezávislá kontrola registrácií potvrdila meno, mestskú časť, povolanie a vekový posun.",
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-stare-mesto-city-council-8-2-office-vote-2023-followup",
+      "candidateId": "draft-bsk-stare-mesto-city-council-8-2",
+      "category": "public_office",
+      "sourceIds": [
+        "bratislava-stare-mesto-council-voting-2023-02-07"
+      ],
+      "reviewedEvidence": "Hlasovanie č. 6, 7. februára 2023, obsahuje meno medzi hlasujúcimi poslancami. Nezávislá kontrola registrácií potvrdila meno, mestskú časť, povolanie a vekový posun.",
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-stare-mesto-city-council-8-5-office-vote-2023-followup",
+      "candidateId": "draft-bsk-stare-mesto-city-council-8-5",
+      "category": "public_office",
+      "sourceIds": [
+        "bratislava-stare-mesto-council-voting-2023-02-07"
+      ],
+      "reviewedEvidence": "Hlasovanie č. 6, 7. februára 2023, obsahuje meno medzi hlasujúcimi poslancami. Nezávislá kontrola registrácií potvrdila meno, mestskú časť, povolanie a vekový posun.",
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-stare-mesto-city-council-7-12-office-vote-2023-occupation-followup",
+      "candidateId": "draft-bsk-stare-mesto-city-council-7-12",
+      "category": "public_office",
+      "sourceIds": [
+        "bratislava-stare-mesto-council-voting-2023-02-07"
+      ],
+      "reviewedEvidence": "Hlasovanie č. 6, 7. februára 2023, obsahuje meno medzi hlasujúcimi poslancami. Nezávislá kontrola registrácií potvrdila meno, mestskú časť, povolanie a vekový posun.",
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-stare-mesto-city-council-5-8-office-vote-2023-occupation-followup",
+      "candidateId": "draft-bsk-stare-mesto-city-council-5-8",
+      "category": "public_office",
+      "sourceIds": [
+        "bratislava-stare-mesto-council-voting-2023-02-07"
+      ],
+      "reviewedEvidence": "Hlasovanie č. 6, 7. februára 2023, obsahuje meno medzi hlasujúcimi poslancami. Nezávislá kontrola registrácií potvrdila meno, mestskú časť, povolanie a vekový posun.",
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-stare-mesto-city-council-2-3-office-vote-2023-campaign-followup",
+      "candidateId": "draft-bsk-stare-mesto-city-council-2-3",
+      "category": "public_office",
+      "sourceIds": [
+        "bratislava-stare-mesto-council-voting-2023-02-07"
+      ],
+      "reviewedEvidence": "Hlasovanie č. 6, 7. februára 2023, obsahuje meno medzi hlasujúcimi poslancami. Nezávislá kontrola registrácií potvrdila meno, mestskú časť, povolanie a vekový posun.",
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-stare-mesto-city-council-4-2-office-vote-2023-campaign-followup",
+      "candidateId": "draft-bsk-stare-mesto-city-council-4-2",
+      "category": "public_office",
+      "sourceIds": [
+        "bratislava-stare-mesto-council-voting-2023-02-07"
+      ],
+      "reviewedEvidence": "Hlasovanie č. 6, 7. februára 2023, obsahuje meno medzi hlasujúcimi poslancami. Nezávislá kontrola registrácií potvrdila meno, mestskú časť, povolanie a vekový posun.",
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-stare-mesto-city-council-6-7-office-vote-2023-five-parts-followup",
+      "candidateId": "draft-bsk-stare-mesto-city-council-6-7",
+      "category": "public_office",
+      "sourceIds": [
+        "bratislava-stare-mesto-council-voting-2023-02-07"
+      ],
+      "reviewedEvidence": "Hlasovanie č. 6, 7. februára 2023, obsahuje meno medzi hlasujúcimi poslancami. Nezávislá kontrola registrácií potvrdila meno, mestskú časť, povolanie a vekový posun.",
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-stare-mesto-city-council-3-6-2022-compatible-occupation-substitute",
+      "candidateId": "draft-bsk-stare-mesto-city-council-3-6",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "reviewedEvidence": "Nová nezávislá kontrola pôvodných registrácií 2022 a 2026 a výsledkov 2022: jedinečné celé meno, rovnaká mestská časť, titul, vekový posun o štyri roky a zhodné alebo bližšie uvedené povolanie. Zverejnený je výlučne volebný obvod a výsledok z roku 2022.",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-stare-mesto-city-council-6-3-2022-compatible-occupation-elected",
+      "candidateId": "draft-bsk-stare-mesto-city-council-6-3",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "reviewedEvidence": "Nová nezávislá kontrola pôvodných registrácií 2022 a 2026 a výsledkov 2022: jedinečné celé meno, rovnaká mestská časť, titul, vekový posun o štyri roky a zhodné alebo bližšie uvedené povolanie. Zverejnený je výlučne volebný obvod a výsledok z roku 2022.",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-stare-mesto-city-council-3-5-elected-2022-followup",
+      "candidateId": "draft-bsk-stare-mesto-city-council-3-5",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "reviewedEvidence": "Nová nezávislá kontrola registrácií a výsledkov 2022 a registrácie 2026 potvrdila totožnosť a historický volebný obvod, počet hlasov a výsledok; súčasné volebné výsledky sa nepoužili.",
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-stare-mesto-city-council-8-2-elected-2022-followup",
+      "candidateId": "draft-bsk-stare-mesto-city-council-8-2",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "reviewedEvidence": "Nová nezávislá kontrola registrácií a výsledkov 2022 a registrácie 2026 potvrdila totožnosť a historický volebný obvod, počet hlasov a výsledok; súčasné volebné výsledky sa nepoužili.",
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-stare-mesto-city-council-8-5-elected-2022-followup",
+      "candidateId": "draft-bsk-stare-mesto-city-council-8-5",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "reviewedEvidence": "Nová nezávislá kontrola registrácií a výsledkov 2022 a registrácie 2026 potvrdila totožnosť a historický volebný obvod, počet hlasov a výsledok; súčasné volebné výsledky sa nepoužili.",
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-stare-mesto-city-council-7-12-elected-2022-occupation-followup",
+      "candidateId": "draft-bsk-stare-mesto-city-council-7-12",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "reviewedEvidence": "Nová nezávislá kontrola registrácií a výsledkov 2022 a registrácie 2026 potvrdila totožnosť a historický volebný obvod, počet hlasov a výsledok; súčasné volebné výsledky sa nepoužili.",
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-stare-mesto-city-council-5-8-elected-2022-occupation-followup",
+      "candidateId": "draft-bsk-stare-mesto-city-council-5-8",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "reviewedEvidence": "Nová nezávislá kontrola registrácií a výsledkov 2022 a registrácie 2026 potvrdila totožnosť a historický volebný obvod, počet hlasov a výsledok; súčasné volebné výsledky sa nepoužili.",
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-stare-mesto-city-council-2-3-elected-2022-campaign-followup",
+      "candidateId": "draft-bsk-stare-mesto-city-council-2-3",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "reviewedEvidence": "Nová nezávislá kontrola registrácií a výsledkov 2022 a registrácie 2026 potvrdila totožnosť a historický volebný obvod, počet hlasov a výsledok; súčasné volebné výsledky sa nepoužili.",
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-stare-mesto-city-council-4-2-elected-2022-campaign-followup",
+      "candidateId": "draft-bsk-stare-mesto-city-council-4-2",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "reviewedEvidence": "Nová nezávislá kontrola registrácií a výsledkov 2022 a registrácie 2026 potvrdila totožnosť a historický volebný obvod, počet hlasov a výsledok; súčasné volebné výsledky sa nepoužili.",
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-bsk-stare-mesto-city-council-6-7-elected-2022-five-parts-followup",
+      "candidateId": "draft-bsk-stare-mesto-city-council-6-7",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314",
+        "bratislava-stare-mesto-council-voting-2023-02-07"
+      ],
+      "reviewedEvidence": "Nová nezávislá kontrola registrácií a výsledkov 2022 a registrácie 2026 potvrdila totožnosť a historický volebný obvod, počet hlasov a výsledok; súčasné volebné výsledky sa nepoužili. Mestská zápisnica zo 7. februára 2023 a oficiálna stránka mestskej časti spájajú rovnaké meno, titul a mestskú časť; neuvádza sa povolanie.",
+      "receipts": [
+        "bratislava-staremesto-two-2022-substitute-results.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "bratislava-stare-mesto-council-voting-2023-02-07",
+      "status": 200,
+      "sha256": "d37dc2a4324e62a1fa505ca38e090e815f382248a99a8aa6597043aa5ad66bdf"
+    },
+    {
+      "id": "statistics-2022-council-registration-wayback-20241201",
+      "status": 200,
+      "sha256": "2fc93023e5787de713da79acd8f74b21b7deab0f159d046e29b3db9903249bc2"
+    },
+    {
+      "id": "statistics-2022-council-results-wayback-20230314",
+      "status": 200,
+      "sha256": "b12fcaf8c3ce3aac36cb5adceb29ef6b74408e99841fb798ea090bc3145150a0"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/bratislava-stare-mesto/2026/kandidat/andrej-jaros/",
+    "/bratislava-stare-mesto/2026/kandidat/barbora-hrichova/",
+    "/bratislava-stare-mesto/2026/kandidat/halka-lezovicova/",
+    "/bratislava-stare-mesto/2026/kandidat/ivan-butora/",
+    "/bratislava-stare-mesto/2026/kandidat/lukas-teren/",
+    "/bratislava-stare-mesto/2026/kandidat/martin-svec/",
+    "/bratislava-stare-mesto/2026/kandidat/matej-benuska/",
+    "/bratislava-stare-mesto/2026/kandidat/michal-sladek/",
+    "/bratislava-stare-mesto/2026/kandidat/milena-gaalova/",
+    "/bratislava-stare-mesto/2026/kandidat/renata-jozsova/",
+    "/bratislava-stare-mesto/2026/kandidat/tomas-gal/",
+    "/bratislava-stare-mesto/2026/kandidat/tomas-murgas/"
+  ]
+}
