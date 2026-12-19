@@ -1464,6 +1464,75 @@
       ],
       "checkedAt": "2026-12-19",
       "period": "2026-11-10"
+    },
+    {
+      "id": "draft-bsk-raca-city-council-1-33-local-council-election-2022",
+      "candidateId": "draft-bsk-raca-city-council-1-33",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Rača, obvod č. 1: 1252 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-raca-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-bsk-raca-city-council-1-7-local-council-election-2022",
+      "candidateId": "draft-bsk-raca-city-council-1-7",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Rača, obvod č. 1: 1179 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-raca-2022",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-bsk-raca-city-council-3-5-2022-compatible-occupation-elected",
+      "candidateId": "draft-bsk-raca-city-council-3-5",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Rača, obvod č. 3: 417 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-raca-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
     }
   ],
   "researchCoverage": [
@@ -1906,6 +1975,39 @@
       "sourceIds": [
         "bratislava-raca-inaugural-resolution-2026"
       ]
+    },
+    {
+      "id": "coverage-draft-bsk-raca-city-council-1-33-previous_elections",
+      "candidateId": "draft-bsk-raca-city-council-1-33",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-bsk-raca-city-council-1-7-previous_elections",
+      "candidateId": "draft-bsk-raca-city-council-1-7",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-bsk-raca-city-council-3-5-previous_elections",
+      "candidateId": "draft-bsk-raca-city-council-3-5",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19"
     }
   ]
 }
