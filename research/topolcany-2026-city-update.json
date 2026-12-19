@@ -1,0 +1,562 @@
+{
+  "citySlug": "topolcany",
+  "regionSlug": "nitriansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 71,
+  "method": "Schválené tvrdenia sú priradené k aktuálnym kandidátom podľa ID a kontrolované proti pôvodným dokladom o totožnosti. Nedostupné tabuľky boli nahradené iba dokladmi, ktoré podporujú zaznamenané tvrdenie.",
+  "receiptDigests": {
+    "national-2026-strict-2022-election-reconciliation.json": "c1176cf61bfe8be9a8857125f90fda0acd0b543c997ba63954c625f5d08b0573",
+    "national-nine-substitute-results-2022.json": "b3e8a2be1cd3c89acc32908915a0d83d2850ade9ee50803df22ce037aefa184a",
+    "national-three-council-extra-history-2022.json": "b322e82602c45ab9216b2c5ec6baeeffa0560f89ceca4e52f62e2f850a93803d",
+    "national-twelve-council-history-2022.json": "272a3ab4eef08477858a465cd0a26bc76ff5668817cd612c767bb7dcda8d4059",
+    "topolcany-committee-four-declarations-2025.json": "93338ff173ff3472939675f5bffe1fb6fbd4cf54cd67fcf4414a421d0acf0e78",
+    "topolcany-crossballot-basic-2026.json": "5af5de521985685817592ccf1ec0219bf1ee141041a1fc09392b36d564af345d",
+    "topolcany-four-history-office-2018.json": "cea37a33f4587fff14e98da7524f596f71ca2a367d5f38aeabec6e87a9fe2c32",
+    "topolcany-four-oaths-2018.json": "f48f733401008910c6ab23f5e8ec604c9c1c4561236e95b7f0715f40778cc89c",
+    "topolcany-six-declarations-2025.json": "2e109c0a3e8eedc913d7252bf252a004b3d4e584ee8562f01360ca22b46b8f24",
+    "topolcany-three-history-office-2018.json": "92fccdf40b8bc4efadcfc875e28a2be01689345df4290b7939cd6441d6442060"
+  },
+  "sources": [
+    {
+      "id": "topolcany-history-2018-protocol",
+      "status": 200,
+      "sha256": "dc3b94d4164b27a95adb133306823793ac6f499be403fabe8a2892aef5160828"
+    },
+    {
+      "id": "topolcany-history-2022-postoj",
+      "status": 200,
+      "sha256": "769b0f3f37b80d7eebab10a70d0c0aa0b876abe806ac602afd40cadebc67cb97"
+    },
+    {
+      "id": "topolcany-history-2022-roster",
+      "status": 200,
+      "sha256": "45e61c28079974f0e18ae03add239976de3e5d1d255e3bb2d8d4ff1b0cdac914"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-topolcany-zeliska-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-topolcany-city-council-1-18",
+      "category": "previous_elections",
+      "receipts": [
+        "topolcany-committee-four-declarations-2025.json",
+        "topolcany-crossballot-basic-2026.json"
+      ],
+      "sourceIds": [
+        "topolcany-history-2022-roster",
+        "topolcany-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-topolcany-city-council-1-16-office-history-2022",
+      "candidateId": "draft-national-nitriansky-kraj-topolcany-city-council-1-16",
+      "category": "previous_elections",
+      "receipts": [
+        "national-twelve-council-history-2022.json",
+        "topolcany-committee-four-declarations-2025.json"
+      ],
+      "sourceIds": [
+        "topolcany-history-2022-roster",
+        "topolcany-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022",
+        "statistics-2026-history-topolcany-council"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-topolcany-city-council-3-9-office-history-2022",
+      "candidateId": "draft-national-nitriansky-kraj-topolcany-city-council-3-9",
+      "category": "previous_elections",
+      "receipts": [
+        "national-twelve-council-history-2022.json",
+        "topolcany-four-oaths-2018.json",
+        "topolcany-six-declarations-2025.json"
+      ],
+      "sourceIds": [
+        "topolcany-history-2022-roster",
+        "topolcany-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022",
+        "statistics-2026-history-topolcany-council"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-topolcany-city-council-3-15-office-history-2022",
+      "candidateId": "draft-national-nitriansky-kraj-topolcany-city-council-3-15",
+      "category": "previous_elections",
+      "receipts": [
+        "national-twelve-council-history-2022.json",
+        "topolcany-committee-four-declarations-2025.json"
+      ],
+      "sourceIds": [
+        "topolcany-history-2022-roster",
+        "topolcany-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022",
+        "statistics-2026-history-topolcany-council"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-topolcany-city-council-4-3-office-history-2022",
+      "candidateId": "draft-national-nitriansky-kraj-topolcany-city-council-4-3",
+      "category": "previous_elections",
+      "receipts": [
+        "national-twelve-council-history-2022.json",
+        "topolcany-committee-four-declarations-2025.json"
+      ],
+      "sourceIds": [
+        "topolcany-history-2022-roster",
+        "topolcany-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022",
+        "statistics-2026-history-topolcany-council"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-topolcany-city-council-4-12-office-history-2022",
+      "candidateId": "draft-national-nitriansky-kraj-topolcany-city-council-4-12",
+      "category": "previous_elections",
+      "receipts": [
+        "national-twelve-council-history-2022.json",
+        "topolcany-four-oaths-2018.json",
+        "topolcany-six-declarations-2025.json"
+      ],
+      "sourceIds": [
+        "topolcany-history-2022-roster",
+        "topolcany-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022",
+        "statistics-2026-history-topolcany-council"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-topolcany-city-council-1-15-office-history-2022",
+      "candidateId": "draft-national-nitriansky-kraj-topolcany-city-council-1-15",
+      "category": "previous_elections",
+      "receipts": [
+        "national-three-council-extra-history-2022.json",
+        "topolcany-four-oaths-2018.json",
+        "topolcany-six-declarations-2025.json"
+      ],
+      "sourceIds": [
+        "topolcany-history-2022-roster",
+        "topolcany-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022",
+        "statistics-2026-history-topolcany-council"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-topolcany-city-council-2-13-office-history-2022",
+      "candidateId": "draft-national-nitriansky-kraj-topolcany-city-council-2-13",
+      "category": "previous_elections",
+      "receipts": [
+        "national-three-council-extra-history-2022.json",
+        "topolcany-four-oaths-2018.json",
+        "topolcany-six-declarations-2025.json"
+      ],
+      "sourceIds": [
+        "topolcany-history-2022-roster",
+        "topolcany-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022",
+        "statistics-2026-history-topolcany-council"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-region-council-7-18-city-election-2018",
+      "candidateId": "draft-national-nitriansky-kraj-region-council-7-18",
+      "category": "previous_elections",
+      "receipts": [
+        "topolcany-three-history-office-2018.json"
+      ],
+      "sourceIds": [
+        "topolcany-history-2018-protocol"
+      ],
+      "replacedSourceIds": [
+        "topolcany-council-inaugural-minutes-2018",
+        "topolcany-candidates-2018-webnoviny",
+        "topolcany-council-registration-2022",
+        "topolcany-2026-county-registration-praznovce"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-region-council-7-27-city-election-2018",
+      "candidateId": "draft-national-nitriansky-kraj-region-council-7-27",
+      "category": "previous_elections",
+      "receipts": [
+        "topolcany-three-history-office-2018.json"
+      ],
+      "sourceIds": [
+        "topolcany-history-2018-protocol"
+      ],
+      "replacedSourceIds": [
+        "topolcany-council-inaugural-minutes-2018",
+        "topolcany-candidates-2018-webnoviny",
+        "topolcany-council-registration-2022",
+        "topolcany-2026-county-registration-praznovce"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-region-council-7-4-city-election-2018",
+      "candidateId": "draft-national-nitriansky-kraj-region-council-7-4",
+      "category": "previous_elections",
+      "receipts": [
+        "topolcany-three-history-office-2018.json"
+      ],
+      "sourceIds": [
+        "topolcany-history-2018-protocol"
+      ],
+      "replacedSourceIds": [
+        "topolcany-council-inaugural-minutes-2018",
+        "topolcany-candidates-2018-webnoviny",
+        "topolcany-council-registration-2022",
+        "topolcany-2026-county-registration-praznovce"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-region-council-7-6-city-election-2018",
+      "candidateId": "draft-national-nitriansky-kraj-region-council-7-6",
+      "category": "previous_elections",
+      "receipts": [
+        "topolcany-four-history-office-2018.json"
+      ],
+      "sourceIds": [
+        "topolcany-history-2018-protocol"
+      ],
+      "replacedSourceIds": [
+        "topolcany-council-inaugural-minutes-2018",
+        "topolcany-candidates-2018-webnoviny",
+        "statistics-2026-municipal-registration-archive",
+        "topolcany-city-commission-results-2026",
+        "topolcany-2026-county-registration-praznovce"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-region-council-7-20-city-election-2018",
+      "candidateId": "draft-national-nitriansky-kraj-region-council-7-20",
+      "category": "previous_elections",
+      "receipts": [
+        "topolcany-four-history-office-2018.json",
+        "topolcany-six-declarations-2025.json"
+      ],
+      "sourceIds": [
+        "topolcany-history-2018-protocol"
+      ],
+      "replacedSourceIds": [
+        "topolcany-council-inaugural-minutes-2018",
+        "topolcany-candidates-2018-webnoviny",
+        "topolcany-council-registration-2022",
+        "statistics-2026-municipal-registration-archive",
+        "topolcany-city-commission-results-2026",
+        "topolcany-2026-county-registration-praznovce"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-topolcany-city-council-2-2-city-election-2018",
+      "candidateId": "draft-national-nitriansky-kraj-topolcany-city-council-2-2",
+      "category": "previous_elections",
+      "receipts": [
+        "topolcany-four-history-office-2018.json"
+      ],
+      "sourceIds": [
+        "topolcany-history-2018-protocol"
+      ],
+      "replacedSourceIds": [
+        "topolcany-council-inaugural-minutes-2018",
+        "topolcany-candidates-2018-webnoviny",
+        "topolcany-council-registration-2022",
+        "statistics-2026-municipal-registration-archive",
+        "topolcany-city-commission-results-2026"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-topolcany-city-council-2-8-city-election-2018",
+      "candidateId": "draft-national-nitriansky-kraj-topolcany-city-council-2-8",
+      "category": "previous_elections",
+      "receipts": [
+        "topolcany-four-history-office-2018.json",
+        "topolcany-six-declarations-2025.json"
+      ],
+      "sourceIds": [
+        "topolcany-history-2018-protocol"
+      ],
+      "replacedSourceIds": [
+        "topolcany-council-inaugural-minutes-2018",
+        "topolcany-candidates-2018-webnoviny",
+        "topolcany-council-registration-2022",
+        "statistics-2026-municipal-registration-archive",
+        "topolcany-city-commission-results-2026"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-topolcany-city-council-1-9-substitute-history-2022",
+      "candidateId": "draft-national-nitriansky-kraj-topolcany-city-council-1-9",
+      "category": "previous_elections",
+      "receipts": [
+        "national-nine-substitute-results-2022.json"
+      ],
+      "sourceIds": [
+        "topolcany-history-2022-roster",
+        "topolcany-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314",
+        "statistics-2026-municipal-registration-archive"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-topolcany-city-council-2-1-substitute-history-2022",
+      "candidateId": "draft-national-nitriansky-kraj-topolcany-city-council-2-1",
+      "category": "previous_elections",
+      "receipts": [
+        "national-nine-substitute-results-2022.json"
+      ],
+      "sourceIds": [
+        "topolcany-history-2022-roster",
+        "topolcany-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314",
+        "statistics-2026-municipal-registration-archive"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-topolcany-city-council-3-1-substitute-history-2022",
+      "candidateId": "draft-national-nitriansky-kraj-topolcany-city-council-3-1",
+      "category": "previous_elections",
+      "receipts": [
+        "national-nine-substitute-results-2022.json"
+      ],
+      "sourceIds": [
+        "topolcany-history-2022-roster",
+        "topolcany-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314",
+        "statistics-2026-municipal-registration-archive"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-topolcany-city-council-3-13-substitute-history-2022",
+      "candidateId": "draft-national-nitriansky-kraj-topolcany-city-council-3-13",
+      "category": "previous_elections",
+      "receipts": [
+        "national-nine-substitute-results-2022.json"
+      ],
+      "sourceIds": [
+        "topolcany-history-2022-roster",
+        "topolcany-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314",
+        "statistics-2026-municipal-registration-archive"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-topolcany-city-council-4-8-substitute-history-2022",
+      "candidateId": "draft-national-nitriansky-kraj-topolcany-city-council-4-8",
+      "category": "previous_elections",
+      "receipts": [
+        "national-nine-substitute-results-2022.json"
+      ],
+      "sourceIds": [
+        "topolcany-history-2022-roster",
+        "topolcany-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314",
+        "statistics-2026-municipal-registration-archive"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-region-council-7-28-changed-nomination-history-2022",
+      "candidateId": "draft-national-nitriansky-kraj-region-council-7-28",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "topolcany-history-2022-roster",
+        "topolcany-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-topolcany-gieciova-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-topolcany-gieciova-office-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-topolcany-zeliska-deputy-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-region-council-7-18-oath-2018",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-region-council-7-27-oath-2018",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-region-council-7-4-oath-2018",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-region-council-7-6-oath-2018",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-region-council-7-20-oath-2018",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-topolcany-city-council-2-2-oath-2018",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-topolcany-city-council-2-8-oath-2018",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-topolcany-city-council-1-15-oath-2018",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-topolcany-city-council-2-13-oath-2018",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-topolcany-city-council-3-9-oath-2018",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-topolcany-city-council-4-12-oath-2018",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-topolcany-city-council-3-15-city-committee-listing-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-topolcany-city-council-1-16-city-committee-listing-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-topolcany-city-council-4-3-city-committee-listing-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-topolcany-jozef-hudec-city-committee-listing-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-topolcany-city-council-2-14-city-committee-listing-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-topolcany-city-council-2-15-city-committee-listing-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-topolcany-city-council-3-3-city-committee-listing-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-region-council-7-41-city-committee-listing-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-topolcany-city-council-4-4-city-committee-listing-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-topolcany-city-council-5-1-city-committee-listing-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    }
+  ],
+  "profiles": [
+    "/nitriansky-kraj/2026/kandidat/julius-krajcik/",
+    "/nitriansky-kraj/2026/kandidat/juraj-zeliska/",
+    "/nitriansky-kraj/2026/kandidat/marian-lovicka/",
+    "/nitriansky-kraj/2026/kandidat/marta-barborikova/",
+    "/nitriansky-kraj/2026/kandidat/martin-bucko/",
+    "/nitriansky-kraj/2026/kandidat/roman-goca/",
+    "/nitriansky-kraj/2026/kandidat/stefan-grach/",
+    "/topolcany/2026/kandidat/andrej-sitar/",
+    "/topolcany/2026/kandidat/ida-valachova/",
+    "/topolcany/2026/kandidat/jan-legen/",
+    "/topolcany/2026/kandidat/janka-krahulikova/",
+    "/topolcany/2026/kandidat/jozef-kotleba/",
+    "/topolcany/2026/kandidat/juraj-orsula/",
+    "/topolcany/2026/kandidat/ladislav-bartakovic/",
+    "/topolcany/2026/kandidat/ludovit-tetak/",
+    "/topolcany/2026/kandidat/lukas-vencl/",
+    "/topolcany/2026/kandidat/maria-halakova/",
+    "/topolcany/2026/kandidat/martin-benko/",
+    "/topolcany/2026/kandidat/michal-bohat/",
+    "/topolcany/2026/kandidat/pavol-adamkovic/",
+    "/topolcany/2026/kandidat/peter-schwarz/"
+  ]
+}
