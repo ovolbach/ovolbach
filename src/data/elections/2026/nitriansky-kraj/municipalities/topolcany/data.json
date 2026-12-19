@@ -1967,6 +1967,29 @@
         "office": "municipal_council",
         "outcome": "substitute"
       }
+    },
+    {
+      "id": "draft-topolcany-gieciova-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-topolcany-mayor-0-2",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Mestské voľby 2022"
+      },
+      "text": {
+        "sk": "Vo voľbách primátora mesta Topoľčany v roku 2022 získala 4892 hlasov a bola zvolená."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "topolcany-mayor-roster-2022",
+        "statistics-2022-mayoral-results-wayback-20250329"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-topolcany-mayor",
+        "office": "mayor",
+        "outcome": "elected"
+      }
     }
   ],
   "researchCoverage": [
@@ -2191,6 +2214,17 @@
       "sourceIds": [
         "topolcany-history-2022-roster",
         "topolcany-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-topolcany-mayor-0-2-previous_elections",
+      "candidateId": "draft-national-nitriansky-kraj-topolcany-mayor-0-2",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "topolcany-mayor-roster-2022",
+        "statistics-2022-mayoral-results-wayback-20250329"
       ],
       "checkedAt": "2026-12-19"
     }

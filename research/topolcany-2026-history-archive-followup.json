@@ -1,0 +1,156 @@
+{
+  "citySlug": "topolcany",
+  "regionSlug": "nitriansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 71,
+  "receiptDigests": {},
+  "claims": [
+    {
+      "id": "draft-topolcany-gieciova-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-topolcany-mayor-0-2",
+      "category": "previous_elections",
+      "sourceIds": [
+        "topolcany-mayor-roster-2022",
+        "statistics-2022-mayoral-results-wayback-20250329"
+      ],
+      "receipts": []
+    }
+  ],
+  "sources": [
+    {
+      "id": "statistics-2022-mayoral-results-wayback-20250329",
+      "status": 200,
+      "sha256": "d459074c77d06fecd706e22894840d0171217fdcdbd18c27ff56c22412a42eae"
+    },
+    {
+      "id": "topolcany-mayor-roster-2022",
+      "status": 200,
+      "sha256": "e02403fb43179f246ffd303f8b6f44d96b7ab4b1b089f4f9e4cbe6f62abee21d"
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-topolcany-gieciova-office-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-topolcany-zeliska-deputy-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-region-council-7-18-oath-2018",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-region-council-7-27-oath-2018",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-region-council-7-4-oath-2018",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-region-council-7-6-oath-2018",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-region-council-7-20-oath-2018",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-topolcany-city-council-2-2-oath-2018",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-topolcany-city-council-2-8-oath-2018",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-topolcany-city-council-1-15-oath-2018",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-topolcany-city-council-2-13-oath-2018",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-topolcany-city-council-3-9-oath-2018",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-topolcany-city-council-4-12-oath-2018",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-topolcany-city-council-3-15-city-committee-listing-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-topolcany-city-council-1-16-city-committee-listing-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-topolcany-city-council-4-3-city-committee-listing-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-topolcany-jozef-hudec-city-committee-listing-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-topolcany-city-council-2-14-city-committee-listing-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-topolcany-city-council-2-15-city-committee-listing-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-topolcany-city-council-3-3-city-committee-listing-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-region-council-7-41-city-committee-listing-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-topolcany-city-council-4-4-city-committee-listing-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-national-nitriansky-kraj-topolcany-city-council-5-1-city-committee-listing-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    }
+  ],
+  "profiles": [
+    "/topolcany/2026/kandidat/alexandra-gieciova/"
+  ]
+}
