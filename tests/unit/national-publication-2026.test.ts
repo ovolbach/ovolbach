@@ -79,6 +79,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['lucenec', 22],
     ['nove-mesto-nad-vahom', 23],
     ['rimavska-sobota', 20],
+    ['piestany', 21],
   ]);
   for (const [city, claimCount] of cityUpdates) {
     const context = contexts.find((row) => row.citySlug === city)!;

@@ -1,0 +1,390 @@
+{
+  "citySlug": "piestany",
+  "regionSlug": "trnavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 81,
+  "method": "Schválené tvrdenia sú priradené k aktuálnym kandidátom podľa ID a kontrolované proti pôvodným dokladom o totožnosti. Nedostupné tabuľky boli nahradené iba dokladmi, ktoré podporujú zaznamenané tvrdenie.",
+  "receiptDigests": {
+    "municipal-2026-office-december-follow-up.json": "189acc5040ec4ec9e1e865fa11e862b1ad138c6806611f036243fd16061ddf77",
+    "piestany-inaugural-oaths-2026.json": "71c8099b64fb00779c939d91f5c2b1ed904266d01280f8ae7cf49f1e4f9fc053"
+  },
+  "sources": [
+    {
+      "id": "draft-ttsk-region-4-roster-2026",
+      "status": 200,
+      "sha256": "7839101dae783e8f13f0a04a9474e1511fa35658498d944e76af085b4aaae8a5"
+    },
+    {
+      "id": "piestany-city-council-composition-2026",
+      "status": 200,
+      "sha256": "98093c0924a02d6303d2cd5299b1ea88b7bf693956ec5c27023f4f5ab2922659"
+    },
+    {
+      "id": "piestany-city-councillor-directory-2026",
+      "status": 200,
+      "sha256": "523dd28c0df3b76efc1ec558cc20ef2e6dcf18e2261c7e92646320d12150be34"
+    },
+    {
+      "id": "piestany-council-roster-2026",
+      "status": 200,
+      "sha256": "314b8095f03ffce15fb7f1079fdf04315830184c5756a0ff984a82c9b19ddfbb"
+    },
+    {
+      "id": "piestany-inaugural-oaths-2026",
+      "status": 200,
+      "sha256": "316acd43c25e58eb1ad830f891d7bea495b68ef319b7d5a1e8a88ed5f8552cc1"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-city-council-1-8-piestany-council-office-december-2026",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-city-council-1-8",
+      "category": "public_office",
+      "receipts": [
+        "municipal-2026-office-december-follow-up.json"
+      ],
+      "sourceIds": [
+        "piestany-city-councillor-directory-2026",
+        "piestany-city-council-composition-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-city-council-1-1-piestany-council-office-december-2026",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-city-council-1-1",
+      "category": "public_office",
+      "receipts": [
+        "municipal-2026-office-december-follow-up.json"
+      ],
+      "sourceIds": [
+        "piestany-city-councillor-directory-2026",
+        "piestany-city-council-composition-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-city-council-1-27-piestany-council-office-december-2026",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-city-council-1-27",
+      "category": "public_office",
+      "receipts": [
+        "municipal-2026-office-december-follow-up.json"
+      ],
+      "sourceIds": [
+        "piestany-city-councillor-directory-2026",
+        "piestany-city-council-composition-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-city-council-1-20-piestany-council-office-december-2026",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-city-council-1-20",
+      "category": "public_office",
+      "receipts": [
+        "municipal-2026-office-december-follow-up.json"
+      ],
+      "sourceIds": [
+        "piestany-city-councillor-directory-2026",
+        "piestany-city-council-composition-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-city-council-1-6-piestany-council-office-december-2026",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-city-council-1-6",
+      "category": "public_office",
+      "receipts": [
+        "municipal-2026-office-december-follow-up.json"
+      ],
+      "sourceIds": [
+        "piestany-city-councillor-directory-2026",
+        "piestany-city-council-composition-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-city-council-1-35-piestany-council-office-december-2026",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-city-council-1-35",
+      "category": "public_office",
+      "receipts": [
+        "municipal-2026-office-december-follow-up.json"
+      ],
+      "sourceIds": [
+        "piestany-city-councillor-directory-2026",
+        "piestany-city-council-composition-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-city-council-1-33-piestany-council-office-december-2026",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-city-council-1-33",
+      "category": "public_office",
+      "receipts": [
+        "municipal-2026-office-december-follow-up.json"
+      ],
+      "sourceIds": [
+        "piestany-city-councillor-directory-2026",
+        "piestany-city-council-composition-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-city-council-2-9-piestany-council-office-december-2026",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-city-council-2-9",
+      "category": "public_office",
+      "receipts": [
+        "municipal-2026-office-december-follow-up.json"
+      ],
+      "sourceIds": [
+        "piestany-city-councillor-directory-2026",
+        "piestany-city-council-composition-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-city-council-2-29-piestany-council-office-december-2026",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-city-council-2-29",
+      "category": "public_office",
+      "receipts": [
+        "municipal-2026-office-december-follow-up.json"
+      ],
+      "sourceIds": [
+        "piestany-city-councillor-directory-2026",
+        "piestany-city-council-composition-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-city-council-2-18-piestany-council-office-december-2026",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-city-council-2-18",
+      "category": "public_office",
+      "receipts": [
+        "municipal-2026-office-december-follow-up.json"
+      ],
+      "sourceIds": [
+        "piestany-city-councillor-directory-2026",
+        "piestany-city-council-composition-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-city-council-2-39-piestany-council-office-december-2026",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-city-council-2-39",
+      "category": "public_office",
+      "receipts": [
+        "municipal-2026-office-december-follow-up.json"
+      ],
+      "sourceIds": [
+        "piestany-city-councillor-directory-2026",
+        "piestany-city-council-composition-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-city-council-2-35-piestany-council-office-december-2026",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-city-council-2-35",
+      "category": "public_office",
+      "receipts": [
+        "municipal-2026-office-december-follow-up.json"
+      ],
+      "sourceIds": [
+        "piestany-city-councillor-directory-2026",
+        "piestany-city-council-composition-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-city-council-2-5-piestany-council-office-december-2026",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-city-council-2-5",
+      "category": "public_office",
+      "receipts": [
+        "municipal-2026-office-december-follow-up.json"
+      ],
+      "sourceIds": [
+        "piestany-city-councillor-directory-2026",
+        "piestany-city-council-composition-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-region-council-4-20-inaugural-piestany-oath-2026",
+      "candidateId": "draft-national-trnavsky-kraj-region-council-4-20",
+      "category": "public_office",
+      "receipts": [
+        "piestany-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "piestany-inaugural-oaths-2026",
+        "piestany-council-roster-2026",
+        "draft-ttsk-region-4-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-michael-niepel-inaugural-piestany-oath-2026",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-michael-niepel",
+      "category": "public_office",
+      "receipts": [
+        "piestany-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "piestany-inaugural-oaths-2026",
+        "piestany-council-roster-2026",
+        "draft-ttsk-region-4-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-eva-rohonova-inaugural-piestany-oath-2026",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-eva-rohonova",
+      "category": "public_office",
+      "receipts": [
+        "piestany-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "piestany-inaugural-oaths-2026",
+        "piestany-council-roster-2026",
+        "draft-ttsk-region-4-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-jan-stachura-inaugural-piestany-oath-2026",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-jan-stachura",
+      "category": "public_office",
+      "receipts": [
+        "piestany-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "piestany-inaugural-oaths-2026",
+        "piestany-council-roster-2026",
+        "draft-ttsk-region-4-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-vladimir-bakita-inaugural-piestany-oath-2026",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-vladimir-bakita",
+      "category": "public_office",
+      "receipts": [
+        "piestany-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "piestany-inaugural-oaths-2026",
+        "piestany-council-roster-2026",
+        "draft-ttsk-region-4-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-remo-cicutto-inaugural-piestany-oath-2026",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-remo-cicutto",
+      "category": "public_office",
+      "receipts": [
+        "piestany-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "piestany-inaugural-oaths-2026",
+        "piestany-council-roster-2026",
+        "draft-ttsk-region-4-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-martin-cifra-inaugural-piestany-oath-2026",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-martin-cifra",
+      "category": "public_office",
+      "receipts": [
+        "piestany-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "piestany-inaugural-oaths-2026",
+        "piestany-council-roster-2026",
+        "draft-ttsk-region-4-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-marian-seitler-inaugural-piestany-oath-2026",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-marian-seitler",
+      "category": "public_office",
+      "receipts": [
+        "piestany-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "piestany-inaugural-oaths-2026",
+        "piestany-council-roster-2026",
+        "draft-ttsk-region-4-roster-2026"
+      ]
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-national-trnavsky-kraj-piestany-city-council-2-16-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trnavsky-kraj-piestany-martin-cifra-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trnavsky-kraj-piestany-peter-jancovic-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trnavsky-kraj-piestany-remo-cicutto-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trnavsky-kraj-piestany-eva-rohonova-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trnavsky-kraj-piestany-iveta-babicova-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trnavsky-kraj-piestany-marian-seitler-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trnavsky-kraj-region-council-4-12-2022-local-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trnavsky-kraj-region-council-4-15-2022-local-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trnavsky-kraj-piestany-city-council-1-33-recovered-history-2022-municipal-council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trnavsky-kraj-piestany-city-council-2-32-2022-compatible-occupation-substitute",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trnavsky-kraj-piestany-jan-smida-district-seat-history-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    }
+  ],
+  "profiles": [
+    "/piestany/2026/kandidat/alzbeta-svorcova/",
+    "/piestany/2026/kandidat/andrej-benacka/",
+    "/piestany/2026/kandidat/andrej-polak/",
+    "/piestany/2026/kandidat/eva-rohonova/",
+    "/piestany/2026/kandidat/hana-galasova/",
+    "/piestany/2026/kandidat/ivan-samko-1/",
+    "/piestany/2026/kandidat/jan-stachura/",
+    "/piestany/2026/kandidat/lucia-malast/",
+    "/piestany/2026/kandidat/lukas-klejch/",
+    "/piestany/2026/kandidat/marcel-hudak/",
+    "/piestany/2026/kandidat/marcel-mihalik/",
+    "/piestany/2026/kandidat/maria-bendova/",
+    "/piestany/2026/kandidat/marian-seitler/",
+    "/piestany/2026/kandidat/martin-cifra/",
+    "/piestany/2026/kandidat/martin-vlachynsky/",
+    "/piestany/2026/kandidat/michael-niepel/",
+    "/piestany/2026/kandidat/michal-fiala/",
+    "/piestany/2026/kandidat/michal-trnovec/",
+    "/piestany/2026/kandidat/remo-cicutto/",
+    "/piestany/2026/kandidat/vladimir-bakita/",
+    "/piestany/2026/kandidat/zuzana-turekova/"
+  ]
+}
