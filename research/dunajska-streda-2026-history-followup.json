@@ -1,0 +1,274 @@
+{
+  "citySlug": "dunajska-streda",
+  "regionSlug": "trnavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 48,
+  "receiptDigests": {
+    "dunajska-streda-three-2022-local-election-results.json": "b87da6d9576c1c6cc8aa8df80c210073a3abe924709a34ebfd33e3d353812e58",
+    "national-2022-single-substitute-results.json": "dca8b1989eeec43381665cd12744e94008a5099f7569ed56b6686ce862487232",
+    "national-2026-strict-2022-election-reconciliation.json": "c1176cf61bfe8be9a8857125f90fda0acd0b543c997ba63954c625f5d08b0573",
+    "national-six-officeholders-history-2022.json": "79cacbafb504a63a02a77df7fcf8afb1ed95f4d6536dd2f8405e7866233bb0d5"
+  },
+  "claims": [
+    {
+      "id": "draft-national-trnavsky-kraj-dunajska-streda-city-council-1-2-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-city-council-1-2",
+      "category": "previous_elections",
+      "sourceIds": [
+        "dunajska-streda-history-2022-official-roster",
+        "dunajska-streda-history-2022-elected"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-dunajska-streda-city-council-3-4-local-council-election-2022",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-city-council-3-4",
+      "category": "previous_elections",
+      "sourceIds": [
+        "dunajska-streda-history-2022-official-roster",
+        "dunajska-streda-history-2022-elected"
+      ],
+      "receipts": [
+        "dunajska-streda-three-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-dunajska-streda-city-council-3-5-local-council-election-2022",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-city-council-3-5",
+      "category": "previous_elections",
+      "sourceIds": [
+        "dunajska-streda-history-2022-official-roster",
+        "dunajska-streda-history-2022-elected"
+      ],
+      "receipts": [
+        "dunajska-streda-three-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-dunajska-streda-city-council-3-8-local-council-election-2022",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-city-council-3-8",
+      "category": "previous_elections",
+      "sourceIds": [
+        "dunajska-streda-history-2022-official-roster",
+        "dunajska-streda-history-2022-elected"
+      ],
+      "receipts": [
+        "dunajska-streda-three-2022-local-election-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-dunajska-streda-city-council-3-1-local-council-election-2022",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-city-council-3-1",
+      "category": "previous_elections",
+      "sourceIds": [
+        "dunajska-streda-history-2022-official-roster",
+        "dunajska-streda-history-2022-postoj",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-dunajska-streda-city-council-4-7-local-council-election-2022",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-city-council-4-7",
+      "category": "previous_elections",
+      "sourceIds": [
+        "dunajska-streda-history-2022-official-roster",
+        "dunajska-streda-history-2022-postoj",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-dunajska-streda-city-council-2-10-office-history-2022",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-city-council-2-10",
+      "category": "previous_elections",
+      "sourceIds": [
+        "dunajska-streda-history-2022-official-roster",
+        "dunajska-streda-history-2022-elected"
+      ],
+      "receipts": [
+        "national-six-officeholders-history-2022.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-dunajska-streda-city-council-1-5-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-city-council-1-5",
+      "category": "previous_elections",
+      "sourceIds": [
+        "dunajska-streda-history-2022-official-roster",
+        "dunajska-streda-history-2022-elected"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-dunajska-streda-city-council-1-9-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-city-council-1-9",
+      "category": "previous_elections",
+      "sourceIds": [
+        "dunajska-streda-history-2022-official-roster",
+        "dunajska-streda-history-2022-elected"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-dunajska-streda-city-council-1-10-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-city-council-1-10",
+      "category": "previous_elections",
+      "sourceIds": [
+        "dunajska-streda-history-2022-official-roster",
+        "dunajska-streda-history-2022-elected",
+        "dunajska-streda-history-2022-election-decision"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-dunajska-streda-city-council-4-2-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-city-council-4-2",
+      "category": "previous_elections",
+      "sourceIds": [
+        "dunajska-streda-history-2022-official-roster",
+        "dunajska-streda-history-2022-elected"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-dunajska-streda-city-council-3-2-2022-same-occupation-substitute",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-city-council-3-2",
+      "category": "previous_elections",
+      "sourceIds": [
+        "dunajska-streda-history-2022-official-roster",
+        "dunajska-streda-history-2022-postoj",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-dunajska-streda-city-council-4-9-2022-compatible-occupation-substitute",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-city-council-4-9",
+      "category": "previous_elections",
+      "sourceIds": [
+        "dunajska-streda-history-2022-official-roster",
+        "dunajska-streda-history-2022-postoj",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-dunajska-streda-city-council-1-4-2022-compatible-occupation-elected",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-city-council-1-4",
+      "category": "previous_elections",
+      "sourceIds": [
+        "dunajska-streda-history-2022-official-roster",
+        "dunajska-streda-history-2022-elected"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-dunajska-streda-city-council-4-1-2022-compatible-occupation-elected",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-city-council-4-1",
+      "category": "previous_elections",
+      "sourceIds": [
+        "dunajska-streda-history-2022-official-roster",
+        "dunajska-streda-history-2022-elected"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-dunajska-streda-city-council-1-15-changed-nomination-history-2022",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-city-council-1-15",
+      "category": "previous_elections",
+      "sourceIds": [
+        "dunajska-streda-history-2022-official-roster",
+        "dunajska-streda-history-2022-postoj",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "dunajska-streda-history-2022-elected",
+      "status": 200,
+      "sha256": "041edaa39d01e665c53b4fed685366684fc0c7d789f3f629714c6f0b074d5070"
+    },
+    {
+      "id": "dunajska-streda-history-2022-election-decision",
+      "status": 200,
+      "sha256": "b4b6a4b5189f32c38af72cbd48a30a72b0e201b3dee1b51bef20da8c838dc327"
+    },
+    {
+      "id": "dunajska-streda-history-2022-official-roster",
+      "status": 200,
+      "sha256": "ea201a3dba57f31897f369d0dcbb955904690e9fdfb8ca10b1b79a006dc4e60e"
+    },
+    {
+      "id": "dunajska-streda-history-2022-postoj",
+      "status": 200,
+      "sha256": "1068dedc1e32a127ffe899007124ced247e567bb68de9480aa8ca6fb7844b3ce"
+    },
+    {
+      "id": "statistics-2022-council-results-wayback-20230314",
+      "status": 200,
+      "sha256": "b12fcaf8c3ce3aac36cb5adceb29ef6b74408e99841fb798ea090bc3145150a0"
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-national-trnavsky-kraj-dunajska-streda-city-council-1-2-history-2018-municipal_council",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-national-trnavsky-kraj-dunajska-streda-zoltan-hajos-regional-history-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    }
+  ],
+  "profiles": [
+    "/dunajska-streda/2026/kandidat/akos-horony/",
+    "/dunajska-streda/2026/kandidat/alexander-dako/",
+    "/dunajska-streda/2026/kandidat/andrea-herceg/",
+    "/dunajska-streda/2026/kandidat/andrea-rigoova/",
+    "/dunajska-streda/2026/kandidat/boris-benkovic/",
+    "/dunajska-streda/2026/kandidat/csaba-penczinger/",
+    "/dunajska-streda/2026/kandidat/gyorgy-bugar/",
+    "/dunajska-streda/2026/kandidat/juraj-czirfusz/",
+    "/dunajska-streda/2026/kandidat/juraj-puha/",
+    "/dunajska-streda/2026/kandidat/krisztian-nagy/",
+    "/dunajska-streda/2026/kandidat/krisztian-varadi-1/",
+    "/dunajska-streda/2026/kandidat/ladislav-bachman/",
+    "/dunajska-streda/2026/kandidat/pavol-sebok/",
+    "/dunajska-streda/2026/kandidat/rita-ori/",
+    "/dunajska-streda/2026/kandidat/szabolcs-hodosy/",
+    "/dunajska-streda/2026/kandidat/tunde-brunczvikova/"
+  ]
+}
