@@ -1,0 +1,291 @@
+{
+  "citySlug": "nove-mesto-nad-vahom",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 82,
+  "receiptDigests": {
+    "national-2022-crossballot-history-results.json": "1f437400bb5b4d21dd321c08080dd60098c7c8fd74fc6998cd111f133d8ec841",
+    "national-2022-single-substitute-results.json": "dca8b1989eeec43381665cd12744e94008a5099f7569ed56b6686ce862487232",
+    "national-2026-strict-2022-election-reconciliation.json": "c1176cf61bfe8be9a8857125f90fda0acd0b543c997ba63954c625f5d08b0573",
+    "nmnv-bielik-history-2018-2022.json": "7165f283538f7974d846c8898cb7a2e87e303e5ed1953934d7ae448263b50eb4",
+    "nmnv-kopunec-2018-election.json": "31fb48c1efd235f12c3531af32487566476caa63a323f09d6586a0439b6bcdec",
+    "svidnik-nmnv-two-2018-elections.json": "fb929b055349bebcd6b10318cb3420662521d608f8a881fe0d453b651cbc1d4f"
+  },
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-3-9-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-3-9",
+      "category": "previous_elections",
+      "sourceIds": [
+        "nmnv-history-2022-official",
+        "statistics-2022-council-registration-wayback-20241201"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "nmnv-kopunec-2018-election.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-4-9-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-4-9",
+      "category": "previous_elections",
+      "sourceIds": [
+        "nmnv-history-2022-official",
+        "statistics-2022-council-registration-wayback-20241201"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-4-9-history-2018-municipal_council",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-4-9",
+      "category": "previous_elections",
+      "sourceIds": [
+        "nmnv-history-2018-roster",
+        "nmnv-history-2018-official"
+      ],
+      "receipts": [
+        "svidnik-nmnv-two-2018-elections.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-3-9-city-election-2018",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-3-9",
+      "category": "previous_elections",
+      "sourceIds": [
+        "nmnv-history-2018-roster",
+        "nmnv-history-2018-official"
+      ],
+      "receipts": [
+        "nmnv-kopunec-2018-election.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-1-4-local-council-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-1-4",
+      "category": "previous_elections",
+      "sourceIds": [
+        "nmnv-history-2022-official",
+        "statistics-2022-council-registration-wayback-20241201"
+      ],
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-1-21-local-council-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-1-21",
+      "category": "previous_elections",
+      "sourceIds": [
+        "nmnv-history-2022-official",
+        "statistics-2022-council-registration-wayback-20241201"
+      ],
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-1-13-local-council-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-1-13",
+      "category": "previous_elections",
+      "sourceIds": [
+        "nmnv-history-2022-official",
+        "statistics-2022-council-registration-wayback-20241201"
+      ],
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-3-18-local-council-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-3-18",
+      "category": "previous_elections",
+      "sourceIds": [
+        "nmnv-history-2022-official",
+        "statistics-2022-council-registration-wayback-20241201"
+      ],
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-4-14-local-council-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-4-14",
+      "category": "previous_elections",
+      "sourceIds": [
+        "nmnv-history-2022-official",
+        "statistics-2022-council-registration-wayback-20241201"
+      ],
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-karol-durdik-local-council-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-karol-durdik",
+      "category": "previous_elections",
+      "sourceIds": [
+        "nmnv-history-2022-official",
+        "statistics-2022-council-registration-wayback-20241201"
+      ],
+      "receipts": [
+        "national-2022-crossballot-history-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-pavol-durdik-local-council-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-pavol-durdik",
+      "category": "previous_elections",
+      "sourceIds": [
+        "nmnv-history-2022-official",
+        "statistics-2022-council-registration-wayback-20241201"
+      ],
+      "receipts": [
+        "national-2022-crossballot-history-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-region-council-4-3-2018-bielik-council",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-4-3",
+      "category": "previous_elections",
+      "sourceIds": [
+        "nmnv-history-2018-roster",
+        "nmnv-history-2018-official"
+      ],
+      "receipts": [
+        "nmnv-bielik-history-2018-2022.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-region-council-4-3-2022-bielik-council",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-4-3",
+      "category": "previous_elections",
+      "sourceIds": [
+        "nmnv-history-2022-official",
+        "statistics-2022-council-registration-wayback-20241201"
+      ],
+      "receipts": [
+        "nmnv-bielik-history-2018-2022.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-1-18-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-1-18",
+      "category": "previous_elections",
+      "sourceIds": [
+        "nmnv-history-2022-official",
+        "statistics-2022-council-registration-wayback-20241201"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-1-22-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-1-22",
+      "category": "previous_elections",
+      "sourceIds": [
+        "nmnv-history-2022-official",
+        "statistics-2022-council-registration-wayback-20241201"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-2-13-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-2-13",
+      "category": "previous_elections",
+      "sourceIds": [
+        "nmnv-history-2022-official",
+        "statistics-2022-council-registration-wayback-20241201"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-4-6-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-4-6",
+      "category": "previous_elections",
+      "sourceIds": [
+        "nmnv-history-2022-official",
+        "statistics-2022-council-registration-wayback-20241201"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-1-5-2022-compatible-occupation-substitute",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-1-5",
+      "category": "previous_elections",
+      "sourceIds": [
+        "nmnv-history-2022-official",
+        "statistics-2022-council-registration-wayback-20241201"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-3-14-2022-compatible-occupation-elected",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-3-14",
+      "category": "previous_elections",
+      "sourceIds": [
+        "nmnv-history-2022-official",
+        "statistics-2022-council-registration-wayback-20241201"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nmnv-history-2018-official",
+      "status": 200,
+      "reviewedEvidence": "Previously reviewed PDF, district results"
+    },
+    {
+      "id": "nmnv-history-2018-roster",
+      "status": 200,
+      "reviewedEvidence": "Previously reviewed municipal registration"
+    },
+    {
+      "id": "nmnv-history-2022-official",
+      "status": 200,
+      "reviewedEvidence": "Previously reviewed PDF, votes and statuses; pp. 8–10"
+    },
+    {
+      "id": "statistics-2022-council-registration-wayback-20241201",
+      "status": 200,
+      "sha256": "2fc93023e5787de713da79acd8f74b21b7deab0f159d046e29b3db9903249bc2"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/nove-mesto-nad-vahom/2026/kandidat/andrej-neuschl/",
+    "/nove-mesto-nad-vahom/2026/kandidat/dana-uhrikova/",
+    "/nove-mesto-nad-vahom/2026/kandidat/daniel-kopunec/",
+    "/nove-mesto-nad-vahom/2026/kandidat/erik-tupy/",
+    "/nove-mesto-nad-vahom/2026/kandidat/jan-hendrich/",
+    "/nove-mesto-nad-vahom/2026/kandidat/jan-pavlicek/",
+    "/nove-mesto-nad-vahom/2026/kandidat/karol-durdik/",
+    "/nove-mesto-nad-vahom/2026/kandidat/lubos-tupy/",
+    "/nove-mesto-nad-vahom/2026/kandidat/matej-bielik/",
+    "/nove-mesto-nad-vahom/2026/kandidat/miroslav-ostrenka/",
+    "/nove-mesto-nad-vahom/2026/kandidat/noman-ehsan/",
+    "/nove-mesto-nad-vahom/2026/kandidat/pavol-durdik/",
+    "/nove-mesto-nad-vahom/2026/kandidat/petra-skokankova/",
+    "/nove-mesto-nad-vahom/2026/kandidat/tatiana-skovajsova/",
+    "/nove-mesto-nad-vahom/2026/kandidat/tibor-kubica/",
+    "/nove-mesto-nad-vahom/2026/kandidat/tomas-malec/"
+  ]
+}
