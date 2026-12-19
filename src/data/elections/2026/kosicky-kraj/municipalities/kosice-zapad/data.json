@@ -1765,7 +1765,25 @@
       ]
     }
   ],
-  "claims": [],
+  "claims": [
+    {
+      "id": "draft-ksk-zapad-mayor-0-8-local-oath-2026",
+      "candidateId": "draft-ksk-city-council-5-45",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zloženie sľubu"
+      },
+      "text": {
+        "sk": "Marcel Vrchota zložil 19. novembra 2026 sľub starostu."
+      },
+      "sourceIds": [
+        "kosice-constituent-oaths-nov19-tasr-2026"
+      ],
+      "checkedAt": "2026-12-19",
+      "period": "2026-11-19"
+    }
+  ],
   "researchCoverage": [
     {
       "id": "coverage-draft-ksk-zapad-city-council-1-4-basic",
@@ -2027,6 +2045,16 @@
         "cvc-kosice-volleyball-regulations-2026"
       ],
       "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "coverage-draft-ksk-zapad-mayor-0-8-local-oath-2026",
+      "candidateId": "draft-ksk-city-council-5-45",
+      "category": "public_office",
+      "status": "found",
+      "checkedAt": "2026-12-19",
+      "sourceIds": [
+        "kosice-constituent-oaths-nov19-tasr-2026"
+      ]
     }
   ]
 }
