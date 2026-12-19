@@ -1376,6 +1376,520 @@
       ]
     }
   ],
-  "claims": [],
-  "researchCoverage": []
+  "claims": [
+    {
+      "id": "draft-sala-jozef-belicky-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-sala-mayor-0-1",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Mestské voľby 2022"
+      },
+      "text": {
+        "sk": "V roku 2022 získal vo voľbách primátora mesta Šaľa 3625 hlasov a bol zvolený."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-sala-mayor",
+        "office": "mayor",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-sala-robert-andrasi-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-sala-robert-andrasi",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Mestské voľby 2022"
+      },
+      "text": {
+        "sk": "V roku 2022 získal vo voľbách Mestského zastupiteľstva v Šali vo volebnom obvode č. 1 1133 hlasov a bol zvolený."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-sala-city-council-1",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-sala-monika-budaiova-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-sala-monika-budaiova",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Mestské voľby 2022"
+      },
+      "text": {
+        "sk": "V roku 2022 získala vo voľbách Mestského zastupiteľstva v Šali vo volebnom obvode č. 1 607 hlasov a bola zvolená."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-sala-city-council-1",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-sala-robert-cibrik-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-sala-robert-cibrik",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Mestské voľby 2022"
+      },
+      "text": {
+        "sk": "V roku 2022 získal vo voľbách Mestského zastupiteľstva v Šali vo volebnom obvode č. 1 836 hlasov a bol zvolený."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-sala-city-council-1",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-sala-ingrid-kantorova-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-sala-city-council-1-9",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Mestské voľby 2022"
+      },
+      "text": {
+        "sk": "V roku 2022 získala vo voľbách Mestského zastupiteľstva v Šali vo volebnom obvode č. 1 556 hlasov a bola zvolená."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-sala-city-council-1",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-sala-robert-suran-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-sala-city-council-1-18",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Mestské voľby 2022"
+      },
+      "text": {
+        "sk": "V roku 2022 získal vo voľbách do Mestského zastupiteľstva v Šali vo volebnom obvode č. 2 416 hlasov; nebol zvolený a stal sa náhradníkom."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-sala-city-council-2",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-sala-radovan-toth-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-sala-radovan-toth",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Mestské voľby 2022"
+      },
+      "text": {
+        "sk": "V roku 2022 získal vo voľbách do Mestského zastupiteľstva v Šali vo volebnom obvode č. 2 360 hlasov; nebol zvolený a stal sa náhradníkom."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-sala-city-council-2",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-sala-peter-plenta-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-sala-city-council-3-15",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Mestské voľby 2022"
+      },
+      "text": {
+        "sk": "V roku 2022 získal vo voľbách do Mestského zastupiteľstva v Šali vo volebnom obvode č. 3 407 hlasov; nebol zvolený a stal sa náhradníkom."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-sala-city-council-3",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-sala-slavomir-kalis-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-sala-slavomir-kalis",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Mestské voľby 2022"
+      },
+      "text": {
+        "sk": "V roku 2022 získal vo voľbách do Mestského zastupiteľstva v Šali vo volebnom obvode č. 3 524 hlasov; bol zvolený."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-sala-city-council-3",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-sala-milos-rehak-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-sala-city-council-3-16",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Mestské voľby 2022"
+      },
+      "text": {
+        "sk": "V roku 2022 získal vo voľbách do Mestského zastupiteľstva v Šali vo volebnom obvode č. 3 716 hlasov; bol zvolený."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-sala-city-council-3",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-sala-peter-hlavaty-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-sala-mayor-0-3",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Mestské voľby 2022"
+      },
+      "text": {
+        "sk": "V roku 2022 získal vo voľbách do Mestského zastupiteľstva v Šali vo volebnom obvode č. 2 787 hlasov a bol zvolený."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-sala-city-council-2",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-sala-robert-tolgyesi-local-council-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-sala-robert-tolgyesi",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Šaľa, obvod č. 2: 814 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-sala-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-sala-city-council-3-1-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-nitriansky-kraj-sala-city-council-3-1",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Šaľa, obvod č. 3: 535 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-sala-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-sala-city-council-3-8-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-nitriansky-kraj-sala-city-council-3-8",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Šaľa, obvod č. 3: 470 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-sala-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-sala-city-council-3-21-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-nitriansky-kraj-sala-city-council-3-21",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Šaľa, obvod č. 3: 528 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-sala-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-sala-city-council-2-19-2022-compatible-occupation-substitute",
+      "candidateId": "draft-national-nitriansky-kraj-sala-city-council-2-19",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Šaľa, obvod č. 2: 555 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-sala-city-council",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    }
+  ],
+  "researchCoverage": [
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-sala-mayor-0-1-previous_elections",
+      "candidateId": "draft-national-nitriansky-kraj-sala-mayor-0-1",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-sala-robert-andrasi-previous_elections",
+      "candidateId": "draft-national-nitriansky-kraj-sala-robert-andrasi",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-sala-monika-budaiova-previous_elections",
+      "candidateId": "draft-national-nitriansky-kraj-sala-monika-budaiova",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-sala-robert-cibrik-previous_elections",
+      "candidateId": "draft-national-nitriansky-kraj-sala-robert-cibrik",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-sala-city-council-1-9-previous_elections",
+      "candidateId": "draft-national-nitriansky-kraj-sala-city-council-1-9",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-sala-city-council-1-18-previous_elections",
+      "candidateId": "draft-national-nitriansky-kraj-sala-city-council-1-18",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-sala-radovan-toth-previous_elections",
+      "candidateId": "draft-national-nitriansky-kraj-sala-radovan-toth",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-sala-city-council-3-15-previous_elections",
+      "candidateId": "draft-national-nitriansky-kraj-sala-city-council-3-15",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-sala-slavomir-kalis-previous_elections",
+      "candidateId": "draft-national-nitriansky-kraj-sala-slavomir-kalis",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-sala-city-council-3-16-previous_elections",
+      "candidateId": "draft-national-nitriansky-kraj-sala-city-council-3-16",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-sala-mayor-0-3-previous_elections",
+      "candidateId": "draft-national-nitriansky-kraj-sala-mayor-0-3",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-sala-robert-tolgyesi-previous_elections",
+      "candidateId": "draft-national-nitriansky-kraj-sala-robert-tolgyesi",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-sala-city-council-3-1-previous_elections",
+      "candidateId": "draft-national-nitriansky-kraj-sala-city-council-3-1",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-sala-city-council-3-8-previous_elections",
+      "candidateId": "draft-national-nitriansky-kraj-sala-city-council-3-8",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-sala-city-council-3-21-previous_elections",
+      "candidateId": "draft-national-nitriansky-kraj-sala-city-council-3-21",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-sala-city-council-2-19-previous_elections",
+      "candidateId": "draft-national-nitriansky-kraj-sala-city-council-2-19",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "checkedAt": "2026-12-19"
+    }
+  ]
 }

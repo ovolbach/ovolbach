@@ -1,0 +1,428 @@
+{
+  "citySlug": "sala",
+  "regionSlug": "nitriansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 62,
+  "method": "Schválené tvrdenia sú priradené k aktuálnym kandidátom podľa ID a kontrolované proti pôvodným dokladom o totožnosti. Nedostupné tabuľky boli nahradené iba dokladmi, ktoré podporujú zaznamenané tvrdenie.",
+  "receiptDigests": {
+    "national-2022-crossballot-history-results.json": "1f437400bb5b4d21dd321c08080dd60098c7c8fd74fc6998cd111f133d8ec841",
+    "national-2026-strict-2022-election-reconciliation.json": "c1176cf61bfe8be9a8857125f90fda0acd0b543c997ba63954c625f5d08b0573",
+    "sala-2022-election-office-overlay.json": "d0ad927d29fd4400752aa51c034778b0a53888dd6a3898cdbf8f6668e0a17c56"
+  },
+  "sources": [
+    {
+      "id": "sala-history-2022-postoj",
+      "status": 200,
+      "sha256": "f878cf99b9cc028c40ebcb158db68d2b3407d9363ef310e63e186d1278ce5954"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-sala-jozef-belicky-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-sala-mayor-0-1",
+      "category": "previous_elections",
+      "receipts": [
+        "sala-2022-election-office-overlay.json"
+      ],
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-mayor-candidates-2022",
+        "sala-results-2022",
+        "sala-oath-2022"
+      ]
+    },
+    {
+      "id": "draft-sala-robert-andrasi-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-sala-robert-andrasi",
+      "category": "previous_elections",
+      "receipts": [
+        "sala-2022-election-office-overlay.json"
+      ],
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "sala-results-2022",
+        "sala-oath-2022"
+      ]
+    },
+    {
+      "id": "draft-sala-monika-budaiova-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-sala-monika-budaiova",
+      "category": "previous_elections",
+      "receipts": [
+        "sala-2022-election-office-overlay.json"
+      ],
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "sala-results-2022",
+        "sala-oath-2022"
+      ]
+    },
+    {
+      "id": "draft-sala-robert-cibrik-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-sala-robert-cibrik",
+      "category": "previous_elections",
+      "receipts": [
+        "sala-2022-election-office-overlay.json"
+      ],
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "sala-results-2022",
+        "sala-oath-2022"
+      ]
+    },
+    {
+      "id": "draft-sala-ingrid-kantorova-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-sala-city-council-1-9",
+      "category": "previous_elections",
+      "receipts": [
+        "sala-2022-election-office-overlay.json"
+      ],
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "sala-results-2022",
+        "sala-oath-2022"
+      ]
+    },
+    {
+      "id": "draft-sala-robert-suran-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-sala-city-council-1-18",
+      "category": "previous_elections",
+      "receipts": [
+        "sala-2022-election-office-overlay.json"
+      ],
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "sala-results-2022"
+      ]
+    },
+    {
+      "id": "draft-sala-radovan-toth-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-sala-radovan-toth",
+      "category": "previous_elections",
+      "receipts": [
+        "sala-2022-election-office-overlay.json"
+      ],
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "sala-results-2022"
+      ]
+    },
+    {
+      "id": "draft-sala-peter-plenta-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-sala-city-council-3-15",
+      "category": "previous_elections",
+      "receipts": [
+        "sala-2022-election-office-overlay.json"
+      ],
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "sala-results-2022"
+      ]
+    },
+    {
+      "id": "draft-sala-slavomir-kalis-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-sala-slavomir-kalis",
+      "category": "previous_elections",
+      "receipts": [
+        "sala-2022-election-office-overlay.json"
+      ],
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "sala-results-2022"
+      ]
+    },
+    {
+      "id": "draft-sala-milos-rehak-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-sala-city-council-3-16",
+      "category": "previous_elections",
+      "receipts": [
+        "sala-2022-election-office-overlay.json"
+      ],
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "sala-results-2022"
+      ]
+    },
+    {
+      "id": "draft-sala-peter-hlavaty-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-sala-mayor-0-3",
+      "category": "previous_elections",
+      "receipts": [
+        "sala-2022-election-office-overlay.json"
+      ],
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "sala-results-2022",
+        "sala-oath-2022",
+        "sala-mayor-candidates-2026-local-news"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-sala-robert-tolgyesi-local-council-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-sala-robert-tolgyesi",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2022-crossballot-history-results.json"
+      ],
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-sala-city-council-3-1-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-nitriansky-kraj-sala-city-council-3-1",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-sala-city-council-3-8-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-nitriansky-kraj-sala-city-council-3-8",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-sala-city-council-3-21-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-nitriansky-kraj-sala-city-council-3-21",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-sala-city-council-2-19-2022-compatible-occupation-substitute",
+      "candidateId": "draft-national-nitriansky-kraj-sala-city-council-2-19",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "sala-history-2022-postoj"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-sala-robert-cibrik-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-sala-robert-andrasi-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-sala-ingrid-kantorova-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-sala-boris-petrusek-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-sala-jakub-matajs-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-sala-milan-kovac-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-sala-martin-gabarik-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-sala-peter-balaz-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-sala-ivan-vlk-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-sala-peter-schreiber-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-sala-zuzana-marekova-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-sala-zuzana-novakova-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-sala-katarina-kovacova-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-sala-peter-andrasi-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-sala-frantisek-kovacs-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-sala-peter-baca-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-sala-andrej-holasek-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-sala-peter-plenta-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-sala-robert-suran-oath-2026",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-sala-jozef-belicky-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-sala-robert-andrasi-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-sala-monika-budaiova-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-sala-robert-cibrik-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-sala-ingrid-kantorova-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-sala-slavomir-kalis-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-sala-milos-rehak-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    },
+    {
+      "claimId": "draft-sala-peter-hlavaty-oath-2022",
+      "category": "public_office",
+      "reason": "Mimo overeného balíka alebo nedostupný rozhodujúci zdroj."
+    }
+  ],
+  "profiles": [
+    "/sala/2026/kandidat/anna-toriskova/",
+    "/sala/2026/kandidat/ildiko-jarosova/",
+    "/sala/2026/kandidat/ingrid-kantorova/",
+    "/sala/2026/kandidat/ivan-vlk/",
+    "/sala/2026/kandidat/jozef-belicky/",
+    "/sala/2026/kandidat/milos-rehak/",
+    "/sala/2026/kandidat/monika-budaiova/",
+    "/sala/2026/kandidat/peter-andrasi/",
+    "/sala/2026/kandidat/peter-hlavaty/",
+    "/sala/2026/kandidat/peter-plenta/",
+    "/sala/2026/kandidat/radovan-toth/",
+    "/sala/2026/kandidat/robert-andrasi/",
+    "/sala/2026/kandidat/robert-cibrik/",
+    "/sala/2026/kandidat/robert-suran/",
+    "/sala/2026/kandidat/robert-tolgyesi/",
+    "/sala/2026/kandidat/slavomir-kalis/"
+  ]
+}
