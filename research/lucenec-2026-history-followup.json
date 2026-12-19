@@ -1,0 +1,205 @@
+{
+  "citySlug": "lucenec",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 90,
+  "receiptDigests": {
+    "lucenec-three-crossballot-history-2022.json": "e3e8b328c9a3e2803cb670ffb79f57f8be0f470f753440ee88f84faf2c150c4c",
+    "national-2022-single-substitute-results.json": "dca8b1989eeec43381665cd12744e94008a5099f7569ed56b6686ce862487232",
+    "national-2026-strict-2022-election-reconciliation.json": "c1176cf61bfe8be9a8857125f90fda0acd0b543c997ba63954c625f5d08b0573",
+    "national-six-officeholders-history-2022.json": "79cacbafb504a63a02a77df7fcf8afb1ed95f4d6536dd2f8405e7866233bb0d5",
+    "three-cities-additional-2018-elections.json": "d14e5d87fe412474ed9c0dfc2647fba7690edf5f77b0a4e67b0c839b697e1fb5"
+  },
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-lucenec-city-council-2-22-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-2-22",
+      "category": "previous_elections",
+      "sourceIds": [
+        "lucenec-history-2022-protocol",
+        "lucenec-history-2022-official-registration"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json",
+        "three-cities-additional-2018-elections.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-lucenec-city-council-3-26-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-3-26",
+      "category": "previous_elections",
+      "sourceIds": [
+        "lucenec-history-2022-protocol",
+        "lucenec-history-2022-official-registration",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-lucenec-city-council-3-22-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-3-22",
+      "category": "previous_elections",
+      "sourceIds": [
+        "lucenec-history-2022-protocol",
+        "lucenec-history-2022-official-registration",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-lucenec-mayor-0-7-office-history-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-mayor-0-7",
+      "category": "previous_elections",
+      "sourceIds": [
+        "lucenec-history-2022-protocol",
+        "lucenec-history-2022-official-registration"
+      ],
+      "receipts": [
+        "national-six-officeholders-history-2022.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-region-council-6-3-city-history-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-region-council-6-3",
+      "category": "previous_elections",
+      "sourceIds": [
+        "lucenec-history-2022-protocol",
+        "lucenec-history-2022-official-registration"
+      ],
+      "receipts": [
+        "lucenec-three-crossballot-history-2022.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-region-council-6-9-city-history-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-region-council-6-9",
+      "category": "previous_elections",
+      "sourceIds": [
+        "lucenec-history-2022-protocol",
+        "lucenec-history-2022-official-registration"
+      ],
+      "receipts": [
+        "lucenec-three-crossballot-history-2022.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-region-council-6-11-city-history-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-region-council-6-11",
+      "category": "previous_elections",
+      "sourceIds": [
+        "lucenec-history-2022-protocol",
+        "lucenec-history-2022-official-registration"
+      ],
+      "receipts": [
+        "lucenec-three-crossballot-history-2022.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-lucenec-city-council-1-16-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-1-16",
+      "category": "previous_elections",
+      "sourceIds": [
+        "lucenec-history-2022-protocol",
+        "lucenec-history-2022-official-registration"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-lucenec-city-council-1-23-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-1-23",
+      "category": "previous_elections",
+      "sourceIds": [
+        "lucenec-history-2022-protocol",
+        "lucenec-history-2022-official-registration"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-lucenec-city-council-1-26-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-1-26",
+      "category": "previous_elections",
+      "sourceIds": [
+        "lucenec-history-2022-protocol",
+        "lucenec-history-2022-official-registration"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-lucenec-city-council-3-11-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-3-11",
+      "category": "previous_elections",
+      "sourceIds": [
+        "lucenec-history-2022-protocol",
+        "lucenec-history-2022-official-registration"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-lucenec-city-council-3-24-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-3-24",
+      "category": "previous_elections",
+      "sourceIds": [
+        "lucenec-history-2022-protocol",
+        "lucenec-history-2022-official-registration"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "lucenec-history-2022-official-registration",
+      "status": 200,
+      "sha256": "0f93defe023709e2e1afb5d7751e377d29f3458c517fd0d5468902fb0126d955"
+    },
+    {
+      "id": "lucenec-history-2022-protocol",
+      "status": 200,
+      "sha256": "63044965300956bf8d55d7d188ad5eb0f2a3ac04b04dbb32ecc7d40205b677b6"
+    },
+    {
+      "id": "statistics-2022-council-results-wayback-20230314",
+      "status": 200,
+      "sha256": "b12fcaf8c3ce3aac36cb5adceb29ef6b74408e99841fb798ea090bc3145150a0"
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-national-banskobystricky-kraj-lucenec-city-council-2-22-city-election-2018",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    }
+  ],
+  "profiles": [
+    "/banskobystricky-kraj/2026/kandidat/branislav-hrdlicka/",
+    "/banskobystricky-kraj/2026/kandidat/pavol-baculik/",
+    "/banskobystricky-kraj/2026/kandidat/renata-endrodyova/",
+    "/lucenec/2026/kandidat/alexandra-pivkova/",
+    "/lucenec/2026/kandidat/elena-ulicna/",
+    "/lucenec/2026/kandidat/ingrid-miklosova/",
+    "/lucenec/2026/kandidat/ivan-silaci/",
+    "/lucenec/2026/kandidat/jaroslav-pretak/",
+    "/lucenec/2026/kandidat/karolina-morillo-mickova/",
+    "/lucenec/2026/kandidat/peter-grenda/",
+    "/lucenec/2026/kandidat/stanislav-spisiak/",
+    "/lucenec/2026/kandidat/zaher-mahmoud/"
+  ]
+}
