@@ -1,0 +1,476 @@
+{
+  "citySlug": "bratislava-petrzalka",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 109,
+  "method": "Schválené tvrdenia sú priradené k aktuálnym kandidátom podľa ID a kontrolované proti pôvodným dokladom o totožnosti. Nedostupné tabuľky boli nahradené iba dokladmi, ktoré podporujú zaznamenané tvrdenie.",
+  "receiptDigests": {
+    "bratislava-petrzalka-inaugural-oaths-2026.json": "9f7a39b0a5c777868c71fa63f6185058f9d5edb3c2008cfedebea866d32a870b"
+  },
+  "sources": [
+    {
+      "id": "bratislava-petrzalka-inaugural-oaths-2026",
+      "status": 200,
+      "sha256": "1907006fec328a207ad468feef1b864a5e847cd3ee889b8b440adee79c8884c0"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-bsk-bratislava-petrzalka-daniel-klimovsky-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-bratislava-petrzalka-daniel-klimovsky",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-city-council-10-42-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-city-council-10-42",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-region-council-11-34-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-region-council-11-34",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-city-council-10-24-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-city-council-10-24",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-city-council-10-26-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-city-council-10-26",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-city-council-10-5-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-city-council-10-5",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-region-council-11-31-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-region-council-11-31",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-city-council-10-44-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-city-council-10-44",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-region-council-11-37-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-region-council-11-37",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-region-council-11-42-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-region-council-11-42",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-city-council-10-39-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-city-council-10-39",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-city-council-10-48-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-city-council-10-48",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-city-council-10-9-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-city-council-10-9",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-region-council-11-41-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-region-council-11-41",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-bratislava-petrzalka-jan-hrcka-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-bratislava-petrzalka-jan-hrcka",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-petrzalka-city-council-1-2-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-petrzalka-city-council-1-2",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-petrzalka-city-council-1-9-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-petrzalka-city-council-1-9",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-petrzalka-city-council-1-18-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-petrzalka-city-council-1-18",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-petrzalka-city-council-2-3-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-petrzalka-city-council-2-3",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-petrzalka-city-council-2-4-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-petrzalka-city-council-2-4",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-petrzalka-city-council-2-13-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-petrzalka-city-council-2-13",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-petrzalka-city-council-3-15-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-petrzalka-city-council-3-15",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-petrzalka-city-council-4-6-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-petrzalka-city-council-4-6",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-petrzalka-city-council-4-8-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-petrzalka-city-council-4-8",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-petrzalka-city-council-4-14-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-petrzalka-city-council-4-14",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-petrzalka-city-council-5-4-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-petrzalka-city-council-5-4",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-petrzalka-city-council-5-12-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-petrzalka-city-council-5-12",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-petrzalka-city-council-5-13-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-petrzalka-city-council-5-13",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-petrzalka-city-council-5-15-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-petrzalka-city-council-5-15",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-petrzalka-city-council-6-3-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-petrzalka-city-council-6-3",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-petrzalka-city-council-6-8-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-petrzalka-city-council-6-8",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-petrzalka-city-council-6-11-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-petrzalka-city-council-6-11",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-petrzalka-city-council-6-12-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-petrzalka-city-council-6-12",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-petrzalka-city-council-6-16-petrzalka-inaugural-oath-2026",
+      "candidateId": "draft-bsk-petrzalka-city-council-6-16",
+      "category": "public_office",
+      "receipts": [
+        "bratislava-petrzalka-inaugural-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "bratislava-petrzalka-inaugural-oaths-2026"
+      ]
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-bsk-petrzalka-city-council-1-20-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-bsk-petrzalka-city-council-4-15-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-bsk-petrzalka-city-council-6-5-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-bsk-petrzalka-city-council-3-17-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-bsk-petrzalka-city-council-4-13-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-bsk-petrzalka-city-council-6-17-local-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-bsk-petrzalka-city-council-5-12-2022-compatible-occupation-elected",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    },
+    {
+      "claimId": "draft-bsk-petrzalka-city-council-6-11-2022-compatible-occupation-elected",
+      "category": "previous_elections",
+      "reason": "Historický výsledok zostáva na samostatnú kontrolu."
+    }
+  ],
+  "profiles": [
+    "/bratislava-petrzalka/2026/kandidat/adam-pekar/",
+    "/bratislava-petrzalka/2026/kandidat/andrej-kalina/",
+    "/bratislava-petrzalka/2026/kandidat/branislav-sucha/",
+    "/bratislava-petrzalka/2026/kandidat/david-bucko/",
+    "/bratislava-petrzalka/2026/kandidat/david-selyem/",
+    "/bratislava-petrzalka/2026/kandidat/jan-sciranka/",
+    "/bratislava-petrzalka/2026/kandidat/jozef-gasparik/",
+    "/bratislava-petrzalka/2026/kandidat/juraj-podhradsky/",
+    "/bratislava-petrzalka/2026/kandidat/juraj-valocsay/",
+    "/bratislava-petrzalka/2026/kandidat/katarina-kubincova/",
+    "/bratislava-petrzalka/2026/kandidat/lenka-milincka/",
+    "/bratislava-petrzalka/2026/kandidat/marianna-szarkova/",
+    "/bratislava-petrzalka/2026/kandidat/matej-danco/",
+    "/bratislava-petrzalka/2026/kandidat/michaela-ganderakova/",
+    "/bratislava-petrzalka/2026/kandidat/milan-jan-pilip/",
+    "/bratislava-petrzalka/2026/kandidat/pavol-pecen/",
+    "/bratislava-petrzalka/2026/kandidat/peter-kotula/",
+    "/bratislava-petrzalka/2026/kandidat/radoslav-gunovsky/",
+    "/bratislava-petrzalka/2026/kandidat/zdenko-pek/",
+    "/bratislavsky-kraj/2026/kandidat/adam-sarlos/",
+    "/bratislavsky-kraj/2026/kandidat/daniel-klimovsky/",
+    "/bratislavsky-kraj/2026/kandidat/david-puchovsky/",
+    "/bratislavsky-kraj/2026/kandidat/erich-stracina/",
+    "/bratislavsky-kraj/2026/kandidat/jan-bucan/",
+    "/bratislavsky-kraj/2026/kandidat/jan-hrcka/",
+    "/bratislavsky-kraj/2026/kandidat/ladislav-tocka/",
+    "/bratislavsky-kraj/2026/kandidat/matus-krcmarik/",
+    "/bratislavsky-kraj/2026/kandidat/milan-polesensky/",
+    "/bratislavsky-kraj/2026/kandidat/milan-vetrak/",
+    "/bratislavsky-kraj/2026/kandidat/miroslava-vermeiren/",
+    "/bratislavsky-kraj/2026/kandidat/pavol-skapik/",
+    "/bratislavsky-kraj/2026/kandidat/peter-granak/",
+    "/bratislavsky-kraj/2026/kandidat/richard-vilkus/",
+    "/bratislavsky-kraj/2026/kandidat/tatiana-kratochvilova/"
+  ]
+}

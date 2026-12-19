@@ -106,6 +106,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['revuca', 14],
     ['bratislava', 29],
     ['kosice', 31],
+    ['bratislava-petrzalka', 34],
   ]);
   for (const [city, claimCount] of cityUpdates) {
     const context = contexts.find((row) => row.citySlug === city)!;
