@@ -760,6 +760,75 @@
       ],
       "checkedAt": "2026-12-19",
       "period": "2026-11-23"
+    },
+    {
+      "id": "draft-bsk-cunovo-city-council-1-16-local-council-election-2022",
+      "candidateId": "draft-bsk-cunovo-city-council-1-16",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Čunovo, obvod č. 1: 481 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-cunovo-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-bsk-cunovo-city-council-1-10-local-council-election-2022",
+      "candidateId": "draft-bsk-cunovo-city-council-1-10",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Čunovo, obvod č. 1: 467 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-cunovo-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-bsk-bratislava-cunovo-marian-krist-local-council-election-2022",
+      "candidateId": "draft-bsk-bratislava-cunovo-marian-krist",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Bratislava - Čunovo, obvod č. 1: 474 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-cunovo-2022",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
     }
   ],
   "researchCoverage": [
@@ -1048,6 +1117,39 @@
       "sourceIds": [
         "bratislava-cunovo-inaugural-minutes-2026"
       ]
+    },
+    {
+      "id": "coverage-draft-bsk-cunovo-city-council-1-16-previous_elections",
+      "candidateId": "draft-bsk-cunovo-city-council-1-16",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-bsk-cunovo-city-council-1-10-previous_elections",
+      "candidateId": "draft-bsk-cunovo-city-council-1-10",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-bsk-bratislava-cunovo-marian-krist-previous_elections",
+      "candidateId": "draft-bsk-bratislava-cunovo-marian-krist",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "statistics-2022-council-registration-wayback-20241201",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19"
     }
   ]
 }
