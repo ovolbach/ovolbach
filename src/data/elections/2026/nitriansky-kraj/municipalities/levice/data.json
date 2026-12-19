@@ -2362,6 +2362,51 @@
         "levice-council-inaugural-oaths-2022"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-levice-city-council-2-17-regional-election-2017",
+      "candidateId": "draft-national-nitriansky-kraj-levice-city-council-2-17",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby zastupiteľstva samosprávneho kraja 2017"
+      },
+      "text": {
+        "sk": "Voľby zastupiteľstva Nitrianskeho samosprávneho kraja 2017, obvod č. 2: 3203 hlasov; výsledok: náhradník."
+      },
+      "period": "2017",
+      "sourceIds": [
+        "levice-history-2017-regional-results",
+        "levice-history-2017-regional-substitutes"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2017-regional_council-4-402",
+        "office": "regional_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-levice-city-council-2-17-regional-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-levice-city-council-2-17",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby zastupiteľstva samosprávneho kraja 2022"
+      },
+      "text": {
+        "sk": "Voľby zastupiteľstva Nitrianskeho samosprávneho kraja 2022, obvod č. 2: 2027 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "statistics-2022-regional-election-results-wayback"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-regional_council-4-402",
+        "office": "regional_council",
+        "outcome": "substitute"
+      }
     }
   ],
   "researchCoverage": [

@@ -1,0 +1,63 @@
+{
+  "citySlug": "levice",
+  "regionSlug": "nitriansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 73,
+  "receiptDigests": {
+    "levice-janac-2018-election.json": "2d381326b4aaa4b289731d4cccbc0fc0fe3118082630eb783508bb73b381cb87",
+    "levice-janac-regional-substitute-results.json": "d47e2effd72ffc1b545c04a7bec59ecfeb7d9b26bb59376148ab0b16161d03e5"
+  },
+  "claims": [
+    {
+      "id": "draft-national-nitriansky-kraj-levice-city-council-2-17-regional-election-2017",
+      "candidateId": "draft-national-nitriansky-kraj-levice-city-council-2-17",
+      "category": "previous_elections",
+      "sourceIds": [
+        "levice-history-2017-regional-results",
+        "levice-history-2017-regional-substitutes"
+      ],
+      "receipts": [
+        "levice-janac-2018-election.json",
+        "levice-janac-regional-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-levice-city-council-2-17-regional-election-2022",
+      "candidateId": "draft-national-nitriansky-kraj-levice-city-council-2-17",
+      "category": "previous_elections",
+      "sourceIds": [
+        "statistics-2022-regional-election-results-wayback"
+      ],
+      "receipts": [
+        "levice-janac-2018-election.json",
+        "levice-janac-regional-substitute-results.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "levice-history-2017-regional-results",
+      "status": 200,
+      "sha256": "fbffb3873b79c8d52372e9a7c254943cb993f0666593d279da0da9517a53b1c4"
+    },
+    {
+      "id": "levice-history-2017-regional-substitutes",
+      "status": 200,
+      "sha256": "a892ed3a813bf54d8fa2940e512ed330bfe094fb54e28ceae528d00bc3e6e798"
+    },
+    {
+      "id": "statistics-2022-regional-election-results-wayback",
+      "status": 200,
+      "sha256": "f39b7c5d8262a00f94bb2d0c718a566fb8c02af3f45feb9699ce3b2fc4cccc7a"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/levice/2026/kandidat/jan-janac/"
+  ]
+}

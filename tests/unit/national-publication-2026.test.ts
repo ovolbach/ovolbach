@@ -199,6 +199,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['krupina', 8],
   ];
   const releases = [
+    { city: 'levice', count: 2, receipt: 'levice-2026-history-archive-followup.json' },
     { city: 'bratislava-devinska-nova-ves', count: 6, receipt: 'bratislava-devinska-nova-ves-2026-history-archive-followup.json' },
     { city: 'bratislava-vajnory', count: 5, receipt: 'bratislava-vajnory-2026-history-archive-followup.json' },
     { city: 'skalica', count: 1, receipt: 'skalica-2026-history-archive-followup.json' },
