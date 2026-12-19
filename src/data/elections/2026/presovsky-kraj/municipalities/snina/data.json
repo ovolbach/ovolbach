@@ -1488,6 +1488,75 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-2-7-local-council-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-2-7",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Snina, obvod č. 2: 448 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "snina-history-2022-council-roster",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "oso-council-snina-2022",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-1-7-2022-compatible-occupation-substitute",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-7",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Snina, obvod č. 1: 581 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "snina-history-2022-council-roster",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-snina-city-council",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-2-10-2022-compatible-occupation-substitute",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-2-10",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby mestského zastupiteľstva 2022, Snina, obvod č. 1: 543 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "snina-history-2022-council-roster",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-snina-city-council",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
     }
   ],
   "researchCoverage": [
@@ -1812,6 +1881,39 @@
       "status": "found",
       "sourceIds": [
         "snina-council-inaugural-protocol-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-snina-city-council-2-7-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-2-7",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "snina-history-2022-council-roster",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-snina-city-council-1-7-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-7",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "snina-history-2022-council-roster",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-snina-city-council-2-10-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-2-10",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "snina-history-2022-council-roster",
+        "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
     }

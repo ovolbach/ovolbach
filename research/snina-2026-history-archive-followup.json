@@ -1,0 +1,71 @@
+{
+  "citySlug": "snina",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 41,
+  "receiptDigests": {
+    "national-2022-single-substitute-results.json": "dca8b1989eeec43381665cd12744e94008a5099f7569ed56b6686ce862487232",
+    "national-2026-strict-2022-election-reconciliation.json": "c1176cf61bfe8be9a8857125f90fda0acd0b543c997ba63954c625f5d08b0573"
+  },
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-2-7-local-council-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-2-7",
+      "category": "previous_elections",
+      "sourceIds": [
+        "snina-history-2022-council-roster",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-1-7-2022-compatible-occupation-substitute",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-7",
+      "category": "previous_elections",
+      "sourceIds": [
+        "snina-history-2022-council-roster",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-2-10-2022-compatible-occupation-substitute",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-2-10",
+      "category": "previous_elections",
+      "sourceIds": [
+        "snina-history-2022-council-roster",
+        "statistics-2022-council-results-wayback-20230314"
+      ],
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "snina-history-2022-council-roster",
+      "status": 200,
+      "sha256": "089470b58ce2cf133d51935a1f7a48b06ea37b81e8faabea0b5880ff7fd95b67"
+    },
+    {
+      "id": "statistics-2022-council-results-wayback-20230314",
+      "status": 200,
+      "sha256": "b12fcaf8c3ce3aac36cb5adceb29ef6b74408e99841fb798ea090bc3145150a0"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/snina/2026/kandidat/anna-volovska/",
+    "/snina/2026/kandidat/jozef-milovcik/",
+    "/snina/2026/kandidat/tomas-durkot/"
+  ]
+}
