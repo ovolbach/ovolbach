@@ -2370,6 +2370,138 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-bytca-martin-gacik-council-2018",
+      "candidateId": "draft-bytca-martin-gacik",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Komunálne voľby 2018"
+      },
+      "text": {
+        "sk": "V komunálnych voľbách 2018 bol zvolený za poslanca Mestského zastupiteľstva v Bytči so ziskom 778 hlasov."
+      },
+      "period": "2018",
+      "election": {
+        "contestId": "2018-bytca-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      },
+      "sourceIds": [
+        "bytca-history-2018-municipal-results"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bytca-martin-gacik-council-2022",
+      "candidateId": "draft-bytca-martin-gacik",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Komunálne voľby 2022"
+      },
+      "text": {
+        "sk": "V komunálnych voľbách 2022 bol zvolený za poslanca Mestského zastupiteľstva v Bytči so ziskom 974 hlasov."
+      },
+      "period": "2022",
+      "election": {
+        "contestId": "2022-bytca-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      },
+      "sourceIds": [
+        "bytca-history-2022-municipal-results"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bytca-branislav-susolik-council-2018",
+      "candidateId": "draft-bytca-branislav-susolik",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Komunálne voľby 2018"
+      },
+      "text": {
+        "sk": "V komunálnych voľbách 2018 bol zvolený za poslanca Mestského zastupiteľstva v Bytči so ziskom 712 hlasov."
+      },
+      "period": "2018",
+      "election": {
+        "contestId": "2018-bytca-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      },
+      "sourceIds": [
+        "bytca-history-2018-municipal-results"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bytca-branislav-susolik-council-2022",
+      "candidateId": "draft-bytca-branislav-susolik",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Komunálne voľby 2022"
+      },
+      "text": {
+        "sk": "V komunálnych voľbách 2022 bol zvolený za poslanca Mestského zastupiteľstva v Bytči so ziskom 1 156 hlasov."
+      },
+      "period": "2022",
+      "election": {
+        "contestId": "2022-bytca-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      },
+      "sourceIds": [
+        "bytca-history-2022-municipal-results"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bytca-peter-weber-council-2018",
+      "candidateId": "draft-bytca-peter-weber",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Komunálne voľby 2018"
+      },
+      "text": {
+        "sk": "V komunálnych voľbách 2018 bol zvolený za poslanca Mestského zastupiteľstva v Bytči so ziskom 1 168 hlasov."
+      },
+      "period": "2018",
+      "election": {
+        "contestId": "2018-bytca-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      },
+      "sourceIds": [
+        "bytca-history-2018-municipal-results"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bytca-peter-weber-council-2022",
+      "candidateId": "draft-bytca-peter-weber",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Komunálne voľby 2022"
+      },
+      "text": {
+        "sk": "V komunálnych voľbách 2022 bol zvolený za poslanca Mestského zastupiteľstva v Bytči so ziskom 1 236 hlasov."
+      },
+      "period": "2022",
+      "election": {
+        "contestId": "2022-bytca-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      },
+      "sourceIds": [
+        "bytca-history-2022-municipal-results"
+      ],
+      "checkedAt": "2026-12-19"
     }
   ],
   "researchCoverage": [
@@ -3183,6 +3315,39 @@
         "bytca-history-2022-roster",
         "bytca-history-2022-postoj",
         "bytca-history-2022-official"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-bytca-martin-gacik-previous_elections",
+      "candidateId": "draft-bytca-martin-gacik",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "bytca-history-2018-municipal-results",
+        "bytca-history-2022-municipal-results"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-bytca-branislav-susolik-previous_elections",
+      "candidateId": "draft-bytca-branislav-susolik",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "bytca-history-2018-municipal-results",
+        "bytca-history-2022-municipal-results"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-bytca-peter-weber-previous_elections",
+      "candidateId": "draft-bytca-peter-weber",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "bytca-history-2018-municipal-results",
+        "bytca-history-2022-municipal-results"
       ],
       "checkedAt": "2026-12-19"
     }
