@@ -54,10 +54,24 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
       .toBeUndefined();
   }
 
-  const krupina = contexts.find((row) => row.citySlug === 'krupina')!;
-  const municipal = new Set(krupina.data.candidacies.filter((row) => row.electionId === 'mayor' || row.electionId === 'city-council')
-    .map((row) => row.candidateId));
-  expect(municipal.size).toBeGreaterThan(0);
-  expect(krupina.data.researchCoverage.filter((row) => municipal.has(row.candidateId) && row.category !== 'basic')).toEqual([]);
-  expect(krupina.data.campaignFinance.filter((row) => municipal.has(row.candidateId))).toEqual([]);
+  const cityUpdates = new Map([
+    ['krupina', 64],
+  ]);
+  for (const [city, claimCount] of cityUpdates) {
+    const context = contexts.find((row) => row.citySlug === city)!;
+    const municipal = new Set(context.data.candidacies
+      .filter((row) => row.electionId === 'mayor' || row.electionId === 'city-council')
+      .map((row) => row.candidateId));
+    const sections = approvals.additionalSections.filter((row) => row.receipt === `${city}-2026-city-update.json`);
+    const publicClaims = context.data.claims.filter((row) => municipal.has(row.candidateId) && row.category !== 'basic');
+    const publicCoverage = context.data.researchCoverage.filter((row) => municipal.has(row.candidateId) && row.category !== 'basic');
+
+    expect(publicClaims, city).toHaveLength(claimCount);
+    expect(publicClaims.map((row) => row.id).sort()).toEqual(sections.flatMap((row) => row.claimIds ?? []).sort());
+    expect(publicCoverage.map((row) => `${row.candidateId}/${row.category}`).sort())
+      .toEqual(sections.map((row) => `${row.candidateId}/${row.category}`).sort());
+    expect(publicCoverage.every((row) => row.status === 'found')).toBe(true);
+    expect(publicClaims.every((row) => row.category === 'public_office' || row.category === 'previous_elections')).toBe(true);
+    expect(context.data.campaignFinance.filter((row) => municipal.has(row.candidateId))).toEqual([]);
+  }
 }, 30_000);

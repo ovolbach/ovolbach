@@ -1,6 +1,7 @@
 import { expect, test, type Page } from '@playwright/test';
 import { createComparisonPayload } from '../../src/lib/comparison-payload';
 import { comparisonContextFixture } from '../fixtures/comparison-context';
+import { listElectionContextConfigs } from '../../src/lib/load-guide-data';
 const BASE = '/liptovsky-mikulas/2026/';
 
 async function tabTo(page: Page, selector: string) {
@@ -135,10 +136,14 @@ test('search Enter preserves district, election and repeated comparison paramete
 });
 
 test('every page exposes snapshot and document type beside source links', async ({ page }) => {
+  const published = (await listElectionContextConfigs()).filter((context) => context.status === 'published');
+  const city = published.find((context) => context.citySlug === 'liptovsky-mikulas' && context.year === 2026)!;
+  const mostRecent = published.map((context) => context.snapshotDate).sort().at(-1)!;
   for (const path of ['/', BASE, `${BASE}kandidati/`, `${BASE}porovnat/`, `${BASE}ako-volit/`, '/metodika/', '/zdroje/', `${BASE}kandidat/jan-blchac/`]) {
     await page.goto(path);
-    await expect(page.locator('[data-snapshot-date]')).toContainText('Stav výskumu k');
-    await expect(page.locator('[data-snapshot-date]')).toContainText('2026-12-13');
+    const snapshot = page.locator('[data-snapshot-date]');
+    await expect(snapshot).toContainText('Stav výskumu k');
+    await expect(snapshot.locator('time')).toHaveAttribute('datetime', path.startsWith(BASE) ? city.snapshotDate : mostRecent);
   }
   await expect(page.locator('[data-source-attribution]').first()).toContainText('Oficiálny dokument');
 });

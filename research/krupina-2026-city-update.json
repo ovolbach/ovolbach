@@ -1,0 +1,991 @@
+{
+  "citySlug": "krupina",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 25,
+  "method": "Schválené tvrdenia sú priradené k aktuálnym kandidátom podľa ID a kontrolované proti pôvodným dokladom o totožnosti. Nedostupné tabuľky boli nahradené iba dokladmi, ktoré podporujú zaznamenané tvrdenie.",
+  "receiptDigests": {
+    "krupina-buryova-oath-2022.json": "8fcffd5b8f2eec86b19ae093b4a59b1547770b8b5964bafb2d8239380edf22a3",
+    "krupina-buryova-office-2026.json": "24b367781307bd876a8442306f00ae983deb2e27aca2aec61f0b830c89625d12",
+    "krupina-council-oaths-2026.json": "f8bf6bfe6eb10c3dda8dd722a8c09275f762e079fd178e84c785c7b020f80add",
+    "krupina-history-2014.json": "e6726533f6861ec08e6a0a1e16a27390e8385edd9a37c68459a3735270cf1d71",
+    "krupina-krilek-election-2022.json": "5b1937050193eaf86bfab6db93a74605611dd3a3c9381e49da634f73602d2bfc",
+    "krupina-lendvorsky-council-2017.json": "92301f6d7b89aeb00434997facf98530c90e05a941b8b146f15880148bd3bd8f",
+    "krupina-macko-office-2022.json": "58faa2efe87e042c1744a2dc7bce73977731bb8d8ef675786d4612ff1f7d586e",
+    "krupina-mayor-deputy-2026.json": "4f2be9f5ff9819785b2363e8385bee1a418db3e34591a120626aec28d3b5a0d3",
+    "krupina-mayor-history-2018.json": "ae2484f255ccb184b2c3faf4ef8adcc2a8d55a783b9cc77a9f110a67ac01924e",
+    "krupina-mayor-history-2022.json": "bf4b8c89a9d66367d6ebfc371482183013bb9a822b2d3f3af74951c45146c8cd",
+    "krupina-skopal-mayor-history-2018.json": "e380bce6a3ef1e6ad1ec1602dddc5caddebcf903f9c870083878ab3af9bbe456",
+    "krupina-ten-history-2018.json": "2487b2b1c0c0a419125b512a690a200789421af61bfcc1576c660f8ca575e3ea",
+    "krupina-three-substitutes-2018.json": "d6c289daab20d296247b8edcce8b2ae4e8ce09d0e439e18693b8e5172ee56ccb",
+    "krupina-two-history-2022.json": "245373812a90564ebd7baf6a198b51044b87f07f5415783c68fd79e13b9c7144",
+    "krupina-two-mayor-history-2010.json": "a942dfef8621fab3a4900248c00d99f3038a24024cbf263eede2abadf48ad9b9",
+    "krupina-two-substitutes-2022.json": "fa7f76b4b86fe76a4c877e3b7207eb99503c876e55098808ed3d5841d7397dc6",
+    "national-2022-crossballot-history-results.json": "1f437400bb5b4d21dd321c08080dd60098c7c8fd74fc6998cd111f133d8ec841",
+    "national-2022-single-substitute-results.json": "dca8b1989eeec43381665cd12744e94008a5099f7569ed56b6686ce862487232",
+    "national-2026-strict-2022-election-reconciliation.json": "c1176cf61bfe8be9a8857125f90fda0acd0b543c997ba63954c625f5d08b0573",
+    "ten-cities-2022-local-election-results.json": "b8eb23fd1c65a77c862f6ac9268d7cb2638a31425d148b4d30384bca5fbd3c41"
+  },
+  "sources": [
+    {
+      "id": "krupina-buryova-office-city-report-2026",
+      "status": 200,
+      "sha256": "800683db80fa5b8ad5d0128f8bc6f1c771cfe963f4c372a4b6efd767970177fe"
+    },
+    {
+      "id": "krupina-commission-results-2018",
+      "status": 200,
+      "sha256": "c46eae0173838d9c60e67a5d3d23a73ef76c5c67cdd44c0c8aac4722d3779188"
+    },
+    {
+      "id": "krupina-commission-results-2022",
+      "status": 200,
+      "sha256": "b25a90ec4ffa2ce7897380ed68046c1d581cc1bc3acb8025a431ed44d6e59a1d"
+    },
+    {
+      "id": "krupina-council-ballot-2018",
+      "status": 200,
+      "sha256": "7f114a4959816e50c9732f975fc2502a10dc2cbd182fa8e34791c57531f0e894"
+    },
+    {
+      "id": "krupina-council-ballot-2022",
+      "status": 200,
+      "sha256": "1cc8995259429e9226b270c440eef2a25d27e9ae0428b24c935a2ef68e661b13"
+    },
+    {
+      "id": "krupina-council-inaugural-resolutions-2026",
+      "status": 200,
+      "sha256": "d70e5a1cd9affd9f6fa5baa26f718ee2c7c61a22bb92c00204b9837f9c0e8d9f"
+    },
+    {
+      "id": "krupina-council-resolutions-february-2017",
+      "status": 200,
+      "sha256": "e00d90503c69889d0eb2d11e7823d062ea10f925a94f31d90372f65ec8981bec"
+    },
+    {
+      "id": "krupina-elected-councillors-2014",
+      "status": 200,
+      "sha256": "1e644a4fcb0bd7507f49e92162cdc2a8f61c93708c14b2883dd00e49c4d1b9e9"
+    },
+    {
+      "id": "krupina-election-ballot-2014-infolisty",
+      "status": 200,
+      "sha256": "60af8b6ac3086c16970cfff854a7d7c40c2e753973b0d8990115afd3dbae9818"
+    },
+    {
+      "id": "krupina-inaugural-session-news-2026",
+      "status": 200,
+      "sha256": "51bffab2de7cf0329fe3833372588cb3ffa4763a1dcee5b7c11720d87c472f07"
+    },
+    {
+      "id": "krupina-inauguration-macko-2022-infolisty",
+      "status": 200,
+      "sha256": "1af020159f83323a9182359fe535397d8d1588538835581a9c106b7f4f345ea3"
+    },
+    {
+      "id": "krupina-inauguration-resolution-2014",
+      "status": 200,
+      "sha256": "f4409880a42fb0fdbea6b7f7107968452ed4b855f94035d961d8f94b9ff26c63"
+    },
+    {
+      "id": "krupina-mayor-ballot-2010",
+      "status": 200,
+      "sha256": "a96d598bb828e4f0f1960993a78432354182b3568ce57eaa6e409a49eea7194c"
+    },
+    {
+      "id": "krupina-mayor-ballot-2018",
+      "status": 200,
+      "sha256": "e9f17a59c401b7bc3c90dc197b1b33b8c178a66f125786eccb14217118b7bb89"
+    },
+    {
+      "id": "krupina-mayor-ballot-2022",
+      "status": 200,
+      "sha256": "67dc8c1fec904cab8a9d9c367f50d7b70bd2dbb91c5eff16c27c8aa676bba910"
+    },
+    {
+      "id": "krupina-mayor-results-2010",
+      "status": 200,
+      "sha256": "f4e09350032bee620d51a0e130ae11644e008236dc06693e65c325143ff38881"
+    },
+    {
+      "id": "krupina-mayor-results-2014",
+      "status": 200,
+      "sha256": "6ccda7d5a483d72074b13acae078e721aa365bd535a81cbd194ddcd3070e7419"
+    },
+    {
+      "id": "krupina-substitute-councillors-2014",
+      "status": 200,
+      "sha256": "83d3957848a4cda79b2705c60ddbfafe1af5843d3e33eb09e739ab6c9ae82d7d"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-20-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-20",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "krupina-council-ballot-2022",
+        "krupina-commission-results-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-15-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-15",
+      "category": "previous_elections",
+      "receipts": [
+        "ten-cities-2022-local-election-results.json"
+      ],
+      "sourceIds": [
+        "krupina-council-ballot-2022",
+        "krupina-commission-results-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-18-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-18",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2022-single-substitute-results.json"
+      ],
+      "sourceIds": [
+        "krupina-council-ballot-2022",
+        "krupina-commission-results-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-radoslav-vazan-local-council-election-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-radoslav-vazan",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2022-crossballot-history-results.json"
+      ],
+      "sourceIds": [
+        "krupina-council-ballot-2022",
+        "krupina-commission-results-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-2-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-2",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "krupina-council-ballot-2022",
+        "krupina-commission-results-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-6-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-6",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "krupina-council-ballot-2022",
+        "krupina-commission-results-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-14-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-14",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "krupina-council-ballot-2022",
+        "krupina-commission-results-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-19-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-19",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "krupina-council-ballot-2022",
+        "krupina-commission-results-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-9-district-seat-history-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-region-council-5-1",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "krupina-council-ballot-2022",
+        "krupina-commission-results-2022"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-1-krupina-council-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-1",
+      "category": "public_office",
+      "receipts": [
+        "krupina-council-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "krupina-council-inaugural-resolutions-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-2-krupina-council-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-2",
+      "category": "public_office",
+      "receipts": [
+        "krupina-council-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "krupina-council-inaugural-resolutions-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-6-krupina-council-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-6",
+      "category": "public_office",
+      "receipts": [
+        "krupina-council-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "krupina-council-inaugural-resolutions-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-9-krupina-council-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-region-council-5-1",
+      "category": "public_office",
+      "receipts": [
+        "krupina-council-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "krupina-council-inaugural-resolutions-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-10-krupina-council-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-10",
+      "category": "public_office",
+      "receipts": [
+        "krupina-council-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "krupina-council-inaugural-resolutions-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-12-krupina-council-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-12",
+      "category": "public_office",
+      "receipts": [
+        "krupina-council-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "krupina-council-inaugural-resolutions-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-15-krupina-council-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-15",
+      "category": "public_office",
+      "receipts": [
+        "krupina-council-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "krupina-council-inaugural-resolutions-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-17-krupina-council-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-17",
+      "category": "public_office",
+      "receipts": [
+        "krupina-council-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "krupina-council-inaugural-resolutions-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-19-krupina-council-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-19",
+      "category": "public_office",
+      "receipts": [
+        "krupina-council-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "krupina-council-inaugural-resolutions-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-20-krupina-council-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-20",
+      "category": "public_office",
+      "receipts": [
+        "krupina-council-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "krupina-council-inaugural-resolutions-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-21-krupina-council-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-21",
+      "category": "public_office",
+      "receipts": [
+        "krupina-council-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "krupina-council-inaugural-resolutions-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-radoslav-vazan-krupina-council-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-radoslav-vazan",
+      "category": "public_office",
+      "receipts": [
+        "krupina-council-oaths-2026.json"
+      ],
+      "sourceIds": [
+        "krupina-council-inaugural-resolutions-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-region-council-5-4-krupina-mayoral-oath-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-region-council-5-4",
+      "category": "public_office",
+      "receipts": [
+        "krupina-mayor-deputy-2026.json"
+      ],
+      "sourceIds": [
+        "krupina-inaugural-session-news-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-region-council-5-1-krupina-deputy-mayor-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-region-council-5-1",
+      "category": "public_office",
+      "receipts": [
+        "krupina-mayor-deputy-2026.json"
+      ],
+      "sourceIds": [
+        "krupina-inaugural-session-news-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-1-krupina-city-council-history-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-1",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-two-history-2022.json"
+      ],
+      "sourceIds": [
+        "krupina-council-ballot-2022",
+        "krupina-commission-results-2022"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-17-krupina-city-council-history-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-17",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-two-history-2022.json"
+      ],
+      "sourceIds": [
+        "krupina-council-ballot-2022",
+        "krupina-commission-results-2022"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-4-krupina-city-council-substitute-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-4",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-buryova-oath-2022.json",
+        "krupina-two-substitutes-2022.json"
+      ],
+      "sourceIds": [
+        "krupina-council-ballot-2022",
+        "krupina-commission-results-2022"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-peter-vician-krupina-city-council-substitute-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-peter-vician",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-two-substitutes-2022.json"
+      ],
+      "sourceIds": [
+        "krupina-council-ballot-2022",
+        "krupina-commission-results-2022"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-10-krupina-city-council-history-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-10",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-krilek-election-2022.json"
+      ],
+      "sourceIds": [
+        "krupina-council-ballot-2022",
+        "krupina-commission-results-2022"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-4-city-council-role-2026-09",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-4",
+      "category": "public_office",
+      "receipts": [
+        "krupina-buryova-office-2026.json"
+      ],
+      "sourceIds": [
+        "krupina-buryova-office-city-report-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-14-krupina-council-oath-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-14",
+      "category": "public_office",
+      "receipts": [
+        "krupina-macko-office-2022.json"
+      ],
+      "sourceIds": [
+        "krupina-inauguration-macko-2022-infolisty"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-11-krupina-city-council-substitute-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-11",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-three-substitutes-2018.json"
+      ],
+      "sourceIds": [
+        "krupina-council-ballot-2018",
+        "krupina-commission-results-2018"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-21-krupina-city-council-substitute-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-21",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-three-substitutes-2018.json"
+      ],
+      "sourceIds": [
+        "krupina-council-ballot-2018",
+        "krupina-commission-results-2018"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-4-krupina-council-oath-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-4",
+      "category": "public_office",
+      "receipts": [
+        "krupina-buryova-oath-2022.json"
+      ],
+      "sourceIds": [
+        "krupina-inauguration-macko-2022-infolisty"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-11-council-attendance-2017",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-11",
+      "category": "public_office",
+      "receipts": [
+        "krupina-lendvorsky-council-2017.json"
+      ],
+      "sourceIds": [
+        "krupina-council-resolutions-february-2017",
+        "krupina-election-ballot-2014-infolisty"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-1-krupina-city-council-elected-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-1",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-ten-history-2018.json"
+      ],
+      "sourceIds": [
+        "krupina-council-ballot-2018",
+        "krupina-commission-results-2018"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-2-krupina-city-council-elected-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-2",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-ten-history-2018.json"
+      ],
+      "sourceIds": [
+        "krupina-council-ballot-2018",
+        "krupina-commission-results-2018"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-4-krupina-city-council-substitute-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-4",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-ten-history-2018.json"
+      ],
+      "sourceIds": [
+        "krupina-council-ballot-2018",
+        "krupina-commission-results-2018"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-6-krupina-city-council-substitute-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-6",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-ten-history-2018.json"
+      ],
+      "sourceIds": [
+        "krupina-council-ballot-2018",
+        "krupina-commission-results-2018"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-10-krupina-city-council-elected-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-10",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-ten-history-2018.json"
+      ],
+      "sourceIds": [
+        "krupina-council-ballot-2018",
+        "krupina-commission-results-2018"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-15-krupina-city-council-elected-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-15",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-ten-history-2018.json"
+      ],
+      "sourceIds": [
+        "krupina-council-ballot-2018",
+        "krupina-commission-results-2018"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-17-krupina-city-council-elected-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-17",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-ten-history-2018.json"
+      ],
+      "sourceIds": [
+        "krupina-council-ballot-2018",
+        "krupina-commission-results-2018"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-19-krupina-city-council-substitute-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-19",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-ten-history-2018.json"
+      ],
+      "sourceIds": [
+        "krupina-council-ballot-2018",
+        "krupina-commission-results-2018"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-20-krupina-city-council-elected-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-20",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-ten-history-2018.json"
+      ],
+      "sourceIds": [
+        "krupina-council-ballot-2018",
+        "krupina-commission-results-2018"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-radoslav-vazan-krupina-city-council-elected-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-radoslav-vazan",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-ten-history-2018.json"
+      ],
+      "sourceIds": [
+        "krupina-council-ballot-2018",
+        "krupina-commission-results-2018"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-region-council-5-4-krupina-mayor-not_elected-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-region-council-5-4",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-mayor-history-2022.json"
+      ],
+      "sourceIds": [
+        "krupina-mayor-ballot-2022",
+        "krupina-commission-results-2022"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-radoslav-vazan-krupina-mayor-elected-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-radoslav-vazan",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-mayor-history-2022.json"
+      ],
+      "sourceIds": [
+        "krupina-mayor-ballot-2022",
+        "krupina-commission-results-2022"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-radoslav-vazan-krupina-mayor-elected-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-radoslav-vazan",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-mayor-history-2018.json"
+      ],
+      "sourceIds": [
+        "krupina-mayor-ballot-2018",
+        "krupina-commission-results-2018"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-region-council-5-4-krupina-mayor-not-elected-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-region-council-5-4",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-skopal-mayor-history-2018.json"
+      ],
+      "sourceIds": [
+        "krupina-mayor-ballot-2018",
+        "krupina-commission-results-2018"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-radoslav-vazan-krupina-mayor-2010",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-radoslav-vazan",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-two-mayor-history-2010.json"
+      ],
+      "sourceIds": [
+        "krupina-mayor-ballot-2010",
+        "krupina-mayor-results-2010"
+      ],
+      "replacedSourceIds": [
+        "statistics-mayor-results-2010"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-11-krupina-mayor-2010",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-11",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-two-mayor-history-2010.json"
+      ],
+      "sourceIds": [
+        "krupina-mayor-ballot-2010",
+        "krupina-mayor-results-2010"
+      ],
+      "replacedSourceIds": [
+        "statistics-mayor-results-2010"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-1-krupina-city-council-substitute-2014",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-1",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-history-2014.json"
+      ],
+      "sourceIds": [
+        "krupina-election-ballot-2014-infolisty",
+        "krupina-substitute-councillors-2014"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-2-krupina-city-council-elected-2014",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-2",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-history-2014.json"
+      ],
+      "sourceIds": [
+        "krupina-election-ballot-2014-infolisty",
+        "krupina-elected-councillors-2014"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-4-krupina-city-council-substitute-2014",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-4",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-history-2014.json"
+      ],
+      "sourceIds": [
+        "krupina-election-ballot-2014-infolisty",
+        "krupina-substitute-councillors-2014"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-5-krupina-city-council-substitute-2014",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-5",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-history-2014.json"
+      ],
+      "sourceIds": [
+        "krupina-election-ballot-2014-infolisty",
+        "krupina-substitute-councillors-2014"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-6-krupina-city-council-substitute-2014",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-6",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-history-2014.json"
+      ],
+      "sourceIds": [
+        "krupina-election-ballot-2014-infolisty",
+        "krupina-substitute-councillors-2014"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-10-krupina-city-council-elected-2014",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-10",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-history-2014.json"
+      ],
+      "sourceIds": [
+        "krupina-election-ballot-2014-infolisty",
+        "krupina-elected-councillors-2014"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-11-krupina-city-council-elected-2014",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-11",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-history-2014.json"
+      ],
+      "sourceIds": [
+        "krupina-election-ballot-2014-infolisty",
+        "krupina-elected-councillors-2014"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-15-krupina-city-council-elected-2014",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-15",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-history-2014.json"
+      ],
+      "sourceIds": [
+        "krupina-election-ballot-2014-infolisty",
+        "krupina-elected-councillors-2014"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-17-krupina-city-council-elected-2014",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-17",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-history-2014.json"
+      ],
+      "sourceIds": [
+        "krupina-election-ballot-2014-infolisty",
+        "krupina-elected-councillors-2014"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-19-krupina-city-council-substitute-2014",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-19",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-history-2014.json"
+      ],
+      "sourceIds": [
+        "krupina-election-ballot-2014-infolisty",
+        "krupina-substitute-councillors-2014"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-20-krupina-city-council-elected-2014",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-20",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-history-2014.json"
+      ],
+      "sourceIds": [
+        "krupina-election-ballot-2014-infolisty",
+        "krupina-elected-councillors-2014"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-radoslav-vazan-krupina-city-council-elected-2014",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-radoslav-vazan",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-history-2014.json"
+      ],
+      "sourceIds": [
+        "krupina-election-ballot-2014-infolisty",
+        "krupina-elected-councillors-2014"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-peter-vician-krupina-city-council-substitute-2014",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-peter-vician",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-history-2014.json"
+      ],
+      "sourceIds": [
+        "krupina-election-ballot-2014-infolisty",
+        "krupina-substitute-councillors-2014"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-radoslav-vazan-krupina-mayor-elected-2014",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-radoslav-vazan",
+      "category": "previous_elections",
+      "receipts": [
+        "krupina-history-2014.json"
+      ],
+      "sourceIds": [
+        "krupina-election-ballot-2014-infolisty",
+        "krupina-mayor-results-2014",
+        "krupina-inauguration-resolution-2014"
+      ]
+    }
+  ],
+  "withheld": [
+    {
+      "claimId": "draft-national-banskobystricky-kraj-region-council-5-4-bbsk-council-election-2022",
+      "category": "previous_elections",
+      "reason": "Nedostupný rozhodujúci oficiálny zdroj s hlasmi a výsledkom."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-region-council-5-4-krupina-regional-election-2017",
+      "category": "previous_elections",
+      "reason": "Nedostupný rozhodujúci oficiálny zdroj s hlasmi a výsledkom."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-krupina-radoslav-vazan-krupina-regional-election-2017",
+      "category": "previous_elections",
+      "reason": "Nedostupný rozhodujúci oficiálny zdroj s hlasmi a výsledkom."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-krupina-city-council-1-4-krupina-regional-election-2017",
+      "category": "previous_elections",
+      "reason": "Nedostupný rozhodujúci oficiálny zdroj s hlasmi a výsledkom."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-krupina-radoslav-vazan-krupina-regional-election-2022",
+      "category": "previous_elections",
+      "reason": "Nedostupný rozhodujúci oficiálny zdroj s hlasmi a výsledkom."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-krupina-city-council-1-10-krupina-regional-election-2022",
+      "category": "previous_elections",
+      "reason": "Nedostupný rozhodujúci oficiálny zdroj s hlasmi a výsledkom."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-krupina-city-council-1-14-krupina-regional-election-2022",
+      "category": "previous_elections",
+      "reason": "Nedostupný rozhodujúci oficiálny zdroj s hlasmi a výsledkom."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-krupina-city-council-1-6-krupina-regional-election-2022",
+      "category": "previous_elections",
+      "reason": "Nedostupný rozhodujúci oficiálny zdroj s hlasmi a výsledkom."
+    },
+    {
+      "claimId": "draft-national-banskobystricky-kraj-krupina-peter-vician-krupina-regional-election-2022",
+      "category": "previous_elections",
+      "reason": "Nedostupný rozhodujúci oficiálny zdroj s hlasmi a výsledkom."
+    }
+  ],
+  "profiles": [
+    "/banskobystricky-kraj/2026/kandidat/julius-korcok/",
+    "/banskobystricky-kraj/2026/kandidat/maros-skopal/",
+    "/banskobystricky-kraj/2026/kandidat/peter-vician/",
+    "/banskobystricky-kraj/2026/kandidat/radoslav-vazan/",
+    "/krupina/2026/kandidat/adrian-macko/",
+    "/krupina/2026/kandidat/albert-macko/",
+    "/krupina/2026/kandidat/andrea-loncova/",
+    "/krupina/2026/kandidat/anna-borbuliakova/",
+    "/krupina/2026/kandidat/anna-surovcova/",
+    "/krupina/2026/kandidat/branislav-dukat/",
+    "/krupina/2026/kandidat/jaroslav-bellak/",
+    "/krupina/2026/kandidat/jozef-krilek/",
+    "/krupina/2026/kandidat/leonard-lendvorsky/",
+    "/krupina/2026/kandidat/lukas-siekela/",
+    "/krupina/2026/kandidat/martin-selecky/",
+    "/krupina/2026/kandidat/michal-strelec/",
+    "/krupina/2026/kandidat/olga-buryova/",
+    "/krupina/2026/kandidat/peter-filus/",
+    "/krupina/2026/kandidat/tomas-tomasovic/"
+  ]
+}
