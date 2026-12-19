@@ -1926,6 +1926,28 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-nove-zamky-otokar-klein-office-history-2022",
+      "candidateId": "draft-national-nitriansky-kraj-nove-zamky-otokar-klein",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby primátora 2022"
+      },
+      "text": {
+        "sk": "Voľba primátora 2022, Nové Zámky: 6 219 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022-10-29",
+      "sourceIds": [
+        "nove-zamky-klein-history-2022-chronicle"
+      ],
+      "checkedAt": "2026-12-19",
+      "election": {
+        "contestId": "2022-nove-zamky-mayor",
+        "office": "mayor",
+        "outcome": "elected"
+      }
     }
   ],
   "researchCoverage": [
@@ -2152,6 +2174,16 @@
         "nove-zamky-history-2022-chronicle",
         "nove-zamky-history-2022-postoj",
         "statistics-2022-council-registration-wayback-20241201"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-nove-zamky-otokar-klein-previous_elections",
+      "candidateId": "draft-national-nitriansky-kraj-nove-zamky-otokar-klein",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "nove-zamky-klein-history-2022-chronicle"
       ],
       "checkedAt": "2026-12-19"
     }

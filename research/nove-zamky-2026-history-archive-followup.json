@@ -1,0 +1,38 @@
+{
+  "citySlug": "nove-zamky",
+  "regionSlug": "nitriansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Doplnenie už nezávisle overených historických výsledkov. Použité sú existujúce záznamy o overení totožnosti, volebného obvodu, počtu hlasov a výsledku.",
+  "municipalCandidates": 69,
+  "receiptDigests": {
+    "national-two-mayor-crossballot-history-2022.json": "6d396412b7c6d729f5a2f41174e992cb91ba8c62b52e128f0ddecfb5c6b3b919"
+  },
+  "claims": [
+    {
+      "id": "draft-national-nitriansky-kraj-nove-zamky-otokar-klein-office-history-2022",
+      "candidateId": "draft-national-nitriansky-kraj-nove-zamky-otokar-klein",
+      "category": "previous_elections",
+      "sourceIds": [
+        "nove-zamky-klein-history-2022-chronicle"
+      ],
+      "receipts": [
+        "national-two-mayor-crossballot-history-2022.json"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nove-zamky-klein-history-2022-chronicle",
+      "status": 200,
+      "sha256": "582de1b1c792ec8d0e7b63f23a9ec9ed2532b7085746395a2de83702084ad805"
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/nove-zamky/2026/kandidat/otokar-klein/"
+  ]
+}
