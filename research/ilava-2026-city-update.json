@@ -1,0 +1,385 @@
+{
+  "citySlug": "ilava",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-19",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "municipalCandidates": 32,
+  "method": "Schválené tvrdenia sú priradené k aktuálnym kandidátom podľa ID a kontrolované proti pôvodným dokladom o totožnosti. Nedostupné tabuľky boli nahradené iba dokladmi, ktoré podporujú zaznamenané tvrdenie.",
+  "receiptDigests": {
+    "ilava-2026-basic-coverage-reconciliation.json": "cafc260432370b7b71f69d0cc8e72e5e6a03cb1a6d7de4e413d188f084e777e0",
+    "ilava-humenne-four-crossballot-history-2022.json": "81b31bf65e2f2714e4983dfabb9d5b15025a07979ce3aa9a3adf9edef133b7e9",
+    "ilava-konik-council-oath-2025.json": "612dc3d2063cb4d2b294f6ca0f5d05876bedd05a688e5d32fe9bd95ec8debfb3",
+    "national-2022-crossballot-history-results.json": "1f437400bb5b4d21dd321c08080dd60098c7c8fd74fc6998cd111f133d8ec841",
+    "national-2026-strict-2022-election-reconciliation.json": "c1176cf61bfe8be9a8857125f90fda0acd0b543c997ba63954c625f5d08b0573"
+  },
+  "sources": [
+    {
+      "id": "ilava-2022-mayoral-registration-city-newspaper",
+      "status": 200,
+      "sha256": "dad52a4cc9cc1c6df2e2eb69fb01d93f36af78100ebdd0452b2f227329d0edbb"
+    },
+    {
+      "id": "ilava-2022-official-municipal-election-results",
+      "status": 200,
+      "sha256": "cde293b8f80f3cad2c100b08373b6f0afb3f4e42b0a27d821d8d29c739b1353b"
+    },
+    {
+      "id": "ilava-city-districts-2026",
+      "status": 200,
+      "sha256": "7fad0f4402bed5e9b09c7ec106f93dc97bd5a3b5280d71ebfb8296ea8b5d466c"
+    },
+    {
+      "id": "ilava-council-roster-2026",
+      "status": 200,
+      "sha256": "e0830720a54788a25e5cb5cb76271658a2d7ac567717cfe7233487a958b78102"
+    },
+    {
+      "id": "ilava-election-commission-results-protocol-2022",
+      "status": 200,
+      "sha256": "594809db95617f35c13d3254413b6f4d8f84f81026119abd759f80983c670fad"
+    },
+    {
+      "id": "ilava-inaugural-council-report-2026",
+      "status": 200,
+      "sha256": "4ba0c66d8b5b5485c83fc15bf3a90518f8530622518b93d5d0e04befb1fa0889"
+    },
+    {
+      "id": "ilava-konik-council-oath-2025",
+      "status": 200,
+      "sha256": "7d690493e2f71ceb17db15556693297e9fc1fb7d0daf3f7666ef5e0af5f9d619"
+    },
+    {
+      "id": "ilava-mayor-roster-2026",
+      "status": 200,
+      "sha256": "17749d716955a89504ea145251fb0de540c0d2ba7acf08b5c4a93bbd99b8ed48"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-ilava-city-council-3-4-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-trenciansky-kraj-ilava-city-council-3-4",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "ilava-election-commission-results-protocol-2022",
+        "ilava-2022-official-municipal-election-results"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-ilava-city-council-5-1-strict-history-2022-municipal_council",
+      "candidateId": "draft-national-trenciansky-kraj-ilava-city-council-5-1",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "ilava-election-commission-results-protocol-2022",
+        "ilava-2022-official-municipal-election-results"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-ilava-anton-bajzik-local-council-election-2022",
+      "candidateId": "draft-national-trenciansky-kraj-ilava-anton-bajzik",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2022-crossballot-history-results.json"
+      ],
+      "sourceIds": [
+        "ilava-election-commission-results-protocol-2022",
+        "ilava-2022-official-municipal-election-results"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-ilava-viktor-wiedermann-city-history-2022",
+      "candidateId": "draft-national-trenciansky-kraj-ilava-viktor-wiedermann",
+      "category": "previous_elections",
+      "receipts": [
+        "ilava-humenne-four-crossballot-history-2022.json"
+      ],
+      "sourceIds": [
+        "ilava-2022-mayoral-registration-city-newspaper",
+        "ilava-2022-official-municipal-election-results",
+        "ilava-mayor-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-ilava-city-council-1-2-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trenciansky-kraj-ilava-city-council-1-2",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "ilava-election-commission-results-protocol-2022",
+        "ilava-2022-official-municipal-election-results"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-ilava-city-council-5-3-recovered-history-2022-municipal-council",
+      "candidateId": "draft-national-trenciansky-kraj-ilava-city-council-5-3",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "ilava-election-commission-results-protocol-2022",
+        "ilava-2022-official-municipal-election-results"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-ilava-city-council-1-5-2022-compatible-occupation-substitute",
+      "candidateId": "draft-national-trenciansky-kraj-ilava-city-council-1-5",
+      "category": "previous_elections",
+      "receipts": [
+        "national-2026-strict-2022-election-reconciliation.json"
+      ],
+      "sourceIds": [
+        "ilava-election-commission-results-protocol-2022",
+        "ilava-2022-official-municipal-election-results"
+      ],
+      "replacedSourceIds": [
+        "statistics-council-candidates-2022",
+        "statistics-council-votes-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-ilava-pavol-filo-ilava-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-ilava-pavol-filo",
+      "category": "public_office",
+      "receipts": [
+        "ilava-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "ilava-inaugural-council-report-2026",
+        "ilava-city-districts-2026",
+        "ilava-mayor-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-ilava-city-council-1-1-ilava-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-ilava-city-council-1-1",
+      "category": "public_office",
+      "receipts": [
+        "ilava-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "ilava-inaugural-council-report-2026",
+        "ilava-city-districts-2026",
+        "ilava-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-ilava-city-council-1-2-ilava-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-ilava-city-council-1-2",
+      "category": "public_office",
+      "receipts": [
+        "ilava-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "ilava-inaugural-council-report-2026",
+        "ilava-city-districts-2026",
+        "ilava-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-ilava-city-council-1-4-ilava-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-ilava-city-council-1-4",
+      "category": "public_office",
+      "receipts": [
+        "ilava-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "ilava-inaugural-council-report-2026",
+        "ilava-city-districts-2026",
+        "ilava-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-ilava-city-council-2-3-ilava-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-ilava-city-council-2-3",
+      "category": "public_office",
+      "receipts": [
+        "ilava-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "ilava-inaugural-council-report-2026",
+        "ilava-city-districts-2026",
+        "ilava-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-ilava-city-council-2-8-ilava-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-ilava-city-council-2-8",
+      "category": "public_office",
+      "receipts": [
+        "ilava-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "ilava-inaugural-council-report-2026",
+        "ilava-city-districts-2026",
+        "ilava-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-ilava-city-council-2-9-ilava-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-ilava-city-council-2-9",
+      "category": "public_office",
+      "receipts": [
+        "ilava-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "ilava-inaugural-council-report-2026",
+        "ilava-city-districts-2026",
+        "ilava-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-ilava-city-council-3-1-ilava-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-ilava-city-council-3-1",
+      "category": "public_office",
+      "receipts": [
+        "ilava-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "ilava-inaugural-council-report-2026",
+        "ilava-city-districts-2026",
+        "ilava-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-ilava-city-council-3-5-ilava-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-ilava-city-council-3-5",
+      "category": "public_office",
+      "receipts": [
+        "ilava-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "ilava-inaugural-council-report-2026",
+        "ilava-city-districts-2026",
+        "ilava-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-ilava-city-council-4-3-ilava-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-ilava-city-council-4-3",
+      "category": "public_office",
+      "receipts": [
+        "ilava-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "ilava-inaugural-council-report-2026",
+        "ilava-city-districts-2026",
+        "ilava-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-ilava-city-council-4-3-ilava-council-substitute-entry-2026",
+      "candidateId": "draft-national-trenciansky-kraj-ilava-city-council-4-3",
+      "category": "public_office",
+      "receipts": [
+        "ilava-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "ilava-inaugural-council-report-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-ilava-city-council-4-4-ilava-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-ilava-city-council-4-4",
+      "category": "public_office",
+      "receipts": [
+        "ilava-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "ilava-inaugural-council-report-2026",
+        "ilava-city-districts-2026",
+        "ilava-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-ilava-city-council-5-1-ilava-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-ilava-city-council-5-1",
+      "category": "public_office",
+      "receipts": [
+        "ilava-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "ilava-inaugural-council-report-2026",
+        "ilava-city-districts-2026",
+        "ilava-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-ilava-city-council-5-3-ilava-inaugural-oath-2026",
+      "candidateId": "draft-national-trenciansky-kraj-ilava-city-council-5-3",
+      "category": "public_office",
+      "receipts": [
+        "ilava-2026-basic-coverage-reconciliation.json"
+      ],
+      "sourceIds": [
+        "ilava-inaugural-council-report-2026",
+        "ilava-city-districts-2026",
+        "ilava-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-ilava-city-council-2-6-ilava-oath-2025",
+      "candidateId": "draft-national-trenciansky-kraj-ilava-city-council-2-6",
+      "category": "public_office",
+      "receipts": [
+        "ilava-konik-council-oath-2025.json"
+      ],
+      "sourceIds": [
+        "ilava-konik-council-oath-2025",
+        "ilava-council-roster-2026"
+      ]
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/ilava/2026/kandidat/anton-bajzik/",
+    "/ilava/2026/kandidat/branislav-vavrik/",
+    "/ilava/2026/kandidat/daniel-strelicak/",
+    "/ilava/2026/kandidat/danka-cedzova/",
+    "/ilava/2026/kandidat/jana-jakubkova/",
+    "/ilava/2026/kandidat/jozef-kruzliak/",
+    "/ilava/2026/kandidat/lubomir-duris/",
+    "/ilava/2026/kandidat/ludmila-hujova/",
+    "/ilava/2026/kandidat/lukas-konik/",
+    "/ilava/2026/kandidat/margita-rexova/",
+    "/ilava/2026/kandidat/matej-knazek/",
+    "/ilava/2026/kandidat/pavol-filo/",
+    "/ilava/2026/kandidat/pavol-supak/",
+    "/ilava/2026/kandidat/roman-supak/",
+    "/ilava/2026/kandidat/simona-priebojova/",
+    "/ilava/2026/kandidat/stefan-ciernik/",
+    "/ilava/2026/kandidat/tomas-spacek/",
+    "/ilava/2026/kandidat/viktor-wiedermann/"
+  ]
+}
