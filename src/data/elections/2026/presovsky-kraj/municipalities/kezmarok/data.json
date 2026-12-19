@@ -1686,6 +1686,23 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-jan-ferencak-declared-office-2025",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-jan-ferencak",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Verejná funkcia podľa oznámenia"
+      },
+      "text": {
+        "sk": "V oznámení za rok 2025 uviedol funkciu poslanca zastupiteľstva Prešovského samosprávneho kraja."
+      },
+      "period": "2025",
+      "sourceIds": [
+        "psk-declarations-2025"
+      ],
+      "checkedAt": "2026-12-19"
     }
   ],
   "researchCoverage": [
@@ -1926,6 +1943,16 @@
       "status": "found",
       "sourceIds": [
         "psk-results-2022"
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-kezmarok-jan-ferencak-public_office",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-jan-ferencak",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "psk-declarations-2025"
       ],
       "checkedAt": "2026-12-19"
     }
