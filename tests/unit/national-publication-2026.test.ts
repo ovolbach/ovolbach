@@ -89,6 +89,7 @@ it('publishes the complete 2026 district-seat, city-part and regional roster wit
     ['roznava', 13],
     ['pezinok', 15],
     ['senec', 21],
+    ['humenne', 18],
   ]);
   for (const [city, claimCount] of cityUpdates) {
     const context = contexts.find((row) => row.citySlug === city)!;
