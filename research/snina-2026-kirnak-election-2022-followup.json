@@ -1,0 +1,70 @@
+{
+  "citySlug": "snina",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Mestský zoznam registrácie primátora 2022 porovnaný so schválenou kandidatúrou 2026 podľa mena, titulu JUDr. a veku 38 a 42 rokov. Výsledky primátorských a poslaneckých volieb sú overené v redakčných zobrazeniach štatistických údajov; čísla nepredstavujú nezávislé primárne dátové súbory.",
+  "baselineCoverage": {
+    "key": "presovsky-kraj/draft-national-presovsky-kraj-snina-tomas-kirnak/previous_elections",
+    "status": "pending",
+    "source": "/tmp/ovolbach-baseline-coverage.json"
+  },
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-snina-tomas-kirnak-mayor-result-2022",
+      "candidateId": "draft-national-presovsky-kraj-snina-tomas-kirnak",
+      "category": "previous_elections",
+      "sourceIds": [
+        "snina-mayor-registered-2022-kirnak",
+        "snina-mayor-results-2022-sita",
+        "snina-results-2022-postoj"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-tomas-kirnak-council-result-2022",
+      "candidateId": "draft-national-presovsky-kraj-snina-tomas-kirnak",
+      "category": "previous_elections",
+      "sourceIds": [
+        "snina-mayor-registered-2022-kirnak",
+        "snina-results-2022-postoj",
+        "snina-results-2022-pravda"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "snina-mayor-registered-2022-kirnak",
+      "evidence": "Oficiálna registrácia primátora 2022: Tomáš Kirňák, JUDr., vek 38."
+    },
+    {
+      "id": "snina-mayor-results-2022-sita",
+      "evidence": "Výsledky primátora 2022: 2 070 hlasov, víťaz Peter Vološin."
+    },
+    {
+      "id": "snina-results-2022-postoj",
+      "evidence": "Výsledky primátora 2 070, zvolení poslanci obvod 1: 1 736 hlasov."
+    },
+    {
+      "id": "snina-results-2022-pravda",
+      "evidence": "Zoznam zvolených poslancov: Tomáš Kirňák 1 736 hlasov."
+    }
+  ],
+  "limitations": [
+    "Výsledky hlasovania sú z redakčných zobrazení tých istých štatistických údajov, nie samostatne otvoreného primárneho protokolu.",
+    "Mestský protokol ustanovujúceho zasadnutia evidovaný v projekte sa pri tejto kontrole nepodarilo priamo otvoriť."
+  ],
+  "withheld": [],
+  "independentReview": {
+    "checkedAt": "2026-12-20",
+    "reviewer": "review_city_west",
+    "finding": "Nezávisle overené oba výsledky aj totožnosť podľa mena, titulu, lokality a veku vo volebných registráciách. Použitý bol indexovaný text; redakčné zobrazenia výsledkov vychádzajú zo spoločných štatistických údajov, nejde o nezávislé primárne dátové súbory.",
+    "sources": [
+      "https://sita.sk/komunalne-volby-2022-snina-vysledky-kandidati-na-primatora/",
+      "https://volby.pravda.sk/komunalne-volby?obec=snina&rok=2022",
+      "https://www.snina.sk/e_download.php?file=data%2Feditor%2F652sk_13.pdf&original=Zoznam+zaregistrovan%C3%BDch+kandid%C3%A1tov+do+MsZ.pdf#page=1"
+    ]
+  }
+}

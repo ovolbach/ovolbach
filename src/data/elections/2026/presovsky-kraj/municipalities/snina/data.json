@@ -1557,6 +1557,54 @@
         "office": "municipal_council",
         "outcome": "substitute"
       }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-tomas-kirnak-mayor-result-2022",
+      "candidateId": "draft-national-presovsky-kraj-snina-tomas-kirnak",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby primátora 2022"
+      },
+      "text": {
+        "sk": "Vo voľbách primátora mesta Snina v roku 2022 získal 2 070 platných hlasov a nebol zvolený."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "snina-mayor-registered-2022-kirnak",
+        "snina-mayor-results-2022-sita",
+        "snina-results-2022-postoj"
+      ],
+      "checkedAt": "2026-12-20",
+      "election": {
+        "contestId": "2022-snina-mayor",
+        "office": "mayor",
+        "outcome": "not_elected"
+      }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-tomas-kirnak-council-result-2022",
+      "candidateId": "draft-national-presovsky-kraj-snina-tomas-kirnak",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Vo voľbách do mestského zastupiteľstva v Snine v roku 2022 získal vo volebnom obvode č. 1 1 736 platných hlasov a bol zvolený."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "snina-mayor-registered-2022-kirnak",
+        "snina-results-2022-postoj",
+        "snina-results-2022-pravda"
+      ],
+      "checkedAt": "2026-12-20",
+      "election": {
+        "contestId": "2022-snina-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
     }
   ],
   "researchCoverage": [
@@ -1916,6 +1964,19 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-snina-tomas-kirnak-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-snina-tomas-kirnak",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "snina-mayor-registered-2022-kirnak",
+        "snina-mayor-results-2022-sita",
+        "snina-results-2022-postoj",
+        "snina-results-2022-pravda"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
