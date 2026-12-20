@@ -1667,6 +1667,108 @@
       "sourceIds": [
         "velky-krtis-social-insurance-audit-2023"
       ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-velky-krtis-city-council-1-2-andrasko-operations-head-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-velky-krtis-city-council-1-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vedúci prevádzky"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Marian Andráško uvedený ako vedúci prevádzky."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "velky-krtis-history-2022-roster"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-velky-krtis-city-council-1-18-penksa-state-employee-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-velky-krtis-city-council-1-18",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Štátny zamestnanec"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Martin Penksa uvedený ako štátny zamestnanec."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "velky-krtis-history-2022-roster"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-velky-krtis-adriena-cuperova-cuperova-pharma-representative-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-velky-krtis-adriena-cuperova",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Farmaceutická reprezentantka"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Adriena Cuperová uvedená ako farmaceutická reprezentantka."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "velky-krtis-history-2022-roster"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-velky-krtis-city-council-2-19-mackova-social-care-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-velky-krtis-city-council-2-19",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Sociálna pracovníčka"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Tatiana Macková uvedená ako sociálna pracovníčka."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "velky-krtis-history-2022-roster"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-velky-krtis-city-council-2-21-mondok-it-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-velky-krtis-city-council-2-21",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Informatik"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Patrik Mondok uvedený ako informatik."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "velky-krtis-history-2022-roster"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-velky-krtis-peter-rek-rek-sales-representative-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-velky-krtis-peter-rek",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Obchodný zástupca"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Peter Rék uvedený ako obchodný zástupca."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "velky-krtis-history-2022-roster"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1900,6 +2002,66 @@
       "checkedAt": "2026-12-20",
       "sourceIds": [
         "velky-krtis-social-insurance-audit-2023"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-velky-krtis-city-council-1-2-employment-2022-list",
+      "candidateId": "draft-national-banskobystricky-kraj-velky-krtis-city-council-1-2",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "velky-krtis-history-2022-roster"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-velky-krtis-city-council-1-18-employment-2022-list",
+      "candidateId": "draft-national-banskobystricky-kraj-velky-krtis-city-council-1-18",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "velky-krtis-history-2022-roster"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-velky-krtis-adriena-cuperova-employment-2022-list",
+      "candidateId": "draft-national-banskobystricky-kraj-velky-krtis-adriena-cuperova",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "velky-krtis-history-2022-roster"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-velky-krtis-city-council-2-19-employment-2022-list",
+      "candidateId": "draft-national-banskobystricky-kraj-velky-krtis-city-council-2-19",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "velky-krtis-history-2022-roster"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-velky-krtis-city-council-2-21-employment-2022-list",
+      "candidateId": "draft-national-banskobystricky-kraj-velky-krtis-city-council-2-21",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "velky-krtis-history-2022-roster"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-velky-krtis-peter-rek-employment-2022-list",
+      "candidateId": "draft-national-banskobystricky-kraj-velky-krtis-peter-rek",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "velky-krtis-history-2022-roster"
       ]
     }
   ]

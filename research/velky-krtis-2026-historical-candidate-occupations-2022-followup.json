@@ -1,0 +1,103 @@
+{
+  "citySlug": "velky-krtis",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestský zoznam kandidátov z roku 2022 uvádza mená, tituly, vek, povolania a volebné obvody. Pri porovnaní s overenou kandidátkou 2026 a textovým zrkadlom súpisu sa zhodujú mená, mesto a vekový posun o štyri roky: Andráško 46/50, Penksa 36/40, Cuperová 47/51, Macková 46/50, Mondok 40/44 a Rék 37/41. U Andráška, Cuperovej a Mackovej sa zhoduje titul Mgr., u Penksu Bc. a u Réka Ing. Obvody 2022/2026 sú 3/1, 3/1, 1/2, 2/2, 3/2 a 1/2. Cuperová a Rék majú spoločné ID komunálnej a primátorskej kandidatúry. Kontrolované boli žurnály, alternatívne ID a pôvodné pokrytie. Predtým overené volebné výsledky sa nedopĺňajú. PDF 2022 bolo prečítané v extrahovanom texte webového nástroja. Mestský PDF zoznam 2026 bol načítaný cez Apify web-fetch (HTTP 200), ale ide o sken bez extrahovaného textu; mestské údaje z roku 2026 preto opierame o už schválené údaje kandidátky a o textové zrkadlo súpisu Ministerstva vnútra SR.",
+  "baselineCoverage": [
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-velky-krtis-city-council-1-2/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-velky-krtis-city-council-1-18/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-velky-krtis-adriena-cuperova/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-velky-krtis-city-council-2-19/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-velky-krtis-city-council-2-21/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-velky-krtis-peter-rek/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-velky-krtis-city-council-1-2-andrasko-operations-head-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-velky-krtis-city-council-1-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "velky-krtis-history-2022-roster"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-velky-krtis-city-council-1-18-penksa-state-employee-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-velky-krtis-city-council-1-18",
+      "category": "employment_business",
+      "sourceIds": [
+        "velky-krtis-history-2022-roster"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-velky-krtis-adriena-cuperova-cuperova-pharma-representative-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-velky-krtis-adriena-cuperova",
+      "category": "employment_business",
+      "sourceIds": [
+        "velky-krtis-history-2022-roster"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-velky-krtis-city-council-2-19-mackova-social-care-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-velky-krtis-city-council-2-19",
+      "category": "employment_business",
+      "sourceIds": [
+        "velky-krtis-history-2022-roster"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-velky-krtis-city-council-2-21-mondok-it-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-velky-krtis-city-council-2-21",
+      "category": "employment_business",
+      "sourceIds": [
+        "velky-krtis-history-2022-roster"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-velky-krtis-peter-rek-rek-sales-representative-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-velky-krtis-peter-rek",
+      "category": "employment_business",
+      "sourceIds": [
+        "velky-krtis-history-2022-roster"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "velky-krtis-history-2022-roster",
+      "evidence": "Mestský zoznam kandidátov 2022: Andráško – vedúci prevádzky; Penksa – štátny zamestnanec; Cuperová – farmaceutická reprezentantka; Macková – sociálna pracovníčka; Mondok – informatik; Rék – obchodný zástupca."
+    }
+  ],
+  "identitySources": [
+    "https://www.velky-krtis.sk/download_file_f.php?id=2468928",
+    "https://podnyradar.sk/volby-2026/velky-krtis.html"
+  ],
+  "limitations": [
+    "Povolania sú prevzaté z kandidátneho zoznamu z roku 2022; zdroj nepreukazuje presný začiatok, ukončenie ani ich nepretržité alebo súčasné vykonávanie.",
+    "Zoznam neuvádza zamestnávateľov, pracoviská, názov spoločnosti ani konkrétnu prevádzku; tieto údaje sa netvrdia.",
+    "Pri Andráškovi, Penksovi, Cuperovej, Mondokovi a Rékovi sa zmenilo číslo obvodu. Identitu podporujú meno, mesto, vek a u titulovaných osôb aj rovnaký titul.",
+    "PDF 2022 bolo čítané v automaticky extrahovanom texte; vizuálna kontrola sa neuskutočnila. PDF 2026 je sken, ktorého text nebol cez Apify extrahovaný."
+  ],
+  "withheld": []
+}
