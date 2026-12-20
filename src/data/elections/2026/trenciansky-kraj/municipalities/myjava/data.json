@@ -1574,6 +1574,57 @@
       ],
       "checkedAt": "2026-12-20",
       "period": "2024-06-24"
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-myjava-city-council-1-1-spartak-register-2024",
+      "candidateId": "draft-national-trenciansky-kraj-myjava-city-council-1-1",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Člen predstavenstva"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 3. septembra 2024 je Rastislav Eliáš uvedený ako člen predstavenstva spoločnosti SPARTAK MYJAVA a. s."
+      },
+      "period": "2024-09-03",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "myjava-spartak-register-2024"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-myjava-city-council-2-2-spartak-register-2024",
+      "candidateId": "draft-national-trenciansky-kraj-myjava-city-council-2-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Predseda predstavenstva"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 3. septembra 2024 je Pavel Halabrín uvedený ako predseda predstavenstva spoločnosti SPARTAK MYJAVA a. s."
+      },
+      "period": "2024-09-03",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "myjava-spartak-register-2024"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-myjava-city-council-2-3-spartak-register-2024",
+      "candidateId": "draft-national-trenciansky-kraj-myjava-city-council-2-3",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Člen predstavenstva"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 3. septembra 2024 je Stanislav Tomič uvedený ako člen predstavenstva spoločnosti SPARTAK MYJAVA a. s."
+      },
+      "period": "2024-09-03",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "myjava-spartak-register-2024"
+      ]
     }
   ],
   "researchCoverage": [
@@ -1974,6 +2025,36 @@
         "myjava-council-minutes-june-2024",
         "myjava-registered-council-candidates-2022"
       ]
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-myjava-city-council-1-1-employment_business",
+      "candidateId": "draft-national-trenciansky-kraj-myjava-city-council-1-1",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "myjava-spartak-register-2024"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-myjava-city-council-2-2-employment_business",
+      "candidateId": "draft-national-trenciansky-kraj-myjava-city-council-2-2",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "myjava-spartak-register-2024"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-myjava-city-council-2-3-employment_business",
+      "candidateId": "draft-national-trenciansky-kraj-myjava-city-council-2-3",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "myjava-spartak-register-2024"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

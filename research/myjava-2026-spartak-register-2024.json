@@ -1,0 +1,88 @@
+{
+  "citySlug": "myjava",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové historické skutočnosti. Porovnané pôvodné baseline coverage a /tmp/ovolbach-current-coverage.json aj aktuálna báza seventh-after-future-cycle; neprítomnosť v aktuálnom prehľade znamená otvorenú sekciu. Mená, spoločnosť a dokument vyhľadané v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu; predchádzajúce zistenia sa neopakovali.",
+  "baselineCoverage": {
+    "trenciansky-kraj/draft-national-trenciansky-kraj-myjava-city-council-1-1/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-myjava-city-council-2-2/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-myjava-city-council-2-3/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-myjava-city-council-1-1-spartak-register-2024",
+      "candidateId": "draft-national-trenciansky-kraj-myjava-city-council-1-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "myjava-spartak-register-2024"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-myjava-city-council-2-2-spartak-register-2024",
+      "candidateId": "draft-national-trenciansky-kraj-myjava-city-council-2-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "myjava-spartak-register-2024"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-myjava-city-council-2-3-spartak-register-2024",
+      "candidateId": "draft-national-trenciansky-kraj-myjava-city-council-2-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "myjava-spartak-register-2024"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "myjava-spartak-register-2024",
+      "evidence": "Úradný Obchodný vestník 170/2024, deň vydania 03.09.2024: Pavel Halabrín je uvedený ako predseda predstavenstva a Ing. Stanislav Tomič a Rastislav Eliáš ako členovia predstavenstva SPARTAK MYJAVA a. s. Údaje z registra umožňujú porovnať veky ku dňu volieb 2026 a obec."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "myjava-city-ballots-2026",
+        "finance-national-councillors-2026",
+        "myjava-spartak-register-2024"
+      ],
+      "evidence": "Mestská listina a register sa zhodujú menom, mestom a vekom ku dňu volieb 2026 (Eliáš 49, Halabrín 64, Tomič 55); pri Tomičovi aj titulom Ing. V regionálnych kandidatúrach 2026 nebol nájdený iný ID pre týchto kandidátov. Presné dátumy narodenia a adresy z registra sa nezverejňujú.",
+      "matches": [
+        {
+          "candidateId": "draft-national-trenciansky-kraj-myjava-city-council-1-1",
+          "name": "Rastislav Eliáš",
+          "ageAtElection2026": 49
+        },
+        {
+          "candidateId": "draft-national-trenciansky-kraj-myjava-city-council-2-2",
+          "name": "Pavel Halabrín",
+          "ageAtElection2026": 64
+        },
+        {
+          "candidateId": "draft-national-trenciansky-kraj-myjava-city-council-2-3",
+          "name": "Stanislav Tomič",
+          "ageAtElection2026": 55
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Zápis registra dokladá stav uvedený k dátumu vydania 03.09.2024, nepreukazuje aktuálne funkcie ani trvanie po tomto dátume.",
+    "Obchodný vestník bol prečítaný vo webovom textovom zobrazení; snímka strany pri kontrole nebola dostupná."
+  ],
+  "withheld": [
+    {
+      "candidateId": "draft-national-trenciansky-kraj-myjava-city-council-4-4",
+      "category": "employment_business",
+      "reason": "Milan Majtán je uvedený v dozornej rade, ale mestské zoznamy 2022 a 2026 uvádzajú vekový rozdiel tri roky; totožnosť predtým nebola spoľahlivo vysvetlená, preto sekcia zostáva otvorená."
+    }
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}
