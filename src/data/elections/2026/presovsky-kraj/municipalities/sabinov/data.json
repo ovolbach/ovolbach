@@ -1388,6 +1388,41 @@
         "office": "municipal_council",
         "outcome": "substitute"
       }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-sabinov-radoslav-ernst-polyclinic-director-appointed-2022",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-radoslav-ernst",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Menovanie za riaditeľa"
+      },
+      "text": {
+        "sk": "Dňa 3. novembra 2022 bol menovaný za riaditeľa neziskovej organizácie Poliklinika Sabinov."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "sabinov-poliklinika-annual-report-2022",
+        "sabinov-poliklinika-register"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-sabinov-ladislav-magyar-regional-chair-office-head-2015",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-ladislav-magyar",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Práca v krajskej samospráve"
+      },
+      "text": {
+        "sk": "V bulletine festivalu Tarjányiho Prešov v roku 2015 bol uvedený ako vedúci kancelárie predsedu Prešovského samosprávneho kraja."
+      },
+      "period": "2015",
+      "sourceIds": [
+        "sabinov-magyar-festival-bulletin-2015"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1573,6 +1608,27 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-sabinov-radoslav-ernst-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-radoslav-ernst",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "sabinov-poliklinika-annual-report-2022",
+        "sabinov-poliklinika-register"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-sabinov-ladislav-magyar-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-ladislav-magyar",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "sabinov-magyar-festival-bulletin-2015"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

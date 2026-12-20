@@ -1,0 +1,62 @@
+{
+  "citySlug": "sabinov",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Výročná správa organizácie, register mimovládnych neziskových organizácií MV a bulletin festivalu, ktorého hlavným organizátorom je PSK. Totožnosť Ernsta spája meno a titul, povolanie riaditeľa polikliniky a mesto; vek 53 rokov v kandidatúre je v zhode s rokom narodenia uvedeným v registri. U Magyara spája meno, titul, vek a dnešnú funkciu prednostu okresného úradu kandidátsky profil, ktorý zároveň uvádza predchádzajúce vedenie kancelárie predsedu PSK.",
+  "baselineCoverage": [
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-sabinov-radoslav-ernst/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-sabinov-ladislav-magyar/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-sabinov-radoslav-ernst-polyclinic-director-appointed-2022",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-radoslav-ernst",
+      "category": "employment_business",
+      "sourceIds": [
+        "sabinov-poliklinika-annual-report-2022",
+        "sabinov-poliklinika-register"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-sabinov-ladislav-magyar-regional-chair-office-head-2015",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-ladislav-magyar",
+      "category": "employment_business",
+      "sourceIds": [
+        "sabinov-magyar-festival-bulletin-2015"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sabinov-poliklinika-annual-report-2022",
+      "evidence": "Strana 4: od 3. 11. 2022 menovaný Ing. Radoslav Ernst za riaditeľa Polikliniky Sabinov."
+    },
+    {
+      "id": "sabinov-poliklinika-register",
+      "evidence": "Výpis MV uvádza Ing. Radoslava Ernsta ako riaditeľa organizácie od 3. 11. 2022."
+    },
+    {
+      "id": "sabinov-magyar-festival-bulletin-2015",
+      "evidence": "Strana 2 bulletinu k festivalu 17. 10. 2015 uvádza Mgr. Ladislava Magyara ako vedúceho kancelárie predsedu PSK."
+    }
+  ],
+  "identitySources": [
+    "https://sabinov.sk/index.php?id=847cc55b7032108eee6dd897f3bca8a5&option=com_cwattachments&sid=a4709b9ed615a8bfbb81f323966d2f93&task=open#page=1",
+    "https://www.michalrepasky.sk/volebny-obvod-c-3/mgr-ladislav-magyar"
+  ],
+  "limitations": [
+    "Kandidátsky profil Magyara bol dostupný len v indexovanom texte; priame otvorenie webovým nástrojom zlyhalo.",
+    "Bulletin potvrdzuje uvedenie funkcie v roku 2015, nie dĺžku pôsobenia ani účasť na podujatí. Výpis registra je informatívny."
+  ],
+  "withheld": []
+}
