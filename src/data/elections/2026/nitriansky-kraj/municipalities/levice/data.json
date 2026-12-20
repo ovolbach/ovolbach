@@ -2440,6 +2440,91 @@
         "levice-kuriackova-program"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-levice-city-council-1-3-bernath-support-specialist-2018",
+      "candidateId": "draft-national-nitriansky-kraj-levice-city-council-1-3",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Špecialista podpory"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Dušan Bernáth uvedený ako špecialista podpory."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "levice-history-2018-municipal-registration"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-levice-city-council-1-14-kalocsay-teacher-2018",
+      "candidateId": "draft-national-nitriansky-kraj-levice-city-council-1-14",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Pedagóg"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Štefan Kalocsay uvedený ako pedagóg."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "levice-history-2018-municipal-registration"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-levice-jozef-kubovic-kubovic-shift-supervisor-2018",
+      "candidateId": "draft-national-nitriansky-kraj-levice-jozef-kubovic",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Zmenový majster"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Jozef Kubovič uvedený ako zmenový majster."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "levice-history-2018-municipal-registration"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-levice-city-council-2-18-kuriackova-translator-2018",
+      "candidateId": "draft-national-nitriansky-kraj-levice-city-council-2-18",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Prekladateľka"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Ivana Kuriačková uvedená ako prekladateľka."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "levice-history-2018-municipal-registration"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-levice-city-council-2-28-skolnik-logistics-technician-2018",
+      "candidateId": "draft-national-nitriansky-kraj-levice-city-council-2-28",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Technik logistiky"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Igor Školník uvedený ako technik logistiky."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "levice-history-2018-municipal-registration"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2855,6 +2940,56 @@
         "levice-kuriackova-program"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-levice-city-council-1-3-employment-2018-list",
+      "candidateId": "draft-national-nitriansky-kraj-levice-city-council-1-3",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "levice-history-2018-municipal-registration"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-levice-city-council-1-14-employment-2018-list",
+      "candidateId": "draft-national-nitriansky-kraj-levice-city-council-1-14",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "levice-history-2018-municipal-registration"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-levice-jozef-kubovic-employment-2018-list",
+      "candidateId": "draft-national-nitriansky-kraj-levice-jozef-kubovic",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "levice-history-2018-municipal-registration"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-levice-city-council-2-18-employment-2018-list",
+      "candidateId": "draft-national-nitriansky-kraj-levice-city-council-2-18",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "levice-history-2018-municipal-registration"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-levice-city-council-2-28-employment-2018-list",
+      "candidateId": "draft-national-nitriansky-kraj-levice-city-council-2-28",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "levice-history-2018-municipal-registration"
+      ]
     }
   ]
 }

@@ -1,0 +1,90 @@
+{
+  "citySlug": "levice",
+  "regionSlug": "nitriansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestský mesačník uvádza zoznam zaregistrovaných kandidátov z roku 2018 s menami, titulmi, vekom, povolaniami a obvodmi. Porovnanie s mestskými zoznamami 2026 podporuje totožnosť zhodou mena a mesta a vekovým posunom o 8 rokov: Bernáth 41/49, Kalocsay 61/69, Kubovič 53/61, Kuriačková 24/32 a Školník 43/51; Kalocsay má v oboch rokoch PaedDr., Kuriačková má titul Mgr. len v zozname 2026. Volebné obvody 2018/2026 sú 1/1, 1/1, 2/1, 2/2 a 2/2. Kubovič má spoločné ID komunálnej a krajskej kandidatúry. Kontrolované boli žurnály, alternatívne ID v dátach a pôvodné pokrytie. Výsledky volieb sa nedopĺňajú. PDF 2018 poskytol webový nástroj v extrahovanom texte; oba PDF 2026 boli načítané cez Apify web-fetch (HTTP 200) a overené v extrahovanom texte, stránky neboli pri tejto kontrole vizuálne overené.",
+  "baselineCoverage": [
+    {
+      "key": "nitriansky-kraj/draft-national-nitriansky-kraj-levice-city-council-1-3/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "nitriansky-kraj/draft-national-nitriansky-kraj-levice-city-council-1-14/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "nitriansky-kraj/draft-national-nitriansky-kraj-levice-jozef-kubovic/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "nitriansky-kraj/draft-national-nitriansky-kraj-levice-city-council-2-18/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "nitriansky-kraj/draft-national-nitriansky-kraj-levice-city-council-2-28/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-nitriansky-kraj-levice-city-council-1-3-bernath-support-specialist-2018",
+      "candidateId": "draft-national-nitriansky-kraj-levice-city-council-1-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "levice-history-2018-municipal-registration"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-levice-city-council-1-14-kalocsay-teacher-2018",
+      "candidateId": "draft-national-nitriansky-kraj-levice-city-council-1-14",
+      "category": "employment_business",
+      "sourceIds": [
+        "levice-history-2018-municipal-registration"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-levice-jozef-kubovic-kubovic-shift-supervisor-2018",
+      "candidateId": "draft-national-nitriansky-kraj-levice-jozef-kubovic",
+      "category": "employment_business",
+      "sourceIds": [
+        "levice-history-2018-municipal-registration"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-levice-city-council-2-18-kuriackova-translator-2018",
+      "candidateId": "draft-national-nitriansky-kraj-levice-city-council-2-18",
+      "category": "employment_business",
+      "sourceIds": [
+        "levice-history-2018-municipal-registration"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-levice-city-council-2-28-skolnik-logistics-technician-2018",
+      "candidateId": "draft-national-nitriansky-kraj-levice-city-council-2-28",
+      "category": "employment_business",
+      "sourceIds": [
+        "levice-history-2018-municipal-registration"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "levice-history-2018-municipal-registration",
+      "evidence": "Novinky z Levickej radnice č. 5/2018, strana 3: Bernáth – špecialista podpory; Kalocsay – pedagóg; Kubovič – zmenový majster; Kuriačková – prekladateľka; Školník – technik logistiky."
+    }
+  ],
+  "identitySources": [
+    "https://www.levice.sk/download_file_f.php?id=2463882",
+    "https://www.levice.sk/download_file_f.php?id=2463881"
+  ],
+  "limitations": [
+    "Povolania sú prevzaté z kandidátneho zoznamu z roku 2018; zdroj nepreukazuje presný začiatok, ukončenie ani ich nepretržité alebo súčasné vykonávanie.",
+    "Zoznam neuvádza zamestnávateľov, pracoviská, odbor podpory ani prekladateľské jazyky; tieto údaje sa netvrdia.",
+    "Kubovič má v roku 2018 volebný obvod 2 a v roku 2026 obvod 1; identitu podporuje meno, mesto a vek. PDF boli čítané v automaticky extrahovanom texte; vizuálna kontrola sa neuskutočnila."
+  ],
+  "withheld": []
+}
