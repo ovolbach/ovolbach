@@ -15551,6 +15551,23 @@
         "psk-vranov-2022-regional-registered-occupations"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-region-council-9-19-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-region-council-9-19",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v kandidátnej listine"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do mestského zastupiteľstva v Snine z roku 2022 je jeho povolanie uvedené ako marketingový špecialista."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "snina-history-2022-council-roster"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -25819,6 +25836,16 @@
       "status": "found",
       "sourceIds": [
         "psk-vranov-2022-regional-registered-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-region-council-9-19-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-region-council-9-19",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "snina-history-2022-council-roster"
       ],
       "checkedAt": "2026-12-20"
     }

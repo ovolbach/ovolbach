@@ -1,0 +1,87 @@
+{
+  "citySlug": "snina",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Samostatná kontrola výhradne pôvodne otvorených sekcií, spoločnej registrácie 2022, totožnosti a všetkých alternatívnych ID a starších výskumných žurnálov. Predtým overené volebné výsledky sa nespracúvali.",
+  "baselineCoverage": {
+    "presovsky-kraj/draft-national-presovsky-kraj-snina-city-council-1-24/employment_business": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-region-council-9-19/employment_business": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-snina-city-council-2-4/employment_business": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-snina-city-council-1-20/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-1-24-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-24",
+      "category": "employment_business",
+      "sourceIds": [
+        "snina-history-2022-council-roster"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-region-council-9-19-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-region-council-9-19",
+      "category": "employment_business",
+      "sourceIds": [
+        "snina-history-2022-council-roster"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-2-4-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-2-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "snina-history-2022-council-roster"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-1-20-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-20",
+      "category": "employment_business",
+      "sourceIds": [
+        "snina-history-2022-council-roster"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "snina-history-2022-council-roster",
+      "evidence": "Mestský zoznam zaregistrovaných kandidátov zo 7. 9. 2022 uvádza Dávida Šingovského ako marketingového špecialistu, Dušana Hačka ako spisovateľa a Mariána Lojana ako majstra odbornej výchovy."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.snina.sk/e_download.php?file=%2Fdata%2Furedni_deska%2Fobsah3672_13.pdf&original=Zoznam+zaregistrovan%C3%BDch+kandid%C3%A1tov+do+MsZ+-+volebn%C3%BD+obvod+%C4%8D.+1.pdf",
+      "evidence": "Predtým overená mestská kandidátka 2026: Mgr. Dávid Šingovský, 41 rokov, klientsky poradca; Mgr. Marián Lojan, 49 rokov, učiteľ. V registrácii 2022 sú ich veky 37 a 45 rokov, rovnaké mená a mesto; pri Šingovskom je titul Mgr. a nominácia PS aj v roku 2022."
+    },
+    {
+      "url": "https://www.snina.sk/e_download.php?file=%2Fdata%2Furedni_deska%2Fobsah3672_14.pdf&original=Zoznam+zaregistrovan%C3%BDch+kandid%C3%A1tov+do+MsZ+-+volebn%C3%BD+obvod+%C4%8D.+2.pdf",
+      "evidence": "Predtým overená mestská kandidátka 2026: JUDr. Dušan Hačko, LL.M., 44 rokov, právnik. V roku 2022 rovnaké meno, titul JUDr., Snina, obvod č. 2 a vek 40 rokov; profesie sa odlišujú."
+    },
+    {
+      "url": "https://www.hnonline.sk/volby2026/volby-do-vuc-2026/96307624-vuc-volby-2026-presovsky-kraj-zoznam-kandidatov-zupan-a-poslanci",
+      "evidence": "Krajský profil Dávida Šingovského zodpovedá mestskému menom, titulom, vekom 41, obcou Snina, povolaním klientsky poradca a nomináciou PS v koalícii s Demokratmi."
+    },
+    {
+      "url": "https://zsshumenne.edupage.org/teachers/?eqa=d2lkPXRlYWNoZXJzX1BhZ2luYXRvcl8xJm9mZnNldF90ZWFjaGVyc19QYWdpbmF0b3JfMT0yMA%3D%3D",
+      "evidence": "Škola uvádza Mgr. Mariána Lojana ako majstra odbornej výchovy; podporuje prepojenie rovnakého mena a profilu práce medzi kandidatúrami 2022 a 2026."
+    }
+  ],
+  "limitations": [
+    "Povolania sú doslovne pripísané registrácii z roku 2022; aktuálne trvanie ani konkrétny zamestnávateľ sa netvrdia.",
+    "Pri Hačkovi sa povolanie v registračných údajoch mení zo spisovateľa na právnika; zhodujú sa meno, titul JUDr., vekový posun o štyri roky, mesto a obvod.",
+    "Pri Lojanovi registrácia 2022 titul neuvádza; v roku 2026 uvádza Mgr. Rovnaké meno, vekový posun, Snina, KDH a príbuzné pedagogické povolanie podporuje stránka školy.",
+    "Priame otvorenie mestských a krajského zdroja 2026 bolo neúspešné; použité sú predtým overené karty a dostupné prepisy. Registrácia 2022 čítaná z indexovaného textu PDF."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/snina/2026/kandidat/david-singovsky-2/",
+    "/snina/2026/kandidat/david-singovsky-1/",
+    "/snina/2026/kandidat/dusan-hacko/",
+    "/snina/2026/kandidat/marian-lojan/"
+  ]
+}

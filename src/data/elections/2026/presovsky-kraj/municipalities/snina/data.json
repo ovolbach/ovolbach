@@ -1656,6 +1656,57 @@
         "presovsky-kraj-2021-sport-awards"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-1-24-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-24",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v kandidátnej listine"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do mestského zastupiteľstva v Snine z roku 2022 je jeho povolanie uvedené ako marketingový špecialista."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "snina-history-2022-council-roster"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-2-4-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-2-4",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v kandidátnej listine"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do mestského zastupiteľstva v Snine z roku 2022 je jeho povolanie uvedené ako spisovateľ."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "snina-history-2022-council-roster"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-1-20-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-20",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v kandidátnej listine"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do mestského zastupiteľstva v Snine z roku 2022 je jeho povolanie uvedené ako majster odbornej výchovy."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "snina-history-2022-council-roster"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2056,6 +2107,36 @@
       "status": "found",
       "sourceIds": [
         "presovsky-kraj-2021-sport-awards"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-snina-city-council-1-24-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-24",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "snina-history-2022-council-roster"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-snina-city-council-2-4-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-2-4",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "snina-history-2022-council-roster"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-snina-city-council-1-20-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-20",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "snina-history-2022-council-roster"
       ],
       "checkedAt": "2026-12-20"
     }
