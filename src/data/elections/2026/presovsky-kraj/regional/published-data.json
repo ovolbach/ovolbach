@@ -15568,6 +15568,23 @@
         "snina-history-2022-council-roster"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-region-council-12-15-registered-occupation-2018",
+      "candidateId": "draft-national-presovsky-kraj-region-council-12-15",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v kandidátnej listine"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do mestského zastupiteľstva vo Svidníku z roku 2018 je jeho povolanie uvedené ako manažér."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "svidnik-history-2018-municipal-elected"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -25846,6 +25863,16 @@
       "status": "found",
       "sourceIds": [
         "snina-history-2022-council-roster"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-region-council-12-15-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-region-council-12-15",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "svidnik-history-2018-municipal-elected"
       ],
       "checkedAt": "2026-12-20"
     }

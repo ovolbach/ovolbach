@@ -1697,6 +1697,57 @@
         "svidnik-technical-services-contacts-2026"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-city-council-1-4-registered-occupation-2018",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-1-4",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v kandidátnej listine"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do mestského zastupiteľstva vo Svidníku z roku 2018 je jeho povolanie uvedené ako študent."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "svidnik-history-2018-municipal-elected"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-city-council-3-1-registered-occupation-2018",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-3-1",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v kandidátnej listine"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do mestského zastupiteľstva vo Svidníku z roku 2018 je jeho povolanie uvedené ako zubný laborant."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "svidnik-history-2018-municipal-elected"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-city-council-3-8-registered-occupation-2018",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-3-8",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v kandidátnej listine"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do mestského zastupiteľstva vo Svidníku z roku 2018 je jeho povolanie uvedené ako manažér."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "svidnik-history-2018-municipal-elected"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1996,6 +2047,36 @@
         "svidnik-social-enterprise-report-2024",
         "svidnik-city-chronicle-2025",
         "svidnik-technical-services-contacts-2026"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-svidnik-city-council-1-4-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-1-4",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "svidnik-history-2018-municipal-elected"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-svidnik-city-council-3-1-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-3-1",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "svidnik-history-2018-municipal-elected"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-svidnik-city-council-3-8-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-3-8",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "svidnik-history-2018-municipal-elected"
       ],
       "checkedAt": "2026-12-20"
     }

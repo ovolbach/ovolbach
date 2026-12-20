@@ -1,0 +1,83 @@
+{
+  "citySlug": "svidnik",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Samostatná kontrola výhradne pôvodne otvorených sekcií, spoločnej registrácie 2018, totožnosti a všetkých alternatívnych ID a starších výskumných žurnálov. Predtým overené volebné výsledky sa nespracúvali.",
+  "baselineCoverage": {
+    "presovsky-kraj/draft-national-presovsky-kraj-svidnik-city-council-1-4/employment_business": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-svidnik-city-council-3-1/employment_business": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-svidnik-city-council-3-8/employment_business": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-region-council-12-15/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-city-council-1-4-registered-occupation-2018",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-1-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "svidnik-history-2018-municipal-elected"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-city-council-3-1-registered-occupation-2018",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-3-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "svidnik-history-2018-municipal-elected"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-city-council-3-8-registered-occupation-2018",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-3-8",
+      "category": "employment_business",
+      "sourceIds": [
+        "svidnik-history-2018-municipal-elected"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-region-council-12-15-registered-occupation-2018",
+      "candidateId": "draft-national-presovsky-kraj-region-council-12-15",
+      "category": "employment_business",
+      "sourceIds": [
+        "svidnik-history-2018-municipal-elected"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "svidnik-history-2018-municipal-elected",
+      "evidence": "Zoznam mestských kandidátov z 21. septembra 2018 uvádza Stanislava Hvozdu ako študenta, Juraja Antoša ako zubného laboranta a Mgr. Matúša Majdu ako manažéra. Chybný pôvodný titul zdroja bol opravený: tento dokument je zoznam zaregistrovaných kandidátov, nie zoznam zvolených poslancov. Identifikátor zdroja sa nemenil."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.svidnik.sk/download_file_f.php?id=2464860",
+      "evidence": "Predtým overená mestská kandidátka 2026 uvádza Stanislava Hvozdu, 28 rokov, podnikateľa a nezávislého kandidáta; v roku 2018 mal rovnaký kandidát 20 rokov, bol nezávislý a kandidoval v rovnakom volebnom obvode."
+    },
+    {
+      "url": "https://www.timpresvidnik.sk/",
+      "evidence": "Kandidátska stránka pre volebný obvod 3 uvádza Juraja Antoša, 68 rokov, zubného technika, a Matúša Majdu, 46 rokov, podnikateľa. V mestskom zozname 2018 mali 60 a 38 rokov, Antoš bol zubný laborant, Majda Mgr. manažér; mená, mesto, obvod a nominácia KDH sa zhodujú."
+    },
+    {
+      "url": "https://www.obecokruhle.sk/download_file_f.php?id=2473548#page=2",
+      "evidence": "Úradná krajská registrácia 2026 uvádza Matúša Majdu, 46 rokov, podnikateľa zo Svidníka v koalícii s KDH. Menom, vekom, mestom, profesiou a nomináciou zodpovedá Mgr. Matúšovi Majdovi v mestskej kandidátke; krajská registrácia titul neuvádza."
+    }
+  ],
+  "limitations": [
+    "Povolania sú doslovne pripísané registrácii z roku 2018; aktuálne trvanie ani konkrétny zamestnávateľ sa netvrdia.",
+    "Pri Hvozdovi a Majdovi sa profesia v neskoršej kandidátke mení; zhodujú sa meno, vekový posun o osem rokov, mesto, obvod a nominácia. Pri Hvozdovi registrácia 2018 titul neuvádza, v roku 2026 je uvedený Bc.",
+    "Majdova krajská kandidatúra z roku 2026 titul neuvádza, mestská a listina 2018 uvádzajú Mgr.; ďalšie identifikačné znaky sa zhodujú.",
+    "Registrácia 2018 bola čítaná v indexovanom texte; nástroj nepovolil zobrazenie snímok. Mestský dokument 2026 sa pri priamom otvorení nepodarilo zobraziť; použité sú predtým overené údaje a dostupná kandidátska stránka."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/svidnik/2026/kandidat/stanislav-hvozda/",
+    "/svidnik/2026/kandidat/juraj-antos/",
+    "/svidnik/2026/kandidat/matus-majda-2/",
+    "/svidnik/2026/kandidat/matus-majda-1/"
+  ]
+}
