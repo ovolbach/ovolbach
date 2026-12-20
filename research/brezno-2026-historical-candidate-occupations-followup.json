@@ -1,0 +1,69 @@
+{
+  "citySlug": "brezno",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestský zoznam kandidátov z 9. septembra 2022 uvádza mená, tituly, vek, povolania a volebné obvody. Porovnanie s už overenými údajmi kandidátok z roku 2026 podporuje totožnosť zhodou mena, mesta, obvodu a vekovým posunom o štyri roky: Garaj 36/40, Štugnerová 60/64 a Auxt 64/68. Pri Štugnerovej sú v oboch zoznamoch tituly Bc. a MA a pri Auxtovi Ing. Garaj má rovnaké ID v komunálnej a krajskej kandidatúre. Kontrolované boli alternatívne ID, žurnály a pôvodné pokrytie; predtým overené volebné výsledky a mandáty sa neopakujú. PDF 2022 bolo prečítané v extrahovanom texte webového nástroja. Mestský PDF zoznam 2026 bol načítaný cez Apify web-fetch (HTTP 200), ale ide o sken bez extrahovaného textu; mestské údaje z roku 2026 preto opierame o už schválené údaje kandidátky a o nezávislé zrkadlo súpisu ŠÚ SR.",
+  "baselineCoverage": [
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-brezno-matej-garaj/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-brezno-city-council-2-10/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-brezno-city-council-3-1/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-brezno-matej-garaj-garaj-company-director-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-brezno-matej-garaj",
+      "category": "employment_business",
+      "sourceIds": [
+        "brezno-council-registration-2022-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-brezno-city-council-2-10-stugnerova-transport-manager-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-brezno-city-council-2-10",
+      "category": "employment_business",
+      "sourceIds": [
+        "brezno-council-registration-2022-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-brezno-city-council-3-1-auxt-district-office-head-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-brezno-city-council-3-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "brezno-council-registration-2022-occupations"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "brezno-council-registration-2022-occupations",
+      "evidence": "Mestský zoznam kandidátov 2022: Garaj – konateľ spoločnosti; Štugnerová – manažérka dopravy; Auxt – vedúci odboru okresného úradu."
+    }
+  ],
+  "identitySources": [
+    "https://www.brezno.sk/download.php?FileID=3781&action=download",
+    "https://podnyradar.sk/volby-2026/brezno.html"
+  ],
+  "limitations": [
+    "Povolania sú prevzaté z kandidátneho zoznamu z roku 2022; zdroj nepreukazuje presný začiatok, ukončenie ani ich nepretržité alebo súčasné vykonávanie.",
+    "Zoznam neuvádza názov spoločnosti, úradu ani konkrétneho odboru; tieto údaje sa netvrdia.",
+    "PDF 2022 bolo čítané v automaticky extrahovanom texte; vizuálna kontrola sa neuskutočnila. PDF 2026 je sken, ktorého text nebol cez Apify extrahovaný."
+  ],
+  "withheld": [
+    "Milan Belko sa nepridáva: jeho breznianska kandidatúra z roku 2022 bola už zaznamenaná pri rozlíšení menovca z Banskej Bystrice v staršom žurnáli.",
+    "Roman Romančík sa v tejto dávke nepridáva, pretože má samostatné krajské a mestské ID vyžadujúce osobitné posúdenie oboch profilov."
+  ]
+}
