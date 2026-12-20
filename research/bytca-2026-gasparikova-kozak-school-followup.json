@@ -1,0 +1,93 @@
+{
+  "citySlug": "bytca",
+  "regionSlug": "zilinsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business",
+    "public_office"
+  ],
+  "method": "Overený pôvodný baseline coverage a staršie lokálne a celoštátne research žurnály; tri vybrané sekcie boli pending. Predchádzajúce záznamy sa týkali volebného záznamu, nie pracoviska či rady tejto školy.",
+  "baselineCoverage": [
+    {
+      "key": "zilinsky-kraj/draft-bytca-city-council-1-12/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "zilinsky-kraj/draft-bytca-city-council-1-12/public_office",
+      "status": "pending"
+    },
+    {
+      "key": "zilinsky-kraj/draft-bytca-city-council-1-20/public_office",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-bytca-city-council-1-12-school-subject-group-2023-2024",
+      "candidateId": "draft-bytca-city-council-1-12",
+      "category": "employment_business",
+      "sourceIds": [
+        "bytca-elias-lani-school-report-2023-2024"
+      ]
+    },
+    {
+      "id": "draft-bytca-city-council-1-12-school-council-2023-2024",
+      "candidateId": "draft-bytca-city-council-1-12",
+      "category": "public_office",
+      "sourceIds": [
+        "bytca-elias-lani-school-report-2023-2024",
+        "bytca-gasparikova-school-council-delegation-2022"
+      ]
+    },
+    {
+      "id": "draft-bytca-city-council-1-20-school-council-2023-2024",
+      "candidateId": "draft-bytca-city-council-1-20",
+      "category": "public_office",
+      "sourceIds": [
+        "bytca-elias-lani-school-report-2023-2024",
+        "bytca-kozak-school-council-delegation-2023"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "bytca-elias-lani-school-report-2023-2024",
+      "evidence": "Správa ZŠ na ulici Eliáša Lániho za školský rok 2023/2024 uvádza Ing. Gabrielu Gašparíkovú ako vedúcu predmetovej komisie a medzi zástupcami zriaďovateľa v rade školy uvádza Ing. G. Gašparíkovú a Bc. J. Kozáka."
+    },
+    {
+      "id": "bytca-gasparikova-school-council-delegation-2022",
+      "evidence": "Uznesenie mesta Bytča z 25. novembra 2022 uvádza celé meno Ing. Gabriely Gašparíkovej pri poverení zastupovať mesto v rade tej istej základnej školy."
+    },
+    {
+      "id": "bytca-kozak-school-council-delegation-2023",
+      "evidence": "Uznesenie mesta Bytča z 23. júna 2023 uvádza celé meno Bc. Júliusa Kozáka pri delegovaní do rady tej istej školy."
+    }
+  ],
+  "identitySources": [
+    {
+      "candidateId": "draft-bytca-city-council-1-12",
+      "url": "https://old2.bytca.sk/materials/files/mz/2022/UZN251122.pdf#page=13",
+      "basis": "Kandidátna listina 2026 má Ing. Gabrielu Gašparíkovú, pedagogickú zamestnankyňu z Bytče. Mestské uznesenie uvádza poslankyňu rovnakého mena a titulu pri poverení do rady konkrétnej školy; správa školy obsahuje celé meno pri pracovnej funkcii a iniciálu pri zastupovaní zriaďovateľa."
+    },
+    {
+      "candidateId": "draft-bytca-city-council-1-20",
+      "url": "https://old2.bytca.sk/materials/files/mz/2023/UZN230623.pdf#page=2",
+      "basis": "Kandidátna listina 2026 uvádza Bc. Júliusa Kozáka z Bytče. Mestské uznesenie z roku 2023 uvádza poslanca rovnakého celého mena a titulu pri delegovaní do rady školy; správa školy pri rovnakej rade uvádza Bc. J. Kozáka."
+    }
+  ],
+  "limitations": [
+    "Údaje zo školskej správy sú viazané na školský rok 2023/2024; nepotvrdzujú súčasnú funkciu ani jej nepretržité trvanie.",
+    "Školská správa pri zástupcoch zriaďovateľa uvádza len iniciály; celé mená sú v samostatných mestských uzneseniach.",
+    "PDF správy a oboch uznesení boli čítané ako extrahovaný text; nástroj web pri pokuse o screenshot oznámil chybu, a preto vizuálna kontrola snímok nebola vykonaná.",
+    "Veky osôb školská správa neuvádza; totožnosť vychádza z celého mena v mestských uzneseniach, titulu, mesta a zhodnej školy."
+  ],
+  "independentReview": {
+    "status": "pending",
+    "note": "Čaká na nezávislé overenie zdrojov, iniciál a totožnosti."
+  },
+  "profiles": [
+    "/bytca/2026/kandidat/gabriela-gasparikova/",
+    "/bytca/2026/kandidat/julius-kozak/"
+  ]
+}
