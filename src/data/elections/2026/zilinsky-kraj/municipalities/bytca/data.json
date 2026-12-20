@@ -3230,6 +3230,108 @@
         "bytca-elias-lani-school-report-2023-2024",
         "bytca-kozak-school-council-delegation-2023"
       ]
+    },
+    {
+      "id": "draft-bytca-city-council-1-6-dudon-maintenance-worker-2018",
+      "candidateId": "draft-bytca-city-council-1-6",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Údržbár"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Martin Dudoň uvedený ako údržbár."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "bytca-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-bytca-city-council-1-16-hrobarik-organizational-worker-2018",
+      "candidateId": "draft-bytca-city-council-1-16",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Organizačno-technický pracovník"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Ľubomír Hrobárik uvedený ako organizačno-technický pracovník."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "bytca-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-bytca-city-council-1-22-kulisek-lawyer-2018",
+      "candidateId": "draft-bytca-city-council-1-22",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Právnik"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Martin Kulíšek uvedený ako právnik."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "bytca-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-bytca-city-council-1-25-razdik-state-employee-2018",
+      "candidateId": "draft-bytca-city-council-1-25",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Štátny zamestnanec"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Roman Raždík uvedený ako štátny zamestnanec."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "bytca-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-bytca-city-council-2-1-frolo-worker-2018",
+      "candidateId": "draft-bytca-city-council-2-1",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Robotník"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Miroslav Frolo uvedený ako robotník."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "bytca-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-bytca-city-council-2-3-gajdosikova-cnc-setter-2018",
+      "candidateId": "draft-bytca-city-council-2-3",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Zoraďovačka CNC strojov"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Andrea Gajdošíková uvedená ako zoraďovačka CNC strojov."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "bytca-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -4317,6 +4419,66 @@
       "sourceIds": [
         "bytca-elias-lani-school-report-2023-2024",
         "bytca-kozak-school-council-delegation-2023"
+      ]
+    },
+    {
+      "id": "coverage-draft-bytca-city-council-1-6-employment-2018-list",
+      "candidateId": "draft-bytca-city-council-1-6",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "bytca-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-bytca-city-council-1-16-employment-2018-list",
+      "candidateId": "draft-bytca-city-council-1-16",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "bytca-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-bytca-city-council-1-22-employment-2018-list",
+      "candidateId": "draft-bytca-city-council-1-22",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "bytca-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-bytca-city-council-1-25-employment-2018-list",
+      "candidateId": "draft-bytca-city-council-1-25",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "bytca-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-bytca-city-council-2-1-employment-2018-list",
+      "candidateId": "draft-bytca-city-council-2-1",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "bytca-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-bytca-city-council-2-3-employment-2018-list",
+      "candidateId": "draft-bytca-city-council-2-3",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "bytca-council-candidates-2018-occupations"
       ]
     }
   ]

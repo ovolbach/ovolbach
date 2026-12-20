@@ -1,0 +1,101 @@
+{
+  "citySlug": "bytca",
+  "regionSlug": "zilinsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestský zoznam kandidátov z 19. septembra 2018 uvádza mená, tituly, vek, povolania a volebné obvody. Pri porovnaní s mestským zoznamom 2026 sa zhodujú mená, mesto a vekový posun o 8 rokov: Dudoň 42/50, Hrobárik 45/53, Kulíšek 31/39, Raždík 32/40, Frolo 59/67 a Gajdošíková 45/53; zhodujú sa aj príslušné tituly JUDr. a Mgr. Volebné obvody 2018/2026 sú 1/1, 3/1, 1/1, 1/1, 2/2 a 2/2. Raždík má spoločné ID komunálnej a krajskej kandidatúry. Kontrolované boli žurnály, alternatívne ID v dátach a pôvodné pokrytie. Výsledky volieb sa nedopĺňajú. Oba mestské PDF boli načítané cez Apify web-fetch (HTTP 200) a overené v extrahovanom texte; originálne obrazy strán neboli pri tejto kontrole vizuálne overené.",
+  "baselineCoverage": [
+    {
+      "key": "zilinsky-kraj/draft-bytca-city-council-1-6/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "zilinsky-kraj/draft-bytca-city-council-1-16/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "zilinsky-kraj/draft-bytca-city-council-1-22/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "zilinsky-kraj/draft-bytca-city-council-1-25/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "zilinsky-kraj/draft-bytca-city-council-2-1/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "zilinsky-kraj/draft-bytca-city-council-2-3/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-bytca-city-council-1-6-dudon-maintenance-worker-2018",
+      "candidateId": "draft-bytca-city-council-1-6",
+      "category": "employment_business",
+      "sourceIds": [
+        "bytca-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-bytca-city-council-1-16-hrobarik-organizational-worker-2018",
+      "candidateId": "draft-bytca-city-council-1-16",
+      "category": "employment_business",
+      "sourceIds": [
+        "bytca-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-bytca-city-council-1-22-kulisek-lawyer-2018",
+      "candidateId": "draft-bytca-city-council-1-22",
+      "category": "employment_business",
+      "sourceIds": [
+        "bytca-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-bytca-city-council-1-25-razdik-state-employee-2018",
+      "candidateId": "draft-bytca-city-council-1-25",
+      "category": "employment_business",
+      "sourceIds": [
+        "bytca-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-bytca-city-council-2-1-frolo-worker-2018",
+      "candidateId": "draft-bytca-city-council-2-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "bytca-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-bytca-city-council-2-3-gajdosikova-cnc-setter-2018",
+      "candidateId": "draft-bytca-city-council-2-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "bytca-council-candidates-2018-occupations"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "bytca-council-candidates-2018-occupations",
+      "evidence": "Mestský zoznam 2018, strany 2–4: Dudoň – údržbár; Hrobárik – organizačno-technický pracovník; Kulíšek – právnik; Raždík – štátny zamestnanec; Frolo – robotník; Gajdošíková – zoraďovačka CNC strojov."
+    }
+  ],
+  "identitySources": [
+    "https://www.bytca.sk/wp-content/uploads/2026/06/Zoznam-zaregistrovany%CC%81ch-kandida%CC%81tov-pre-vol%CC%8Cby-do-Mestske%CC%81ho-zastupitel%CC%8Cstva-mesta-Bytc%CC%8Ca-24.10.2026.pdf"
+  ],
+  "limitations": [
+    "Povolania sú prevzaté z kandidátneho zoznamu z roku 2018; zdroj nepreukazuje presný začiatok, ukončenie ani ich nepretržité alebo súčasné vykonávanie.",
+    "Zoznam neuvádza zamestnávateľov, pracoviská, právnickú oblasť ani druh práce robotníka; tieto údaje sa netvrdia.",
+    "Hrobárik je v roku 2018 uvedený v obvode 3 a v roku 2026 v obvode 1; totožnosť podporuje meno, mesto a vek. PDF boli čítané v automaticky extrahovanom texte, vizuálna kontrola sa neuskutočnila."
+  ],
+  "withheld": []
+}
