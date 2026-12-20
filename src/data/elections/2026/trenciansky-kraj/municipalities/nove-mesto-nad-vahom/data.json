@@ -2480,6 +2480,38 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-iveta-antalova-online-budget",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-iveta-antalova",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Online rozpočet"
+      },
+      "text": {
+        "sk": "V programe navrhuje online rozpočet s možnosťou prejsť až ku konkrétnej faktúre a verejný pracovný kalendár primátorky."
+      },
+      "sourceIds": [
+        "nove-mesto-antalova-candidate-program"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-iveta-antalova-city-property-audit",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-iveta-antalova",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Mestský majetok"
+      },
+      "text": {
+        "sk": "V programe navrhuje audit mestského majetku a plán využitia zanedbaných budov."
+      },
+      "sourceIds": [
+        "nove-mesto-antalova-candidate-program"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2879,6 +2911,16 @@
         "statistics-2022-council-registration-wayback-20241201"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-nove-mesto-nad-vahom-iveta-antalova-programme_statements",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-iveta-antalova",
+      "category": "programme_statements",
+      "status": "found",
+      "sourceIds": [
+        "nove-mesto-antalova-candidate-program"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

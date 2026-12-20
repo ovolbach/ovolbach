@@ -1,0 +1,58 @@
+{
+  "citySlug": "nove-mesto-nad-vahom",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "programme_statements"
+  ],
+  "method": "Samostatne overené konkrétne dosiaľ neskúmané kandidátske návrhy v indexovanom texte osobného programu. Predchádzajúci denník sa týkal sľubov vo verejných funkciách, nie týchto návrhov.",
+  "baselineCoverage": [
+    {
+      "key": "trenciansky-kraj/draft-national-trenciansky-kraj-nove-mesto-nad-vahom-iveta-antalova/programme_statements",
+      "status": "pending"
+    }
+  ],
+  "identityChecks": [
+    {
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-iveta-antalova",
+      "evidence": "Úradná kandidatúra z roku 2026 uvádza Ing. Ivetu Antalovú, MBA, 47 rokov, projektovú manažérku a mestskú poslankyňu, ako nezávislú kandidátku na primátorku Nového Mesta nad Váhom. Kandidátsky web s rovnakým menom, titulmi a mestom sa predstavuje ako stránka kandidátky na primátorku 2026 a uvádza pôsobenie v mestskom zastupiteľstve.",
+      "sources": [
+        "https://antalova2026.sk/"
+      ],
+      "sourceIds": [
+        "nove-mesto-nad-vahom-roster-2026",
+        "nove-mesto-antalova-candidate-program"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-iveta-antalova-online-budget",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-iveta-antalova",
+      "category": "programme_statements",
+      "sourceIds": [
+        "nove-mesto-antalova-candidate-program"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-iveta-antalova-city-property-audit",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-iveta-antalova",
+      "category": "programme_statements",
+      "sourceIds": [
+        "nove-mesto-antalova-candidate-program"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nove-mesto-antalova-candidate-program",
+      "evidence": "Indexovaný program uvádza online rozpočet až ku konkrétnej faktúre, verejný pracovný kalendár primátorky, audit mestského majetku a plán využitia zanedbaných budov."
+    }
+  ],
+  "limitations": [
+    "Priame otvorenie kandidátskeho webu zlyhalo; návrhy overené z indexovaného textu. Presný dátum publikácie programu nie je zistený.",
+    "Ide o kandidátske návrhy, nie potvrdenie ich uskutočnenia."
+  ],
+  "withheld": []
+}
