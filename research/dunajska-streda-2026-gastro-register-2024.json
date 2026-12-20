@@ -1,0 +1,98 @@
+{
+  "citySlug": "dunajska-streda",
+  "regionSlug": "trnavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové historické skutočnosti. Porovnané pôvodné baseline coverage a /tmp/ovolbach-current-coverage.json aj aktuálna báza sixth-after-future-cycle; ak pre danú sekciu v aktuálnom prehľade nie je záznam, zostáva otvorená. Predchádzajúce zistenia sa neopakovali; osobné mená, spoločnosť a dokument vyhľadané v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu.",
+  "baselineCoverage": {
+    "trnavsky-kraj/draft-national-trnavsky-kraj-dunajska-streda-city-council-3-9/employment_business": "pending",
+    "trnavsky-kraj/draft-national-trnavsky-kraj-dunajska-streda-city-council-1-2/employment_business": "pending",
+    "trnavsky-kraj/draft-national-trnavsky-kraj-dunajska-streda-city-council-4-3/employment_business": "pending",
+    "trnavsky-kraj/draft-national-trnavsky-kraj-region-council-1-29/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-trnavsky-kraj-dunajska-streda-city-council-3-9-gastro-register-2024",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-city-council-3-9",
+      "category": "employment_business",
+      "sourceIds": [
+        "dunajska-streda-gastro-register-2024"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-dunajska-streda-city-council-1-2-gastro-register-2024",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-city-council-1-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "dunajska-streda-gastro-register-2024"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-dunajska-streda-city-council-4-3-gastro-register-2024",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-city-council-4-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "dunajska-streda-gastro-register-2024"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-region-council-1-29-gastro-register-2024",
+      "candidateId": "draft-national-trnavsky-kraj-region-council-1-29",
+      "category": "employment_business",
+      "sourceIds": [
+        "dunajska-streda-gastro-register-2024"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "dunajska-streda-gastro-register-2024",
+      "evidence": "Úradný Obchodný vestník 4/2024, deň vydania 05.01.2024: v dozornej rade spoločnosti Gastro DS, s.r.o. sú uvedení Ing. Erika Szelle, Ladislav Bachman a MUDr. Károly Földes. Výpis uvádza dátumy narodenia umožňujúce porovnať veky ku dňu volieb 2026 a obec; pri Szelle a Földesovi aj tituly."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "dunajska-streda-council-roster-2026",
+        "draft-ttsk-region-1-roster-2026",
+        "finance-national-councillors-2026",
+        "dunajska-streda-gastro-register-2024"
+      ],
+      "evidence": "Úradné kandidátne listiny a obchodný register zodpovedajú menom, mestom a vekom ku dňu volieb 2026 (Szelle 57, Bachman 72, Földes 55). Szelle má zhodný titul Ing.; Földes titul MUDr., listina 2026 uvádza navyše MPH. Pri Szelle sú mestská a krajská listina vedené pod rôznymi ID: zhodujú sa menom, titulom, vekom, mestom a povolaním projektantky. Pôvodný national-2026-identity-priority.json označil dvojicu pending_manual_review; na účely tohto tvrdenia sú uvedené znaky porovnané, ID sa nezlučujú. Presné dátumy narodenia ani adresy z registra sa nezverejňujú.",
+      "matches": [
+        {
+          "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-city-council-3-9",
+          "name": "Erika Szelle",
+          "ageAtElection2026": 57
+        },
+        {
+          "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-city-council-1-2",
+          "name": "Ladislav Bachman",
+          "ageAtElection2026": 72
+        },
+        {
+          "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-city-council-4-3",
+          "name": "Károly Földes",
+          "ageAtElection2026": 55
+        },
+        {
+          "candidateId": "draft-national-trnavsky-kraj-region-council-1-29",
+          "name": "Erika Szelle",
+          "ageAtElection2026": 57
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Zápis registra dokladá stav uvedený k dátumu vydania 05.01.2024, nepreukazuje aktuálne funkcie ani trvanie po tomto dátume.",
+    "Obchodný vestník bol prečítaný vo webovom textovom zobrazení; snímka strany pri kontrole nebola dostupná.",
+    "Földes má na kandidátnej listine titul MPH navyše; dátum jeho získania sa neodvodzuje.",
+    "Odlišné mestské a krajské ID Szelle zostávajú v existujúcej schéme oddelené."
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}

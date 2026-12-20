@@ -2073,6 +2073,57 @@
         "dunajska-streda-miske-regional-roster-2022"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-dunajska-streda-city-council-3-9-gastro-register-2024",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-city-council-3-9",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Členka dozornej rady"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 5. januára 2024 je Erika Szelle uvedená ako členka dozornej rady spoločnosti Gastro DS, s.r.o."
+      },
+      "period": "2024-01-05",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "dunajska-streda-gastro-register-2024"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-dunajska-streda-city-council-1-2-gastro-register-2024",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-city-council-1-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Člen dozornej rady"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 5. januára 2024 je Ladislav Bachman uvedený ako člen dozornej rady spoločnosti Gastro DS, s.r.o."
+      },
+      "period": "2024-01-05",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "dunajska-streda-gastro-register-2024"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-dunajska-streda-city-council-4-3-gastro-register-2024",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-city-council-4-3",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Člen dozornej rady"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 5. januára 2024 je Károly Földes uvedený ako člen dozornej rady spoločnosti Gastro DS, s.r.o."
+      },
+      "period": "2024-01-05",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "dunajska-streda-gastro-register-2024"
+      ]
     }
   ],
   "researchCoverage": [
@@ -2505,6 +2556,36 @@
       "status": "found",
       "sourceIds": [
         "dunajska-streda-miske-regional-roster-2022"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-dunajska-streda-city-council-3-9-employment_business",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-city-council-3-9",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "dunajska-streda-gastro-register-2024"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-dunajska-streda-city-council-1-2-employment_business",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-city-council-1-2",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "dunajska-streda-gastro-register-2024"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-dunajska-streda-city-council-4-3-employment_business",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-city-council-4-3",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "dunajska-streda-gastro-register-2024"
       ],
       "checkedAt": "2026-12-20"
     }

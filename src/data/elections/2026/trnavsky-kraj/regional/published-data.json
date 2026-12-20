@@ -8515,6 +8515,23 @@
       "sourceIds": [
         "skalica-smm-commercial-register-2023"
       ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-region-council-1-29-gastro-register-2024",
+      "candidateId": "draft-national-trnavsky-kraj-region-council-1-29",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Členka dozornej rady"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 5. januára 2024 je Erika Szelle uvedená ako členka dozornej rady spoločnosti Gastro DS, s.r.o."
+      },
+      "period": "2024-01-05",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "dunajska-streda-gastro-register-2024"
+      ]
     }
   ],
   "researchCoverage": [
@@ -14111,6 +14128,16 @@
       "status": "found",
       "sourceIds": [
         "skalica-smm-commercial-register-2023"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-region-council-1-29-employment_business",
+      "candidateId": "draft-national-trnavsky-kraj-region-council-1-29",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "dunajska-streda-gastro-register-2024"
       ],
       "checkedAt": "2026-12-20"
     }
