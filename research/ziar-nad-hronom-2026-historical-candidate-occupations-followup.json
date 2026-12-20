@@ -1,0 +1,102 @@
+{
+  "citySlug": "ziar-nad-hronom",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Jediný mestský zoznam kandidátov z roku 2018 uvádza mená, tituly, vek a povolania. Pri porovnaní s už schválenou kandidátkou 2026 sa zhodujú mená, obec a vekový posun o 8 rokov: Kysel 33/41, Šťastný 49/57, Rybársky 57/65, Slávik 57/65, Vozár 64/72 a Uhrovič 37/45. U piatich sa zhoduje aj titul Ing.; Slávik titul nemá v oboch zoznamoch. Šťastný, Rybársky, Slávik a Uhrovič majú rovnaký volebný obvod 2018 a 2026; Kysel a Vozár majú iný obvod. Žurnály, alternatívne ID v dátach a základné pokrytie boli skontrolované; výsledky volieb sa nedopĺňajú.",
+  "baselineCoverage": [
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-ziar-nad-hronom-stefan-kysel/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-1-5/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-2-5/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-2-7/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-2-11/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-3-9/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-stefan-kysel-kysel-self-employed-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-stefan-kysel",
+      "category": "employment_business",
+      "sourceIds": [
+        "ziar-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-1-5-stastny-investigator-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-1-5",
+      "category": "employment_business",
+      "sourceIds": [
+        "ziar-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-2-5-rybarsky-investment-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-2-5",
+      "category": "employment_business",
+      "sourceIds": [
+        "ziar-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-2-7-slavik-coordinator-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-2-7",
+      "category": "employment_business",
+      "sourceIds": [
+        "ziar-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-2-11-vozar-company-manager-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-2-11",
+      "category": "employment_business",
+      "sourceIds": [
+        "ziar-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-3-9-uhrovic-entrepreneur-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-3-9",
+      "category": "employment_business",
+      "sourceIds": [
+        "ziar-council-candidates-2018-occupations"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ziar-council-candidates-2018-occupations",
+      "evidence": "Komisiou zverejnený zoznam 2018 uvádza: Kysel – SZČO; Šťastný – vyšetrovateľ PZ; Rybársky – investičný pracovník; Slávik – koordinátor; Vozár – konateľ spoločnosti; Uhrovič – podnikateľ."
+    }
+  ],
+  "identitySources": [
+    "https://www.ziar.sk/data-files/ziar/download/volby-2018-poslanci---zoznam-zaregistrovanych-kandidatov.pdf#page=2",
+    "https://www.ziar.sk/data-files/ziar/download/zivotopis_emil_vozar.pdf#page=1"
+  ],
+  "limitations": [
+    "Povolania sú prevzaté zo zoznamu kandidátov z roku 2018; nepreukazujú presný začiatok, ukončenie ani ich nepretržité alebo súčasné vykonávanie.",
+    "Zoznam neuvádza predmet podnikania Kysela a Uhroviča, oblasť koordinácie Slávika, zamestnávateľa Rybárskeho ani názov spoločnosti Vozára; tieto podrobnosti sa netvrdia.",
+    "Pri Kyselovi a Vozárovi sa volebný obvod v roku 2026 líši od roku 2018; identitu podporuje meno, titul, obec a vek. Mestský životopis Vozára navyše potvrdzuje rok narodenia 1954."
+  ],
+  "withheld": []
+}

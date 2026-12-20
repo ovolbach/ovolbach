@@ -1723,6 +1723,108 @@
       "sourceIds": [
         "ziar-mayor-candidates-statements-2026-index"
       ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-stefan-kysel-kysel-self-employed-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-stefan-kysel",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Samostatne zárobkovo činná osoba"
+      },
+      "text": {
+        "sk": "Mestský zoznam kandidátov v roku 2018 uviedol Štefana Kysela ako samostatne zárobkovo činnú osobu."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "ziar-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-1-5-stastny-investigator-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-1-5",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vyšetrovateľ Policajného zboru"
+      },
+      "text": {
+        "sk": "Mestský zoznam kandidátov v roku 2018 uviedol Branislava Šťastného ako vyšetrovateľa Policajného zboru."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "ziar-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-2-5-rybarsky-investment-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-2-5",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Investičný pracovník"
+      },
+      "text": {
+        "sk": "Mestský zoznam kandidátov v roku 2018 uviedol Miroslava Rybárskeho ako investičného pracovníka."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "ziar-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-2-7-slavik-coordinator-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-2-7",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Koordinátor"
+      },
+      "text": {
+        "sk": "Mestský zoznam kandidátov v roku 2018 uviedol Miloša Slávika ako koordinátora."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "ziar-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-2-11-vozar-company-manager-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-2-11",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Konateľ spoločnosti"
+      },
+      "text": {
+        "sk": "Mestský zoznam kandidátov v roku 2018 uviedol Emila Vozára ako konateľa spoločnosti."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "ziar-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-3-9-uhrovic-entrepreneur-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-3-9",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Podnikateľ"
+      },
+      "text": {
+        "sk": "Mestský zoznam kandidátov v roku 2018 uviedol Rastislava Uhroviča ako podnikateľa."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "ziar-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2122,6 +2224,66 @@
       "checkedAt": "2026-12-20",
       "sourceIds": [
         "ziar-mayor-candidates-statements-2026-index"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-ziar-nad-hronom-stefan-kysel-employment-2018-list",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-stefan-kysel",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "ziar-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-1-5-employment-2018-list",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-1-5",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "ziar-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-2-5-employment-2018-list",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-2-5",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "ziar-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-2-7-employment-2018-list",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-2-7",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "ziar-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-2-11-employment-2018-list",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-2-11",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "ziar-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-3-9-employment-2018-list",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-3-9",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "ziar-council-candidates-2018-occupations"
       ]
     }
   ]
