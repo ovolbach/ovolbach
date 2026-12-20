@@ -1,0 +1,53 @@
+{
+  "citySlug": "kysucke-nove-mesto",
+  "regionSlug": "zilinsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Skontrolovaná iba predtým otvorená sekcia public_office a nové zistenie o zložení návrhovej komisie na zasadnutí 2015. Porovnané pôvodné baseline coverage a /tmp/ovolbach-current-coverage.json i aktuálna báza eighth-after-future-cycle; neprítomnosť v aktuálnom prehľade znamená otvorenú sekciu. Mená a dokumenty vyhľadané v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu; staršie overené zistenia sa neopakovali.",
+  "baselineCoverage": {
+    "zilinsky-kraj/draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-2/public_office": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-2-council-committee-2015",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-2",
+      "category": "public_office",
+      "sourceIds": [
+        "kysucke-nove-mesto-council-minutes-december-2015",
+        "kysucke-nove-mesto-zvesti-2014-candidate-list"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "kysucke-nove-mesto-council-minutes-december-2015",
+      "evidence": "Úradná zápisnica zo zasadnutia 10.12.2015, strana 2, bod 2: medzi navrhnutými poslancami je Igor Behúň a mestské zastupiteľstvo schválilo návrhovú komisiu, v ktorej je uvedený."
+    },
+    {
+      "id": "kysucke-nove-mesto-zvesti-2014-candidate-list",
+      "evidence": "Mestský zoznam kandidátov do MsZ 2014 v Kysuckých zvestiach, strana 5: Igor Behúň, Ing., 49 rokov, technik, nezávislý kandidát."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "kysucke-nove-mesto-zvesti-2026-10",
+        "kysucke-nove-mesto-zvesti-2014-candidate-list",
+        "kysucke-nove-mesto-council-minutes-december-2015"
+      ],
+      "evidence": "Mestské kandidátne listiny 2014 a 2026 spájajú meno, titul Ing., nezávislú kandidatúru, mesto a vek 49/61 v rozpätí dvanástich rokov. Zápisnica 2015 uvádza celé meno poslanca a rovnaké mestské zastupiteľstvo.",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-2"
+    }
+  ],
+  "limitations": [
+    "Tvrdenie je obmedzené na zloženie komisie na zasadnutí 10.12.2015 a nepotvrdzuje súčasný mandát, jeho presné trvanie ani činnosť komisie v inom čase.",
+    "Dokumenty PDF boli dostupné vo webovom textovom zobrazení; snímky strán pri kontrole neboli dostupné.",
+    "Regionálny profil draft-national-zilinsky-kraj-region-council-4-2 má zhodné meno, titul a vek, no povoľanie je uvedené ako projektový inžinier, zatiaľ čo mestská listina uvádza produktový inžinier. Väzba regionálneho profilu na túto osobu zostáva otvorená a tvrdenie sa tam neprenáša."
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}

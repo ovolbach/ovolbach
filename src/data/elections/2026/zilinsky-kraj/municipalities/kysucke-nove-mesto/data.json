@@ -2303,6 +2303,24 @@
         "kysucke-nove-mesto-council-candidates-2018-occupations"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-2-council-committee-2015",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-2",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Návrhová komisia mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Mestské zastupiteľstvo v Kysuckom Novom Meste 10. decembra 2015 schválilo poslanca Igora Behúňa do návrhovej komisie na danom zasadnutí."
+      },
+      "period": "2015-12-10",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "kysucke-nove-mesto-council-minutes-december-2015",
+        "kysucke-nove-mesto-zvesti-2014-candidate-list"
+      ]
     }
   ],
   "researchCoverage": [
@@ -2811,6 +2829,17 @@
       "sourceIds": [
         "kysucke-nove-mesto-council-candidates-2018-occupations"
       ]
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-2-public_office",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-2",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "kysucke-nove-mesto-council-minutes-december-2015",
+        "kysucke-nove-mesto-zvesti-2014-candidate-list"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
