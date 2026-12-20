@@ -3151,6 +3151,74 @@
         "bardejov-bochna-cultural-centre-contract-2017"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-city-council-1-12-city-commission-elected-2022",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-1-12",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Komisia mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Mestské zastupiteľstvo v Bardejove ho 8. decembra 2022 zvolilo za člena komisie školstva, telesnej kultúry a športu z radov neposlancov."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "bardejov-council-voting-2022-commissions"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-region-council-1-41-city-commission-elected-2022",
+      "candidateId": "draft-national-presovsky-kraj-region-council-1-41",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Komisia mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Mestské zastupiteľstvo v Bardejove ho 8. decembra 2022 zvolilo za člena komisie školstva, telesnej kultúry a športu z radov neposlancov."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "bardejov-council-voting-2022-commissions"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-city-council-2-15-city-commission-elected-2022",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-2-15",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Komisia mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Mestské zastupiteľstvo v Bardejove ho 8. decembra 2022 zvolilo za člena komisie verejného poriadku z radov neposlancov."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "bardejov-council-voting-2022-commissions"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-region-council-1-20-city-commission-elected-2022",
+      "candidateId": "draft-national-presovsky-kraj-region-council-1-20",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Komisia mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Mestské zastupiteľstvo v Bardejove ho 8. decembra 2022 zvolilo za člena komisie verejného poriadku z radov neposlancov."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "bardejov-council-voting-2022-commissions"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -3623,6 +3691,46 @@
       "sourceIds": [
         "bardejov-bochna-candidate-career",
         "bardejov-bochna-cultural-centre-contract-2017"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-bardejov-city-council-1-12-public_office",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-1-12",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "bardejov-council-voting-2022-commissions"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-region-council-1-41-public_office",
+      "candidateId": "draft-national-presovsky-kraj-region-council-1-41",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "bardejov-council-voting-2022-commissions"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-bardejov-city-council-2-15-public_office",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-2-15",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "bardejov-council-voting-2022-commissions"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-region-council-1-20-public_office",
+      "candidateId": "draft-national-presovsky-kraj-region-council-1-20",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "bardejov-council-voting-2022-commissions"
       ],
       "checkedAt": "2026-12-20"
     }

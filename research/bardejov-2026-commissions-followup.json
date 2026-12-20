@@ -1,0 +1,82 @@
+{
+  "citySlug": "bardejov",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Kontrola výhradne pôvodne otvorených sekcií, mestských uznesení, identity, starších žurnálov a alternatívnych ID v krajskej i mestskej časti. Predtým overené volebné výsledky sa nespracúvali.",
+  "baselineCoverage": {
+    "presovsky-kraj/draft-national-presovsky-kraj-bardejov-city-council-1-12/public_office": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-region-council-1-41/public_office": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-bardejov-city-council-2-15/public_office": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-region-council-1-20/public_office": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-city-council-1-12-city-commission-elected-2022",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-1-12",
+      "category": "public_office",
+      "sourceIds": [
+        "bardejov-council-voting-2022-commissions"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-region-council-1-41-city-commission-elected-2022",
+      "candidateId": "draft-national-presovsky-kraj-region-council-1-41",
+      "category": "public_office",
+      "sourceIds": [
+        "bardejov-council-voting-2022-commissions"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-city-council-2-15-city-commission-elected-2022",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-2-15",
+      "category": "public_office",
+      "sourceIds": [
+        "bardejov-council-voting-2022-commissions"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-region-council-1-20-city-commission-elected-2022",
+      "candidateId": "draft-national-presovsky-kraj-region-council-1-20",
+      "category": "public_office",
+      "sourceIds": [
+        "bardejov-council-voting-2022-commissions"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "bardejov-council-voting-2022-commissions",
+      "evidence": "Výsledky hlasovania: schválené uznesenie č. 26/2022/M/III. volí Petra Teja a Martina Sisáka do komisie školstva, telesnej kultúry a športu; uznesenie č. 28/2022/M/III. volí Dominika Pračka a Martina Jutku do komisie verejného poriadku, všetkých ako neposlancov. Dátum 8. 12. 2022 potvrdzuje mestské uznesenie."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.bardejov.sk/images/stories/samosprava/volby_a_referendum/volby_samosprava_VUC_2022/zoznam_registr_kand_na_posl_MsZ.pdf#page=1",
+      "evidence": "Oficiálna kandidátka 2022 uvádza Mgr. Petra Teja 36 rokov, učiteľa; Mgr. Martina Sisáka 50 rokov, stredoškolského učiteľa; Dominika Pračka 35 rokov, pracovníka mestského podniku; Mgr. Martina Jutku 41 rokov, vedúceho pracovníka. V predtým overených kartách 2026 sú veky 40, 54, 39 a 45 rokov; zhodujú sa mená, mesto, dva tituly a profesijný kontext."
+    },
+    {
+      "url": "https://mesto.bardejov.sk/samosprava/organyzastupitelstva?catid=134%3Aorgany-zastupitelstva&id=2779%3Akomisia-skolstva-telesnej-kultury-a-sportu&view=article",
+      "evidence": "Mestský zoznam komisie uvádza Petra Teja a Mgr. Martina Sisáka v tej istej školskej komisii."
+    },
+    {
+      "url": "https://www.bardejov.sk/images/stories/samosprava/msz/zasadnutia_msz/2022/uz_20221208m_3-40.pdf#page=24",
+      "evidence": "Mestské uznesenia č. 26 a 28 potvrdzujú dátum hlasovania 8. 12. 2022 a obe zloženia."
+    }
+  ],
+  "limitations": [
+    "Veky sa používajú len na identifikáciu, výsledky volieb sa znovu nespracúvajú. Mestské uznesenia neuvádzajú vek jednotlivých členov.",
+    "Uvádza sa zvolenie v roku 2022; nepredpokladá sa nepretržité alebo súčasné členstvo.",
+    "Uznesenia PDF čítané v indexovanom texte; nástroj nepovolil zobrazenie snímok. Mestský HTML záznam hlasovania má samostatný čitateľný text."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/bardejov/2026/kandidat/peter-tej/",
+    "/bardejov/2026/kandidat/martin-sisak/",
+    "/bardejov/2026/kandidat/dominik-pracko/",
+    "/bardejov/2026/kandidat/martin-jutka/"
+  ]
+}
