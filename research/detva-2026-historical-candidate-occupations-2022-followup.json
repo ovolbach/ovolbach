@@ -1,0 +1,89 @@
+{
+  "citySlug": "detva",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestský zoznam kandidátov zo 14. septembra 2022 uvádza mená, tituly, vek, povolania a volebné obvody. Pri porovnaní s mestským zoznamom 2026 sa zhodujú mená, mesto, rovnaké volebné obvody 2, 3, 4, 4 a 4 a vekový posun o štyri roky: Bahleda 32/36, Gonda 47/51, Ciglan 40/44, Chlebničan 35/39 a Vilhanová 58/62. U Bahledu a Gondu je v oboch rokoch titul Ing. a u Ciglana Mgr. Vilhanová má spoločné ID komunálnej a primátorskej kandidatúry. Kontrolované boli žurnály, alternatívne ID a pôvodné pokrytie. Predtým overené volebné výsledky sa nedopĺňajú. PDF 2022 bolo prečítané v extrahovanom texte webového nástroja a PDF 2026 cez Apify web-fetch (HTTP 200); originálne obrazy strán neboli pri tejto kontrole vizuálne overené.",
+  "baselineCoverage": [
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-detva-city-council-2-2/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-detva-city-council-3-4/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-detva-city-council-4-2/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-detva-city-council-4-4/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-detva-olga-vilhanova/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-2-2-bahleda-designer-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-2-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "detva-council-registration-2022-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-3-4-gonda-technician-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-3-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "detva-council-registration-2022-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-4-2-ciglan-teacher-sports-manager-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-4-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "detva-council-registration-2022-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-4-4-chlebnican-sports-director-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-4-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "detva-council-registration-2022-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-olga-vilhanova-vilhanova-accounting-self-employed-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-olga-vilhanova",
+      "category": "employment_business",
+      "sourceIds": [
+        "detva-council-registration-2022-occupations"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "detva-council-registration-2022-occupations",
+      "evidence": "Mestský zoznam kandidátov 2022: Bahleda – projektant, konštruktér; Gonda – technik; Ciglan – učiteľ, športový manažér; Chlebničan – športový riaditeľ; Vilhanová – SZČO – vedenie účtovníctva."
+    }
+  ],
+  "identitySources": [
+    "https://www.detva.sk/download_file_f.php?id=2462783"
+  ],
+  "limitations": [
+    "Povolania sú prevzaté z kandidátneho zoznamu z roku 2022; zdroj nepreukazuje presný začiatok, ukončenie ani ich nepretržité alebo súčasné vykonávanie.",
+    "Zoznam neuvádza zamestnávateľov, pracoviská, organizáciu ani klub; tieto údaje sa netvrdia.",
+    "PDF boli čítané v automaticky extrahovanom texte; vizuálna kontrola sa neuskutočnila."
+  ],
+  "withheld": []
+}
