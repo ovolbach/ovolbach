@@ -432,6 +432,40 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-ksk-lunik-ix-city-council-1-7-kindergarten-director-2023",
+      "candidateId": "draft-ksk-lunik-ix-city-council-1-7",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Súkromná materská škola"
+      },
+      "text": {
+        "sk": "Správa školskej inšpekcie z roku 2023 ju uvádza ako riaditeľku Súkromnej materskej školy na Podjavorinskej 1 v Košiciach."
+      },
+      "period": "2023",
+      "sourceIds": [
+        "lunik-ix-sanovova-school-inspection-2023"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-ksk-lunik-ix-city-council-1-7-school-social-pedagogue-2024-2025",
+      "candidateId": "draft-ksk-lunik-ix-city-council-1-7",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Sociálna pedagogička"
+      },
+      "text": {
+        "sk": "Spojená škola na Ľ. Podjavorinskej 1 v Košiciach ju uvádza medzi sociálnymi pedagogičkami v zozname zamestnancov na školský rok 2024/2025."
+      },
+      "period": "2024–2025",
+      "sourceIds": [
+        "lunik-ix-sanovova-school-staff-2024-2025"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -587,6 +621,17 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-ksk-lunik-ix-city-council-1-7-employment_business",
+      "candidateId": "draft-ksk-lunik-ix-city-council-1-7",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "lunik-ix-sanovova-school-inspection-2023",
+        "lunik-ix-sanovova-school-staff-2024-2025"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

@@ -1,0 +1,56 @@
+{
+  "citySlug": "kosice-lunik-ix",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Kontrola výhradne pôvodne otvorenej sekcie, zdrojov a identity kandidátky. Predchádzajúce kontroly sa neopakovali.",
+  "baselineCoverage": {
+    "kosicky-kraj/draft-ksk-lunik-ix-city-council-1-7/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-ksk-lunik-ix-city-council-1-7-kindergarten-director-2023",
+      "candidateId": "draft-ksk-lunik-ix-city-council-1-7",
+      "category": "employment_business",
+      "sourceIds": [
+        "lunik-ix-sanovova-school-inspection-2023"
+      ]
+    },
+    {
+      "id": "draft-ksk-lunik-ix-city-council-1-7-school-social-pedagogue-2024-2025",
+      "candidateId": "draft-ksk-lunik-ix-city-council-1-7",
+      "category": "employment_business",
+      "sourceIds": [
+        "lunik-ix-sanovova-school-staff-2024-2025"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "lunik-ix-sanovova-school-inspection-2023",
+      "evidence": "Správa inšpekcie vykonanej 27. septembra 2023, s. 1: PhDr. Jozefína Miriam Šaňová je uvedená ako riaditeľka kontrolovanej súkromnej materskej školy Podjavorinskej 1, Košice."
+    },
+    {
+      "id": "lunik-ix-sanovova-school-staff-2024-2025",
+      "evidence": "Zoznam zamestnancov školského roku 2024/2025 uvádza PhDr. Jozefínu Miriam Šaňovú ako sociálnu pedagogičku Spojenej školy Ľ. Podjavorinskej 1, Košice."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.mclunik9.sk/files/obsahy-stranok/volby/2026-09-08-123041-Zoznam_zaregistrovan__ch_kandid__tov_-_poslanci.pdf",
+      "evidence": "Predtým overený volebný zoznam 2026: celé meno, titul PhDr., 48 rokov a povolanie riaditeľka súkromnej materskej školy. Neobvyklé úplné meno a titul sa presne zhodujú so správou inšpekcie a školským zoznamom; lokalita a typ práce tiež zodpovedajú."
+    }
+  ],
+  "limitations": [
+    "Volebný zoznam sa pri tejto kontrole nepodarilo priamo otvoriť; údaje o kandidátke pochádzajú z predtým overenej karty.",
+    "Správa školskej inšpekcie bola prístupná v textovej vrstve, snímku prvej strany sa nepodarilo zobraziť.",
+    "Údaje zo zoznamu školy sú obmedzené na školský rok 2024/2025; nepotvrdzujú dátumy nástupu ani trvanie zamestnania po tomto období."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/kosice-lunik-ix/2026/kandidat/jozefina-miriam-sanova/"
+  ]
+}
