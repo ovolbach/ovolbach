@@ -2242,6 +2242,57 @@
       "sourceIds": [
         "cadca-simekova-turzovka-labour-office-2024"
       ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-cadca-pavol-holestiak-som-register-2025",
+      "candidateId": "draft-national-zilinsky-kraj-cadca-pavol-holestiak",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Člen dozornej rady"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 20. mája 2025 je Pavol Holeštiak uvedený ako člen dozornej rady spoločnosti SOM Čadca, s. r. o."
+      },
+      "period": "2025-05-20",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "cadca-som-register-2025"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-cadca-city-council-4-13-som-register-2025",
+      "candidateId": "draft-national-zilinsky-kraj-cadca-city-council-4-13",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Člen dozornej rady"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 20. mája 2025 je Vladimír Malík uvedený ako člen dozornej rady spoločnosti SOM Čadca, s. r. o."
+      },
+      "period": "2025-05-20",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "cadca-som-register-2025"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-cadca-city-council-4-14-som-register-2025",
+      "candidateId": "draft-national-zilinsky-kraj-cadca-city-council-4-14",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Členka dozornej rady"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 20. mája 2025 je Yvonne Marjaková uvedená ako členka dozornej rady spoločnosti SOM Čadca, s. r. o."
+      },
+      "period": "2025-05-20",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "cadca-som-register-2025"
+      ]
     }
   ],
   "researchCoverage": [
@@ -2742,6 +2793,36 @@
       "sourceIds": [
         "cadca-simekova-turzovka-labour-office-2024"
       ]
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-cadca-pavol-holestiak-employment_business",
+      "candidateId": "draft-national-zilinsky-kraj-cadca-pavol-holestiak",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "cadca-som-register-2025"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-cadca-city-council-4-13-employment_business",
+      "candidateId": "draft-national-zilinsky-kraj-cadca-city-council-4-13",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "cadca-som-register-2025"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-cadca-city-council-4-14-employment_business",
+      "candidateId": "draft-national-zilinsky-kraj-cadca-city-council-4-14",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "cadca-som-register-2025"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

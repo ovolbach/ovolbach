@@ -1,0 +1,84 @@
+{
+  "citySlug": "cadca",
+  "regionSlug": "zilinsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové historické skutočnosti. Porovnané pôvodné baseline coverage a /tmp/ovolbach-current-coverage.json aj aktuálna báza seventh-after-future-cycle; neprítomnosť v aktuálnom prehľade znamená otvorenú sekciu. Mená, spoločnosť a dokument vyhľadané v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu; predchádzajúce zistenia sa neopakovali.",
+  "baselineCoverage": {
+    "zilinsky-kraj/draft-national-zilinsky-kraj-cadca-pavol-holestiak/employment_business": "pending",
+    "zilinsky-kraj/draft-national-zilinsky-kraj-cadca-city-council-4-13/employment_business": "pending",
+    "zilinsky-kraj/draft-national-zilinsky-kraj-cadca-city-council-4-14/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-zilinsky-kraj-cadca-pavol-holestiak-som-register-2025",
+      "candidateId": "draft-national-zilinsky-kraj-cadca-pavol-holestiak",
+      "category": "employment_business",
+      "sourceIds": [
+        "cadca-som-register-2025"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-cadca-city-council-4-13-som-register-2025",
+      "candidateId": "draft-national-zilinsky-kraj-cadca-city-council-4-13",
+      "category": "employment_business",
+      "sourceIds": [
+        "cadca-som-register-2025"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-cadca-city-council-4-14-som-register-2025",
+      "candidateId": "draft-national-zilinsky-kraj-cadca-city-council-4-14",
+      "category": "employment_business",
+      "sourceIds": [
+        "cadca-som-register-2025"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "cadca-som-register-2025",
+      "evidence": "Úradný Obchodný vestník 94/2025, deň vydania 20.05.2025: PhDr. Pavol Holeštiak, PhD., RSc., Vladimír Malík a Mgr. Yvonne Marjaková sú uvedení ako členovia dozornej rady spoločnosti SOM Čadca, s. r. o. Údaje z registra umožňujú porovnať veky ku dňu volieb 2026 a obec."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "cadca-council-roster-2026",
+        "cadca-local-roster-article-2026",
+        "finance-national-councillors-2026",
+        "finance-national-regional-councillors-2026",
+        "draft-zsk-region-2-roster-2026",
+        "cadca-som-register-2025"
+      ],
+      "evidence": "Mestská listina a register sa zhodujú menom, mestom a vekom ku dňu volieb 2026 (Holeštiak 54, Malík 63, Marjaková 65), pri Holeštiakovi a Marjakovej aj titulmi. Holeštiak má spoločné ID pre mestskú aj krajskú kandidatúru, ich skoršia identita je uvedená v cadca-2026-verified-identities.json; ID sa nezlučujú ani neduplikujú. Presné dátumy narodenia a adresy z registra sa nezverejňujú.",
+      "matches": [
+        {
+          "candidateId": "draft-national-zilinsky-kraj-cadca-pavol-holestiak",
+          "name": "Pavol Holeštiak",
+          "ageAtElection2026": 54
+        },
+        {
+          "candidateId": "draft-national-zilinsky-kraj-cadca-city-council-4-13",
+          "name": "Vladimír Malík",
+          "ageAtElection2026": 63
+        },
+        {
+          "candidateId": "draft-national-zilinsky-kraj-cadca-city-council-4-14",
+          "name": "Yvonne Marjaková",
+          "ageAtElection2026": 65
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Zápis registra dokladá stav uvedený k dátumu vydania 20.05.2025, nepreukazuje aktuálne funkcie ani trvanie po tomto dátume.",
+    "Obchodný vestník bol čítaný vo webovom textovom zobrazení; snímka strany pri kontrole nebola dostupná."
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}
