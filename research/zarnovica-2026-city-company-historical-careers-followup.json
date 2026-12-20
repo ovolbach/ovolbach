@@ -1,0 +1,94 @@
+{
+  "citySlug": "zarnovica",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Tri osoby v jednom výpise Obchodného vestníka sú identifikované menom, mestom, titulom, ak je uvedený, a rokom narodenia zhodným s vekom v schválenej kandidátke 2026: Černák 1972/54, Danko 1972/54 a Udička 1979/47. V zozname kandidátov 2018 z mestského mesačníka sa zhoduje meno, mesto, titul Ing. a vek Balka 50/58 rokov; zhoduje sa aj volebný obvod 2. Pri Žarnovičanovej sa zhoduje meno, mesto a vek 45/53 rokov, no číslo volebného obvodu sa zmenilo zo 4 na 3. Údaje z kandidátok sa týkajú profesií, nie výsledkov volieb. Žurnály, alternatívne ID a baseline sú skontrolované; uvedené konkrétne fakty sa predtým nepublikovali.",
+  "baselineCoverage": [
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-zarnovica-city-council-1-3/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-zarnovica-city-council-2-5/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-zarnovica-city-council-2-11/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-zarnovica-city-council-2-1/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-zarnovica-city-council-3-14/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-1-3-cernak-mps-board-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-1-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "zarnovica-mps-commercial-journal-2025"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-2-5-danko-mps-board-2023",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-2-5",
+      "category": "employment_business",
+      "sourceIds": [
+        "zarnovica-mps-commercial-journal-2025"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-2-11-udicka-mps-board-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-2-11",
+      "category": "employment_business",
+      "sourceIds": [
+        "zarnovica-mps-commercial-journal-2025"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-2-1-balko-district-office-head-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-2-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "zarnovica-candidate-occupations-2018"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-14-zarnovicanova-shop-manager-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-14",
+      "category": "employment_business",
+      "sourceIds": [
+        "zarnovica-candidate-occupations-2018"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "zarnovica-mps-commercial-journal-2025",
+      "evidence": "Vestník 8/2025, strana 2: Mgr. Vladimír Černák – člen dozornej rady od 23.2.2022; Ján Udička od 14.12.2022; Ing. Vladimír Danko od 26.9.2023."
+    },
+    {
+      "id": "zarnovica-candidate-occupations-2018",
+      "evidence": "Október 2018, strana 3: Ing. Štefan Balko, 50 rokov, prednosta okresného úradu; Andrea Žarnovičanová, 45 rokov, vedúca predajne."
+    }
+  ],
+  "identitySources": [
+    "https://www.zarnovica.sk/download_file_f.php?id=2463723#page=1",
+    "https://www.zarnovica.sk/download_file_f.php?id=993247#page=10"
+  ],
+  "limitations": [
+    "Vestník z januára 2025 dokladá vznik funkcií. Neuvádza ich neskoršie ukončenie ani nepreukazuje stav v roku 2026; odmeňovanie sa netvrdí.",
+    "Profesia zo zoznamu kandidátov z roku 2018 je viazaná na tento zdroj a čas; nepreukazuje presný nástup, koniec ani nepretržité alebo súčasné pôsobenie.",
+    "Pri Žarnovičanovej sa volebný obvod zmenil zo 4 v roku 2018 na 3 v roku 2026; identita vychádza z mena, mesta a zhodného vekového posunu."
+  ],
+  "withheld": []
+}

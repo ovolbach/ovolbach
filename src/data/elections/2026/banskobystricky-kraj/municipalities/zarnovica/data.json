@@ -1167,6 +1167,91 @@
         "zarnovica-mayor-results-2022",
         "zarnovica-city-chronicle-2022"
       ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-1-3-cernak-mps-board-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-1-3",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Dozorná rada Mestského podniku služieb"
+      },
+      "text": {
+        "sk": "Podľa Obchodného vestníka vznikla Vladimírovi Černákovi 23. februára 2022 funkcia člena dozornej rady spoločnosti Mestský podnik služieb Žarnovica s. r. o."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "zarnovica-mps-commercial-journal-2025"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-2-5-danko-mps-board-2023",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-2-5",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Dozorná rada Mestského podniku služieb"
+      },
+      "text": {
+        "sk": "Podľa Obchodného vestníka vznikla Vladimírovi Dankovi 26. septembra 2023 funkcia člena dozornej rady spoločnosti Mestský podnik služieb Žarnovica s. r. o."
+      },
+      "period": "2023",
+      "sourceIds": [
+        "zarnovica-mps-commercial-journal-2025"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-2-11-udicka-mps-board-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-2-11",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Dozorná rada Mestského podniku služieb"
+      },
+      "text": {
+        "sk": "Podľa Obchodného vestníka vznikla Jánovi Udičkovi 14. decembra 2022 funkcia člena dozornej rady spoločnosti Mestský podnik služieb Žarnovica s. r. o."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "zarnovica-mps-commercial-journal-2025"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-2-1-balko-district-office-head-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-2-1",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Prednosta okresného úradu"
+      },
+      "text": {
+        "sk": "Mestský zoznam kandidátov z roku 2018 uviedol Štefana Balka ako prednostu okresného úradu."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "zarnovica-candidate-occupations-2018"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-14-zarnovicanova-shop-manager-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-14",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vedúca predajne"
+      },
+      "text": {
+        "sk": "Mestský zoznam kandidátov z roku 2018 uviedol Andreu Žarnovičanovú ako vedúcu predajne."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "zarnovica-candidate-occupations-2018"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1403,6 +1488,56 @@
         "zarnovica-mayor-registration-2022",
         "zarnovica-mayor-results-2022",
         "zarnovica-city-chronicle-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zarnovica-city-council-1-3-employment-city-company-sources",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-1-3",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "zarnovica-mps-commercial-journal-2025"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zarnovica-city-council-2-5-employment-city-company-sources",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-2-5",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "zarnovica-mps-commercial-journal-2025"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zarnovica-city-council-2-11-employment-city-company-sources",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-2-11",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "zarnovica-mps-commercial-journal-2025"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zarnovica-city-council-2-1-employment-city-company-sources",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-2-1",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "zarnovica-candidate-occupations-2018"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zarnovica-city-council-3-14-employment-city-company-sources",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-14",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "zarnovica-candidate-occupations-2018"
       ]
     }
   ]
