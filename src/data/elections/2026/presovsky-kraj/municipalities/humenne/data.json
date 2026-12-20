@@ -2980,6 +2980,74 @@
         "humenne-2022-city-council-opening-report"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-region-council-2-2-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-region-council-2-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v kandidátnej listine"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do krajského zastupiteľstva z roku 2022 je jeho povolanie uvedené ako medicínsky reprezentant."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "humenne-2022-region-registration-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-region-council-2-7-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-region-council-2-7",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v kandidátnej listine"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do krajského zastupiteľstva z roku 2022 je jeho povolanie uvedené ako ekonóm."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "humenne-2022-region-registration-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-region-council-2-27-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-region-council-2-27",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v kandidátnej listine"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do krajského zastupiteľstva z roku 2022 je jej povolanie uvedené ako zakladateľka a riaditeľka centra včasnej intervencie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "humenne-2022-region-registration-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-humenne-city-council-2-47-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-humenne-city-council-2-47",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v kandidátnej listine"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do krajského zastupiteľstva z roku 2022 je jej povolanie uvedené ako technička."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "humenne-2022-region-registration-occupations"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -3521,6 +3589,46 @@
       "status": "found",
       "sourceIds": [
         "humenne-2022-city-council-opening-report"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-region-council-2-2-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-region-council-2-2",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "humenne-2022-region-registration-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-region-council-2-7-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-region-council-2-7",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "humenne-2022-region-registration-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-region-council-2-27-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-region-council-2-27",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "humenne-2022-region-registration-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-humenne-city-council-2-47-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-humenne-city-council-2-47",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "humenne-2022-region-registration-occupations"
       ],
       "checkedAt": "2026-12-20"
     }

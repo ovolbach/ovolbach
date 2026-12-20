@@ -1,0 +1,93 @@
+{
+  "citySlug": "humenne",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Samostatná kontrola výhradne pôvodne otvorených sekcií, spoločnej krajskej registrácie 2022, totožnosti a všetkých alternatívnych ID a starších výskumných žurnálov. Predtým overené volebné výsledky sa nespracúvali.",
+  "baselineCoverage": {
+    "presovsky-kraj/draft-national-presovsky-kraj-region-council-2-2/employment_business": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-region-council-2-7/employment_business": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-region-council-2-27/employment_business": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-humenne-city-council-2-47/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-region-council-2-2-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-region-council-2-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "humenne-2022-region-registration-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-region-council-2-7-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-region-council-2-7",
+      "category": "employment_business",
+      "sourceIds": [
+        "humenne-2022-region-registration-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-region-council-2-27-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-region-council-2-27",
+      "category": "employment_business",
+      "sourceIds": [
+        "humenne-2022-region-registration-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-humenne-city-council-2-47-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-humenne-city-council-2-47",
+      "category": "employment_business",
+      "sourceIds": [
+        "humenne-2022-region-registration-occupations"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "humenne-2022-region-registration-occupations",
+      "evidence": "Krajský zoznam z 22. septembra 2022 uvádza Ing. Ľubomíra Becu, 31 rokov, ako medicínskeho reprezentanta a Ing. Michala Drugu, 42 rokov, ako ekonóma (str. 1); Mgr. Danku Pavlíkovú, 46 rokov, ako zakladateľku a riaditeľku centra včasnej intervencie (str. 3); Ing. Emíliu Valkovú, 58 rokov, ako techničku (str. 4). Všetci sú z Humenného."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/VOLBY-2026-Kandidati-2-na-primatora-93-na-poslancov/",
+      "evidence": "Mestský zoznam 2026 uvádza Ľubomíra Becu, Ing., 35 rokov, a Michala Drugu, Ing., 46 rokov. Zhoda mena, titulu, mesta a vekového posunu o štyri roky; pri Becovi aj nominácie Progresívne Slovensko."
+    },
+    {
+      "url": "https://www.jasenov.sk/zivot-v-obci/aktuality/volby-do-organov-presovskeho-samospravneho-kraja-zoznam-zaregistrovanych-kandidatov-780sk.html",
+      "evidence": "Obecný prepis krajského zoznamu 2026 uvádza Ing. Ľubomíra Becu, 35 rokov, a Ing. Michala Drugu, 46 rokov, oboch z Humenného. Mestská a krajská kandidatúra každého z nich má spoločné ID."
+    },
+    {
+      "url": "https://www.humenne.sk/Aktuality-a-oznamy/Kultura-a-spolocnost/DIETA-DO-DLANI-spriaznene-pre-vcelie-produkty/obr-4.html?cookies=1",
+      "evidence": "Mestský článok uvádza Danku Pavlíkovú ako zakladateľku OZ Dieťa do dlaní, ktoré prevádzkuje centrum včasnej intervencie v Humennom."
+    },
+    {
+      "url": "https://humenska5.sk/pavlikova/",
+      "evidence": "Kandidátska stránka Danky Pavlíkovej uvádza jej väzbu na včasnú intervenciu v Humennom; krajský zoznam 2022 má vek 46 rokov, profil 2026 vek 50 rokov a titul Mgr."
+    },
+    {
+      "url": "https://sita.sk/komunalne-volby-humenne-2018-kandidati-na-primatora-a-poslancov-mestskeho-zastupitelstva/",
+      "evidence": "Prepis registrácie 2018 uvádza Ing. Michala Drugu, 38 rokov, a Ing. Emíliu Valkovú, 54 rokov, techničku. Krajský zoznam 2022 má 42 a 58 rokov, profily 2026 46 a 62 rokov."
+    },
+    {
+      "url": "https://smekonzervativci.sk/koho-volit-v-krajoch-mestach-a-obciach-prehlad-kandidatov-konzervativcov-a-nasich-koalicii/",
+      "evidence": "Kandidátny prehľad 2026 uvádza Ing. Emíliu Valkovú v Humennom v koalícii s KDH; v krajskom zozname 2022 je takisto Ing., z Humenného a v nominácii s KDH."
+    }
+  ],
+  "limitations": [
+    "Povolania sú doslovne pripísané krajskej registrácii 2022; aktuálne ani nepretržité trvanie sa netvrdí. Názov centra Pavlíkovej nie je odvodený z volebného zoznamu.",
+    "Krajské PDF bolo čítané v indexovanom texte; nástroj nepovolil zobrazenie snímok."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/presovsky-kraj/2026/kandidat/lubomir-beca/",
+    "/presovsky-kraj/2026/kandidat/michal-druga/",
+    "/presovsky-kraj/2026/kandidat/danka-pavlikova/",
+    "/humenne/2026/kandidat/emilia-valkova/"
+  ]
+}
