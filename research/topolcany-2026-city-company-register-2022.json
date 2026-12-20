@@ -1,0 +1,100 @@
+{
+  "citySlug": "topolcany",
+  "regionSlug": "nitriansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové historické skutočnosti. Porovnané pôvodné baseline coverage a /tmp/ovolbach-current-coverage.json; ak pre danú sekciu v aktuálnom prehľade nie je záznam, zostáva otvorená. Predchádzajúce zistenia sa neopakovali; osobné mená, spoločnosť a dokument vyhľadané v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu.",
+  "baselineCoverage": {
+    "nitriansky-kraj/draft-national-nitriansky-kraj-region-council-7-6/employment_business": "pending",
+    "nitriansky-kraj/draft-national-nitriansky-kraj-region-council-7-27/employment_business": "pending",
+    "nitriansky-kraj/draft-national-nitriansky-kraj-topolcany-city-council-4-3/employment_business": "pending",
+    "nitriansky-kraj/draft-national-nitriansky-kraj-topolcany-city-council-1-18/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-nitriansky-kraj-region-council-7-6-city-company-register-2022",
+      "candidateId": "draft-national-nitriansky-kraj-region-council-7-6",
+      "category": "employment_business",
+      "sourceIds": [
+        "topolcany-mestske-sluzby-register-2022"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-region-council-7-27-city-company-register-2022",
+      "candidateId": "draft-national-nitriansky-kraj-region-council-7-27",
+      "category": "employment_business",
+      "sourceIds": [
+        "topolcany-mestske-sluzby-register-2022"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-topolcany-city-council-4-3-city-company-register-2022",
+      "candidateId": "draft-national-nitriansky-kraj-topolcany-city-council-4-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "topolcany-mestske-sluzby-register-2022"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-topolcany-city-council-1-18-city-company-register-2022",
+      "candidateId": "draft-national-nitriansky-kraj-topolcany-city-council-1-18",
+      "category": "employment_business",
+      "sourceIds": [
+        "topolcany-mestske-sluzby-register-2022"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "topolcany-mestske-sluzby-register-2022",
+      "evidence": "Úradný Obchodný vestník 122/2022, deň vydania 24.06.2022: Mestské služby Topoľčany, s.r.o.; štatutárny orgán konateľ Martin Bucko, dozorná rada Július Krajčík – predseda, Michal Bohát a Juraj Želiska – členovia. Výpis uvádza dátumy narodenia umožňujúce porovnať veky ku dňu volieb 2026, obce a pri Buckovi a Krajčíkovi tituly."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "topolcany-city-commission-results-2026",
+        "topolcany-2026-county-registration-praznovce",
+        "topolcany-mestske-sluzby-register-2022",
+        "finance-national-councillors-2026",
+        "finance-national-regional-councillors-2026"
+      ],
+      "evidence": "Úradné kandidátne listiny a obchodný register zodpovedajú menom, mestom a vekom ku dňu volieb 2026 (Bucko 42, Krajčík 71, Bohát 49, Želiska 49); pri Buckovi a Krajčíkovi zhodný aj titul Mgr. Predchádzajúci topolcany-committee-four-declarations-2025.json rozlišuje Želisku od kandidáta Zelísku podľa rozdielnych mien, veku a listín. Presné dátumy narodenia ani adresy z registra sa nezverejňujú.",
+      "matches": [
+        {
+          "candidateId": "draft-national-nitriansky-kraj-region-council-7-6",
+          "name": "Martin Bucko",
+          "ageAtElection2026": 42
+        },
+        {
+          "candidateId": "draft-national-nitriansky-kraj-region-council-7-27",
+          "name": "Július Krajčík",
+          "ageAtElection2026": 71
+        },
+        {
+          "candidateId": "draft-national-nitriansky-kraj-topolcany-city-council-4-3",
+          "name": "Michal Bohát",
+          "ageAtElection2026": 49
+        },
+        {
+          "candidateId": "draft-national-nitriansky-kraj-topolcany-city-council-1-18",
+          "name": "Juraj Želiska",
+          "ageAtElection2026": 49
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Zápis registra dokladá stav uvedený k dátumu vydania 24.06.2022, nepreukazuje aktuálne funkcie ani trvanie po tomto dátume.",
+    "Obchodný vestník je dostupný vo webovom textovom zobrazení; snímky strán sa nepodarilo zobraziť.",
+    "Odlišný Juraj Zelíska (41 rokov na kandidátke 2026) sa s Jurajom Želiskom (49 rokov) nestotožňuje.",
+    "Predchádzajúci žurnál uvádza nezrovnalosť veku Michala Boháta na listine 2018; táto historická kandidatúra sa tu nepriraďuje, porovnávajú sa len register a listina 2026.",
+    "Konkrétne profesie z kandidátky 2022, ktoré sú už uvedené v predchádzajúcich národných research záznamoch, sa neopakovali."
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}

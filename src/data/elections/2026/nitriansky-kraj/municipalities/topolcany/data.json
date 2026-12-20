@@ -2415,6 +2415,74 @@
         "topolcany-gieciova-banovce-news-2012"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-region-council-7-6-city-company-register-2022",
+      "candidateId": "draft-national-nitriansky-kraj-region-council-7-6",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Konateľ mestskej spoločnosti"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 24. júna 2022 je Martin Bucko uvedený ako konateľ spoločnosti Mestské služby Topoľčany, s.r.o."
+      },
+      "period": "2022-06-24",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "topolcany-mestske-sluzby-register-2022"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-region-council-7-27-city-company-register-2022",
+      "candidateId": "draft-national-nitriansky-kraj-region-council-7-27",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Predseda dozornej rady mestskej spoločnosti"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 24. júna 2022 je Július Krajčík uvedený ako predseda dozornej rady spoločnosti Mestské služby Topoľčany, s.r.o."
+      },
+      "period": "2022-06-24",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "topolcany-mestske-sluzby-register-2022"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-topolcany-city-council-4-3-city-company-register-2022",
+      "candidateId": "draft-national-nitriansky-kraj-topolcany-city-council-4-3",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Člen dozornej rady mestskej spoločnosti"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 24. júna 2022 je Michal Bohát uvedený ako člen dozornej rady spoločnosti Mestské služby Topoľčany, s.r.o."
+      },
+      "period": "2022-06-24",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "topolcany-mestske-sluzby-register-2022"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-topolcany-city-council-1-18-city-company-register-2022",
+      "candidateId": "draft-national-nitriansky-kraj-topolcany-city-council-1-18",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Člen dozornej rady mestskej spoločnosti"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 24. júna 2022 je Juraj Želiska uvedený ako člen dozornej rady spoločnosti Mestské služby Topoľčany, s.r.o."
+      },
+      "period": "2022-06-24",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "topolcany-mestske-sluzby-register-2022"
+      ]
     }
   ],
   "researchCoverage": [
@@ -2890,6 +2958,46 @@
       "status": "found",
       "sourceIds": [
         "topolcany-gieciova-banovce-news-2012"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-region-council-7-6-employment_business",
+      "candidateId": "draft-national-nitriansky-kraj-region-council-7-6",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "topolcany-mestske-sluzby-register-2022"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-region-council-7-27-employment_business",
+      "candidateId": "draft-national-nitriansky-kraj-region-council-7-27",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "topolcany-mestske-sluzby-register-2022"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-topolcany-city-council-4-3-employment_business",
+      "candidateId": "draft-national-nitriansky-kraj-topolcany-city-council-4-3",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "topolcany-mestske-sluzby-register-2022"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-topolcany-city-council-1-18-employment_business",
+      "candidateId": "draft-national-nitriansky-kraj-topolcany-city-council-1-18",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "topolcany-mestske-sluzby-register-2022"
       ],
       "checkedAt": "2026-12-20"
     }
