@@ -2512,6 +2512,60 @@
         "nove-mesto-antalova-candidate-program"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-iveta-antalova-housing-company-supervisory-board-2024",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-iveta-antalova",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Členstvo v dozornej rade"
+      },
+      "text": {
+        "sk": "Zápisnica mestského zastupiteľstva zo 16. decembra 2024 uvádza Ivetu Antalovú ako členku dozornej rady spoločnosti Mestský bytový podnik Nové Mesto nad Váhom."
+      },
+      "sourceIds": [
+        "nmnv-housing-company-council-minutes-2024",
+        "nmnv-housing-company-council-resolution-2022"
+      ],
+      "checkedAt": "2026-12-20",
+      "period": "2024-12-16"
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-3-9-housing-company-supervisory-board-2024",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-3-9",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Členstvo v dozornej rade"
+      },
+      "text": {
+        "sk": "Zápisnica mestského zastupiteľstva zo 16. decembra 2024 uvádza Daniela Kopunca ako člena dozornej rady spoločnosti Mestský bytový podnik Nové Mesto nad Váhom."
+      },
+      "sourceIds": [
+        "nmnv-housing-company-council-minutes-2024",
+        "nmnv-housing-company-council-resolution-2022"
+      ],
+      "checkedAt": "2026-12-20",
+      "period": "2024-12-16"
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-region-council-4-21-housing-company-supervisory-board-2024",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-4-21",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Členstvo v dozornej rade"
+      },
+      "text": {
+        "sk": "Zápisnica mestského zastupiteľstva zo 16. decembra 2024 uvádza Tomáša Urminského ako člena dozornej rady spoločnosti Mestský bytový podnik Nové Mesto nad Váhom."
+      },
+      "sourceIds": [
+        "nmnv-housing-company-council-minutes-2024",
+        "nmnv-housing-company-council-resolution-2022"
+      ],
+      "checkedAt": "2026-12-20",
+      "period": "2024-12-16"
     }
   ],
   "researchCoverage": [
@@ -2921,6 +2975,39 @@
         "nove-mesto-antalova-candidate-program"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-nove-mesto-nad-vahom-iveta-antalova-housing-company-supervisory-board-2024",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-iveta-antalova",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "nmnv-housing-company-council-minutes-2024",
+        "nmnv-housing-company-council-resolution-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-3-9-housing-company-supervisory-board-2024",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-3-9",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "nmnv-housing-company-council-minutes-2024",
+        "nmnv-housing-company-council-resolution-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-region-council-4-21-housing-company-supervisory-board-2024",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-4-21",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "nmnv-housing-company-council-minutes-2024",
+        "nmnv-housing-company-council-resolution-2022"
+      ]
     }
   ]
 }

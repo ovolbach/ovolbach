@@ -1,0 +1,70 @@
+{
+  "citySlug": "nove-mesto-nad-vahom",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové funkcie v spoločnosti. Predchádzajúce zistenia a výsledky volieb sa neopakovali; vyhľadané osobné mená a spoločnosť v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu.",
+  "baselineCoverage": {
+    "trenciansky-kraj/draft-national-trenciansky-kraj-nove-mesto-nad-vahom-iveta-antalova/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-3-9/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-region-council-4-21/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-iveta-antalova-housing-company-supervisory-board-2024",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-iveta-antalova",
+      "category": "employment_business",
+      "sourceIds": [
+        "nmnv-housing-company-council-minutes-2024",
+        "nmnv-housing-company-council-resolution-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-3-9-housing-company-supervisory-board-2024",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-3-9",
+      "category": "employment_business",
+      "sourceIds": [
+        "nmnv-housing-company-council-minutes-2024",
+        "nmnv-housing-company-council-resolution-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-region-council-4-21-housing-company-supervisory-board-2024",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-4-21",
+      "category": "employment_business",
+      "sourceIds": [
+        "nmnv-housing-company-council-minutes-2024",
+        "nmnv-housing-company-council-resolution-2022"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nmnv-housing-company-council-minutes-2024",
+      "evidence": "Zápisnica z rokovania MsZ 16.12.2024, s. 8: po vzdaní sa funkcie jedným členom 19.11.2024 zostali v dozornej rade spoločnosti Ing. Tomáš Urminský, Ing. Iveta Antalová a Ing. Daniel Kopunec. Text ďalej opisuje postup doplnenia rady."
+    },
+    {
+      "id": "nmnv-housing-company-council-resolution-2022",
+      "evidence": "Uznesenie MsZ č. 27/2022, s. 8: mestské zastupiteľstvo schválilo tieto tri osoby ako nových členov dozornej rady z radov poslancov MsZ. Rozhodnutie samo osebe nepreukazuje aktuálny výkon funkcie."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "nove-mesto-nad-vahom-roster-2026"
+      ],
+      "evidence": "Vopred overené mestské kandidatúry 2026 a staršie identifikácie spájajú tieto osoby s poslancami MsZ: zhoda mena, titulu, mesta a údajov v starších kandidátkach. Pri Antalovej a Urminskom sú mestské a regionálne kandidatúry už spojené s jedným candidateId; Antalová má navyše spojenú primátorskú kandidatúru. Súvisiace pôvodné zápisy: nove-mesto-nad-vahom-2026-verified-identities.json, nmnv-county-nine-crossballot-2026.json, nmnv-kopunec-2018-election.json."
+    }
+  ],
+  "limitations": [
+    "Zápisnica a tvrdenia sú viazané na rok 2024; netvrdia súčasné členstvo ani dĺžku výkonu funkcií. Uznesenie 2022 len identifikuje schválených mestských poslancov.",
+    "Dokumenty PDF boli prístupné ako textový výpis webu; vizuálna snímka strán pri tejto kontrole nebola dostupná.",
+    "Nedatovaný profil spoločnosti uvádza v dozornej rade aj Miroslava Trúsika; zápisnica zaznamenáva jeho vzdanie sa funkcie v roku 2024. Pre toto možné zastaranie sa profil nepoužil na tvrdenie o aktuálnom členstve."
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}
