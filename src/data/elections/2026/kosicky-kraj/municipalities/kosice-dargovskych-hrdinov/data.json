@@ -1332,6 +1332,55 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-ksk-kosice-dargovskych-hrdinov-dominik-babusik-benecol-manager",
+      "candidateId": "draft-ksk-kosice-dargovskych-hrdinov-dominik-babusik",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Práca vo futbalovej akadémii"
+      },
+      "text": {
+        "sk": "Mestská časť uvádza medzi jeho skúsenosťami pozíciu manažéra Futbalovej akadémie BENECOL Košice."
+      },
+      "sourceIds": [
+        "dargov-babusik-municipal-profile"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-ksk-kosice-dargovskych-hrdinov-dominik-babusik-beniakovce-centre",
+      "candidateId": "draft-ksk-kosice-dargovskych-hrdinov-dominik-babusik",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Zriaďovateľ centra voľného času"
+      },
+      "text": {
+        "sk": "Mestská časť ho vo svojom profesijnom profile uvádza ako zriaďovateľa centra voľného času v Beniakovciach."
+      },
+      "sourceIds": [
+        "dargov-babusik-municipal-profile"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-ksk-kosice-dargovskych-hrdinov-vladimira-houdek-behalova-public-spaces-2026",
+      "candidateId": "draft-ksk-kosice-dargovskych-hrdinov-vladimira-houdek-behalova",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Obnova verejných priestorov"
+      },
+      "text": {
+        "sk": "V predvolebnom rozhovore v roku 2026 podporila obnovu verejných priestorov, schodísk a detských ihrísk na Furči."
+      },
+      "sourceIds": [
+        "dargov-candidate-interviews-2026"
+      ],
+      "checkedAt": "2026-12-20",
+      "period": "2026"
     }
   ],
   "researchCoverage": [
@@ -1688,6 +1737,26 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-ksk-kosice-dargovskych-hrdinov-dominik-babusik-employment-business",
+      "candidateId": "draft-ksk-kosice-dargovskych-hrdinov-dominik-babusik",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "dargov-babusik-municipal-profile"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-ksk-kosice-dargovskych-hrdinov-vladimira-houdek-behalova-programme-statements",
+      "candidateId": "draft-ksk-kosice-dargovskych-hrdinov-vladimira-houdek-behalova",
+      "category": "programme_statements",
+      "status": "found",
+      "sourceIds": [
+        "dargov-candidate-interviews-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

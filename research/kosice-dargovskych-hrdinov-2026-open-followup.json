@@ -1,0 +1,72 @@
+{
+  "citySlug": "kosice-dargovskych-hrdinov",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business",
+    "programme_statements"
+  ],
+  "method": "Samostatné overenie otvorených sekcií v oficiálnom profesijnom profile starostu a priamych predvolebných odpovediach kandidátky. Babušíka spája celé meno a titul PhDr. s funkciou starostu Dargovských hrdinov; Houdek Běhalovú spája celé meno, vek 49 rokov, profesia advokátky a kandidatúra na starostku Furče.",
+  "baselineCoverage": [
+    {
+      "key": "kosicky-kraj/draft-ksk-kosice-dargovskych-hrdinov-dominik-babusik/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "kosicky-kraj/draft-ksk-kosice-dargovskych-hrdinov-vladimira-houdek-behalova/programme_statements",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-ksk-kosice-dargovskych-hrdinov-dominik-babusik-benecol-manager",
+      "candidateId": "draft-ksk-kosice-dargovskych-hrdinov-dominik-babusik",
+      "category": "employment_business",
+      "sourceIds": [
+        "dargov-babusik-municipal-profile"
+      ]
+    },
+    {
+      "id": "draft-ksk-kosice-dargovskych-hrdinov-dominik-babusik-beniakovce-centre",
+      "candidateId": "draft-ksk-kosice-dargovskych-hrdinov-dominik-babusik",
+      "category": "employment_business",
+      "sourceIds": [
+        "dargov-babusik-municipal-profile"
+      ]
+    },
+    {
+      "id": "draft-ksk-kosice-dargovskych-hrdinov-vladimira-houdek-behalova-public-spaces-2026",
+      "candidateId": "draft-ksk-kosice-dargovskych-hrdinov-vladimira-houdek-behalova",
+      "category": "programme_statements",
+      "sourceIds": [
+        "dargov-candidate-interviews-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "dargov-babusik-municipal-profile",
+      "evidence": "Oficiálna stránka mestskej časti uvádza v profesijných skúsenostiach PhDr. Dominika Babušíka manažéra Futbalovej akadémie BENECOL Košice a zriaďovateľa centra voľného času Beniakovce 44."
+    },
+    {
+      "id": "dargov-candidate-interviews-2026",
+      "evidence": "V odpovedi na otázku o prioritách v rozhovore 14.10.2026 Vladimíra Houdek Běhalová uviedla obnovu zanedbaných verejných priestorov, schodísk a detských ihrísk."
+    }
+  ],
+  "identitySources": [
+    "https://www.teraz.sk/import/volby26-v-kosickej-mc-dargovskych-h/991266-clanok.html",
+    "https://www.kosice-dh.sk/mestska-cast/starosta",
+    "https://www.kosiceonline.sk/volby-2026-v-predvolebnom-suboji-na-furci-prevladaju-temy-kompetencii-a-komunitneho-zivota"
+  ],
+  "limitations": [
+    "Mestský profil uvádza profesijné skúsenosti bez dátumov, preto sa netvrdí ich začiatok, ukončenie ani aktuálnosť.",
+    "Rozhovor bol overený v indexovanom texte vyhľadávača; priamy prístup cez webový nástroj nebol dostupný. Vyjadrenie kandidátky netvrdí uskutočnenie zámeru.",
+    "Obe pôvodné vybrané sekcie sú pending; doterajšie žurnály pri Babušíkovi evidujú verejnú funkciu, nie jeho pracovné skúsenosti."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/kosicky-kraj/2026/kandidat/dominik-babusik/",
+    "/kosice-dargovskych-hrdinov/2026/kandidat/vladimira-houdek-behalova/"
+  ]
+}
