@@ -1,0 +1,61 @@
+{
+  "citySlug": "trebisov",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Kontrola výhradne pôvodne otvorených sekcií, uznesenia zastupiteľstva, identity a starších výskumných záznamov. Už overené volebné výsledky sa neopakovali.",
+  "baselineCoverage": {
+    "kosicky-kraj/draft-national-kosicky-kraj-trebisov-city-council-1-6/public_office": "pending",
+    "kosicky-kraj/draft-national-kosicky-kraj-trebisov-city-council-1-9/public_office": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-1-6-controller-selection-commission-2023",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-1-6",
+      "category": "public_office",
+      "sourceIds": [
+        "trebisov-controller-selection-resolution-48-2023"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-1-9-controller-selection-commission-2023",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-1-9",
+      "category": "public_office",
+      "sourceIds": [
+        "trebisov-controller-selection-resolution-48-2023"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "trebisov-controller-selection-resolution-48-2023",
+      "evidence": "Uznesenie Mestského zastupiteľstva v Trebišove č. 48/2023 z 20. 2. 2023, s. 2, bod E/1: menovanie PhDr. Mareka Demetera a JUDr. Martina Galgoczyho, LL.M. za členov komisie na otváranie obálok a posúdenie prihlášok kandidátov na funkciu hlavného kontrolóra. Neurčujeme, či alebo kedy sa komisia zišla, ani ukončenie jej činnosti."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.trebisov.sk/articles/file/23038#page=1",
+      "evidence": "Oficiálna registrácia kandidátov 2022 uvádza PhDr. Mareka Demetera, 34 rokov, sociálneho pedagóga; predtým overená karta 2026 uvádza PhDr., MBA, 38 rokov a to isté povolanie v Trebišove."
+    },
+    {
+      "url": "https://www.trebisov.sk/userimages/files/msz_komisie_is/2023-03-29_komisia_na_riesenie_problemov_mrk.pdf#page=1",
+      "evidence": "Zápisnica mestskej komisie z marca 2023 uvádza JUDr. Martina Galgoczyho, LL.M. ako prednostu Mestského úradu Trebišov; predtým overená karta 2026 uvádza meno JUDr. a to isté povolanie v meste."
+    },
+    {
+      "url": "https://www.trebisov.sk/prednosta",
+      "evidence": "Mestský profil zhodne uvádza meno JUDr. Martin Galgoczy, LL.M. a funkciu prednostu mestského úradu."
+    }
+  ],
+  "limitations": [
+    "Uznesenie bolo čítané z textovej vrstvy PDF; snímku strany 2 sa nepodarilo zobraziť.",
+    "Údaje o kandidátoch 2026 pochádzajú z predtým overených kariet. Uznesenie dokladá menovanie, nie účasť na konkrétnom zasadnutí či obdobie do jeho zániku."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/trebisov/2026/kandidat/marek-demeter/",
+    "/trebisov/2026/kandidat/martin-galgoczy/"
+  ]
+}

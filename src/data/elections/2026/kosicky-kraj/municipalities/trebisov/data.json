@@ -2482,6 +2482,40 @@
         "trebisov-kerestanova-museum-report-2014"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-1-6-controller-selection-commission-2023",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-1-6",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Komisia pre voľbu kontrolóra"
+      },
+      "text": {
+        "sk": "Mestské zastupiteľstvo ho 20. februára 2023 menovalo za člena komisie na otváranie obálok a posúdenie prihlášok kandidátov na funkciu hlavného kontrolóra mesta Trebišov."
+      },
+      "period": "2023",
+      "sourceIds": [
+        "trebisov-controller-selection-resolution-48-2023"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-1-9-controller-selection-commission-2023",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-1-9",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Komisia pre voľbu kontrolóra"
+      },
+      "text": {
+        "sk": "Mestské zastupiteľstvo ho 20. februára 2023 menovalo za člena komisie na otváranie obálok a posúdenie prihlášok kandidátov na funkciu hlavného kontrolóra mesta Trebišov."
+      },
+      "period": "2023",
+      "sourceIds": [
+        "trebisov-controller-selection-resolution-48-2023"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2893,6 +2927,26 @@
       "status": "found",
       "sourceIds": [
         "trebisov-kerestanova-museum-report-2014"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-trebisov-city-council-1-6-public_office",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-1-6",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "trebisov-controller-selection-resolution-48-2023"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-trebisov-city-council-1-9-public_office",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-1-9",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "trebisov-controller-selection-resolution-48-2023"
       ],
       "checkedAt": "2026-12-20"
     }
