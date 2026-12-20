@@ -1,0 +1,63 @@
+{
+  "citySlug": "svidnik",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Primárna výročná správa sociálneho podniku, mestská kronika a kontaktná stránka technických služieb. Totožnosť spája meno, všetky tituly JUDr. PhDr. PhD., Svidník a funkcia riaditeľa v schválenej kandidatúre; rovnaké meno a tituly má výročná správa aj kontakty zamestnávateľa. Kronika riaditeľa identifikuje aj ako bývalého zástupcu primátorky. Neodvodzuje sa neprerušený výkon funkcií.",
+  "baselineCoverage": {
+    "key": "presovsky-kraj/draft-national-presovsky-kraj-svidnik-michal-goriscak/employment_business",
+    "status": "pending",
+    "source": "/tmp/ovolbach-baseline-coverage.json"
+  },
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-michal-goriscak-social-enterprise-2024",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-michal-goriscak",
+      "category": "employment_business",
+      "sourceIds": [
+        "svidnik-social-enterprise-report-2024"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-michal-goriscak-technical-services-director-2025",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-michal-goriscak",
+      "category": "employment_business",
+      "sourceIds": [
+        "svidnik-city-chronicle-2025",
+        "svidnik-technical-services-contacts-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "svidnik-social-enterprise-report-2024",
+      "evidence": "Strana 1: ako prokurista uvedený JUDr. PhDr. Michal Goriščák, PhD. vo výročnej správe za 2024."
+    },
+    {
+      "id": "svidnik-city-chronicle-2025",
+      "evidence": "Strany 1 a 9: kronika roku 2025 uvádza nástup do funkcie 1. februára."
+    },
+    {
+      "id": "svidnik-technical-services-contacts-2026",
+      "evidence": "Kontakty organizácie, upravené 21. mája 2026: meno, tituly a riaditeľská funkcia."
+    }
+  ],
+  "limitations": [
+    "Výročná správa dokladá stav za rok 2024, nie celé trvanie prokúry. Nástup do funkcie riaditeľa nepreukazuje jej nepretržité zastávanie do súčasnosti."
+  ],
+  "withheld": [],
+  "independentReview": {
+    "checkedAt": "2026-12-20",
+    "reviewer": "review_city_west",
+    "finding": "Nezávisle overené oba pracovné údaje aj totožnosť podľa mena, titulov, lokality a funkcie. Kontrola vychádzala z indexovaného textu PDF; snímky strán PDF neboli dostupné. Baseline pre employment_business je pending.",
+    "sources": [
+      "https://www.svidnik.sk/download_file_f.php?id=2268858#page=1",
+      "https://www.svidnik.sk/download_file_f.php?id=2491045#page=9",
+      "https://www.svidnik.sk/download_file_f.php?id=2172375#page=9",
+      "https://www.tsms.sk/11105/kontakty"
+    ]
+  }
+}
