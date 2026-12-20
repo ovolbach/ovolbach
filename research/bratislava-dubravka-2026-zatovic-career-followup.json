@@ -1,0 +1,56 @@
+{
+  "citySlug": "bratislava-dubravka",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Konkrétne pracovné údaje overené v životopise a v dobovom vydaní Dúbravských novín na oficiálnej stránke mestskej časti. Východiskové coverage employment_business bolo pending; vyhľadanie mena a ID v žurnáloch nenašlo tieto predtým overené fakty.",
+  "identityChecks": [
+    {
+      "candidateId": "draft-bsk-bratislava-dubravka-martin-zatovic",
+      "evidence": "Životopis uvádza titul RNDr., rok narodenia 1971, funkciu starostu Dúbravky od roku 2014 a pôsobenie na Gymnáziu Bilíkova. Dobové Dúbravské noviny v decembri 2017 uvádzajú Martina Zaťoviča, 46 rokov, starostu Dúbravky, učiteľa a zástupcu riaditeľa toho istého gymnázia od roku 2008. Schválený zoznam 2026 uvádza RNDr. Martina Zaťoviča, starostu Dúbravky, 54 rokov.",
+      "sourceIds": [
+        "dubravka-zatovic-official-cv",
+        "dubravka-zatovic-newspaper-2017",
+        "draft-bratislava-dubravka-mayor-2026"
+      ],
+      "limits": "Textový výstup webového nástroja z PDF životopisu prepisuje meno ako „MARTIN ŽATOVIČ“; pôvodné písmo sa nepodarilo vizuálne skontrolovať. Dobové Dúbravské noviny uvádzajú Zaťovič a zhodné pôsobenie, funkciu a vek. Konečný termín funkcie zástupcu riaditeľa zdroje explicitne neurčujú."
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-bsk-bratislava-dubravka-martin-zatovic-bilikova-teacher",
+      "candidateId": "draft-bsk-bratislava-dubravka-martin-zatovic",
+      "category": "employment_business",
+      "sourceIds": [
+        "dubravka-zatovic-official-cv",
+        "dubravka-zatovic-newspaper-2017"
+      ]
+    },
+    {
+      "id": "draft-bsk-bratislava-dubravka-martin-zatovic-bilikova-deputy",
+      "candidateId": "draft-bsk-bratislava-dubravka-martin-zatovic",
+      "category": "employment_business",
+      "sourceIds": [
+        "dubravka-zatovic-official-cv",
+        "dubravka-zatovic-newspaper-2017"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "dubravka-zatovic-official-cv",
+      "reviewedEvidence": "Životopis na oficiálnom webe mestskej časti načítaný ako text cez webový nástroj 20. 12. 2026; vizuálna kontrola PDF sa nepodarila, HTTP stav a hash neboli merané."
+    },
+    {
+      "id": "dubravka-zatovic-newspaper-2017",
+      "reviewedEvidence": "Dúbravské noviny 12/2017, strana 4, prečítané cez webový nástroj 20. 12. 2026; HTTP stav a hash neboli merané."
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/bratislava-dubravka/2026/kandidat/martin-zatovic/"
+  ]
+}
