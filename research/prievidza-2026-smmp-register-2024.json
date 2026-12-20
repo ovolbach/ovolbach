@@ -1,0 +1,83 @@
+{
+  "citySlug": "prievidza",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové historické skutočnosti. Porovnané pôvodné baseline coverage a /tmp/ovolbach-current-coverage.json aj aktuálna báza seventh-after-future-cycle; neprítomnosť v aktuálnom prehľade znamená otvorenú sekciu. Osobné mená, spoločnosť a dokument vyhľadané v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu; predchádzajúce zistenia sa neopakovali. Pri Natálii Svítkovej už bol rovnaký register a funkcia overená pod pôvodným ID tsk-natalia-svitkova; táto osoba preto nie je predmetom follow-upu.",
+  "baselineCoverage": {
+    "trenciansky-kraj/draft-national-trenciansky-kraj-prievidza-city-council-3-2/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-prievidza-city-council-3-6/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-region-council-7-13/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-prievidza-city-council-3-2-smmp-register-2024",
+      "candidateId": "draft-national-trenciansky-kraj-prievidza-city-council-3-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "tn-followup-05fe06bd541b5184"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-prievidza-city-council-3-6-smmp-register-2024",
+      "candidateId": "draft-national-trenciansky-kraj-prievidza-city-council-3-6",
+      "category": "employment_business",
+      "sourceIds": [
+        "tn-followup-05fe06bd541b5184"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-region-council-7-13-smmp-register-2024",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-7-13",
+      "category": "employment_business",
+      "sourceIds": [
+        "tn-followup-05fe06bd541b5184"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "tn-followup-05fe06bd541b5184",
+      "evidence": "Úradný Obchodný vestník 80/2024, deň vydania 24.04.2024: Ing. Branislav Bucák a MDDr. Veronika Drábiková sú uvedení ako členovia dozornej rady spoločnosti Správa majetku mesta Prievidza, s. r. o. Údaje z registra umožňujú porovnať veky ku dňu volieb 2026 a obec. Existujúci sourceId sa používa opätovne, nevytvára sa duplicitné URL."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "prievidza-municipal-candidates-2026",
+        "finance-national-councillors-2026",
+        "finance-national-regional-councillors-2026",
+        "tn-followup-05fe06bd541b5184"
+      ],
+      "evidence": "Mestská listina a register sa zhodujú menom, mestom, titulom a vekom ku dňu volieb 2026 (Bucák 49, Drábiková 41). Mestská a krajská kandidatúra Drábikovej majú rozdielne ID a zhodujú sa menom, titulom MDDr., vekom, mestom, nezávislou kandidatúrou a presne uvedeným povolaním zubnej lekárky a poslankyne. Pôvodný national-2026-identity-priority.json označil dvojicu pending_manual_review; na účely tohto tvrdenia sú uvedené znaky porovnané, ID sa nezlučujú. Presné dátumy narodenia a adresy z registra sa nezverejňujú.",
+      "matches": [
+        {
+          "candidateId": "draft-national-trenciansky-kraj-prievidza-city-council-3-2",
+          "name": "Branislav Bucák",
+          "ageAtElection2026": 49
+        },
+        {
+          "candidateId": "draft-national-trenciansky-kraj-prievidza-city-council-3-6",
+          "name": "Veronika Drábiková",
+          "ageAtElection2026": 41
+        },
+        {
+          "candidateId": "draft-national-trenciansky-kraj-region-council-7-13",
+          "name": "Veronika Drábiková",
+          "ageAtElection2026": 41
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Zápis registra dokladá stav uvedený k dátumu vydania 24.04.2024, nepreukazuje aktuálne funkcie ani trvanie po tomto dátume.",
+    "Obchodný vestník bol čítaný vo webovom textovom zobrazení; snímka strany pri kontrole nebola dostupná.",
+    "Odlišné mestské a krajské ID Drábikovej zostávajú v existujúcej schéme oddelené."
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}

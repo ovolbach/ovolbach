@@ -10316,6 +10316,23 @@
       "sourceIds": [
         "banovce-council-ballot-professions-2022"
       ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-region-council-7-13-smmp-register-2024",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-7-13",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Členka dozornej rady"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 24. apríla 2024 je Veronika Drábiková uvedená ako členka dozornej rady spoločnosti Správa majetku mesta Prievidza, s. r. o."
+      },
+      "period": "2024-04-24",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "tn-followup-05fe06bd541b5184"
+      ]
     }
   ],
   "researchCoverage": [
@@ -17361,6 +17378,16 @@
       "status": "found",
       "sourceIds": [
         "banovce-council-ballot-professions-2022"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-region-council-7-13-employment_business",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-7-13",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "tn-followup-05fe06bd541b5184"
       ],
       "checkedAt": "2026-12-20"
     }
