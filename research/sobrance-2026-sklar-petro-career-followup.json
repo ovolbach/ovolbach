@@ -1,0 +1,65 @@
+{
+  "citySlug": "sobrance",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Primárne profesijné údaje mesta a Centra sociálnych služieb Dúbrava. Sklára spája meno, titul Ing. a funkcia primátora Sobrance so zoznamom kandidátov 2026; už overená prísaha potvrdzuje priradenie osoby. Petra spája meno, tituly Mgr., MVDr. a MPH a funkcia riaditeľa sociálneho zariadenia s kandidátom 2026; informatívny register bývalého zamestnávateľa uvádza rovnakého MVDr. Mariána Petra s rokom narodenia zodpovedajúcim veku 60 rokov.",
+  "baselineCoverage": [
+    {
+      "key": "kosicky-kraj/draft-national-kosicky-kraj-sobrance-mayor-0-4/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "kosicky-kraj/draft-national-kosicky-kraj-sobrance-mayor-0-3/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-mayor-0-4-cadastral-administration-2002-2013",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-mayor-0-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "sobrance-sklar-mayor-career"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-mayor-0-4-district-cadastre-2013-2022",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-mayor-0-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "sobrance-sklar-mayor-career"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-mayor-0-3-district-crisis-advisor-2015-2017",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-mayor-0-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "sobrance-petro-centre-career"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sobrance-sklar-mayor-career",
+      "evidence": "Mesto uvádza pracovné skúsenosti: 2002–2013 Katastrálny úrad v Košiciach, Správa katastra Sobrance; 2013–2022 Okresný úrad Sobrance, katastrálny odbor."
+    },
+    {
+      "id": "sobrance-petro-centre-career",
+      "evidence": "Centrum uvádza u Mgr. MVDr. Mariána Petra, MPH prax 2015–2017: samostatný radca, odbor krízového riadenia Okresného úradu Sobrance."
+    }
+  ],
+  "identitySources": [
+    "https://www.sobrance.sk/download_file_f.php?id=1735633#page=1",
+    "https://ives.minv.sk/rmno/detail/13542111825855414750"
+  ],
+  "limitations": [
+    "Profily uvádzajú obdobia v rokoch, nie konkrétne dni nástupu a skončenia.",
+    "Údaje o Petrovej kariére sú pripísané profilu centra; informatívny register bývalého zamestnávateľa sa používa na podporu totožnosti."
+  ],
+  "withheld": []
+}

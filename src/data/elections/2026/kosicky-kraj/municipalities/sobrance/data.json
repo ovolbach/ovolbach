@@ -1306,6 +1306,57 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-mayor-0-4-cadastral-administration-2002-2013",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-mayor-0-4",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Práca v štátnej správe"
+      },
+      "text": {
+        "sk": "Podľa údajov mesta pracoval v rokoch 2002 až 2013 na Katastrálnom úrade v Košiciach, Správe katastra Sobrance."
+      },
+      "period": "2002–2013",
+      "sourceIds": [
+        "sobrance-sklar-mayor-career"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-mayor-0-4-district-cadastre-2013-2022",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-mayor-0-4",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Práca na okresnom úrade"
+      },
+      "text": {
+        "sk": "Podľa údajov mesta pracoval v rokoch 2013 až 2022 na katastrálnom odbore Okresného úradu Sobrance."
+      },
+      "period": "2013–2022",
+      "sourceIds": [
+        "sobrance-sklar-mayor-career"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-mayor-0-3-district-crisis-advisor-2015-2017",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-mayor-0-3",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Práca na okresnom úrade"
+      },
+      "text": {
+        "sk": "Podľa údajov Centra sociálnych služieb Dúbrava pôsobil v rokoch 2015 až 2017 ako samostatný radca na odbore krízového riadenia Okresného úradu Sobrance."
+      },
+      "period": "2015–2017",
+      "sourceIds": [
+        "sobrance-petro-centre-career"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1539,6 +1590,26 @@
         "sobrance-election-protocol-2022"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-sobrance-mayor-0-4-employment_business",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-mayor-0-4",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "sobrance-sklar-mayor-career"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-sobrance-mayor-0-3-employment_business",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-mayor-0-3",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "sobrance-petro-centre-career"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
