@@ -10208,7 +10208,25 @@
     }
   ],
   "elections": [],
-  "claims": [],
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-region-council-8-3-cultural-company-supervisory-board-2023",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-8-3",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Členstvo v dozornej rade"
+      },
+      "text": {
+        "sk": "Obchodný vestník z 19. januára 2023 uvádza Cyrila Crkoňa ako člena dozornej rady spoločnosti Púchovská kultúra, s. r. o."
+      },
+      "sourceIds": [
+        "puchov-kultura-commercial-bulletin-2023"
+      ],
+      "checkedAt": "2026-12-20",
+      "period": "2023-01-19"
+    }
+  ],
   "researchCoverage": [
     {
       "id": "coverage-draft-national-trenciansky-kraj-banovce-nad-bebravou-mayor-0-1-basic",
@@ -17188,6 +17206,16 @@
         "draft-tsk-region-5-roster-2026"
       ],
       "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-region-council-8-3-cultural-company-supervisory-board-2023",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-8-3",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "puchov-kultura-commercial-bulletin-2023"
+      ]
     }
   ],
   "campaignFinance": [

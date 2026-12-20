@@ -1,0 +1,72 @@
+{
+  "citySlug": "puchov",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové funkcie v spoločnosti. Predchádzajúce zistenia a výsledky volieb sa neopakovali; vyhľadané osobné mená a spoločnosť v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu.",
+  "baselineCoverage": {
+    "trenciansky-kraj/draft-national-trenciansky-kraj-puchov-city-council-3-8/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-puchov-city-council-5-1/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-region-council-8-3/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-3-8-cultural-company-supervisory-board-2023",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-3-8",
+      "category": "employment_business",
+      "sourceIds": [
+        "puchov-kultura-commercial-bulletin-2023"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-5-1-cultural-company-supervisory-board-2023",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-5-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "puchov-kultura-commercial-bulletin-2023"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-region-council-8-3-cultural-company-supervisory-board-2023",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-8-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "puchov-kultura-commercial-bulletin-2023"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "puchov-kultura-commercial-bulletin-2023",
+      "evidence": "Obchodný vestník z 19.01.2023, spoločnosť Púchovská kultúra, s. r. o. (IČO 50648616): Irena Kováčiková a Bc. Cyril Crkoň sú členmi dozornej rady. Vestník obsahuje osobné identifikačné údaje, ktoré sa tu nereprodukujú."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "puchov-city-ballots-2026",
+        "draft-tsk-region-8-roster-2026"
+      ],
+      "evidence": "Predtým overené kandidátne listiny 2026: meno, mesto a vek 74 a 55 rokov ku dňu volieb zodpovedajú zápisu vo vestníku; pri Cyrilovi Crkoňovi súhlasí aj titul Bc. Mestský a regionálny profil Cyrila Crkoňa majú zhodné meno, vek, titul, mesto a povolanie pedagóg/pedagogický zamestnanec. Pôvodný recent-individual-ballot-crossballot-leads-2026.json zaznamenal toto prepojenie ako pending; týmto zistením sa oba profily overujú pre toto historické tvrdenie, ID ani kandidatúry sa nezlučujú."
+    }
+  ],
+  "limitations": [
+    "Vestník je historický zápis z 19.01.2023. Netvrdí aktuálne členstvo ani dĺžku výkonu funkcií po tomto dátume.",
+    "PDF bolo prístupné ako textový výpis webu; vizuálna snímka strany pri tejto kontrole nebola dostupná.",
+    "Vestník uvádza ďalšieho člena s menom Roman Špaček, ale jeho rok narodenia dáva pri voľbách 2026 vek 57 rokov; mestský kandidát rovnakého mena má 33 rokov. Ide o rozdielne osoby a fakt nebol kandidátovi priradený.",
+    "Rovnaká informácia pri dvoch ID Cyrila Crkoňa odráža oddelene vedené mestské a regionálne profily; ich nominácie sa nezamieňajú."
+  ],
+  "withheld": [
+    {
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-5-8",
+      "category": "employment_business",
+      "reason": "Nezhoda veku so starším členom dozornej rady rovnakého mena; sekcia zostáva otvorená."
+    }
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}

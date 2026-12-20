@@ -2385,6 +2385,40 @@
         "puchov-hvizdak-candidate-2026"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-3-8-cultural-company-supervisory-board-2023",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-3-8",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Členstvo v dozornej rade"
+      },
+      "text": {
+        "sk": "Obchodný vestník z 19. januára 2023 uvádza Irenu Kováčikovú ako členku dozornej rady spoločnosti Púchovská kultúra, s. r. o."
+      },
+      "sourceIds": [
+        "puchov-kultura-commercial-bulletin-2023"
+      ],
+      "checkedAt": "2026-12-20",
+      "period": "2023-01-19"
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-5-1-cultural-company-supervisory-board-2023",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-5-1",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Členstvo v dozornej rade"
+      },
+      "text": {
+        "sk": "Obchodný vestník z 19. januára 2023 uvádza Cyrila Crkoňa ako člena dozornej rady spoločnosti Púchovská kultúra, s. r. o."
+      },
+      "sourceIds": [
+        "puchov-kultura-commercial-bulletin-2023"
+      ],
+      "checkedAt": "2026-12-20",
+      "period": "2023-01-19"
     }
   ],
   "researchCoverage": [
@@ -2813,6 +2847,26 @@
         "puchov-hvizdak-candidate-2026"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-puchov-city-council-3-8-cultural-company-supervisory-board-2023",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-3-8",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "puchov-kultura-commercial-bulletin-2023"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-puchov-city-council-5-1-cultural-company-supervisory-board-2023",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-5-1",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "puchov-kultura-commercial-bulletin-2023"
+      ]
     }
   ]
 }
