@@ -589,6 +589,40 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-ksk-kosice-barca-dusan-pracko-west-draft-2023",
+      "candidateId": "draft-ksk-kosice-barca-dusan-pracko",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Zamestnanie v roku 2023"
+      },
+      "text": {
+        "sk": "V oznámení za rok 2023 uviedol zamestnanie v spoločnosti WEST DRAFT s.r.o."
+      },
+      "period": "2023",
+      "sourceIds": [
+        "barca-pracko-disclosure-2023"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-ksk-barca-city-council-1-5-legal-aid-humenne-report-2025",
+      "candidateId": "draft-ksk-barca-city-council-1-5",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vedenie kancelárie právnej pomoci"
+      },
+      "text": {
+        "sk": "Správa Centra právnej pomoci z februára 2025 ho uvádza ako vedúceho kancelárie v Humennom."
+      },
+      "period": "2025-02",
+      "sourceIds": [
+        "cpp-gabor-humenne-meeting-report-2025"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -779,6 +813,26 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-ksk-kosice-barca-dusan-pracko-employment-business",
+      "candidateId": "draft-ksk-kosice-barca-dusan-pracko",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "barca-pracko-disclosure-2023"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-ksk-barca-city-council-1-5-employment-business",
+      "candidateId": "draft-ksk-barca-city-council-1-5",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "cpp-gabor-humenne-meeting-report-2025"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

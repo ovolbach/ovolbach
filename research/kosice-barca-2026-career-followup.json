@@ -1,0 +1,70 @@
+{
+  "citySlug": "kosice-barca",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Samostatné overenie nových profesijných faktov v oznámení mestskej časti a správe zamestnávateľa. Pracka spája s kandidátom 2026 rovnaké meno, titul Ing. a mestská časť; zoznam kandidátov 2022 má vek 47 rokov oproti 51 v roku 2026. Mestský zoznam poslancov 2022–2026 potvrdzuje zhodné meno a funkciu deklaranta. Gábora spája s kandidátom 2026 celé meno, titul JUDr. a veľmi konkrétne povolanie vedúceho kancelárie právnej pomoci.",
+  "baselineCoverage": [
+    {
+      "key": "kosicky-kraj/draft-ksk-kosice-barca-dusan-pracko/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "kosicky-kraj/draft-ksk-barca-city-council-1-5/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-ksk-kosice-barca-dusan-pracko-west-draft-2023",
+      "candidateId": "draft-ksk-kosice-barca-dusan-pracko",
+      "category": "employment_business",
+      "sourceIds": [
+        "barca-pracko-disclosure-2023"
+      ]
+    },
+    {
+      "id": "draft-ksk-barca-city-council-1-5-legal-aid-humenne-report-2025",
+      "candidateId": "draft-ksk-barca-city-council-1-5",
+      "category": "employment_business",
+      "sourceIds": [
+        "cpp-gabor-humenne-meeting-report-2025"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "barca-pracko-disclosure-2023",
+      "evidence": "Oznámenie za rok 2023 označuje Ing. Dušana Pracka za miestneho poslanca a v položke zamestnanie uvádza WEST DRAFT s.r.o."
+    },
+    {
+      "id": "cpp-gabor-humenne-meeting-report-2025",
+      "evidence": "Správa Centra právnej pomoci vydaná 19. februára 2025 uvádza JUDr. Františka Gábora ako vedúceho kancelárie Humenné."
+    }
+  ],
+  "identitySources": [
+    "https://www.barca.sk/evt_file.php?file=741#page=1",
+    "https://www.barca.sk/samosprava/poslanci-mz/",
+    "https://volby.kosicednes.sk/mestske-casti/kandidat/dusan-pracko",
+    "https://volby.kosicednes.sk/mestske-casti/kandidat/frantisek-gabor"
+  ],
+  "limitations": [
+    "Oznámenie za 2023 bolo overené v indexovanom texte PDF; priamy prístup cez webový nástroj nebol dostupný. Neuvádza presnú pracovnú pozíciu ani aktuálnosť zamestnania.",
+    "Gáborovu totožnosť podporuje zhoda celého mena, právnického titulu a špecifického povolania; zdroj o menovaní neuvádza vek ani bydlisko.",
+    "Predchádzajúce výsledky vyhľadávania v research a pôvodný baseline neobsahujú tieto overené kariérne fakty.",
+    "Iná správa centra o menovaní uvádza dátum 10. januára 2025, no správa vydaná 19. februára 2025 spomína Gábora ako vedúceho na stretnutí datovanom 11. februára 2024. Pre toto protirečenie nezverejňujeme dátum menovania ani dátum stretnutia ako zistený fakt; uvádzame výlučne, čo správa z februára 2025 píše o jeho funkcii. Správa o menovaní: https://www.centrumpravnejpomoci.sk/en/post/204-kancelaria-humenne-privitala-vo-svojom-time-noveho-veduceho-kancelarie-2 ."
+  ],
+  "withheld": [
+    {
+      "candidateId": "draft-ksk-barca-city-council-1-5",
+      "fact": "Dátum menovania a dátum stretnutia pre rozpor medzi správami centra."
+    }
+  ],
+  "profiles": [
+    "/kosice-barca/2026/kandidat/dusan-pracko/",
+    "/kosice-barca/2026/kandidat/frantisek-gabor/"
+  ]
+}
