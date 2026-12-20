@@ -1,0 +1,108 @@
+{
+  "citySlug": "sala",
+  "regionSlug": "nitriansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové skutočnosti. Porovnané pôvodné baseline coverage a /tmp/ovolbach-current-coverage.json aj aktuálna báza fifth-after-future-cycle; ak pre danú sekciu v aktuálnom prehľade nie je záznam, zostáva otvorená. Predchádzajúce zistenia sa neopakovali; osobné mená, spoločnosť a dokument vyhľadané v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu.",
+  "baselineCoverage": {
+    "nitriansky-kraj/draft-national-nitriansky-kraj-sala-city-council-2-3/employment_business": "pending",
+    "nitriansky-kraj/draft-national-nitriansky-kraj-sala-city-council-2-13/employment_business": "pending",
+    "nitriansky-kraj/draft-national-nitriansky-kraj-sala-city-council-2-19/employment_business": "pending",
+    "nitriansky-kraj/draft-national-nitriansky-kraj-sala-city-council-3-1/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-nitriansky-kraj-sala-city-council-2-3-met-board-election-2026",
+      "candidateId": "draft-national-nitriansky-kraj-sala-city-council-2-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "sala-city-board-election-november-2026",
+        "sala-city-election-results-2026"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-sala-city-council-2-13-met-board-election-2026",
+      "candidateId": "draft-national-nitriansky-kraj-sala-city-council-2-13",
+      "category": "employment_business",
+      "sourceIds": [
+        "sala-city-board-election-november-2026",
+        "sala-city-election-results-2026"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-sala-city-council-2-19-met-board-election-2026",
+      "candidateId": "draft-national-nitriansky-kraj-sala-city-council-2-19",
+      "category": "employment_business",
+      "sourceIds": [
+        "sala-city-board-election-november-2026",
+        "sala-city-election-results-2026"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-sala-city-council-3-1-met-board-election-2026",
+      "candidateId": "draft-national-nitriansky-kraj-sala-city-council-3-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "sala-city-board-election-november-2026",
+        "sala-city-election-results-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sala-city-board-election-november-2026",
+      "evidence": "Mestský článok o ustanovujúcom a prvom riadnom zasadnutí 19.11.2026: zo svojich radov zvolili poslanci za predsedu dozornej rady MeT Šaľa Petra Schreibera; ďalšími zvolenými sú Peter Andráši, Martin Gabarík a Ivan Vlk. Konkrétny text je dostupný vo výpise webového vyhľadávania, priame otvorenie stránky pri tejto kontrole skončilo chybou; netvrdíme úplné prečítanie stránky."
+    },
+    {
+      "id": "sala-city-election-results-2026",
+      "evidence": "Mestské oficiálne výsledky 2026 potvrdzujú zvolenie uvedených štyroch kandidátov do mestského zastupiteľstva; Gabarík, Schreiber a Vlk v obvode 2, Peter Andráši v obvode 3."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "sala-council-roster-2026",
+        "sala-city-election-results-2026",
+        "sala-city-board-election-november-2026"
+      ],
+      "evidence": "Rovnaké mená na mestskom zozname kandidátov, oficiálnych výsledkoch a v článku o zvolení z radov poslancov spájajú každú pozíciu s konkrétnym kandidátom. Peter Andráši z obvodu 3 sa nezamieňa s Róbertom Andrášim z obvodu 1. Predchádzajúci sala-2026-inaugural-oaths-overlay.json uvádza zloženie sľubov; konkrétne zvolenie do orgánu spoločnosti nebolo v ňom predmetom tvrdenia.",
+      "matches": [
+        {
+          "candidateId": "draft-national-nitriansky-kraj-sala-city-council-2-3",
+          "name": "Martin Gabarík",
+          "ageAtElection2026": 43
+        },
+        {
+          "candidateId": "draft-national-nitriansky-kraj-sala-city-council-2-13",
+          "name": "Peter Schreiber",
+          "ageAtElection2026": 35
+        },
+        {
+          "candidateId": "draft-national-nitriansky-kraj-sala-city-council-2-19",
+          "name": "Ivan Vlk",
+          "ageAtElection2026": 42
+        },
+        {
+          "candidateId": "draft-national-nitriansky-kraj-sala-city-council-3-1",
+          "name": "Peter Andráši",
+          "ageAtElection2026": 59
+        }
+      ]
+    }
+  ],
+  "supplementarySource": {
+    "url": "https://zastupko.info/sala/2026-2030/zasadnutia/2026-11-19/uznesenie-8",
+    "evidence": "Vyhľadávací index sekundárneho prehľadu prepisuje uznesenie 8/2026 – VIII a zhodne uvádza mená, funkcie, tituly a dátum; primárnym zdrojom tvrdenia je mestský článok. Aj priamy prístup k sekundárnej stránke skončil chybou."
+  },
+  "limitations": [
+    "Správa mesta opisuje voľbu 19.11.2026; tvrdenia neprehlasujú zápis do obchodného registra, aktuálnosť funkcie ani dĺžku jej výkonu.",
+    "Úryvok mestského článku je dostupný cez webový index; priame otvorenie URL nebolo pri kontrole dostupné. Úplné prečítanie článku sa netvrdí.",
+    "Výsledkový článok mesta bol otvorený priamo; slúži na prepojenie mien s kandidátmi."
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}
