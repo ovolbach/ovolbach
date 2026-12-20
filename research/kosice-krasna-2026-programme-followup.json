@@ -1,0 +1,77 @@
+{
+  "citySlug": "kosice-krasna",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "programme_statements"
+  ],
+  "method": "Samostatné overenie prvotných programových vyjadrení na osobnej stránke kandidáta a v rozhovore s kandidátmi. Jánošíka spája celé meno a tituly Ing. a MBA a obe kandidatúry v Krásnej; Kuncu spája celé meno, vek 39 rokov, povolanie finančného manažéra a kandidatúra na starostu Krásnej; Mátraya spája celé meno, vek 37 rokov, povolanie živnostníka a kandidatúra na starostu Krásnej.",
+  "baselineCoverage": [
+    {
+      "key": "kosicky-kraj/draft-ksk-city-council-13-4/programme_statements",
+      "status": "pending"
+    },
+    {
+      "key": "kosicky-kraj/draft-ksk-city-council-13-9/programme_statements",
+      "status": "pending"
+    },
+    {
+      "key": "kosicky-kraj/draft-ksk-krasna-mayor-0-4/programme_statements",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-ksk-city-council-13-4-krasna-gravel-pit-proposal",
+      "candidateId": "draft-ksk-city-council-13-4",
+      "category": "programme_statements",
+      "sourceIds": [
+        "krasna-janosik-priorities"
+      ]
+    },
+    {
+      "id": "draft-ksk-city-council-13-9-krasna-transport-priority-2026",
+      "candidateId": "draft-ksk-city-council-13-9",
+      "category": "programme_statements",
+      "sourceIds": [
+        "krasna-candidate-interviews-2026"
+      ]
+    },
+    {
+      "id": "draft-ksk-krasna-mayor-0-4-bypass-proposal-2026",
+      "candidateId": "draft-ksk-krasna-mayor-0-4",
+      "category": "programme_statements",
+      "sourceIds": [
+        "krasna-candidate-interviews-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "krasna-janosik-priorities",
+      "evidence": "Osobný web kandidáta medzi prioritami opisuje možný rozvoj okolia Hornádu a štrkoviska okruhom, úpravou hrádze a oddychovými miestami."
+    },
+    {
+      "id": "krasna-candidate-interviews-2026",
+      "evidence": "Rozhovor z 09.10.2026 obsahuje odpoveď Kuncu o doprave, infraštruktúre, Ukrajinskej ceste a chodníkoch a samostatnú odpoveď Mátraya o znovuotvorení témy obchvatu Krásnej."
+    }
+  ],
+  "identitySources": [
+    "https://hnonline.sk/volby2026/komunalne-volby-2026/96308789-komunalne-volby-2026-kosice-krasna-kompletny-zoznam-kandidatov-na-primatora-a-poslancov",
+    "https://www.kosicekrasna.sk/referendum-2026-a73-1118",
+    "https://nasekosice.sk/clanky/48824-o-starostu-krasnej-sa-uchadza-pat-kandidatov-o-poslancov-26"
+  ],
+  "limitations": [
+    "Primárny text osobného webu aj rozhovoru bol overený v indexovanom texte vyhľadávača; webový nástroj zobrazil na stránke Jánošíka iba technický obsah a rozhovor priamo neotvoril.",
+    "Web Jánošíka neuvádza dátum svojho programu, preto tvrdenie nedatujeme.",
+    "Zámery sú pripísané kandidátom a netvrdia realizáciu projektov.",
+    "Baseline zaznamenáva pri všetkých troch programme_statements pending; ostatné žurnály neobsahujú tieto konkrétne overené vyjadrenia."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/kosicky-kraj/2026/kandidat/slavomir-janosik/",
+    "/kosicky-kraj/2026/kandidat/lukas-kunca/",
+    "/kosice-krasna/2026/kandidat/peter-matray/"
+  ]
+}

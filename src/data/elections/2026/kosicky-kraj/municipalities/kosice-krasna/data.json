@@ -1130,6 +1130,56 @@
         "office": "municipal_council",
         "outcome": "substitute"
       }
+    },
+    {
+      "id": "draft-ksk-city-council-13-4-krasna-gravel-pit-proposal",
+      "candidateId": "draft-ksk-city-council-13-4",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Rozvoj okolia Hornádu"
+      },
+      "text": {
+        "sk": "V programových prioritách navrhol rozvíjať okolie štrkoviska a Hornádu, napríklad okruhom okolo štrkoviska, úpravou hrádze a oddychovými miestami."
+      },
+      "sourceIds": [
+        "krasna-janosik-priorities"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-ksk-city-council-13-9-krasna-transport-priority-2026",
+      "candidateId": "draft-ksk-city-council-13-9",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Doprava a chodníky"
+      },
+      "text": {
+        "sk": "V rozhovore z októbra 2026 označil dopravu a infraštruktúru za hlavné témy a spomenul rekonštrukciu Ukrajinskej cesty a riešenie chodníkov."
+      },
+      "sourceIds": [
+        "krasna-candidate-interviews-2026"
+      ],
+      "checkedAt": "2026-12-20",
+      "period": "2026-10"
+    },
+    {
+      "id": "draft-ksk-krasna-mayor-0-4-bypass-proposal-2026",
+      "candidateId": "draft-ksk-krasna-mayor-0-4",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Obchvat Krásnej"
+      },
+      "text": {
+        "sk": "V rozhovore z októbra 2026 vyjadril zámer znovu otvoriť tému obchvatu Krásnej."
+      },
+      "sourceIds": [
+        "krasna-candidate-interviews-2026"
+      ],
+      "checkedAt": "2026-12-20",
+      "period": "2026-10"
     }
   ],
   "researchCoverage": [
@@ -1521,6 +1571,36 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-ksk-city-council-13-4-programme-statements",
+      "candidateId": "draft-ksk-city-council-13-4",
+      "category": "programme_statements",
+      "status": "found",
+      "sourceIds": [
+        "krasna-janosik-priorities"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-ksk-city-council-13-9-programme-statements",
+      "candidateId": "draft-ksk-city-council-13-9",
+      "category": "programme_statements",
+      "status": "found",
+      "sourceIds": [
+        "krasna-candidate-interviews-2026"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-ksk-krasna-mayor-0-4-programme-statements",
+      "candidateId": "draft-ksk-krasna-mayor-0-4",
+      "category": "programme_statements",
+      "status": "found",
+      "sourceIds": [
+        "krasna-candidate-interviews-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
