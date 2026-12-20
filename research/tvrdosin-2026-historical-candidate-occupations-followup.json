@@ -1,0 +1,75 @@
+{
+  "citySlug": "tvrdosin",
+  "regionSlug": "zilinsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Úradné krajské kandidátne zoznamy 2017 a 2022 uvádzajú mená, vek, titul, obec a povolanie. Pri porovnaní s prepisom kandidátnej listiny 2026 sa zhodujú mená, obec a primeraný vekový posun: Plevík 46/55 a Gandi Mgr. 48/52. Plevík bol podľa záznamu volieb 2018 uvedený ako 47-ročný riaditeľ výroby; identifikáciu posilňuje zhoda mena, obce a profesijného odboru s 55-ročným riaditeľom výroby v roku 2026. Gandi kandidoval v roku 2026 na primátora aj poslanca: prepis mestskej kandidátky uvádza pri oboch meno, Mgr., vek 52 a sociálneho pedagóga; ide o dve oddelené mestské ID a totožná nová informácia sa zaznamenáva k obom. V súlade s baseline zostávali obidve otvorené. Pôvodný baseline, aktuálne mestské aj krajské profily a žurnály boli skontrolované; volebné výsledky sa nepridávajú. Krajské dokumenty čítané v indexovanom texte webu; mestské PDF 2026 je sken, Apify web-fetch (HTTP 200) neextrahoval text, preto na porovnanie slúži indexovaný prepis ministerskej kandidátky.",
+  "baselineCoverage": [
+    {
+      "key": "zilinsky-kraj/draft-national-zilinsky-kraj-tvrdosin-city-council-2-5/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "zilinsky-kraj/draft-national-zilinsky-kraj-tvrdosin-mayor-0-1/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "zilinsky-kraj/draft-national-zilinsky-kraj-tvrdosin-city-council-5-1/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-city-council-2-5-plevik-production-automation-technician-2017",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-2-5",
+      "category": "employment_business",
+      "sourceIds": [
+        "tvrdosin-regional-candidates-2017-occupation"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-mayor-0-1-gandi-social-educator-self-employed-2022",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-mayor-0-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "tvrdosin-regional-candidates-2022-occupation"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-city-council-5-1-gandi-social-educator-self-employed-2022",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-5-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "tvrdosin-regional-candidates-2022-occupation"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "tvrdosin-regional-candidates-2017-occupation",
+      "evidence": "Úradná krajská listina 2017: Ivan Plevík, 46, technik automatizácie výroby, Tvrdošín."
+    },
+    {
+      "id": "tvrdosin-regional-candidates-2022-occupation",
+      "evidence": "Úradná krajská listina 2022: Erik Gandi, Mgr., 48, sociálny pedagóg - SZČO, Tvrdošín."
+    }
+  ],
+  "identitySources": [
+    "https://www.tvrdosin.sk/e_download.php?file=/data/editor/473sk_7.pdf&original=Zoznam%20zaregistrovan%C3%BDch%20kandid%C3%A1tov%20pre%20vo%C4%BEby%20do%20Mestsk%C3%A9ho%20zastupite%C4%BEstva.pdf",
+    "https://podnyradar.sk/volby-2026/tvrdosin.html",
+    "https://sita.sk/komunalne-volby-tvrdosin-2018-kandidati-na-primatora-a-poslancov-mestskeho-zastupitelstva/",
+    "https://www.huncovce.sk/modules/file_storage/download.php?file=1e70eeba%7C559&inline=1#page=2"
+  ],
+  "limitations": [
+    "Povolania sú stavom uvádzaným pri registrácii v príslušnom roku; zdroj neurčuje dátum nástupu ani konca a nepotvrdzuje súčasnú činnosť.",
+    "Priame snímky strán PDF neboli pre túto kontrolu vizuálne čítané. Mestské PDF 2026 nebolo čitateľné automatickým extrahovaním; na identifikáciu slúži indexovaný sekundárny prepis.",
+    "Zhoda mena, veku, mesta a prípadného titulu podporuje totožnosť, nie je jedinečným identifikátorom.",
+    "Úradná kandidátka 2019 uvádza pri Plevíkovi titul Ing., ktorý mestská kandidátka 2026 neuvádza; používa sa iba ako doplňujúca časová opora, titul sa netvrdí."
+  ],
+  "withheld": [
+    "Peter Šaško sa nepridáva: existujú viacerí MUDr. Peter Šaško v Tvrdošíne a kandidát má oddelené mestské a krajské ID; táto dávka ho nerieši."
+  ]
+}

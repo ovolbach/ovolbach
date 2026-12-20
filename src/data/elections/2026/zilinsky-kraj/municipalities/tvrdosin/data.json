@@ -1824,6 +1824,57 @@
       ],
       "checkedAt": "2026-12-20",
       "period": "2023"
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-city-council-2-5-plevik-production-automation-technician-2017",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-2-5",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie podľa kandidatúry v roku 2017"
+      },
+      "text": {
+        "sk": "Krajský zoznam registrovaných kandidátov z roku 2017 uvádza povolanie: technik automatizácie výroby."
+      },
+      "period": "2017",
+      "sourceIds": [
+        "tvrdosin-regional-candidates-2017-occupation"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-mayor-0-1-gandi-social-educator-self-employed-2022",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-mayor-0-1",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie podľa kandidatúry v roku 2022"
+      },
+      "text": {
+        "sk": "Krajský zoznam registrovaných kandidátov z roku 2022 uvádza povolanie: sociálny pedagóg - SZČO."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "tvrdosin-regional-candidates-2022-occupation"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-city-council-5-1-gandi-social-educator-self-employed-2022",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-5-1",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie podľa kandidatúry v roku 2022"
+      },
+      "text": {
+        "sk": "Krajský zoznam registrovaných kandidátov z roku 2022 uvádza povolanie: sociálny pedagóg - SZČO."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "tvrdosin-regional-candidates-2022-occupation"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2192,6 +2243,36 @@
         "tvrdosin-termalsport-annual-report-2023",
         "tvrdosin-termalsport-commercial-bulletin-2022"
       ]
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-tvrdosin-city-council-2-5-employment_business",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-2-5",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "tvrdosin-regional-candidates-2017-occupation"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-tvrdosin-mayor-0-1-employment_business",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-mayor-0-1",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "tvrdosin-regional-candidates-2022-occupation"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-tvrdosin-city-council-5-1-employment_business",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-5-1",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "tvrdosin-regional-candidates-2022-occupation"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
