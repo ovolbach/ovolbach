@@ -1,0 +1,77 @@
+{
+  "citySlug": "nove-mesto-nad-vahom",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové historické skutočnosti. Predchádzajúce zistenia sa neopakovali; osobné mená, povolania a dokument vyhľadané v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu.",
+  "baselineCoverage": {
+    "trenciansky-kraj/draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-2-4/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-2-10/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-2-4-candidate-occupation-2022",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-2-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "nove-mesto-nad-vahom-municipal-ballot-2022-professions"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-2-10-candidate-occupation-2022",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-2-10",
+      "category": "employment_business",
+      "sourceIds": [
+        "nove-mesto-nad-vahom-municipal-ballot-2022-professions"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nove-mesto-nad-vahom-municipal-ballot-2022-professions",
+      "evidence": "Úradný mestský zoznam kandidátov zo dňa 13.09.2022, volebný obvod 3: Eva Gregušová, RNDr., 63 r., stredoškolská učiteľka; Martin Kolesár, 38 r., kameraman v TV."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "nove-mesto-nad-vahom-roster-2026",
+        "nove-mesto-nad-vahom-municipal-ballot-2022-professions"
+      ],
+      "evidence": "Mestské kandidátky 2022 a 2026 sa pri oboch zhodujú menom a mestom; rozdiel vekov je štyri roky (63/67 a 38/42); pri Gregušovej sa zhoduje aj titul RNDr. Existujúci záznam nove-mesto-nad-vahom-eleven-2025-municipal-disclosures.json spája kandidáta Kolesára so staršou registráciou a vekom 38 rokov; povolanie kameramana v ňom nie je uvedené. Povolanie v kandidátke uvádzame výlučne ako záznam komisie, nepreukazuje pracovisko ani nepretržité zamestnanie.",
+      "matches": [
+        {
+          "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-2-4",
+          "name": "Eva Gregušová",
+          "age2022": 63,
+          "age2026": 67
+        },
+        {
+          "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-2-10",
+          "name": "Martin Kolesár",
+          "age2022": 38,
+          "age2026": 42
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Kandidátka uvádza povolanie v roku 2022; nepreukazuje súčasnú pracovnú pozíciu alebo konkrétne pracovisko.",
+    "PDF je dostupné vo webovom textovom zobrazení; snímku strany sa nepodarilo zobraziť.",
+    "Tatiana Tinková mala podľa listiny 2022 vek 62 rokov, kým kandidátka 2026 uvádza 65; táto zhoda sa bez ďalšieho dôkazu nepoužíva.",
+    "Iné profesie z listiny, ktorých konkrétny údaj je už zahrnutý v starších research záznamoch, sa neopakovali."
+  ],
+  "withheld": [
+    {
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-4-13",
+      "category": "employment_business",
+      "reason": "Nezodpovedá vek medzi kandidátkami 2022 a 2026; identita nie je dostatočne doložená."
+    }
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}

@@ -2566,6 +2566,40 @@
       ],
       "checkedAt": "2026-12-20",
       "period": "2024-12-16"
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-2-4-candidate-occupation-2022",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-2-4",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Stredoškolská pedagogička"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do mestského zastupiteľstva z roku 2022 je Eva Gregušová uvedená ako stredoškolská učiteľka."
+      },
+      "period": "2022",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "nove-mesto-nad-vahom-municipal-ballot-2022-professions"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-2-10-candidate-occupation-2022",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-2-10",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Kameraman v televízii"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do mestského zastupiteľstva z roku 2022 je Martin Kolesár uvedený ako kameraman v TV."
+      },
+      "period": "2022",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "nove-mesto-nad-vahom-municipal-ballot-2022-professions"
+      ]
     }
   ],
   "researchCoverage": [
@@ -3008,6 +3042,26 @@
         "nmnv-housing-company-council-minutes-2024",
         "nmnv-housing-company-council-resolution-2022"
       ]
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-2-4-employment_business",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-2-4",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "nove-mesto-nad-vahom-municipal-ballot-2022-professions"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-2-10-employment_business",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-2-10",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "nove-mesto-nad-vahom-municipal-ballot-2022-professions"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
