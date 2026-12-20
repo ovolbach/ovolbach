@@ -1,0 +1,65 @@
+{
+  "citySlug": "banska-stiavnica",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestská správa o stave mesta za rok 2024, strany 35, 37 a 60, uvádza mená, tituly a riadiace funkcie. V schválenom kandidátnom zozname 2026 sa pri všetkých troch zhoduje meno, titul, mesto a profesijná oblasť: Bačík je uvedený ako riaditeľ, Filjač ako riaditeľ podniku, Líškaj ako policajt. Zápisnica mestského zastupiteľstva z 18. augusta 2021 navyše uvádza Bačíka ako poslanca aj konateľa Bytovej správy a Filjača ako riaditeľa TS. Kandidatúra Bačíka v roku 2022 bola v projekte overená skôr.",
+  "baselineCoverage": [
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-2/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-9/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-25/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-2-bacik-bytova-sprava-2024",
+      "candidateId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "banska-stiavnica-city-report-2024-careers"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-9-filjac-technicke-sluzby-2024",
+      "candidateId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-9",
+      "category": "employment_business",
+      "sourceIds": [
+        "banska-stiavnica-city-report-2024-careers"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-25-liskaj-police-department-2024",
+      "candidateId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-25",
+      "category": "employment_business",
+      "sourceIds": [
+        "banska-stiavnica-city-report-2024-careers"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "banska-stiavnica-city-report-2024-careers",
+      "evidence": "Str. 35: Ing. Miloslav Filjač, riaditeľ Technických služieb, mestského podniku. Str. 37: RNDr. Pavel Bačík, konateľ Bytovej správy, s. r. o. Str. 60: kpt. Mgr. Slavomír Líškaj, riaditeľ Obvodného oddelenia Policajného zboru Banská Štiavnica."
+    }
+  ],
+  "identitySources": [
+    "https://www.banskastiavnica.sk/wp-content/uploads/2022/03/zap20210818.pdf#page=2",
+    "https://www.banskastiavnica.sk/obcan/mestske-podniky/technicke-sluzby/o-spolocnosti/kontakt/"
+  ],
+  "limitations": [
+    "Výročná správa uvádza funkcie v kontexte roka 2024; nedokazuje presný začiatok, ukončenie ani nepretržité alebo súčasné pôsobenie.",
+    "Správa neuvádza vek osôb. Identita je založená na zhode mena, titulu, mesta a odboru s už schválenými kandidátnymi údajmi; zápisnica podporuje identitu Bačíka a Filjača."
+  ],
+  "withheld": []
+}

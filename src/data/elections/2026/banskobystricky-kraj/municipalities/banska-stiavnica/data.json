@@ -1532,6 +1532,57 @@
       "sourceIds": [
         "banska-stiavnica-palasthy-school-report-2020-2021"
       ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-2-bacik-bytova-sprava-2024",
+      "candidateId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Konateľ Bytovej správy"
+      },
+      "text": {
+        "sk": "Správa o stave mesta za rok 2024 uvádza Pavla Bačíka ako konateľa spoločnosti Bytová správa, s. r. o., Banská Štiavnica."
+      },
+      "period": "2024",
+      "sourceIds": [
+        "banska-stiavnica-city-report-2024-careers"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-9-filjac-technicke-sluzby-2024",
+      "candidateId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-9",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Riaditeľ Technických služieb"
+      },
+      "text": {
+        "sk": "Správa o stave mesta za rok 2024 uvádza Miloslava Filjača ako riaditeľa mestského podniku Technické služby v Banskej Štiavnici."
+      },
+      "period": "2024",
+      "sourceIds": [
+        "banska-stiavnica-city-report-2024-careers"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-25-liskaj-police-department-2024",
+      "candidateId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-25",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Riaditeľ obvodného oddelenia Policajného zboru"
+      },
+      "text": {
+        "sk": "Správa o stave mesta za rok 2024 uvádza Slavomíra Líškaja ako riaditeľa Obvodného oddelenia Policajného zboru v Banskej Štiavnici."
+      },
+      "period": "2024",
+      "sourceIds": [
+        "banska-stiavnica-city-report-2024-careers"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1708,6 +1759,36 @@
       "checkedAt": "2026-12-20",
       "sourceIds": [
         "banska-stiavnica-palasthy-school-report-2020-2021"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-2-employment-city-report-2024",
+      "candidateId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-2",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "banska-stiavnica-city-report-2024-careers"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-9-employment-city-report-2024",
+      "candidateId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-9",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "banska-stiavnica-city-report-2024-careers"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-25-employment-city-report-2024",
+      "candidateId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-25",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "banska-stiavnica-city-report-2024-careers"
       ]
     }
   ]
