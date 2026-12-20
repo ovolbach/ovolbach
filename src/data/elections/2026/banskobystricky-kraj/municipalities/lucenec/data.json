@@ -2546,6 +2546,91 @@
         "lucenec-council-candidates-2018-occupations"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-lucenec-city-council-1-2-banska-state-employee-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-1-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Štátna zamestnankyňa"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Vladimíra Banská uvedená ako štátna zamestnankyňa."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "lucenec-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-region-council-6-4-bohinska-marketing-manager-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-region-council-6-4",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Marketingová manažérka"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Naďa Bohinská uvedená ako marketingová manažérka."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "lucenec-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-lucenec-city-council-3-2-berky-futsal-coach-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-3-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Tréner SR reprezentácie vo futsale"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Marian Berky uvedený ako tréner SR reprezentácie futsal."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "lucenec-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-lucenec-city-council-3-21-miadok-budget-economist-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-3-21",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Ekonóm rozpočtár"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Lukáš Miadok uvedený ako ekonóm rozpočtár."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "lucenec-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-lucenec-city-council-2-14-mojzis-director-assistant-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-2-14",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Asistent generálneho riaditeľa"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Boris Mojžiš uvedený ako asistent generálneho riaditeľa."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "lucenec-history-2022-official-registration"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2971,6 +3056,56 @@
       "checkedAt": "2026-12-20",
       "sourceIds": [
         "lucenec-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-lucenec-city-council-1-2-employment-2022-list",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-1-2",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "lucenec-history-2022-official-registration"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-region-council-6-4-employment-2022-list",
+      "candidateId": "draft-national-banskobystricky-kraj-region-council-6-4",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "lucenec-history-2022-official-registration"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-lucenec-city-council-3-2-employment-2022-list",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-3-2",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "lucenec-history-2022-official-registration"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-lucenec-city-council-3-21-employment-2022-list",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-3-21",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "lucenec-history-2022-official-registration"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-lucenec-city-council-2-14-employment-2022-list",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-2-14",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "lucenec-history-2022-official-registration"
       ]
     }
   ]

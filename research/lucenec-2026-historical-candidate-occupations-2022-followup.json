@@ -1,0 +1,90 @@
+{
+  "citySlug": "lucenec",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestský zoznam kandidátov z roku 2022 uvádza mená, tituly, vek, povolania a volebné obvody. Pri porovnaní s mestským zoznamom 2026 sa zhodujú mená, mesto a vekový posun o štyri roky: Banská 47/51, Bohinská 38/42, Berky 44/48, Miadok 34/38 a Mojžiš 47/51. Zhodujú sa tituly Mgr. pri Banskej a Berkym, Ing. a MBA pri Miadokovi a PaedDr. a Mgr. pri Mojžišovi, ktorý má v roku 2026 aj titul MBA. Obvody 2022/2026 sú 4/1, 6/2, 6/3, 3/3 a 6/2. Bohinská má spoločné ID komunálnej a krajskej kandidatúry; v krajskom profile je titul Bc., ktorý v mestských zoznamoch uvedený nie je. Kontrolované boli žurnály, alternatívne ID a pôvodné pokrytie. Predtým overené volebné výsledky sa nedopĺňajú. PDF 2022 bolo prečítané v extrahovanom texte webového nástroja a PDF 2026 cez Apify web-fetch (HTTP 200); originálne obrazy strán neboli pri tejto kontrole vizuálne overené.",
+  "baselineCoverage": [
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-lucenec-city-council-1-2/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-region-council-6-4/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-lucenec-city-council-3-2/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-lucenec-city-council-3-21/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-lucenec-city-council-2-14/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-lucenec-city-council-1-2-banska-state-employee-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-1-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "lucenec-history-2022-official-registration"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-region-council-6-4-bohinska-marketing-manager-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-region-council-6-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "lucenec-history-2022-official-registration"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-lucenec-city-council-3-2-berky-futsal-coach-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-3-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "lucenec-history-2022-official-registration"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-lucenec-city-council-3-21-miadok-budget-economist-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-3-21",
+      "category": "employment_business",
+      "sourceIds": [
+        "lucenec-history-2022-official-registration"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-lucenec-city-council-2-14-mojzis-director-assistant-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-2-14",
+      "category": "employment_business",
+      "sourceIds": [
+        "lucenec-history-2022-official-registration"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "lucenec-history-2022-official-registration",
+      "evidence": "Mestský zoznam kandidátov 2022: Banská – štátna zamestnankyňa; Bohinská – marketingová manažérka; Berky – tréner SR reprezentácie futsal; Miadok – ekonóm rozpočtár; Mojžiš – asistent generálneho riaditeľa."
+    }
+  ],
+  "identitySources": [
+    "https://www.lucenec.sk/download_file_f.php?id=2466063"
+  ],
+  "limitations": [
+    "Povolania sú prevzaté z kandidátneho zoznamu z roku 2022; zdroj nepreukazuje presný začiatok, ukončenie ani ich nepretržité alebo súčasné vykonávanie.",
+    "Zoznam neuvádza zamestnávateľov, pracoviská ani názov organizácie; tieto údaje sa netvrdia.",
+    "Pri Banskej, Bohinskej, Berkym a Mojžišovi sa zmenilo číslo obvodu. Identitu podporujú meno, mesto, vek a u titulovaných osôb aj rovnaký titul.",
+    "PDF boli čítané v automaticky extrahovanom texte; vizuálna kontrola sa neuskutočnila."
+  ],
+  "withheld": []
+}
