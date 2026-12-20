@@ -2018,6 +2018,57 @@
         "stara-lubovna-annual-report-2025-commissions"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-city-council-1-5-hrebik-expert-officer-2022",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-1-5",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Odborný referent"
+      },
+      "text": {
+        "sk": "V mestskom vzore hlasovacieho lístka z roku 2022 je Peter Hrebik uvedený ako odborný referent."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "stara-lubovna-city-ballot-2022-d1"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-city-council-1-26-spes-municipal-office-head-2022",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-1-26",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Prednosta mestského úradu"
+      },
+      "text": {
+        "sk": "V mestskom vzore hlasovacieho lístka z roku 2022 je Juraj Špes uvedený ako prednosta mestského úradu."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "stara-lubovna-city-ballot-2022-d1"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-katarina-tomkova-tomkova-teacher-interpreter-2022",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-katarina-tomkova",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Učiteľka, prekladateľka a tlmočníčka"
+      },
+      "text": {
+        "sk": "V mestskom vzore hlasovacieho lístka z roku 2022 je Katarína Tomková uvedená ako učiteľka, prekladateľka - tlmočníčka."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "stara-lubovna-city-ballot-2022-d1"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2437,6 +2488,36 @@
         "stara-lubovna-annual-report-2025-commissions"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-stara-lubovna-city-council-1-5-employment-2022-list",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-1-5",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "stara-lubovna-city-ballot-2022-d1"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-stara-lubovna-city-council-1-26-employment-2022-list",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-1-26",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "stara-lubovna-city-ballot-2022-d1"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-stara-lubovna-katarina-tomkova-employment-2022-list",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-katarina-tomkova",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "stara-lubovna-city-ballot-2022-d1"
+      ]
     }
   ]
 }

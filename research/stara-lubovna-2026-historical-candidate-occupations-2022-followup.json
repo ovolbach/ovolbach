@@ -1,0 +1,68 @@
+{
+  "citySlug": "stara-lubovna",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestský vzor hlasovacieho lístka pre voľby 2022 uvádza mená, tituly, vek, povolania a volebný obvod. Pri porovnaní s mestským zoznamom 2026 sa zhodujú mená, mesto, volebný obvod 1 a vekový posun o štyri roky: Hrebik 59/63, Špes 37/41 a Tomková 44/48. Zhoduje sa titul Mgr. pri Hrebikovi a Tomkovej a Ing. pri Špesovi; Tomková má v roku 2026 navyše tituly Ing. a MBA. Tomková má spoločné ID komunálnej a krajskej kandidatúry. Kontrolované boli žurnály, alternatívne ID a pôvodné pokrytie. Predtým overené volebné výsledky sa nedopĺňajú. PDF 2022 bolo prečítané v extrahovanom texte webového nástroja a PDF 2026 cez Apify web-fetch (HTTP 200); originálne obrazy strán neboli pri tejto kontrole vizuálne overené.",
+  "baselineCoverage": [
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-stara-lubovna-city-council-1-5/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-stara-lubovna-city-council-1-26/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-stara-lubovna-katarina-tomkova/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-city-council-1-5-hrebik-expert-officer-2022",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-1-5",
+      "category": "employment_business",
+      "sourceIds": [
+        "stara-lubovna-city-ballot-2022-d1"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-city-council-1-26-spes-municipal-office-head-2022",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-1-26",
+      "category": "employment_business",
+      "sourceIds": [
+        "stara-lubovna-city-ballot-2022-d1"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-katarina-tomkova-tomkova-teacher-interpreter-2022",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-katarina-tomkova",
+      "category": "employment_business",
+      "sourceIds": [
+        "stara-lubovna-city-ballot-2022-d1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "stara-lubovna-city-ballot-2022-d1",
+      "evidence": "Mestský vzor hlasovacieho lístka 2022: Hrebik – odborný referent; Špes – prednosta mestského úradu; Tomková – učiteľka, prekladateľka - tlmočníčka (uvedená aj ako okresná predsedníčka politickej strany)."
+    }
+  ],
+  "identitySources": [
+    "https://www.staralubovna.sk/resources/File/zoznam-zaregistrovanych-kandidatov-do-msz-v-starej-lubovni.pdf"
+  ],
+  "limitations": [
+    "Povolania sú prevzaté zo vzoru hlasovacieho lístka z roku 2022; zdroj nepreukazuje presný začiatok, ukončenie ani ich nepretržité alebo súčasné vykonávanie.",
+    "Zoznam neuvádza názov zamestnávateľov, pracovísk ani jazyk prekladov; tieto údaje sa netvrdia.",
+    "PDF boli čítané v automaticky extrahovanom texte; vizuálna kontrola sa neuskutočnila."
+  ],
+  "withheld": [
+    "Michal Filičko má oddelené mestské a krajské ID a v tejto dávke sa nepridáva.",
+    "Dana/Danka Firmentová sa v tejto dávke nepridáva pre odlišný tvar krstného mena."
+  ]
+}
