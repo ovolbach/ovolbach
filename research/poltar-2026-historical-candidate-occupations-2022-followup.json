@@ -1,0 +1,66 @@
+{
+  "citySlug": "poltar",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestský zoznam kandidátov z 9. septembra 2022 uvádza mená, tituly, vek, povolania a volebné obvody. Pri porovnaní s mestským zoznamom 2026 sa zhodujú mená, mesto, volebný obvod 1 a vekový posun o štyri roky: Gavalec 44/48, Koróni 43/47 a Kulich 53/57. Pri Gavalcovi sa zhoduje titul Ing.; v roku 2022 je označený ml., na zozname je aj 68-ročný menovec. Koróni má v roku 2026 titul Bc., ktorý v roku 2022 uvedený nie je. Kontrolované boli žurnály, alternatívne ID a pôvodné pokrytie. Predtým overené volebné výsledky sa nedopĺňajú. Mestská stránka 2022 bola priamo zobrazená webovým nástrojom a PDF 2026 prečítané cez Apify web-fetch (HTTP 200); originálne obrazy strán PDF neboli pri tejto kontrole vizuálne overené.",
+  "baselineCoverage": [
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-poltar-city-council-1-9/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-poltar-city-council-1-15/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-poltar-city-council-1-18/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-9-gavalec-education-employee-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-9",
+      "category": "employment_business",
+      "sourceIds": [
+        "poltar-council-registration-2022-occupations-html"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-15-koroni-district-office-referent-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-15",
+      "category": "employment_business",
+      "sourceIds": [
+        "poltar-council-registration-2022-occupations-html"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-18-kulich-transport-head-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-18",
+      "category": "employment_business",
+      "sourceIds": [
+        "poltar-council-registration-2022-occupations-html"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "poltar-council-registration-2022-occupations-html",
+      "evidence": "Mestský zoznam kandidátov 2022: Gavalec ml. – pedagogický zamestnanec; Koróni – referent – Okr. Úrad; Kulich – vedúci dopravy."
+    }
+  ],
+  "identitySources": [
+    "https://www.poltar.sk/evt_file.php?file=41015"
+  ],
+  "limitations": [
+    "Povolania sú prevzaté z kandidátneho zoznamu z roku 2022; zdroj nepreukazuje presný začiatok, ukončenie ani ich nepretržité alebo súčasné vykonávanie.",
+    "Zoznam neuvádza názov zamestnávateľa, školy, okresného úradu ani dopravnej organizácie; tieto údaje sa netvrdia.",
+    "Pavel Gavalec ml. je v zozname z roku 2022 vekovo odlíšený od staršieho menovca; ďalšiu totožnosť podporuje titul Ing. a vek 44/48. Koróni má v roku 2026 titul Bc., ktorý v roku 2022 zdroj neuvádza.",
+    "PDF 2026 bolo čítané v automaticky extrahovanom texte; vizuálna kontrola sa neuskutočnila."
+  ],
+  "withheld": []
+}

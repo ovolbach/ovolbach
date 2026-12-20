@@ -1395,6 +1395,57 @@
         "poltar-council-candidates-2018-occupations"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-9-gavalec-education-employee-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-9",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Pedagogický zamestnanec"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Pavel Gavalec uvedený ako pedagogický zamestnanec."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "poltar-council-registration-2022-occupations-html"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-15-koroni-district-office-referent-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-15",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Referent okresného úradu"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Michal Koróni uvedený ako referent okresného úradu."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "poltar-council-registration-2022-occupations-html"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-18-kulich-transport-head-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-18",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vedúci dopravy"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Július Kulich uvedený ako vedúci dopravy."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "poltar-council-registration-2022-occupations-html"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1772,6 +1823,36 @@
       "checkedAt": "2026-12-20",
       "sourceIds": [
         "poltar-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-poltar-city-council-1-9-employment-2022-list",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-9",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "poltar-council-registration-2022-occupations-html"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-poltar-city-council-1-15-employment-2022-list",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-15",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "poltar-council-registration-2022-occupations-html"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-poltar-city-council-1-18-employment-2022-list",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-18",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "poltar-council-registration-2022-occupations-html"
       ]
     }
   ]
