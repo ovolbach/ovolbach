@@ -1318,6 +1318,57 @@
         "roznava-badinova-cv-council-commissions-2026"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-roznava-city-council-1-1-city-commission-chronicle-2024",
+      "candidateId": "draft-national-kosicky-kraj-roznava-city-council-1-1",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Komisia mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Mestská kronika za rok 2024 ho uvádza ako člena finančnej, podnikateľskej a majetkovej komisie mestského zastupiteľstva."
+      },
+      "period": "2024",
+      "sourceIds": [
+        "roznava-chronicle-2024-city-commissions"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-roznava-city-council-1-4-city-commission-chronicle-2024",
+      "candidateId": "draft-national-kosicky-kraj-roznava-city-council-1-4",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Komisia mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Mestská kronika za rok 2024 ho uvádza ako člena komisie vzdelávania a mládeže mestského zastupiteľstva."
+      },
+      "period": "2024",
+      "sourceIds": [
+        "roznava-chronicle-2024-city-commissions"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-ksk-region-council-8-17-city-commission-chronicle-2024",
+      "candidateId": "draft-ksk-region-council-8-17",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Komisia mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Mestská kronika za rok 2024 ho uvádza ako predsedu finančnej, podnikateľskej a majetkovej komisie mestského zastupiteľstva."
+      },
+      "period": "2024",
+      "sourceIds": [
+        "roznava-chronicle-2024-city-commissions"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1548,6 +1599,36 @@
       "sourceIds": [
         "roznava-badinova-cv-council-commissions-2026",
         "roznava-badinova-school-team"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-roznava-city-council-1-1-public_office",
+      "candidateId": "draft-national-kosicky-kraj-roznava-city-council-1-1",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "roznava-chronicle-2024-city-commissions"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-roznava-city-council-1-4-public_office",
+      "candidateId": "draft-national-kosicky-kraj-roznava-city-council-1-4",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "roznava-chronicle-2024-city-commissions"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-ksk-region-council-8-17-public_office",
+      "candidateId": "draft-ksk-region-council-8-17",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "roznava-chronicle-2024-city-commissions"
       ],
       "checkedAt": "2026-12-20"
     }

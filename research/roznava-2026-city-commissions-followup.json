@@ -1,0 +1,73 @@
+{
+  "citySlug": "roznava",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Kontrola výhradne pôvodne otvorených sekcií, spoločnej mestskej kroniky, identity, starších žurnálov a alternatívnych ID v krajskej i mestskej časti. Predtým overené volebné výsledky sa nespracúvali.",
+  "baselineCoverage": {
+    "kosicky-kraj/draft-national-kosicky-kraj-roznava-city-council-1-1/public_office": "pending",
+    "kosicky-kraj/draft-national-kosicky-kraj-roznava-city-council-1-4/public_office": "pending",
+    "kosicky-kraj/draft-ksk-region-council-8-17/public_office": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-kosicky-kraj-roznava-city-council-1-1-city-commission-chronicle-2024",
+      "candidateId": "draft-national-kosicky-kraj-roznava-city-council-1-1",
+      "category": "public_office",
+      "sourceIds": [
+        "roznava-chronicle-2024-city-commissions"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-roznava-city-council-1-4-city-commission-chronicle-2024",
+      "candidateId": "draft-national-kosicky-kraj-roznava-city-council-1-4",
+      "category": "public_office",
+      "sourceIds": [
+        "roznava-chronicle-2024-city-commissions"
+      ]
+    },
+    {
+      "id": "draft-ksk-region-council-8-17-city-commission-chronicle-2024",
+      "candidateId": "draft-ksk-region-council-8-17",
+      "category": "public_office",
+      "sourceIds": [
+        "roznava-chronicle-2024-city-commissions"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "roznava-chronicle-2024-city-commissions",
+      "evidence": "Mestská kronika za rok 2024, strana 16: Juraj Balázs je členom a Ivan Kuhn predsedom Komisie finančnej, podnikateľskej a správy mestského majetku; Róbert Benik je členom Komisie vzdelávania a mládeže."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.roznava.sk/uploads/files/Zoznam%20zaregistrovan%C3%BDch%20poslancov.pdf#page=1",
+      "evidence": "Oficiálny mestský zoznam 2018 uvádza Ing. Juraja Balázsa 42 rokov, Ing. Róberta Benika 37 rokov a Bc. Ivana Kuhna, MA 52 rokov. Predtým overené karty 2026 uvádzajú 50, 45 a 60 rokov; súhlasia mená, mesto a tituly. Benik sa v roku 2018 uvádza ako riaditeľ školy a v roku 2026 ako učiteľ."
+    },
+    {
+      "url": "https://www.roznava.sk/komisia-financna-podnikatelska-a-spravy-mestskeho-majetku",
+      "evidence": "Mestská stránka komisie uvádza Bc. Ivana Kuhna, MA ako predsedu a Ing. Juraja Balázsa ako člena."
+    },
+    {
+      "url": "https://www.roznava.sk/files/2023-01-30-074622-Zapisnica_KVaM_24.01.2023.docx.pdf#page=5",
+      "evidence": "Zápisnica komisie vzdelávania z 24. 1. 2023 uvádza Ing. Róberta Benika medzi členmi komisie."
+    }
+  ],
+  "limitations": [
+    "Kronika za rok 2024 opisuje zloženie komisií vo volebnom období 2022–2026; presné dátumy vzniku a zániku členstva ani jeho neprerušené trvanie sa netvrdia.",
+    "Dokumenty PDF boli čítané v indexovanom texte; nástroj nepovolil zobrazenie snímok. Mestská stránka finančnej komisie poskytuje aj samostatný HTML text.",
+    "Ivan Kuhn používa spoločné regionálne a mestské ID draft-ksk-region-council-8-17; jeho pôvodný public_office bol pending aj v pôvodných regionálnych dátach.",
+    "Predchádzajúce výsledky volieb sa znovu nespracúvajú; kandidátna listina 2018 slúži iba na identifikáciu."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/roznava/2026/kandidat/juraj-balazs/",
+    "/roznava/2026/kandidat/robert-benik/",
+    "/kosicky-kraj/2026/kandidat/ivan-kuhn/"
+  ]
+}
