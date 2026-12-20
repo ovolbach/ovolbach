@@ -1,0 +1,89 @@
+{
+  "citySlug": "lucenec",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestský zoznam kandidátov zo 17. septembra 2018 uvádza mená, tituly, vek a povolania. Porovnanie s už schválenou kandidátkou 2026 podporuje totožnosť zhodou mien a obce a vekovým posunom o 8 rokov: Ilčík 49/57, Duzbaba 33/41, Oravec 42/50, Uličná 58/66, Moravčíková 43/51. Zhodujú sa aj tituly Bc., JUDr., Ing. a Mgr. pri príslušných osobách; Ilčík má v 2026 aj titul Mgr. Mesto zmenilo usporiadanie volebných obvodov; Duzbaba má číslo 3 v oboch rokoch. Kontrolované boli žurnály, alternatívne ID v dátach a pôvodné pokrytie; Moravčíková používa spoločné regionálne ID. 2026 zoznam bol prevzatý zo schválených údajov; jeho pôvodný mestský odkaz sa pri tejto kontrole nepodarilo priamo otvoriť. Výsledky volieb sa nedopĺňajú.",
+  "baselineCoverage": [
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-lucenec-city-council-2-6/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-lucenec-city-council-3-6/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-lucenec-city-council-2-16/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-lucenec-city-council-1-26/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-region-council-6-22/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-lucenec-city-council-2-6-ilcik-personnel-manager-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-2-6",
+      "category": "employment_business",
+      "sourceIds": [
+        "lucenec-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-lucenec-city-council-3-6-duzbaba-prison-and-judicial-guard-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-3-6",
+      "category": "employment_business",
+      "sourceIds": [
+        "lucenec-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-lucenec-city-council-2-16-oravec-state-employee-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-2-16",
+      "category": "employment_business",
+      "sourceIds": [
+        "lucenec-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-lucenec-city-council-1-26-ulicna-state-official-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-1-26",
+      "category": "employment_business",
+      "sourceIds": [
+        "lucenec-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-region-council-6-22-moravcikova-museum-director-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-region-council-6-22",
+      "category": "employment_business",
+      "sourceIds": [
+        "lucenec-council-candidates-2018-occupations"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "lucenec-council-candidates-2018-occupations",
+      "evidence": "Mestský zoznam zo 17. 9. 2018: Ilčík – personálny manažér; Duzbaba – zamestnanec Zboru väzenskej a justičnej stráže; Oravec – štátny zamestnanec; Uličná – štátna úradníčka; Moravčíková – vedúca múzea."
+    }
+  ],
+  "identitySources": [
+    "https://www.lucenec.sk/download_file_f.php?id=2466063"
+  ],
+  "limitations": [
+    "Povolania sú prevzaté z kandidátneho zoznamu z roku 2018; zdroj nepreukazuje presný začiatok, ukončenie ani ich nepretržité alebo súčasné vykonávanie.",
+    "Zoznam neuvádza názov múzea Moravčíkovej ani pracovné zaradenie Duzbabu v zbore; tieto údaje sa netvrdia.",
+    "Pôvodný mestský odkaz na kandidátku 2026 pri tejto kontrole nebol dostupný; porovnanie s rokom 2026 vychádza z už schválených údajov projektu."
+  ],
+  "withheld": []
+}

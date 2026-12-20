@@ -2461,6 +2461,91 @@
       "sourceIds": [
         "lucenec-mahmoud-hospital-surgery-archive"
       ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-lucenec-city-council-2-6-ilcik-personnel-manager-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-2-6",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Personálny manažér"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Norbert Ilčík uvedený ako personálny manažér."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "lucenec-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-lucenec-city-council-3-6-duzbaba-prison-and-judicial-guard-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-3-6",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Zamestnanec Zboru väzenskej a justičnej stráže"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Vlastimil Duzbaba uvedený ako zamestnanec Zboru väzenskej a justičnej stráže."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "lucenec-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-lucenec-city-council-2-16-oravec-state-employee-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-2-16",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Štátny zamestnanec"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Jozef Oravec uvedený ako štátny zamestnanec."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "lucenec-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-lucenec-city-council-1-26-ulicna-state-official-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-1-26",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Štátna úradníčka"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Elena Uličná uvedená ako štátna úradníčka."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "lucenec-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-region-council-6-22-moravcikova-museum-director-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-region-council-6-22",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vedúca múzea"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Andrea Moravčíková uvedená ako vedúca múzea."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "lucenec-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2837,6 +2922,56 @@
         "lucenec-mahmoud-hospital-surgery-archive"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-lucenec-city-council-2-6-employment-2018-list",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-2-6",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "lucenec-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-lucenec-city-council-3-6-employment-2018-list",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-3-6",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "lucenec-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-lucenec-city-council-2-16-employment-2018-list",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-2-16",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "lucenec-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-lucenec-city-council-1-26-employment-2018-list",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-1-26",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "lucenec-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-region-council-6-22-employment-2018-list",
+      "candidateId": "draft-national-banskobystricky-kraj-region-council-6-22",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "lucenec-council-candidates-2018-occupations"
+      ]
     }
   ]
 }
