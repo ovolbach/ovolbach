@@ -1,0 +1,113 @@
+{
+  "citySlug": "malacky",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestský zoznam zaregistrovaných kandidátov z 18. septembra 2018 uvádza mená, tituly, vek, povolania a obvody. Porovnanie s mestským zoznamom 2026 podporuje totožnosť zhodou mena, mesta, volebného obvodu a vekovým posunom o 8 rokov: Čas 67/75, Masarovič 43/51, Vidanová 37/45, Spusta 60/68, Baligová 46/54, Novota 50/58 a Tedla 46/54. Príslušné tituly sa zhodujú. Obvody sú 1/1, 2/2, 2/2, 3/3, 4/4, 5/5 a 5/5. Vidanová má spoločné ID komunálnej a krajskej kandidatúry. Kontrolované boli žurnály, alternatívne ID v dátach a pôvodné pokrytie; pri Baligovej už bola overená kandidatúra 2018, nie údaj o povolaní. Výsledky volieb sa nedopĺňajú. PDF 2018 poskytol webový nástroj v extrahovanom texte; PDF 2026 bol načítaný cez Apify web-fetch (HTTP 200) a overený v extrahovanom texte bez vizuálnej kontroly strán.",
+  "baselineCoverage": [
+    {
+      "key": "bratislavsky-kraj/draft-national-bratislavsky-kraj-malacky-city-council-1-2/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "bratislavsky-kraj/draft-national-bratislavsky-kraj-malacky-city-council-2-4/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "bratislavsky-kraj/draft-bsk-region-council-12-8/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "bratislavsky-kraj/draft-national-bratislavsky-kraj-malacky-city-council-3-6/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "bratislavsky-kraj/draft-national-bratislavsky-kraj-malacky-city-council-4-1/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "bratislavsky-kraj/draft-national-bratislavsky-kraj-malacky-city-council-5-3/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "bratislavsky-kraj/draft-national-bratislavsky-kraj-malacky-city-council-5-6/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-bratislavsky-kraj-malacky-city-council-1-2-cas-commercial-director-2018",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-1-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "malacky-city-council-candidates-2018"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-malacky-city-council-2-4-masarovic-church-school-director-2018",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-2-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "malacky-city-council-candidates-2018"
+      ]
+    },
+    {
+      "id": "draft-bsk-region-council-12-8-vidanova-vstupte-project-manager-2018",
+      "candidateId": "draft-bsk-region-council-12-8",
+      "category": "employment_business",
+      "sourceIds": [
+        "malacky-city-council-candidates-2018"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-malacky-city-council-3-6-spusta-computer-specialist-2018",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-3-6",
+      "category": "employment_business",
+      "sourceIds": [
+        "malacky-city-council-candidates-2018"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-malacky-city-council-4-1-baligova-personnel-specialist-2018",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-4-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "malacky-city-council-candidates-2018"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-malacky-city-council-5-3-novota-it-specialist-2018",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-5-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "malacky-city-council-candidates-2018"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-malacky-city-council-5-6-tedla-deputy-gymnasium-director-2018",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-5-6",
+      "category": "employment_business",
+      "sourceIds": [
+        "malacky-city-council-candidates-2018"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "malacky-city-council-candidates-2018",
+      "evidence": "Mestský zoznam kandidátov 2018: Čas – obchodný riaditeľ; Masarovič – riaditeľ cirkevnej školy Malacky; Vidanová – projektová manažérka Vstúpte, n. o.; Spusta – počítačový špecialista; Baligová – personálna špecialistka; Novota – IT špecialista; Tedla – zástupca riaditeľa gymnázia."
+    }
+  ],
+  "identitySources": [
+    "https://malacky.sk/wp-content/uploads/2026/09/zoznam-zaregistrovanych-kandidatov-pre-volby-do-mestskeho-zastupitelstva-mesta-malacky.pdf"
+  ],
+  "limitations": [
+    "Povolania sú prevzaté z kandidátneho zoznamu z roku 2018; zdroj nepreukazuje presný začiatok, ukončenie ani ich nepretržité alebo súčasné vykonávanie.",
+    "Zoznam neuvádza názov cirkevnej školy Masaroviča, gymnázia Tedlu ani zamestnávateľov ostatných osôb okrem Vidanovej; tieto údaje sa netvrdia.",
+    "PDF boli čítané v automaticky extrahovanom texte; vizuálna kontrola sa neuskutočnila."
+  ],
+  "withheld": []
+}
