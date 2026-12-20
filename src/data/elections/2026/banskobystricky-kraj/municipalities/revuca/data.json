@@ -1635,6 +1635,39 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-revuca-mayor-0-2-previous-labour-office-director",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-mayor-0-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Pôsobenie na úrade práce"
+      },
+      "text": {
+        "sk": "Podľa mestských novín z roku 2021 pracovala pred nástupom na mestský úrad takmer 17 rokov na Úrade práce, sociálnych vecí a rodiny v Revúcej, naposledy ako riaditeľka úradu."
+      },
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "revuca-busova-city-news-january-2021"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-revuca-city-council-1-19-labour-office-director-2024",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-19",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Riaditeľ úradu práce"
+      },
+      "text": {
+        "sk": "V dohode z roku 2024 je uvedený ako riaditeľ Úradu práce, sociálnych vecí a rodiny Revúca."
+      },
+      "period": "2024",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "revuca-haviar-labour-office-agreement-2024"
+      ]
     }
   ],
   "researchCoverage": [
@@ -1904,6 +1937,26 @@
         "revuca-history-2022-official"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-revuca-mayor-0-2-employment_business",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-mayor-0-2",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "revuca-busova-city-news-january-2021"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-revuca-city-council-1-19-employment_business",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-19",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "revuca-haviar-labour-office-agreement-2024"
+      ]
     }
   ]
 }

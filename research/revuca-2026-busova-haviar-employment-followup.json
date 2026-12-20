@@ -1,0 +1,74 @@
+{
+  "citySlug": "revuca",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Overený pôvodný baseline coverage a staršie lokálne a celoštátne research žurnály; obe vybrané sekcie employment_business boli pending. Finančný žurnál uvádza iba Búšovej zamestnanie na mestskom úrade pri identifikácii, nie jej predošlé pôsobenie na úrade práce. Tieto konkrétne pracoviská neboli predtým uzatvorené.",
+  "baselineCoverage": [
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-revuca-mayor-0-2/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-revuca-city-council-1-19/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-revuca-mayor-0-2-previous-labour-office-director",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-mayor-0-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "revuca-busova-city-news-january-2021"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-revuca-city-council-1-19-labour-office-director-2024",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-19",
+      "category": "employment_business",
+      "sourceIds": [
+        "revuca-haviar-labour-office-agreement-2024"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "revuca-busova-city-news-january-2021",
+      "evidence": "Januárové mestské noviny 2021 uvádzajú pri menovaní Ing. Lucie Búšovej do funkcie prednostky MsÚ, že predtým pracovala na revúckom ÚPSVaR takmer 17 rokov, naposledy ako jeho riaditeľka."
+    },
+    {
+      "id": "revuca-haviar-labour-office-agreement-2024",
+      "evidence": "Dohoda s mestom Jelšava z 2. júla 2024 uvádza ÚPSVaR Revúca zastúpený riaditeľom Mgr. Rastislavom Haviarom."
+    }
+  ],
+  "identitySources": [
+    {
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-mayor-0-2",
+      "url": "https://luciabusova.sk/",
+      "basis": "Kandidátka na primátorku v roku 2026 sa na vlastnej stránke identifikuje ako prednostka mestského úradu a uvádza predchádzajúce pôsobenie na ÚPSVaR. Mestské noviny v roku 2021 uvádzajú rovnaké meno, titul Ing., mesto, menovanie za prednostku a vek 40; vek zodpovedá veku 46 v kandidátke 2026."
+    },
+    {
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-19",
+      "url": "https://www.upsvr.gov.sk/ra/urad-psvr/riaditel-ka-uradu.html?page_id=531375",
+      "basis": "Kandidátna listina 2026 uvádza Mgr. Rastislava Haviara, riaditeľa ÚPSVR; stránka ÚPSVaR Revúca a dohoda z roku 2024 uvádzajú rovnaké meno, titul a konkrétny revúcky úrad."
+    }
+  ],
+  "limitations": [
+    "Údaj o Búšovej úrade práce sa vzťahuje na obdobie pred rokom 2021; nepotvrdzuje súčasnú funkciu. Dĺžka pôsobenia je prevzatá ako približná formulácia mestských novín.",
+    "Haviarova funkcia je potvrdená pre rok 2024 podľa dohody; z nej nemožno odvodiť presný deň nástupu alebo skončenia ani nepretržité zastávanie funkcie.",
+    "Obe PDF boli prečítané ako extrahovaný text; nástroj web pri pokuse o screenshot oznámil chybu, a preto vizuálna kontrola snímok nebola vykonaná.",
+    "Stránka ÚPSVaR bola dostupná ako staršia kópia a uvádza dátum aktualizácie 15. januára 2024; tento dátum sám neurčuje obdobie výkonu funkcie."
+  ],
+  "independentReview": {
+    "status": "pending",
+    "note": "Čaká na nezávislé overenie zdrojov a totožnosti."
+  },
+  "profiles": [
+    "/revuca/2026/kandidat/lucia-busova/",
+    "/revuca/2026/kandidat/rastislav-haviar/"
+  ]
+}
