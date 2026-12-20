@@ -3116,6 +3116,41 @@
         "bardejov-council-vote-2026-06-18"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-city-council-1-1-school-educator-1986-1988",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-1-1",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Práca v školstve"
+      },
+      "text": {
+        "sk": "Podľa materiálu zriaďovateľa školy pracoval v rokoch 1986 až 1988 ako vychovávateľ a športový inštruktor na vtedajšom Strednom odbornom učilišti služieb SZVD Bardejov."
+      },
+      "period": "1986–1988",
+      "sourceIds": [
+        "bardejov-cekan-coop-2025"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-juraj-bochna-cultural-centre-director-2009-2021",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-juraj-bochna",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Pôsobenie v kultúrnom stredisku"
+      },
+      "text": {
+        "sk": "Podľa vlastného profesijného profilu bol v rokoch 2009 až 2021 riaditeľom Hornošarišského osvetového strediska v Bardejove."
+      },
+      "period": "2009–2021",
+      "sourceIds": [
+        "bardejov-bochna-candidate-career",
+        "bardejov-bochna-cultural-centre-contract-2017"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -3569,6 +3604,27 @@
         "bardejov-council-vote-2026-06-18"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-bardejov-city-council-1-1-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-1-1",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "bardejov-cekan-coop-2025"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-bardejov-juraj-bochna-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-juraj-bochna",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "bardejov-bochna-candidate-career",
+        "bardejov-bochna-cultural-centre-contract-2017"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

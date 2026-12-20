@@ -1,0 +1,62 @@
+{
+  "citySlug": "bardejov",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Primárny materiál zriaďovateľa školy, profesijný profil kandidáta a zmluva osvetového strediska. Identitu Čekana spája meno, tituly Mgr. a MBA, riadenie školy a mesto Bardejov; inšpekčná správa identifikuje tú istú školu. U Bochňu sa zhoduje meno, titul Mgr. art. a ArtD., Bardejov a vek: pri kandidatúre v roku 2018 38 rokov, v roku 2026 46 rokov. Kandidátsky profil pripisuje pôsobenie na čele strediska tejto osobe.",
+  "baselineCoverage": [
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-bardejov-city-council-1-1/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-bardejov-juraj-bochna/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-city-council-1-1-school-educator-1986-1988",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-1-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "bardejov-cekan-coop-2025"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-juraj-bochna-cultural-centre-director-2009-2021",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-juraj-bochna",
+      "category": "employment_business",
+      "sourceIds": [
+        "bardejov-bochna-candidate-career",
+        "bardejov-bochna-cultural-centre-contract-2017"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "bardejov-cekan-coop-2025",
+      "evidence": "Strana 4 uvádza, že Mgr. Ľubomír Čekan, MBA bol v rokoch 1986–1988 vychovávateľ a športový inštruktor na SOU služieb SZVD Bardejov."
+    },
+    {
+      "id": "bardejov-bochna-candidate-career",
+      "evidence": "Profil Juraja Bochňu uvádza roky 2009–2021 vo funkcii riaditeľa Hornošarišského osvetového strediska."
+    },
+    {
+      "id": "bardejov-bochna-cultural-centre-contract-2017",
+      "evidence": "Zmluva 1. 7. 2017 uvádza Juraja Bochňu ako riaditeľa Hornošarišského osvetového strediska; dokladá funkciu v danom roku, nie celé obdobie."
+    }
+  ],
+  "identitySources": [
+    "https://www.ssi.sk/wp-content/uploads/2024/12/7020_48_PO_SOS_45.pdf#page=1",
+    "https://www.bardejov.sk/images/stories/samosprava/volby_a_referendum/volby_20181110_samosprava/Zoznam_zaregistr_kand_primator.PDF#page=1"
+  ],
+  "limitations": [
+    "Presné obdobie 2009–2021 je uvedené kandidátom; zmluva ho nezávisle potvrdzuje len v roku 2017.",
+    "Kandidátska stránka Bochňu uvádza vek 43 v priamo dostupnom texte a vek 46 v inom indexovanom zázname; nevychádzame z nej pri určovaní dátumu narodenia ani aktuálneho veku."
+  ],
+  "withheld": []
+}
