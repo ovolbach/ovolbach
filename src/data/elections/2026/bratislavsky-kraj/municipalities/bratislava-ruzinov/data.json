@@ -2706,6 +2706,40 @@
         "ruzinov-inaugural-meeting-minutes-2022"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bsk-bratislava-ruzinov-martin-chren-winne-2001-2002",
+      "candidateId": "draft-bsk-bratislava-ruzinov-martin-chren",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "World INvestment News"
+      },
+      "text": {
+        "sk": "Podľa životopisu na stránke mestskej časti pôsobil Martin Chren v rokoch 2001 až 2002 vo WINNE – World INvestment News ako analytik a editor."
+      },
+      "period": "2001–2002",
+      "sourceIds": [
+        "ruzinov-chren-official-career"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-bsk-bratislava-ruzinov-martin-chren-sita-2004-2006",
+      "candidateId": "draft-bsk-bratislava-ruzinov-martin-chren",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Tlačová agentúra SITA"
+      },
+      "text": {
+        "sk": "Podľa životopisu na stránke mestskej časti pôsobil Martin Chren v rokoch 2004 až 2006 ako editor tlačovej agentúry SITA."
+      },
+      "period": "2004–2006",
+      "sourceIds": [
+        "ruzinov-chren-official-career"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -3431,6 +3465,16 @@
       "sourceIds": [
         "ruzinov-inaugural-meeting-minutes-2022"
       ]
+    },
+    {
+      "id": "coverage-draft-bsk-bratislava-ruzinov-martin-chren-employment_business",
+      "candidateId": "draft-bsk-bratislava-ruzinov-martin-chren",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "ruzinov-chren-official-career"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

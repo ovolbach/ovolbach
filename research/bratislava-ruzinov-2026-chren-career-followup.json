@@ -1,0 +1,49 @@
+{
+  "citySlug": "bratislava-ruzinov",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Konkrétne pracovné obdobia overené v životopise na oficiálnej stránke mestskej časti. Východiskové coverage employment_business bolo pending; vyhľadanie mena a ID v žurnáloch nenašlo tieto predtým overené pracovné obdobia.",
+  "identityChecks": [
+    {
+      "candidateId": "draft-bsk-bratislava-ruzinov-martin-chren",
+      "evidence": "Úradná stránka uvádza Ing. Martina Chrena, starostu Bratislavy-Ružinova od roku 2018. Schválený zoznam 2026 uvádza Ing. Martina Chrena, starostu Ružinova a ekonóma, ako kandidáta na starostu. Zhoduje sa meno, titul, funkcia a lokalita.",
+      "sourceIds": [
+        "ruzinov-chren-official-career",
+        "draft-bratislava-ruzinov-mayor-2026"
+      ],
+      "limits": "Životopis na stránke mestskej časti neuvádza vek ani dátum narodenia."
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-bsk-bratislava-ruzinov-martin-chren-winne-2001-2002",
+      "candidateId": "draft-bsk-bratislava-ruzinov-martin-chren",
+      "category": "employment_business",
+      "sourceIds": [
+        "ruzinov-chren-official-career"
+      ]
+    },
+    {
+      "id": "draft-bsk-bratislava-ruzinov-martin-chren-sita-2004-2006",
+      "candidateId": "draft-bsk-bratislava-ruzinov-martin-chren",
+      "category": "employment_business",
+      "sourceIds": [
+        "ruzinov-chren-official-career"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ruzinov-chren-official-career",
+      "reviewedEvidence": "Oficiálna stránka mestskej časti prečítaná webovým nástrojom 20. 12. 2026; HTTP stav a hash neboli merané. Pracovné údaje sú pripísané životopisu; uvádza roky, nie mesiace."
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/bratislava-ruzinov/2026/kandidat/martin-chren/"
+  ]
+}
