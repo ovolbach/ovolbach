@@ -1668,6 +1668,96 @@
       "sourceIds": [
         "revuca-haviar-labour-office-agreement-2024"
       ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-revuca-city-council-1-23-jezikova-city-forests-board-2021",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-23",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Dozorná rada Mestských lesov Revúca"
+      },
+      "text": {
+        "sk": "Podľa Obchodného vestníka vznikla Jane Ježíkovej 2. decembra 2021 funkcia členky dozornej rady spoločnosti Mestské lesy, Revúca, spol. s r. o."
+      },
+      "period": "2021",
+      "sourceIds": [
+        "revuca-city-forests-obchodny-vestnik-2022",
+        "revuca-council-resolutions-2022-company-boards"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-revuca-city-council-1-27-kuchta-city-forests-board-2019",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-27",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Dozorná rada Mestských lesov Revúca"
+      },
+      "text": {
+        "sk": "Podľa Obchodného vestníka vznikla Mikulášovi Kuchtovi 1. marca 2019 funkcia člena dozornej rady spoločnosti Mestské lesy, Revúca, spol. s r. o."
+      },
+      "period": "2019",
+      "sourceIds": [
+        "revuca-city-forests-obchodny-vestnik-2022",
+        "revuca-council-resolutions-2022-company-boards"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-revuca-city-council-1-32-medvecova-city-forests-board-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-32",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Dozorná rada Mestských lesov Revúca"
+      },
+      "text": {
+        "sk": "Konsolidovaná výročná správa mesta za rok 2023 uvádza Luciu Medvecovú v dozornej rade spoločnosti Mestské lesy, Revúca, spol. s r. o., ktorá v tomto zložení pôsobila od decembra 2022."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "revuca-city-consolidated-report-2023-companies",
+        "revuca-council-resolutions-2022-company-boards"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-revuca-city-council-1-33-metohajro-city-forests-board-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-33",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Dozorná rada Mestských lesov Revúca"
+      },
+      "text": {
+        "sk": "Konsolidovaná výročná správa mesta za rok 2023 uvádza Ersina Metohajra v dozornej rade spoločnosti Mestské lesy, Revúca, spol. s r. o., ktorá v tomto zložení pôsobila od decembra 2022."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "revuca-city-consolidated-report-2023-companies",
+        "revuca-council-resolutions-2022-company-boards"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-revuca-city-council-1-49-vredik-housing-board-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-49",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Dozorná rada Bytového hospodárstva"
+      },
+      "text": {
+        "sk": "Konsolidovaná výročná správa mesta za rok 2023 uvádza Jaroslava Vredíka v dozornej rade spoločnosti Bytové hospodárstvo, s. r. o., Revúca, ktorá v tomto zložení pôsobila od decembra 2022."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "revuca-city-consolidated-report-2023-companies",
+        "revuca-council-resolutions-2022-company-boards"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1956,6 +2046,61 @@
       "checkedAt": "2026-12-20",
       "sourceIds": [
         "revuca-haviar-labour-office-agreement-2024"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-revuca-city-council-1-23-employment-city-company-boards",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-23",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "revuca-city-forests-obchodny-vestnik-2022",
+        "revuca-council-resolutions-2022-company-boards"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-revuca-city-council-1-27-employment-city-company-boards",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-27",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "revuca-city-forests-obchodny-vestnik-2022",
+        "revuca-council-resolutions-2022-company-boards"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-revuca-city-council-1-32-employment-city-company-boards",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-32",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "revuca-city-consolidated-report-2023-companies",
+        "revuca-council-resolutions-2022-company-boards"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-revuca-city-council-1-33-employment-city-company-boards",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-33",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "revuca-city-consolidated-report-2023-companies",
+        "revuca-council-resolutions-2022-company-boards"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-revuca-city-council-1-49-employment-city-company-boards",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-49",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "revuca-city-consolidated-report-2023-companies",
+        "revuca-council-resolutions-2022-company-boards"
       ]
     }
   ]

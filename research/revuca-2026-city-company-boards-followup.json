@@ -1,0 +1,103 @@
+{
+  "citySlug": "revuca",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Skontrolované kandidátske profily, základné pokrytie, aktuálne záznamy a žurnály; vyhľadané mená aj alternatívne ID v dátach regiónov. Žiadne iné ID týchto piatich osôb sme nenašli. Uznesenia mesta a výročná správa spájajú Vredíka, Medvecovú a Metohajra s ich skôr overenou kandidatúrou poslanca v roku 2022. Ježíkovú a Kuchtu identifikujú meno, titul JUDr., mesto a rok narodenia z Obchodného vestníka, ktoré zodpovedajú veku 45 a 54 rokov v roku 2026; Ježíková má aj skôr overenú kandidatúru poslankyne 2022.",
+  "baselineCoverage": [
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-revuca-city-council-1-23/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-revuca-city-council-1-27/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-revuca-city-council-1-32/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-revuca-city-council-1-33/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-revuca-city-council-1-49/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-revuca-city-council-1-23-jezikova-city-forests-board-2021",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-23",
+      "category": "employment_business",
+      "sourceIds": [
+        "revuca-city-forests-obchodny-vestnik-2022",
+        "revuca-council-resolutions-2022-company-boards"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-revuca-city-council-1-27-kuchta-city-forests-board-2019",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-27",
+      "category": "employment_business",
+      "sourceIds": [
+        "revuca-city-forests-obchodny-vestnik-2022",
+        "revuca-council-resolutions-2022-company-boards"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-revuca-city-council-1-32-medvecova-city-forests-board-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-32",
+      "category": "employment_business",
+      "sourceIds": [
+        "revuca-city-consolidated-report-2023-companies",
+        "revuca-council-resolutions-2022-company-boards"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-revuca-city-council-1-33-metohajro-city-forests-board-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-33",
+      "category": "employment_business",
+      "sourceIds": [
+        "revuca-city-consolidated-report-2023-companies",
+        "revuca-council-resolutions-2022-company-boards"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-revuca-city-council-1-49-vredik-housing-board-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-49",
+      "category": "employment_business",
+      "sourceIds": [
+        "revuca-city-consolidated-report-2023-companies",
+        "revuca-council-resolutions-2022-company-boards"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "revuca-city-consolidated-report-2023-companies",
+      "evidence": "Str. 7–8: od decembra 2022 v dozornej rade Bytového hospodárstva Jaroslav Vredík a v dozornej rade Mestských lesov Lucia Medvecová a Ersin Metohajro."
+    },
+    {
+      "id": "revuca-council-resolutions-2022-company-boards",
+      "evidence": "Uznesenia 208–214/2022, strany 26–32: odvolanie Ježíkovej a Kuchtu z dozornej rady Mestských lesov, schválenie Medvecovej a Metohajra za členov tejto rady a Vredíka za člena dozornej rady Bytového hospodárstva."
+    },
+    {
+      "id": "revuca-city-forests-obchodny-vestnik-2022",
+      "evidence": "Vestník z 10.10.2022 uvádza v dozornej rade Mestských lesov JUDr. Mikuláša Kuchtu (vznik funkcie 1.3.2019) a JUDr. Janu Ježíkovú (vznik funkcie 2.12.2021)."
+    }
+  ],
+  "identitySources": [
+    "https://www.revuca.sk/download_file_f.php?id=1781697#page=26",
+    "https://www.revuca.sk/download_file_f.php?id=2157465#page=4"
+  ],
+  "limitations": [
+    "Výročná správa opisuje stav v roku 2023 a zloženie dozornej rady od decembra 2022; nepreukazuje stav v roku 2026.",
+    "Uznesenie mesta odvolalo Ježíkovú a Kuchtu k 1.12.2022; dátum zápisu zmeny v obchodnom registri sa môže líšiť. Zápis z októbra 2022 sám koniec funkcií neurčuje, preto sa uvádza iba ich vznik.",
+    "Doklady nepreukazujú, či boli členovia dozorných rád za činnosť odmeňovaní."
+  ],
+  "withheld": []
+}
