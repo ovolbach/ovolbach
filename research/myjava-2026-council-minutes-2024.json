@@ -1,0 +1,108 @@
+{
+  "citySlug": "myjava",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové zistenia o prítomnosti poslancov na zasadnutí 2024. Predchádzajúce zistenia a výsledky volieb sa neopakovali; vyhľadané osobné mená a dokument v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu.",
+  "baselineCoverage": {
+    "trenciansky-kraj/draft-national-trenciansky-kraj-myjava-city-council-1-4/public_office": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-myjava-city-council-4-1/public_office": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-myjava-city-council-3-3/public_office": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-myjava-city-council-3-4/public_office": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-myjava-city-council-4-8/public_office": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-myjava-city-council-5-2/public_office": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-myjava-city-council-1-4-council-attendance-2024",
+      "candidateId": "draft-national-trenciansky-kraj-myjava-city-council-1-4",
+      "category": "public_office",
+      "sourceIds": [
+        "myjava-council-minutes-june-2024",
+        "myjava-registered-council-candidates-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-myjava-city-council-4-1-council-attendance-2024",
+      "candidateId": "draft-national-trenciansky-kraj-myjava-city-council-4-1",
+      "category": "public_office",
+      "sourceIds": [
+        "myjava-council-minutes-june-2024",
+        "myjava-registered-council-candidates-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-myjava-city-council-3-3-council-attendance-2024",
+      "candidateId": "draft-national-trenciansky-kraj-myjava-city-council-3-3",
+      "category": "public_office",
+      "sourceIds": [
+        "myjava-council-minutes-june-2024",
+        "myjava-registered-council-candidates-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-myjava-city-council-3-4-council-attendance-2024",
+      "candidateId": "draft-national-trenciansky-kraj-myjava-city-council-3-4",
+      "category": "public_office",
+      "sourceIds": [
+        "myjava-council-minutes-june-2024",
+        "myjava-registered-council-candidates-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-myjava-city-council-4-8-council-attendance-2024",
+      "candidateId": "draft-national-trenciansky-kraj-myjava-city-council-4-8",
+      "category": "public_office",
+      "sourceIds": [
+        "myjava-council-minutes-june-2024",
+        "myjava-registered-council-candidates-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-myjava-city-council-5-2-council-attendance-2024",
+      "candidateId": "draft-national-trenciansky-kraj-myjava-city-council-5-2",
+      "category": "public_office",
+      "sourceIds": [
+        "myjava-council-minutes-june-2024",
+        "myjava-registered-council-candidates-2022"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "myjava-council-minutes-june-2024",
+      "evidence": "Zápisnica zo zasadnutia MsZ dňa 24.06.2024, s. 1–2: zoznam prítomných uvádza celé mená šiestich osôb; hlasovanie poslancov v úvode zasadnutia obsahuje ich priezviská a identifikuje ich ako poslancov. V zozname prítomných nie sú druhí poslanci s rovnakým priezviskom. Gála je ako poslanec menovaný aj pri overovateľoch zápisnice."
+    },
+    {
+      "id": "myjava-registered-council-candidates-2022",
+      "evidence": "Oficiálna mestská registrácia 2022 uvádza celé mená, tituly, povolania a vek: Gála 59, Dugová 60, Hargaš 66, Karika 43, Zábražný 57 a Marko 40 rokov. Pri predtým overených kandidatúrach 2026 sa veky zvyšujú o štyri roky a mená, tituly a mesto sa zhodujú."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "myjava-city-ballots-2026",
+        "myjava-registered-council-candidates-2022"
+      ],
+      "evidence": "Predtým overené kandidátske listiny 2026, mestské kandidátky 2022 a zápisnica 2024 umožňujú nadviazať jednotlivé osoby cez plné meno, mesto, štvorročný vekový odstup a tam, kde je uvedený, titul alebo povolanie. Existujúce výsledky 2022 u viacerých už boli predtým overené a znovu sa netvrdia."
+    }
+  ],
+  "limitations": [
+    "Tvrdenia sú viazané na účasť na jednom zasadnutí 24.06.2024; nepotvrdzujú aktuálny mandát po voľbách 2026 ani jeho začiatok a koniec.",
+    "Zápisnica PDF bola dostupná vo webovom textovom výpise; snímky strán sa nepodarilo zobraziť.",
+    "Ing. Milan Majtán z toho istého zasadnutia nie je zahrnutý: mestský zoznam 2022 uvádza vek 46 rokov, listina 2026 vek 49 rokov; rozdiel nie je pri tejto kontrole dostatočne vysvetlený."
+  ],
+  "withheld": [
+    {
+      "candidateId": "draft-national-trenciansky-kraj-myjava-city-council-4-4",
+      "category": "public_office",
+      "reason": "Nejasný vekový odstup v mestských kandidátskych zoznamoch 2022/2026; sekcia zostáva otvorená."
+    }
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}
