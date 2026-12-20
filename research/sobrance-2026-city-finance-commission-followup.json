@@ -1,0 +1,80 @@
+{
+  "citySlug": "sobrance",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Overenie iba pôvodne otvorených sekcií, spoločného mestského prehľadu komisií, identity a starších žurnálov vrátane alternatívnych ID a skoršieho priezviska. Predtým overené volebné výsledky sa nespracúvali.",
+  "baselineCoverage": {
+    "kosicky-kraj/draft-national-kosicky-kraj-sobrance-mayor-0-1/public_office": "pending",
+    "kosicky-kraj/draft-national-kosicky-kraj-sobrance-mayor-0-2/public_office": "pending",
+    "kosicky-kraj/draft-national-kosicky-kraj-sobrance-city-council-3-9/public_office": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-mayor-0-1-finance-commission-city-list-2026",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-mayor-0-1",
+      "category": "public_office",
+      "sourceIds": [
+        "sobrance-city-commission-members-january-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-mayor-0-2-finance-commission-city-list-2026",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-mayor-0-2",
+      "category": "public_office",
+      "sourceIds": [
+        "sobrance-city-commission-members-january-2026"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-city-council-3-9-finance-commission-city-list-2026",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-city-council-3-9",
+      "category": "public_office",
+      "sourceIds": [
+        "sobrance-city-commission-members-january-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sobrance-city-commission-members-january-2026",
+      "evidence": "Mestský prehľad aktualizovaný 22. januára 2026 uvádza JUDr. Ivanu Marcinovú a Ing. Romana Oklamčáka medzi poslancami v komisii finančnej a k hospodáreniu s majetkom."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://crz.gov.sk/6275277-sk/mesto-sobrance/?order=21&page=4",
+      "evidence": "Centrálna evidencia zmlúv mesta uvádza JUDr. Ivanu Marcinovú, predtým Hačkovú, ako advokátku; záznam sa podarilo čítať v indexovanom texte."
+    },
+    {
+      "url": "https://statvcislach.sk/volby/obec/523089-sobrance/",
+      "evidence": "Historický zoznam uvádza Ivanu Hačkovú v Sobranciach ako 35-ročnú advokátku v roku 2022; karta kandidátky z roku 2026 uvádza 39 rokov, advokátku, meno Marcinová a titul JUDr. Výsledky ani hlasy sa opätovne nespracúvali."
+    },
+    {
+      "url": "https://www.sobrance.sk/download_file_f.php?id=1593394#page=1",
+      "evidence": "Mestské oznámenie verejného funkcionára za rok 2019 uvádza Ing. Romana Oklamčáka ako poslanca mesta a hlavného kontrolóra viacerých obcí, zhodne s mestským prehľadom a povolaním v oboch jeho kandidatúrach v roku 2026."
+    },
+    {
+      "url": "https://www.sobrance.sk/poslanci/ll/1/sm/129026/.html",
+      "evidence": "Mestský zoznam poslancov uvádza oboch zhodne s menami a titulmi v zozname komisií."
+    },
+    {
+      "url": "https://podnyradar.sk/volby-2026/sobrance.html",
+      "evidence": "Mená, vek 53 rokov, titul Ing. a povolanie hlavný kontrolór sa zhodujú pri oboch profiloch Oklamčáka, hoci majú rôzne nominujúce subjekty. Kandidátka Marcinová má 39 rokov, titul JUDr. a povolanie advokátka."
+    }
+  ],
+  "limitations": [
+    "Mestský prehľad potvrdzuje uvedenie v zozname aktualizovanom 22. januára 2026; dátum vzniku funkcie ani trvanie po tomto dátume sa netvrdia.",
+    "Dve karty Romana Oklamčáka majú odlišné nominujúce subjekty; zhodujú sa však celé meno, vek, titul, povolanie a mesto.",
+    "Pri identity sa použil indexovaný text centrálneho registra zmlúv; pri jeho priamom otvorení nastala chyba."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/sobrance/2026/kandidat/ivana-marcinova/",
+    "/sobrance/2026/kandidat/roman-oklamcak-2/",
+    "/sobrance/2026/kandidat/roman-oklamcak-1/"
+  ]
+}

@@ -1391,6 +1391,57 @@
         "sobrance-hospital-board-resolution-114-2023"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-mayor-0-1-finance-commission-city-list-2026",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-mayor-0-1",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Komisia mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "V mestskom prehľade komisií aktualizovanom v januári 2026 je uvedená ako členka komisie finančnej a k hospodáreniu s majetkom."
+      },
+      "period": "2026-01",
+      "sourceIds": [
+        "sobrance-city-commission-members-january-2026"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-mayor-0-2-finance-commission-city-list-2026",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-mayor-0-2",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Komisia mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "V mestskom prehľade komisií aktualizovanom v januári 2026 je uvedený ako člen komisie finančnej a k hospodáreniu s majetkom."
+      },
+      "period": "2026-01",
+      "sourceIds": [
+        "sobrance-city-commission-members-january-2026"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-city-council-3-9-finance-commission-city-list-2026",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-city-council-3-9",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Komisia mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "V mestskom prehľade komisií aktualizovanom v januári 2026 je uvedený ako člen komisie finančnej a k hospodáreniu s majetkom."
+      },
+      "period": "2026-01",
+      "sourceIds": [
+        "sobrance-city-commission-members-january-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1662,6 +1713,36 @@
       "status": "found",
       "sourceIds": [
         "sobrance-hospital-board-resolution-114-2023"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-sobrance-mayor-0-1-public_office",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-mayor-0-1",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "sobrance-city-commission-members-january-2026"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-sobrance-mayor-0-2-public_office",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-mayor-0-2",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "sobrance-city-commission-members-january-2026"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-sobrance-city-council-3-9-public_office",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-city-council-3-9",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "sobrance-city-commission-members-january-2026"
       ],
       "checkedAt": "2026-12-20"
     }
