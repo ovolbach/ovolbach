@@ -1,0 +1,106 @@
+{
+  "citySlug": "ziar-nad-hronom",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business",
+    "programme_statements"
+  ],
+  "method": "Pôvodné coverage aj staršie lokálne a celoštátne research žurnály preverené. Vybrané profesijné skutočnosti a programové vyjadrenia neboli predtým uzatvorené. Odpovede kandidátov sú im výslovne pripísané a nepredstavujú potvrdenie realizácie.",
+  "baselineCoverage": [
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-ziar-nad-hronom-ladislav-kukolik/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-ziar-nad-hronom-peter-antal/programme_statements",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-ziar-nad-hronom-rastislav-kuban/programme_statements",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-ziar-nad-hronom-stefan-kysel/programme_statements",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-ladislav-kukolik-anesteziologia-nemocnica-2015",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-ladislav-kukolik",
+      "category": "employment_business",
+      "sourceIds": [
+        "ziar-kukolik-city-newspaper-2015"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-peter-antal-sprava-sukromnych-bytov-vyjadrenie",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-peter-antal",
+      "category": "programme_statements",
+      "sourceIds": [
+        "ziar-mayor-candidates-statements-2026-index"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-rastislav-kuban-vykup-neobsadenych-bytov-vyjadrenie",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-rastislav-kuban",
+      "category": "programme_statements",
+      "sourceIds": [
+        "ziar-mayor-candidates-statements-2026-index"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-stefan-kysel-parkovanie-chodniky-vyjadrenie",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-stefan-kysel",
+      "category": "programme_statements",
+      "sourceIds": [
+        "ziar-mayor-candidates-statements-2026-index"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ziar-kukolik-city-newspaper-2015",
+      "evidence": "Mestské noviny zo 26. marca 2015 na strane 2 uvádzajú Ladislava Kukolíka ako viceprimátora a primára žiarskeho oddelenia anestéziológie a intenzívnej medicíny. Nástroj web zobrazil extrahovaný text PDF; pri pokuse o screenshot oznámil chybu."
+    },
+    {
+      "id": "ziar-mayor-candidates-statements-2026-index",
+      "evidence": "Index vyhľadávania zobrazuje mesto ako vydavateľa, autorské odpovede kandidátov na voľby 2026 a obsah samostatných vyjadrení. Antal hovorí o správe nájomných bytov tretích osôb na základe dohody s vlastníkmi; Kubáň o postupnom výkupe neobsadených bytov; Kysel o parkovacích miestach, cestách a chodníkoch. Opatrenia jednotlivých kandidátov sa nezlučujú. Priame otvorenie stránky nástrojom web skončilo chybou; obsah bol posúdený iba vo vyhľadávacom indexe. Index zobrazil dátum 6.10.2026, ale presný dátum nie je v nárokoch tvrdený."
+    }
+  ],
+  "identitySources": [
+    {
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-ladislav-kukolik",
+      "url": "https://www.ziar.sk/ocenene-osobnosti-pri-prilezitosti-770.-vyrocia-mesta/",
+      "basis": "Mestský profil spája MUDr. Ladislava Kukolíka, viceprimátora mesta, s primariátom oddelenia anestéziológie a intenzívnej medicíny v Žiari nad Hronom; mestské noviny v roku 2015 uvádzajú obe role pri rovnakej osobe. Kandidátka 2026 uvádza MUDr. Ladislava Kukolíka, lekára."
+    },
+    {
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-peter-antal",
+      "url": "https://www.ziar.sk/vyjadrenia-kandidatov-na-primatora-k-aktualnym-temam/",
+      "basis": "Mestský index uvádza vyjadrenie kandidáta č. 1 Mgr. Petra Antala; zhoduje sa s menom, titulom a kandidatúrou v registri 2026."
+    },
+    {
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-rastislav-kuban",
+      "url": "https://www.ziar.sk/vyjadrenia-kandidatov-na-primatora-k-aktualnym-temam/",
+      "basis": "Mestský index uvádza vyjadrenie kandidáta č. 2 Ing. Rastislava Kubáňa; zhoduje sa s menom, titulom a kandidatúrou v registri 2026."
+    },
+    {
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-stefan-kysel",
+      "url": "https://www.ziar.sk/vyjadrenia-kandidatov-na-primatora-k-aktualnym-temam/",
+      "basis": "Mestský index uvádza vyjadrenie kandidáta č. 3 Ing. Štefana Kysela; zhoduje sa s menom, titulom a kandidatúrou v registri 2026."
+    }
+  ],
+  "limitations": [
+    "Kukolíkovu funkciu nemocničného primára pripisujeme mestským novinám z marca 2015; nepreukazuje súčasnú funkciu.",
+    "PDF noviny boli prečítané ako extrahovaný text; nástroj web pri pokuse o screenshot oznámil chybu, a preto vizuálna kontrola snímky nebola vykonaná.",
+    "Programové vyjadrenia sú dostupné len v indexe vyhľadávača; priame otvorenie zdrojovej stránky nebolo úspešné.",
+    "Rozlišujeme návrh Antala spravovať byty tretích osôb dohodou a návrh Kubáňa ich postupne odkupovať."
+  ],
+  "withheld": [],
+  "independentReview": {
+    "status": "pending",
+    "note": "Nezávislé redakčné posúdenie totožnosti a zdrojov je ešte potrebné."
+  }
+}

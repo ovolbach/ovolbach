@@ -1658,6 +1658,71 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-ladislav-kukolik-anesteziologia-nemocnica-2015",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-ladislav-kukolik",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Anestéziológia a intenzívna medicína"
+      },
+      "text": {
+        "sk": "Mestské noviny ho v marci 2015 uviedli ako primára oddelenia anestéziológie a intenzívnej medicíny v nemocnici v Žiari nad Hronom."
+      },
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "ziar-kukolik-city-newspaper-2015"
+      ],
+      "period": "2015-03-26"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-peter-antal-sprava-sukromnych-bytov-vyjadrenie",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-peter-antal",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Správa nájomných bytov"
+      },
+      "text": {
+        "sk": "Vo vyjadrení kandidátov navrhol dohodnúť sa s vlastníkmi na mestskej správe nájomných bytov, ktoré patria tretím osobám."
+      },
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "ziar-mayor-candidates-statements-2026-index"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-rastislav-kuban-vykup-neobsadenych-bytov-vyjadrenie",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-rastislav-kuban",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Výkup neobsadených bytov"
+      },
+      "text": {
+        "sk": "Vo vyjadrení kandidátov navrhol postupný výkup neobsadených bytov v Jadrane, internáte Jánskeho a Hronstave."
+      },
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "ziar-mayor-candidates-statements-2026-index"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-stefan-kysel-parkovanie-chodniky-vyjadrenie",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-stefan-kysel",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Parkovanie a cesty"
+      },
+      "text": {
+        "sk": "Vo vyjadrení kandidátov navrhol doplniť a vyznačiť parkovacie miesta a počas volebného obdobia rekonštruovať cesty a chodníky."
+      },
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "ziar-mayor-candidates-statements-2026-index"
+      ]
     }
   ],
   "researchCoverage": [
@@ -2018,6 +2083,46 @@
         "ziar-city-election-results-2022"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-ziar-nad-hronom-ladislav-kukolik-employment_business",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-ladislav-kukolik",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "ziar-kukolik-city-newspaper-2015"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-ziar-nad-hronom-peter-antal-programme_statements",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-peter-antal",
+      "category": "programme_statements",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "ziar-mayor-candidates-statements-2026-index"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-ziar-nad-hronom-rastislav-kuban-programme_statements",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-rastislav-kuban",
+      "category": "programme_statements",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "ziar-mayor-candidates-statements-2026-index"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-ziar-nad-hronom-stefan-kysel-programme_statements",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-stefan-kysel",
+      "category": "programme_statements",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "ziar-mayor-candidates-statements-2026-index"
+      ]
     }
   ]
 }
