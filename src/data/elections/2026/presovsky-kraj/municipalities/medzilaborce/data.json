@@ -1421,6 +1421,74 @@
         "medzilaborce-kalinak-government-appointment-2023"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-maria-gajdosova-medzilaborce-council-oath-2014",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-maria-gajdosova",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Mária Gajdošová zložila 15. decembra 2014 sľub poslanca mestského zastupiteľstva v Medzilaborciach."
+      },
+      "period": "2014",
+      "sourceIds": [
+        "medzilaborce-inaugural-resolutions-2014"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-maria-gajdosova-public-interest-commission-2014",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-maria-gajdosova",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Komisia na ochranu verejného záujmu"
+      },
+      "text": {
+        "sk": "Mestské zastupiteľstvo v Medzilaborciach ju 15. decembra 2014 zvolilo za členku komisie na ochranu verejného záujmu."
+      },
+      "period": "2014",
+      "sourceIds": [
+        "medzilaborce-inaugural-resolutions-2014"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-city-council-2-9-medzilaborce-council-oath-2014",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-city-council-2-9",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Sľub poslanca"
+      },
+      "text": {
+        "sk": "Vladislav Kvaska zložil 15. decembra 2014 sľub poslanca mestského zastupiteľstva v Medzilaborciach."
+      },
+      "period": "2014",
+      "sourceIds": [
+        "medzilaborce-inaugural-resolutions-2014"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-city-council-2-9-public-interest-commission-2014",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-city-council-2-9",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Komisia na ochranu verejného záujmu"
+      },
+      "text": {
+        "sk": "Mestské zastupiteľstvo v Medzilaborciach ho 15. decembra 2014 zvolilo za člena komisie na ochranu verejného záujmu."
+      },
+      "period": "2014",
+      "sourceIds": [
+        "medzilaborce-inaugural-resolutions-2014"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1648,6 +1716,26 @@
         "medzilaborce-kalinak-minedu-2014",
         "medzilaborce-kalinak-conference-2022",
         "medzilaborce-kalinak-government-appointment-2023"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-medzilaborce-maria-gajdosova-public_office",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-maria-gajdosova",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "medzilaborce-inaugural-resolutions-2014"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-medzilaborce-city-council-2-9-public_office",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-city-council-2-9",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "medzilaborce-inaugural-resolutions-2014"
       ],
       "checkedAt": "2026-12-20"
     }

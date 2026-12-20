@@ -1,0 +1,77 @@
+{
+  "citySlug": "medzilaborce",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Kontrola výhradne pôvodne otvorených sekcií, uznesení zastupiteľstva, identity a starších výskumných záznamov. Predchádzajúce výsledky volieb sa neopakovali.",
+  "baselineCoverage": {
+    "presovsky-kraj/draft-national-presovsky-kraj-medzilaborce-maria-gajdosova/public_office": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-medzilaborce-city-council-2-9/public_office": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-maria-gajdosova-medzilaborce-council-oath-2014",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-maria-gajdosova",
+      "category": "public_office",
+      "sourceIds": [
+        "medzilaborce-inaugural-resolutions-2014"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-maria-gajdosova-public-interest-commission-2014",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-maria-gajdosova",
+      "category": "public_office",
+      "sourceIds": [
+        "medzilaborce-inaugural-resolutions-2014"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-city-council-2-9-medzilaborce-council-oath-2014",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-city-council-2-9",
+      "category": "public_office",
+      "sourceIds": [
+        "medzilaborce-inaugural-resolutions-2014"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-city-council-2-9-public-interest-commission-2014",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-city-council-2-9",
+      "category": "public_office",
+      "sourceIds": [
+        "medzilaborce-inaugural-resolutions-2014"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "medzilaborce-inaugural-resolutions-2014",
+      "evidence": "Uznesenie č. 3/2014, s. 4: mestské zastupiteľstvo konštatuje zloženie poslaneckého sľubu JUDr. Márie Gajdošovej a Ing. Vladislava Kvasku dňa 15. 12. 2014. Uznesenie č. 8/2014, s. 9: obaja boli zvolení za členov komisie na ochranu verejného záujmu. Neurčujeme koniec výkonu ani skutočnú účasť na jej zasadnutiach."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://volby.statistics.sk/nrsr/nrsr2012/info/regkand.jsp%40lang%3Dsk.htm",
+      "evidence": "Oficiálna registrácia NR SR 2012 uvádza Máriu Gajdošovú JUDr., vek 49 rokov, právničku z Medzilaboriec. Overená kandidátka 2026 uvádza rovnaké meno, titul a mesto, vek 64 rokov a povolanie advokátka; časový rozdiel medzi termínmi umožňuje 14- aj 15-ročný rozdiel vo veku."
+    },
+    {
+      "url": "https://www.medzilaborce-urad.sk/download_file_f.php?id=1741107#page=1",
+      "evidence": "Oficiálna registrácia 2022 uvádza Vladislava Kvasku Ing., LL.M., 33 rokov, manažéra z Medzilaboriec. V roku 2026 je vo vopred overenej kandidátke rovnaké meno a tituly, vek 37 rokov, zástupca riaditeľky školy. Uznesenie z roku 2014 uvádza Ing. Vladislava Kvasku v tom istom meste."
+    },
+    {
+      "url": "https://sita.sk/komunalne-volby-medzilaborce-2018-kandidati-na-primatora-a-poslancov-mestskeho-zastupitelstva/",
+      "evidence": "Zoznam kandidátov 2018 dopĺňa pri Vladislavovi Kvaskovi Ing., LL.M. vek 29 rokov, manažér; zhodný posun do roku 2026."
+    }
+  ],
+  "limitations": [
+    "Dokumenty z rokov 2014 a 2022 boli čítané z indexovanej textovej vrstvy; snímky strán 4 a 9 uznesení 2014 sa nepodarilo zobraziť.",
+    "Údaje o kandidátoch 2026 pochádzajú z predtým overených kariet. Nové záznamy sa obmedzujú na sľub a voľbu do komisie v roku 2014; dátum skončenia funkcie nebol skúmaný."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/medzilaborce/2026/kandidat/maria-gajdosova/",
+    "/medzilaborce/2026/kandidat/vladislav-kvaska/"
+  ]
+}
