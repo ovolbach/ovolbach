@@ -1,0 +1,161 @@
+{
+  "citySlug": "banovce-nad-bebravou",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové historické skutočnosti. Porovnané pôvodné baseline coverage a /tmp/ovolbach-current-coverage.json; ak pre danú sekciu v aktuálnom prehľade nie je záznam, zostáva otvorená. Predchádzajúce zistenia sa neopakovali; osobné mená, povolania a dokument vyhľadané v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu.",
+  "baselineCoverage": {
+    "trenciansky-kraj/draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-1-9/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-1-13/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-2-2/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-2-6/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-3-3/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-3-6/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-4-3/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-region-council-1-12/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-1-9-candidate-occupation-2022",
+      "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-1-9",
+      "category": "employment_business",
+      "sourceIds": [
+        "banovce-council-ballot-professions-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-1-13-candidate-occupation-2022",
+      "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-1-13",
+      "category": "employment_business",
+      "sourceIds": [
+        "banovce-council-ballot-professions-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-2-2-candidate-occupation-2022",
+      "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-2-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "banovce-council-ballot-professions-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-2-6-candidate-occupation-2022",
+      "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-2-6",
+      "category": "employment_business",
+      "sourceIds": [
+        "banovce-council-ballot-professions-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-3-3-candidate-occupation-2022",
+      "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-3-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "banovce-council-ballot-professions-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-3-6-candidate-occupation-2022",
+      "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-3-6",
+      "category": "employment_business",
+      "sourceIds": [
+        "banovce-council-ballot-professions-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-4-3-candidate-occupation-2022",
+      "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-4-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "banovce-council-ballot-professions-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-region-council-1-12-candidate-occupation-2022",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-1-12",
+      "category": "employment_business",
+      "sourceIds": [
+        "banovce-council-ballot-professions-2022"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "banovce-council-ballot-professions-2022",
+      "evidence": "Úradný mestský zoznam kandidátov zo dňa 16.09.2022: Richard Makýš, 62 r., Ing., riaditeľ; Bronislava Šarayová, 54 r., osobná asistentka; Ivan Barančok, 48 r., Ing., živnostník; Mária Mäsiarová, 50 r., Mgr., vedúca prevádzky; Kristián Gajdoš, 21 r., predavač-skladník; Peter Králik, 32 r., Mgr., učiteľ základnej školy; Štefan Vančo, 45 r., údržbár."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "banovce-council-roster-copy-2026",
+        "draft-tsk-region-1-roster-2026",
+        "banovce-council-ballot-professions-2022"
+      ],
+      "evidence": "Mestské kandidátky 2022 a 2026 sa pri osobách zhodujú menom a mestom; rozdiel vekov je štyri roky. Pri Makýšovi, Barančokovi, Mäsiarovej a Králikovi sa zhodujú aj tituly. Mestské a krajské ID Mäsiarovej zodpovedajú rovnakému menu, mestu, veku, titulu a povolaniu na listinách 2026; v schéme zostávajú oddelené. Identifikácia netvrdí, že Mäsiarová z predchádzajúceho nerozhodnutého záznamu o komisii je tá istá osoba.",
+      "matches": [
+        {
+          "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-1-9",
+          "name": "Richard Makýš",
+          "age2022": 62,
+          "age2026": 66
+        },
+        {
+          "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-1-13",
+          "name": "Bronislava Šarayová",
+          "age2022": 54,
+          "age2026": 58
+        },
+        {
+          "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-2-2",
+          "name": "Ivan Barančok",
+          "age2022": 48,
+          "age2026": 52
+        },
+        {
+          "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-2-6",
+          "name": "Mária Mäsiarová",
+          "age2022": 50,
+          "age2026": 54
+        },
+        {
+          "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-3-3",
+          "name": "Kristián Gajdoš",
+          "age2022": 21,
+          "age2026": 25
+        },
+        {
+          "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-3-6",
+          "name": "Peter Králik",
+          "age2022": 32,
+          "age2026": 36
+        },
+        {
+          "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-4-3",
+          "name": "Štefan Vančo",
+          "age2022": 45,
+          "age2026": 49
+        },
+        {
+          "candidateId": "draft-national-trenciansky-kraj-region-council-1-12",
+          "name": "Mária Mäsiarová",
+          "age2022": 50,
+          "age2026": 54
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Kandidátka uvádza povolanie v roku 2022; nepreukazuje súčasnú pracovnú pozíciu alebo konkrétne pracovisko.",
+    "PDF je dostupné vo webovom textovom zobrazení; snímky strán sa nepodarilo zobraziť.",
+    "Údaj o komisii z roku 2023 u Mäsiarovej zostáva nedoriešený a nie je súčasťou tohto tvrdenia.",
+    "Konkrétne profesie Ondrejkovej, Struhárovej a Hudecovej za rok 2022 sú už v predchádzajúcich research záznamoch a neopakovali sa."
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}

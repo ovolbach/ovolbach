@@ -10299,6 +10299,23 @@
       ],
       "checkedAt": "2026-12-20",
       "period": "2026-11-09"
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-region-council-1-12-candidate-occupation-2022",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-1-12",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vedúca prevádzky"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do mestského zastupiteľstva z roku 2022 je Mária Mäsiarová uvedená ako vedúca prevádzky."
+      },
+      "period": "2022",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "banovce-council-ballot-professions-2022"
+      ]
     }
   ],
   "researchCoverage": [
@@ -17336,6 +17353,16 @@
         "prievidza-city-owned-legal-entities-names",
         "prievidza-council-nominations-votes-2026"
       ]
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-region-council-1-12-employment_business",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-1-12",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "banovce-council-ballot-professions-2022"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "campaignFinance": [
