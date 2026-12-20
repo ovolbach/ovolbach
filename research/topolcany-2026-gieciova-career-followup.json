@@ -1,0 +1,63 @@
+{
+  "citySlug": "topolcany",
+  "regionSlug": "nitriansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Samostatné overenie dosiaľ neskúmaných profesijných faktov v dobovom rozhovore mestských novín; predchádzajúce mestské denníky sa týkali volebnej histórie a mandátov.",
+  "baselineCoverage": [
+    {
+      "key": "nitriansky-kraj/draft-national-nitriansky-kraj-topolcany-mayor-0-2/employment_business",
+      "status": "pending"
+    }
+  ],
+  "identityChecks": [
+    {
+      "candidateId": "draft-national-nitriansky-kraj-topolcany-mayor-0-2",
+      "evidence": "Úradná kandidatúra z roku 2026 uvádza JUDr. Alexandru Gieciovú, 53 rokov, právničku. Mestská stránka Topoľčian uvádza JUDr. Alexandru Gieciovú ako primátorku. Jej osobné rozlúčenie v Bánovských novinách v decembri 2018 podpisuje primátorka Topoľčian a spája ju so šesťročným pôsobením v Bánovciach. Mestské noviny 2012 opisujú prednostku JUDr. Alexandru Gieciovú z Topoľčian a obsahujú jej osobný rozhovor.",
+      "sources": [
+        "https://www.topolcany.sk/primatorka-mesta-0.html",
+        "https://www.banovce.sk/download_file_f.php?id=1063265#page=2",
+        "https://www.banovce.sk/download_file_f.php?id=569974#page=1"
+      ],
+      "sourceIds": [
+        "statistics-2026-topolcany-mayoral-candidates"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-nitriansky-kraj-topolcany-mayor-0-2-labour-office-2012",
+      "candidateId": "draft-national-nitriansky-kraj-topolcany-mayor-0-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "topolcany-gieciova-banovce-news-2012"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-topolcany-mayor-0-2-banovce-office-2012",
+      "candidateId": "draft-national-nitriansky-kraj-topolcany-mayor-0-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "topolcany-gieciova-banovce-news-2012"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "topolcany-gieciova-banovce-news-2012",
+      "evidence": "Vydanie 12. novembra 2012, strana 1: zmena vedenia mestského úradu od 1. novembra, vymenovanie Gieciovej; v rozhovore sama uvádza riadenie ÚPSVaR do mája toho roku."
+    },
+    {
+      "id": "topolcany-gieciova-banovce-news-2018",
+      "evidence": "Vydanie 17. decembra 2018, strana 2: rozlúčka Alexandry Gieciovej po šiestich rokoch v Bánovciach, podpísaná ako primátorka Topoľčian."
+    }
+  ],
+  "limitations": [
+    "Rozhovor neuvádza deň ani začiatok pôsobenia v ÚPSVaR.",
+    "Dátum 1. novembra je viazaný na zmenu vedenia podľa mestských novín; netvrdí sa dátum ukončenia práce prednostky."
+  ],
+  "withheld": []
+}
