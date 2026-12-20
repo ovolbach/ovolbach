@@ -1819,6 +1819,72 @@
         "office": "municipal_council",
         "outcome": "substitute"
       }
+    },
+    {
+      "id": "draft-ksk-stare-mesto-city-council-1-8-local-council-2022-elected",
+      "candidateId": "draft-ksk-stare-mesto-city-council-1-8",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Košice - Staré Mesto, obvod č. 1: 480 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "kosice-stare-mesto-election-protocol-2022"
+      ],
+      "checkedAt": "2026-12-20",
+      "election": {
+        "contestId": "2022-kosice-stare-mesto-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-ksk-stare-mesto-city-council-2-9-local-council-2022-elected",
+      "candidateId": "draft-ksk-stare-mesto-city-council-2-9",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Košice - Staré Mesto, obvod č. 2: 652 hlasov; výsledok: zvolenie."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "kosice-stare-mesto-election-protocol-2022"
+      ],
+      "checkedAt": "2026-12-20",
+      "election": {
+        "contestId": "2022-kosice-stare-mesto-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-ksk-stare-mesto-city-council-1-5-local-council-2022-substitute",
+      "candidateId": "draft-ksk-stare-mesto-city-council-1-5",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2022, Košice - Staré Mesto, obvod č. 1: 472 hlasov; výsledok: náhradník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "kosice-stare-mesto-election-protocol-2022"
+      ],
+      "checkedAt": "2026-12-20",
+      "election": {
+        "contestId": "2022-kosice-stare-mesto-city-council",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
     }
   ],
   "researchCoverage": [
@@ -2205,6 +2271,36 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-ksk-stare-mesto-city-council-1-8-previous_elections",
+      "candidateId": "draft-ksk-stare-mesto-city-council-1-8",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "kosice-stare-mesto-election-protocol-2022"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-ksk-stare-mesto-city-council-2-9-previous_elections",
+      "candidateId": "draft-ksk-stare-mesto-city-council-2-9",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "kosice-stare-mesto-election-protocol-2022"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-ksk-stare-mesto-city-council-1-5-previous_elections",
+      "candidateId": "draft-ksk-stare-mesto-city-council-1-5",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "kosice-stare-mesto-election-protocol-2022"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

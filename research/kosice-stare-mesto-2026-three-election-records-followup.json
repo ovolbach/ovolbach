@@ -1,0 +1,81 @@
+{
+  "citySlug": "kosice-stare-mesto",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Kontrola výhradne pôvodne otvorených sekcií, úradnej výsledkovej zápisnice a identity kandidátov. Predtým overené výsledky sa neopakovali.",
+  "baselineCoverage": {
+    "kosicky-kraj/draft-ksk-stare-mesto-city-council-1-8/previous_elections": "pending",
+    "kosicky-kraj/draft-ksk-stare-mesto-city-council-2-9/previous_elections": "pending",
+    "kosicky-kraj/draft-ksk-stare-mesto-city-council-1-5/previous_elections": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-ksk-stare-mesto-city-council-1-8-local-council-2022-elected",
+      "candidateId": "draft-ksk-stare-mesto-city-council-1-8",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-stare-mesto-election-protocol-2022"
+      ]
+    },
+    {
+      "id": "draft-ksk-stare-mesto-city-council-2-9-local-council-2022-elected",
+      "candidateId": "draft-ksk-stare-mesto-city-council-2-9",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-stare-mesto-election-protocol-2022"
+      ]
+    },
+    {
+      "id": "draft-ksk-stare-mesto-city-council-1-5-local-council-2022-substitute",
+      "candidateId": "draft-ksk-stare-mesto-city-council-1-5",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-stare-mesto-election-protocol-2022"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "kosice-stare-mesto-election-protocol-2022",
+      "evidence": "Oficiálna zápisnica volebnej komisie 2022, s. 3: zvolení Eva Hulmečíková, Ing., obvod 1, 480 hlasov, a Martin Konečný, Mgr., PhD., obvod 2, 652 hlasov. Strana 5: Andrej Ďurica, obvod 1, 472 hlasov, druhý náhradník. Výsledok náhradníka opisuje len stav volieb; neskorší nástup do úradu nevylučuje."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.kosice-city.sk/download_file_f.php?id=2463552",
+      "evidence": "Predtým overený zoznam 2026: Hulmečíková Ing. a Ďurica v obvode 1, Konečný Mgr., PhD. v obvode 2. Zhodujú sa mená, tituly a mestská časť; Konečný má v roku 2026 povolanie poslanec mestskej časti."
+    },
+    {
+      "url": "https://www.kosice-city.sk/2026-07-10-zasadnutie/ma2/5/mid/524446/ma0/17617/.html",
+      "evidence": "Indexovaný mestský profil uvádza Martina Konečného s titulmi, druhý obvod a funkciu poslanca."
+    },
+    {
+      "url": "https://www.kosice-city.sk/2025-11-20-zasadnutie/mid/526163/ma2/4/.html",
+      "evidence": "Indexovaný mestský zoznam uvádza Andreja Ďuricu, vek 44 rokov a prvý obvod; meno, vek a obvod zodpovedajú kandidátovi 2026."
+    },
+    {
+      "url": "https://statistiky.sk/volby-2026/kosice-stare-mesto/eva-hulmecikova",
+      "evidence": "Doplnkové párovanie Hulmečíkovej pre roky 2022 a 2026, miestna časť a rovnaké meno; agregátor výslovne uvádza párovanie podľa mena v obci."
+    },
+    {
+      "url": "https://statistiky.sk/volby-2026/kosice-stare-mesto/andrej-durica",
+      "evidence": "Doplnkové párovanie Ďuricu pre roky 2022 a 2026 v tej istej obci; agregátor výslovne uvádza párovanie podľa mena v obci."
+    }
+  ],
+  "limitations": [
+    "Zápisnica je dostupná v indexovanej textovej vrstve; snímky strán 3 a 5 sa nepodarilo zobraziť.",
+    "Volebný zoznam 2026 a mestské profily sa pri tejto kontrole priamo neotvorili: údaje z roku 2026 sú z predtým overenej karty a indexovaného textu.",
+    "Agregátor páruje podľa mena v rovnakej obci; toto párovanie samo osebe nie je nezávislým dôkazom totožnosti.",
+    "Djordjevič má samostatné regionálne a miestne ID; pre zamedzenie duplicitám nie je v tejto dávke zahrnutý."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/kosice-stare-mesto/2026/kandidat/eva-hulmecikova/",
+    "/kosice-stare-mesto/2026/kandidat/martin-konecny/",
+    "/kosice-stare-mesto/2026/kandidat/andrej-durica/"
+  ]
+}
