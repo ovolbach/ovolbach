@@ -1260,6 +1260,73 @@
       "sourceIds": [
         "poltar-korsova-program-2026-ad-index"
       ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-3-berkyova-romano-jilo",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-3",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Komunitné centrum Romano Jilo"
+      },
+      "text": {
+        "sk": "Mesto Zvolen uvádza Beatu Berkyovú ako odbornú manažérku Komunitného centra Romano Jilo vo Zvolene."
+      },
+      "sourceIds": [
+        "poltar-berkyova-zvolen-contact"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-10-janisova-municipal-culture",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-10",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Kultúrna referentka mestského úradu"
+      },
+      "text": {
+        "sk": "Mesto Poltár uvádza Karin Janišovú ako kultúrnu referentku mestského úradu."
+      },
+      "sourceIds": [
+        "poltar-municipal-contact-careers"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-21-melicher-technicke-sluzby-2024",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-21",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Konateľ Technických služieb Poltár"
+      },
+      "text": {
+        "sk": "Podľa Obchodného vestníka vznikla Zdenkovi Melicherovi funkcia konateľa spoločnosti Technické služby Poltár, s. r. o., 1. júla 2024."
+      },
+      "sourceIds": [
+        "poltar-technicke-sluzby-obchodny-vestnik-2024",
+        "poltar-municipal-contact-careers"
+      ],
+      "checkedAt": "2026-12-20",
+      "period": "2024"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-29-tocikova-technicke-sluzby-board-2020",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-29",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Dozorná rada Technických služieb Poltár"
+      },
+      "text": {
+        "sk": "Podľa Obchodného vestníka vznikla Martine Tóčikovej 20. januára 2020 funkcia členky dozornej rady spoločnosti Technické služby Poltár, s. r. o."
+      },
+      "sourceIds": [
+        "poltar-technicke-sluzby-obchodny-vestnik-2024"
+      ],
+      "checkedAt": "2026-12-20",
+      "period": "2020"
     }
   ],
   "researchCoverage": [
@@ -1556,6 +1623,47 @@
       "checkedAt": "2026-12-20",
       "sourceIds": [
         "poltar-korsova-program-2026-ad-index"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-poltar-city-council-1-3-employment-city-company-sources",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-3",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "poltar-berkyova-zvolen-contact"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-poltar-city-council-1-10-employment-city-company-sources",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-10",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "poltar-municipal-contact-careers"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-poltar-city-council-1-21-employment-city-company-sources",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-21",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "poltar-technicke-sluzby-obchodny-vestnik-2024",
+        "poltar-municipal-contact-careers"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-poltar-city-council-1-29-employment-city-company-sources",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-29",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "poltar-technicke-sluzby-obchodny-vestnik-2024"
       ]
     }
   ]
