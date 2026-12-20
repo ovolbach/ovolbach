@@ -1125,6 +1125,48 @@
         "zarnovica-inaugural-oaths-2026",
         "zarnovica-mayor-roster-2026"
       ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-1-8-zupkov-school-director-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-1-8",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Riaditeľ školy v Župkove"
+      },
+      "text": {
+        "sk": "Obec Župkov ho v júni 2026 uviedla ako riaditeľa Základnej školy s materskou školou Miroslava Bielika v Župkove."
+      },
+      "period": "2026-06-20",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "zupkov-vallo-school-director-2026",
+        "zupkov-school-staff-vallo"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-1-6-zarnovica-mayor-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-1-6",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby primátora 2022"
+      },
+      "text": {
+        "sk": "Vo voľbách primátora Žarnovice v roku 2022 získal 252 hlasov a nebol zvolený."
+      },
+      "period": "2022",
+      "election": {
+        "contestId": "2022-zarnovica-mayor",
+        "office": "mayor",
+        "outcome": "not_elected"
+      },
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "zarnovica-mayor-registration-2022",
+        "zarnovica-mayor-results-2022",
+        "zarnovica-city-chronicle-2022"
+      ]
     }
   ],
   "researchCoverage": [
@@ -1339,6 +1381,29 @@
         "zarnovica-mayor-roster-2026"
       ],
       "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zarnovica-city-council-1-8-employment_business",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-1-8",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "zupkov-vallo-school-director-2026",
+        "zupkov-school-staff-vallo"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zarnovica-city-council-1-6-previous_elections",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-1-6",
+      "category": "previous_elections",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "zarnovica-mayor-registration-2022",
+        "zarnovica-mayor-results-2022",
+        "zarnovica-city-chronicle-2022"
+      ]
     }
   ]
 }

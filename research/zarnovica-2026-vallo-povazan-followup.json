@@ -1,0 +1,97 @@
+{
+  "citySlug": "zarnovica",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business",
+    "previous_elections"
+  ],
+  "method": "Skontrolované pôvodné coverage a staršie regionálne i celoštátne žurnály; vybrané skutočnosti o týchto kandidátoch neboli predtým uzatvorené. Žarnovica 2022 election-and-office-overlay skúmal iba Kazimírovú a Vojtka, nie Považana.",
+  "baselineCoverage": [
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-zarnovica-city-council-1-8/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-zarnovica-city-council-1-6/previous_elections",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-1-8-zupkov-school-director-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-1-8",
+      "category": "employment_business",
+      "sourceIds": [
+        "zupkov-vallo-school-director-2026",
+        "zupkov-school-staff-vallo"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-1-6-zarnovica-mayor-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-1-6",
+      "category": "previous_elections",
+      "sourceIds": [
+        "zarnovica-mayor-registration-2022",
+        "zarnovica-mayor-results-2022",
+        "zarnovica-city-chronicle-2022"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "zupkov-vallo-school-director-2026",
+      "evidence": "Príspevok obce z 2. júla 2026 uvádza, že PaedDr. Rudolf Vallo ako riaditeľ školy v Župkove prebral ocenenie na podujatí v Žarnovici 20. júna 2026."
+    },
+    {
+      "id": "zupkov-school-staff-vallo",
+      "evidence": "Nástroj web zobrazil staršiu archivovanú verziu školskej stránky s Mgr. Rudolfom Vallom, MBA, LL.M. ako riaditeľom; aktuálnejší vyhľadávací výňatok uvádza titul PaedDr. Dátum kontroly kópie nepreukazuje aktuálne zamestnanie."
+    },
+    {
+      "id": "zarnovica-mayor-registration-2022",
+      "evidence": "Mestský zoznam z 5. septembra 2022 uvádza Mgr. Jaroslava Považana ako 52-ročného policajta a nezávislého kandidáta na primátora."
+    },
+    {
+      "id": "zarnovica-mayor-results-2022",
+      "evidence": "Mestská výsledková tabuľka uvádza pre Jaroslava Považana 252 hlasov; víťazkou je iná osoba."
+    },
+    {
+      "id": "zarnovica-city-chronicle-2022",
+      "evidence": "Mestská kronika na strane 13 samostatne opakuje zisk 252 hlasov a zvolenie inej kandidátky."
+    }
+  ],
+  "identitySources": [
+    {
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-1-8",
+      "url": "https://www.zarnovica.sk/download_file_f.php?id=2463723",
+      "basis": "Mestská kandidátka 2026 uvádza PaedDr. Rudolfa Valla, MBA, LL.M. ako riaditeľa školy a špeciálneho pedagóga; obecná správa uvádza meno, titul PaedDr. a identickú školskú funkciu. Školská stránka spája meno s titulmi MBA a LL.M. Staršia kópia má titul Mgr., preto nepredpokladáme ich súčasnosť."
+    },
+    {
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-1-6",
+      "url": "https://www.zarnovica.sk/download_file_f.php?id=2463723",
+      "basis": "Mestské zoznamy z 2022 a 2026 zhodne uvádzajú Mgr. Jaroslava Považana v Žarnovici, príbuzné policajné povolanie a vek 52 a 56 rokov."
+    }
+  ],
+  "limitations": [
+    "U Valla ide o historickú funkciu doloženú k 20. júnu 2026, nie tvrdenie o aktuálnom pôsobení.",
+    "Mestské PDF tabuľky výsledkov a kandidátok boli prečítané ako extrahovaný text; nástroj web pri pokuse o screenshot oznámil chybu, a preto vizuálna kontrola snímky nebola vykonaná. Dva mestské dokumenty uvádzajú rovnaký počet hlasov.",
+    "V starej školskej kópii je titul Mgr.; aktuálnejší index a obecná správa uvádzajú PaedDr."
+  ],
+  "withheld": [
+    {
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-1-1",
+      "reason": "Školská stránka uvádza Mgr. Adrianu Antalovú ako učiteľku spevu; zhodujú sa meno, titul, obec a povolanie s kandidátkou, ale priame prepojenie s kandidatúrou zatiaľ nenájdené.",
+      "url": "https://zuszarnovica.sk/zamestnanci/"
+    }
+  ],
+  "independentReview": {
+    "status": "sources_confirmed",
+    "checkedAt": "2026-12-20",
+    "note": "Nezávislý recenzent potvrdil obecný zdroj zo Župkova a výsledkový zdroj mesta Žarnovica. Nepotvrdil výslovne vizuálny screenshot výsledkovej tabuľky; vyššie uvedené obmedzenie ostáva.",
+    "sources": [
+      "https://www.zupkov.sk/obec/aktuality/podakovanie-za-ocenenie-1237sk.html",
+      "https://www.zarnovica.sk/download_file_f.php?id=1758269"
+    ]
+  }
+}
