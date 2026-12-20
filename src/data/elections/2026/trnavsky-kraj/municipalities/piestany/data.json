@@ -2558,6 +2558,74 @@
         "piestany-council-candidates-2018-occupations"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-martin-cifra-housing-company-register-2026",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-martin-cifra",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Člen dozornej rady"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 3. februára 2026 je Martin Cifra uvedený ako člen dozornej rady spoločnosti Bytový podnik Piešťany, s.r.o."
+      },
+      "period": "2026-02-03",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "piestany-bytovy-podnik-register-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-michael-niepel-housing-company-register-2026",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-michael-niepel",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Člen dozornej rady"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 3. februára 2026 je Michael Niepel uvedený ako člen dozornej rady spoločnosti Bytový podnik Piešťany, s.r.o."
+      },
+      "period": "2026-02-03",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "piestany-bytovy-podnik-register-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-marcela-sedlakova-housing-company-register-2026",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-marcela-sedlakova",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Členka dozornej rady"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 3. februára 2026 je Marcela Sedláková uvedená ako členka dozornej rady spoločnosti Bytový podnik Piešťany, s.r.o."
+      },
+      "period": "2026-02-03",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "piestany-bytovy-podnik-register-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-jan-smida-housing-company-register-2026",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-jan-smida",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Člen dozornej rady"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 3. februára 2026 je Ján Šmída uvedený ako člen dozornej rady spoločnosti Bytový podnik Piešťany, s.r.o."
+      },
+      "period": "2026-02-03",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "piestany-bytovy-podnik-register-2026"
+      ]
     }
   ],
   "researchCoverage": [
@@ -3057,6 +3125,46 @@
       "sourceIds": [
         "piestany-council-candidates-2018-occupations"
       ]
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-piestany-martin-cifra-employment_business",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-martin-cifra",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "piestany-bytovy-podnik-register-2026"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-piestany-michael-niepel-employment_business",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-michael-niepel",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "piestany-bytovy-podnik-register-2026"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-piestany-marcela-sedlakova-employment_business",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-marcela-sedlakova",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "piestany-bytovy-podnik-register-2026"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-piestany-jan-smida-employment_business",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-jan-smida",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "piestany-bytovy-podnik-register-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

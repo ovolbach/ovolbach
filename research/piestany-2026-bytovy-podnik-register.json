@@ -1,0 +1,96 @@
+{
+  "citySlug": "piestany",
+  "regionSlug": "trnavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové historické skutočnosti. Porovnané pôvodné baseline coverage a /tmp/ovolbach-current-coverage.json aj aktuálna báza fifth-after-future-cycle; ak pre danú sekciu v aktuálnom prehľade nie je záznam, zostáva otvorená. Predchádzajúce zistenia sa neopakovali; osobné mená, spoločnosť a dokument vyhľadané v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu.",
+  "baselineCoverage": {
+    "trnavsky-kraj/draft-national-trnavsky-kraj-piestany-martin-cifra/employment_business": "pending",
+    "trnavsky-kraj/draft-national-trnavsky-kraj-piestany-michael-niepel/employment_business": "pending",
+    "trnavsky-kraj/draft-national-trnavsky-kraj-piestany-marcela-sedlakova/employment_business": "pending",
+    "trnavsky-kraj/draft-national-trnavsky-kraj-piestany-jan-smida/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-martin-cifra-housing-company-register-2026",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-martin-cifra",
+      "category": "employment_business",
+      "sourceIds": [
+        "piestany-bytovy-podnik-register-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-michael-niepel-housing-company-register-2026",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-michael-niepel",
+      "category": "employment_business",
+      "sourceIds": [
+        "piestany-bytovy-podnik-register-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-marcela-sedlakova-housing-company-register-2026",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-marcela-sedlakova",
+      "category": "employment_business",
+      "sourceIds": [
+        "piestany-bytovy-podnik-register-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-jan-smida-housing-company-register-2026",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-jan-smida",
+      "category": "employment_business",
+      "sourceIds": [
+        "piestany-bytovy-podnik-register-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "piestany-bytovy-podnik-register-2026",
+      "evidence": "Úradný Obchodný vestník 22/2026, deň vydania 03.02.2026: v dozornej rade spoločnosti Bytový podnik Piešťany, s.r.o. sú uvedení PhDr. Martin Cifra, Ing. Michael Niepel, Ing. Marcela Sedláková a RNDr. Ján Šmída. Výpis uvádza dátumy narodenia umožňujúce porovnať veky ku dňu volieb 2026, obec a tituly."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "piestany-council-roster-2026",
+        "finance-national-councillors-2026",
+        "draft-ttsk-region-4-roster-2026",
+        "piestany-bytovy-podnik-register-2026"
+      ],
+      "evidence": "Úradné kandidátne listiny a obchodný register zodpovedajú menom, mestom, titulom a vekom ku dňu volieb 2026 (Cifra 55, Niepel 43, Sedláková 49, Šmída 69). Mestské a krajské kandidatúry sú v predchádzajúcich piestany-2026-crossballot-basic-reconciliation.json a piestany-2026-verified-identities.json vedené pod spoločnými ID; nemenia sa. Presné dátumy narodenia ani adresy z registra sa nezverejňujú.",
+      "matches": [
+        {
+          "candidateId": "draft-national-trnavsky-kraj-piestany-martin-cifra",
+          "name": "Martin Cifra",
+          "ageAtElection2026": 55
+        },
+        {
+          "candidateId": "draft-national-trnavsky-kraj-piestany-michael-niepel",
+          "name": "Michael Niepel",
+          "ageAtElection2026": 43
+        },
+        {
+          "candidateId": "draft-national-trnavsky-kraj-piestany-marcela-sedlakova",
+          "name": "Marcela Sedláková",
+          "ageAtElection2026": 49
+        },
+        {
+          "candidateId": "draft-national-trnavsky-kraj-piestany-jan-smida",
+          "name": "Ján Šmída",
+          "ageAtElection2026": 69
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Zápis registra dokladá stav uvedený k dátumu vydania 03.02.2026, nepreukazuje aktuálne funkcie ani trvanie po tomto dátume.",
+    "Obchodný vestník bol prečítaný vo webovom textovom zobrazení; snímka strany pri kontrole nebola dostupná."
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}
