@@ -1,0 +1,65 @@
+{
+  "citySlug": "roznava",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestská nominácia na členstvo v komisii (strana 40) potvrdzuje meno kandidátky aj 365 hlasov z miestnych volieb 2026 a obsahuje pripojený životopis. Životopis a stránka školy uvádzajú zhodné meno a funkciu riaditeľky v Rožňave; registrácia volieb uvádza Ivetu Badinovú, 52 rokov a povolanie riaditeľka školy. Skoršie zamestnanie sa pripisuje životopisu, keďže ho bývalý zamestnávateľ samostatne nepotvrdil.",
+  "baselineCoverage": {
+    "key": "kosicky-kraj/draft-national-kosicky-kraj-roznava-city-council-2-2/employment_business",
+    "status": "pending",
+    "source": "/tmp/ovolbach-baseline-coverage.json"
+  },
+  "claims": [
+    {
+      "id": "draft-national-kosicky-kraj-roznava-city-council-2-2-school-director-cv-2022",
+      "candidateId": "draft-national-kosicky-kraj-roznava-city-council-2-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "roznava-badinova-cv-council-commissions-2026",
+        "roznava-badinova-school-team"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-roznava-city-council-2-2-school-teacher-plesivec-2018",
+      "candidateId": "draft-national-kosicky-kraj-roznava-city-council-2-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "roznava-badinova-cv-council-commissions-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "roznava-badinova-cv-council-commissions-2026",
+      "evidence": "Strana 40: návrh na členku komisie a výsledok 365 hlasov. Strana 41: životopis uvádza riaditeľku spojenej školy a učiteľku ZŠ Plešivec 2018–2022."
+    },
+    {
+      "id": "roznava-badinova-school-team",
+      "evidence": "Škola uvádza PhDr. Ivetu Badinovú ako riaditeľku."
+    },
+    {
+      "id": "roznava-council-2-candidates-2026",
+      "evidence": "Registrovaná kandidátka 2026: Iveta Badinová, 52 rokov, riaditeľka školy."
+    }
+  ],
+  "limitations": [
+    "Životopis a stránka školy uvádzajú rôzne čísla budovy; adresa sa preto v tvrdení neopakuje.",
+    "Životopis uvádza výkon funkcie riaditeľky Spojenej školy od 2022, zatiaľ čo rozhodnutie o zaradení spojenej školy do siete uvádza 1. september 2023. Začiatok pôsobenia preto neuvádzame; zdroje dokladajú rolu len v čase publikovaných dokumentov.",
+    "Predchádzajúca práca 2018–2022 je uvedená podľa životopisu."
+  ],
+  "withheld": [],
+  "independentReview": {
+    "checkedAt": "2026-12-20",
+    "reviewer": "review_city_west",
+    "finding": "Overená totožnosť podľa volebného výsledku uvedeného pri návrhu do komisie; zdroje školy a mesta potvrdzujú uvedené pracovisko. Zistený rozpor v čísle budovy a v začiatku riadenia spojenej školy; tieto údaje nie sú v tvrdeniach použité.",
+    "sources": [
+      "https://www.roznava.sk/files/2026-12-01-122758-9.___lenstvo_komisie-ob__an.pdf#page=40",
+      "https://refiskola.edupage.org/teachers/",
+      "https://cloud-7.edupage.org/cloud/siet_ss.pdf?z%3A0sSz%2BuxNAptBRabrvlwCezx9p8RxuABs6vts02BKd3YaMnU8EPGdcTioi%2BqsGzpg=#page=164",
+      "https://www.roznava.sk/files/2023-03-17-074101-Zapisnica_final_KVaM_14_03_2023.docx.pdf#page=4"
+    ]
+  }
+}

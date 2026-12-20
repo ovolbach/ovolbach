@@ -1283,6 +1283,41 @@
         "office": "regional_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-national-kosicky-kraj-roznava-city-council-2-2-school-director-cv-2022",
+      "candidateId": "draft-national-kosicky-kraj-roznava-city-council-2-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Práca v školstve"
+      },
+      "text": {
+        "sk": "V životopise zverejnenom mestom a na stránke školy je uvedená ako riaditeľka Spojenej školy na Ulici kozmonautov v Rožňave."
+      },
+      "period": "2026; podľa zverejnených zdrojov",
+      "sourceIds": [
+        "roznava-badinova-cv-council-commissions-2026",
+        "roznava-badinova-school-team"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-roznava-city-council-2-2-school-teacher-plesivec-2018",
+      "candidateId": "draft-national-kosicky-kraj-roznava-city-council-2-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Predchádzajúca pedagogická prax"
+      },
+      "text": {
+        "sk": "V životopise zverejnenom mestom uvádza, že v rokoch 2018 až 2022 pôsobila ako učiteľka a triedna učiteľka na základnej škole v Plešivci."
+      },
+      "period": "2018–2022",
+      "sourceIds": [
+        "roznava-badinova-cv-council-commissions-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1504,6 +1539,17 @@
         "statistics-2022-regional-election-results-wayback"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-roznava-city-council-2-2-employment_business",
+      "candidateId": "draft-national-kosicky-kraj-roznava-city-council-2-2",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "roznava-badinova-cv-council-commissions-2026",
+        "roznava-badinova-school-team"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
