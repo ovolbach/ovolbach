@@ -1,0 +1,82 @@
+{
+  "citySlug": "poltar",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business",
+    "programme_statements"
+  ],
+  "method": "Pôvodné coverage aj staršie lokálne a celoštátne research žurnály boli preverené. Vybrané fakty či programové vyjadrenia neboli predtým uzatvorené. Tvrdenia o profesijných skúsenostiach sa pripisujú vlastným slovám kandidátky, nie sú nezávislým potvrdením pracovného pomeru.",
+  "baselineCoverage": [
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-poltar-jana-korsova/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-poltar-jana-korsova/programme_statements",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-jana-korsova-televizna-produkcia-vlastne-vyjadrenie",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-jana-korsova",
+      "category": "employment_business",
+      "sourceIds": [
+        "poltar-korsova-career-political-ad"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-jana-korsova-filmove-lokacie-vlastne-vyjadrenie",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-jana-korsova",
+      "category": "employment_business",
+      "sourceIds": [
+        "poltar-korsova-career-political-ad"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-jana-korsova-aplikacia-obcianske-podnety-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-jana-korsova",
+      "category": "programme_statements",
+      "sourceIds": [
+        "poltar-korsova-program-2026-ad-index"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-jana-korsova-skalica-najomne-byty-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-jana-korsova",
+      "category": "programme_statements",
+      "sourceIds": [
+        "poltar-korsova-program-2026-ad-index"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "poltar-korsova-career-political-ad",
+      "evidence": "Politická reklama uvádza kandidátku a jej vlastné vyjadrenia; priamo otvorený text hovorí o práci produkčnej manažérky pre Slovenskú televíziu a TV JOJ a práci lokačnej manažérky v regióne počas pandémie. Priamo otvorená stránka uvádza 1. október 2026, zatiaľ čo iný vyhľadávací výňatok uvádzal rok 2000; dátum preto nie je súčasťou nároku."
+    },
+    {
+      "id": "poltar-korsova-program-2026-ad-index",
+      "evidence": "Vyhľadávací index zobrazuje reklamu objednanú Janou Koršovou, program, aplikáciu Poltár online a prípravu sietí a následnú výstavbu nájomných bytov v časti Skalica. Index uvádza 21. október 2026. Priame otvorenie URL nástrojom web skončilo chybou; obsah bol posúdený len vo vyhľadávacom indexe, nie priamym čítaním stránky."
+    }
+  ],
+  "identitySources": [
+    {
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-jana-korsova",
+      "url": "https://www.poltar.sk/pre-obcanov/volby/volby-do-organov-samospravy-obci-a-vuc-2026/zoznam-zaregistrovanych-kandidatov-primator-ka-4271sk.html",
+      "basis": "Mestský zoznam registrácie primátorských kandidátov 2026 uvádza Mgr. Janu Koršovú ako nezávislú kandidátku; reklamy ju menujú ako kandidátku na primátorku Poltára a objednávateľku."
+    }
+  ],
+  "limitations": [
+    "Vyjadrenia o pracovnej minulosti pochádzajú od samotnej kandidátky; nie sú nezávislým potvrdením zamestnávateľov ani dokladom o jej súčasnom zamestnaní. Oficiálna kandidátka uvádza iné aktuálne povolanie.",
+    "Programové vyjadrenia sú plány kandidátky, nie dôkaz ich uskutočnenia.",
+    "Obsah programu bol dostupný len cez vyhľadávací index; priamy prístup na stránku nebol úspešný."
+  ],
+  "withheld": [],
+  "independentReview": {
+    "status": "pending",
+    "note": "Nezávislé redakčné posúdenie totožnosti a zdrojov je ešte potrebné."
+  }
+}

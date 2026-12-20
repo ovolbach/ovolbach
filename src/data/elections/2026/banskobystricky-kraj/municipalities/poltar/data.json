@@ -1196,6 +1196,72 @@
         "office": "municipal_council",
         "outcome": "substitute"
       }
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-jana-korsova-televizna-produkcia-vlastne-vyjadrenie",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-jana-korsova",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Skúsenosti s televíznou produkciou"
+      },
+      "text": {
+        "sk": "V politickej reklame uviedla, že v minulosti pracovala ako produkčná manažérka v Slovenskej televízii a TV JOJ."
+      },
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "poltar-korsova-career-political-ad"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-jana-korsova-filmove-lokacie-vlastne-vyjadrenie",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-jana-korsova",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Práca pri filmových lokáciách"
+      },
+      "text": {
+        "sk": "V politickej reklame uviedla, že počas pandémie pracovala ako lokačná manažérka pri nakrúcaní filmu v regióne a komunikovala s úradmi, samosprávami a kultúrnymi inštitúciami."
+      },
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "poltar-korsova-career-political-ad"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-jana-korsova-aplikacia-obcianske-podnety-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-jana-korsova",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Návrh mestskej aplikácie"
+      },
+      "text": {
+        "sk": "V programe zverejnenom v politickej reklame navrhla aplikáciu Poltár online na nahlasovanie problémov, sledovanie vybavenia podnetov a ďalšie mestské služby."
+      },
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "poltar-korsova-program-2026-ad-index"
+      ],
+      "period": "2026-10-21"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-jana-korsova-skalica-najomne-byty-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-jana-korsova",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Nájomné bývanie"
+      },
+      "text": {
+        "sk": "V programe zverejnenom v politickej reklame navrhla prípravu inžinierskych sietí a následnú výstavbu mestských nájomných bytov v časti Skalica."
+      },
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "poltar-korsova-program-2026-ad-index"
+      ],
+      "period": "2026-10-21"
     }
   ],
   "researchCoverage": [
@@ -1473,6 +1539,26 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-poltar-jana-korsova-employment_business",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-jana-korsova",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "poltar-korsova-career-political-ad"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-poltar-jana-korsova-programme_statements",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-jana-korsova",
+      "category": "programme_statements",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "poltar-korsova-program-2026-ad-index"
+      ]
     }
   ]
 }
