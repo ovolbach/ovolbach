@@ -717,6 +717,38 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-bsk-devin-mayor-0-2-program-youth-club",
+      "candidateId": "draft-bsk-devin-mayor-0-2",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Klubovňa pre mládež"
+      },
+      "text": {
+        "sk": "Vo svojej vízii navrhuje klubovňu ako bezpečný priestor pre mládež vo veku 14 až 20 rokov."
+      },
+      "sourceIds": [
+        "devin-maruscak-candidate-program-2026"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-bsk-devin-mayor-0-2-program-senior-centre",
+      "candidateId": "draft-bsk-devin-mayor-0-2",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Komunitné centrum pre seniorov"
+      },
+      "text": {
+        "sk": "Vo svojej vízii navrhuje komunitné centrum pre seniorov na Kozičovej s prepojením na Bylinkovú záhradu a presun zberného dvora na okraj obce."
+      },
+      "sourceIds": [
+        "devin-maruscak-candidate-program-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -982,6 +1014,16 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-bsk-devin-mayor-0-2-programme_statements",
+      "candidateId": "draft-bsk-devin-mayor-0-2",
+      "category": "programme_statements",
+      "status": "found",
+      "sourceIds": [
+        "devin-maruscak-candidate-program-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

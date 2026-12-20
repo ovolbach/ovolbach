@@ -1,0 +1,54 @@
+{
+  "citySlug": "bratislava-devin",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "programme_statements"
+  ],
+  "method": "Konkrétne návrhy overené v indexovanom texte kandidátskej stránky. Východiskové coverage programme_statements bolo pending. Vyhľadanie mena a ID v žurnáloch nenašlo tieto predtým overené návrhy.",
+  "identityChecks": [
+    {
+      "candidateId": "draft-bsk-devin-mayor-0-2",
+      "evidence": "Schválený zoznam 2026 uvádza Ing. Pavla Maruščáka, podnikateľa, 62 rokov, nezávislého kandidáta na starostu Devína. Stránka uvádza meno, túto nezávislú kandidatúru, dlhoročnú organizáciu koncertov a pomoc pri ihrisku pri škole v Devíne. Rozhovor mestského Devínčana II/2025 uvádza Pavla Maruščáka, 60 rokov, hudobného organizátora, ktorý býva v Devíne a opísal svoju účasť pri ihrisku pri škole. Zhoduje sa meno, mesto, profesijný profil aj konkrétny projekt.",
+      "sourceIds": [
+        "devin-maruscak-candidate-program-2026",
+        "devin-maruscak-city-newspaper-2025",
+        "draft-bratislava-devin-mayor-2026"
+      ],
+      "limits": "Kandidátska stránka neuvádza vek ani titul. Priame otvorenie stránky webovým nástrojom neuspelo; prečítaný bol indexovaný text."
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-bsk-devin-mayor-0-2-program-youth-club",
+      "candidateId": "draft-bsk-devin-mayor-0-2",
+      "category": "programme_statements",
+      "sourceIds": [
+        "devin-maruscak-candidate-program-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-devin-mayor-0-2-program-senior-centre",
+      "candidateId": "draft-bsk-devin-mayor-0-2",
+      "category": "programme_statements",
+      "sourceIds": [
+        "devin-maruscak-candidate-program-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "devin-maruscak-candidate-program-2026",
+      "reviewedEvidence": "Indexovaný text kandidátskej stránky prečítaný cez webový vyhľadávač 20. 12. 2026; priame otvorenie neuspelo, HTTP stav a hash neboli merané. Stránka uvádza voľby 2026, dátum publikovania nie je zistený."
+    },
+    {
+      "id": "devin-maruscak-city-newspaper-2025",
+      "reviewedEvidence": "Mestský PDF Devínčan II/2025, rozhovor na stranách 6–7, prečítaný webovým nástrojom; HTTP stav a hash neboli merané."
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/bratislava-devin/2026/kandidat/pavol-maruscak/"
+  ]
+}
