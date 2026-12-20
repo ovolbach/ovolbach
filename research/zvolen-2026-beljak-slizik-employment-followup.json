@@ -1,0 +1,84 @@
+{
+  "citySlug": "zvolen",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Akadémia vied a univerzita poskytujú profesijné životopisy. U oboch kandidátov sedia mená, tituly a odbor; Beljak je archeológ narodený v roku 1979 (47 rokov v roku 2026), súvislosť s mestským aj krajským zastupiteľstvom potvrdzuje mestský profil. Univerzita pri Sližikovi uvádza rok narodenia 1979, rovnako ako jeho vek 47 rokov v roku 2026, funkcie trénera a pedagóga a pôsobenie v športovej komisii mesta Zvolen.",
+  "baselineCoverage": [
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-zvolen-jan-beljak/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-zvolen-city-council-2-25/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-jan-beljak-sav-doctoral-2003",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-jan-beljak",
+      "category": "employment_business",
+      "sourceIds": [
+        "zvolen-beljak-sav-professional-cv"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-jan-beljak-sav-researcher-2007",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-jan-beljak",
+      "category": "employment_business",
+      "sourceIds": [
+        "zvolen-beljak-sav-professional-cv"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-jan-beljak-sav-zvolen-head-2012",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-jan-beljak",
+      "category": "employment_business",
+      "sourceIds": [
+        "zvolen-beljak-sav-professional-cv"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-city-council-2-25-umb-assistant-2005-2008",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-2-25",
+      "category": "employment_business",
+      "sourceIds": [
+        "zvolen-slizik-umb-professional-profile"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-city-council-2-25-slovak-karate-coach-2009-2014",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-2-25",
+      "category": "employment_business",
+      "sourceIds": [
+        "zvolen-slizik-umb-professional-profile"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "zvolen-beljak-sav-professional-cv",
+      "evidence": "Životopis uvádza interného doktoranda od októbra 2003, vedeckého pracovníka na pracovisku Zvolen od novembra 2007 a vedúceho zvolenského výskumného pracoviska od 1. 2. 2012."
+    },
+    {
+      "id": "zvolen-slizik-umb-professional-profile",
+      "evidence": "Profesijný profil uvádza prax odborného asistenta na KTV Pedagogickej fakulty UMB 2005–2008 a trénera reprezentácie SR v karate 2009–2014."
+    }
+  ],
+  "identitySources": [
+    "https://www.zvolen.sk/download_file_f.php?id=2468026",
+    "https://www.zvolen.sk/download_file_f.php?id=2468028",
+    "https://www.zvolen.sk/download_file_f.php?id=1785809#page=3",
+    "https://www.umb.sk/veda-a-vyskum/habilitacie-a-inauguracie/habilitacne-a-inauguracne-konania-umb/habilitacne-konanie/filozoficka-fakulta-umb/ukoncene-konania/vykonova-motivacia-zvladanie-stresu-a-temperament-vrcholovych-pretekarov-v-karate-kata.html",
+    "https://www.zvolen.sk/download_file_f.php?id=2007467#page=3"
+  ],
+  "limitations": [
+    "Životopisy neuvádzajú presný koniec Beljakových pracovných zaradení. Uvedené dátumy znamenajú začiatok, netvrdí sa aktuálna ani nepretržitá funkcia.",
+    "Mestské materiály používajú aj pravopis Slížik, univerzita a kandidátska listina používajú Sližik. Tituly, rok narodenia, profesia a pôsobenie vo Zvolene podporujú totožnosť."
+  ],
+  "withheld": []
+}

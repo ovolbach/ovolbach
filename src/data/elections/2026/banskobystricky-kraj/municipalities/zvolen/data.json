@@ -3300,6 +3300,91 @@
       "sourceIds": [
         "zvolen-moumani-marina-annual-report-2025"
       ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-jan-beljak-sav-doctoral-2003",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-jan-beljak",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Doktorand v Archeologickom ústave SAV"
+      },
+      "text": {
+        "sk": "Podľa profesijného životopisu SAV začal v októbri 2003 pôsobiť ako interný doktorand v Archeologickom ústave SAV."
+      },
+      "period": "2003",
+      "sourceIds": [
+        "zvolen-beljak-sav-professional-cv"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-jan-beljak-sav-researcher-2007",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-jan-beljak",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vedecký pracovník Archeologického ústavu SAV"
+      },
+      "text": {
+        "sk": "Podľa profesijného životopisu SAV začal v novembri 2007 pôsobiť ako vedecký pracovník Archeologického ústavu SAV na pracovisku vo Zvolene."
+      },
+      "period": "2007",
+      "sourceIds": [
+        "zvolen-beljak-sav-professional-cv"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-jan-beljak-sav-zvolen-head-2012",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-jan-beljak",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vedúci výskumného pracoviska SAV"
+      },
+      "text": {
+        "sk": "Podľa profesijného životopisu SAV sa od 1. februára 2012 stal vedúcim výskumného pracoviska Archeologického ústavu SAV vo Zvolene."
+      },
+      "period": "2012",
+      "sourceIds": [
+        "zvolen-beljak-sav-professional-cv"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-city-council-2-25-umb-assistant-2005-2008",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-2-25",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vysokoškolský učiteľ na UMB"
+      },
+      "text": {
+        "sk": "Podľa profesijného profilu Univerzity Mateja Bela pôsobil v rokoch 2005 až 2008 ako vysokoškolský učiteľ – odborný asistent na Katedre telesnej výchovy Pedagogickej fakulty UMB."
+      },
+      "period": "2005–2008",
+      "sourceIds": [
+        "zvolen-slizik-umb-professional-profile"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-city-council-2-25-slovak-karate-coach-2009-2014",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-2-25",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Tréner slovenskej reprezentácie v karate"
+      },
+      "text": {
+        "sk": "Podľa profesijného profilu Univerzity Mateja Bela bol v rokoch 2009 až 2014 trénerom reprezentácie Slovenska v karate."
+      },
+      "period": "2009–2014",
+      "sourceIds": [
+        "zvolen-slizik-umb-professional-profile"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -3895,6 +3980,26 @@
       "checkedAt": "2026-12-20",
       "sourceIds": [
         "zvolen-moumani-marina-annual-report-2025"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zvolen-jan-beljak-employment-academic-cv",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-jan-beljak",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "zvolen-beljak-sav-professional-cv"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zvolen-city-council-2-25-employment-academic-cv",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-2-25",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "zvolen-slizik-umb-professional-profile"
       ]
     }
   ]
