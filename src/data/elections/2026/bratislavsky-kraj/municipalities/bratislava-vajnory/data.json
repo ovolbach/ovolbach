@@ -1079,6 +1079,38 @@
         "office": "municipal_council",
         "outcome": "substitute"
       }
+    },
+    {
+      "id": "draft-bsk-city-council-6-11-safety-program",
+      "candidateId": "draft-bsk-city-council-6-11",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Bezpečnosť"
+      },
+      "text": {
+        "sk": "V programe navrhuje zvýšiť počet kamier pri školách, zastávkach a rizikových miestach, posilniť bezpečnosť priechodov pre chodcov a zaviesť zóny 30 na upokojenie dopravy."
+      },
+      "sourceIds": [
+        "vajnory-vlcek-candidate-program-2026"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-bsk-city-council-6-11-saldova-community-space",
+      "candidateId": "draft-bsk-city-council-6-11",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Komunitný priestor"
+      },
+      "text": {
+        "sk": "V programe navrhuje rekonštrukciu budovy na Šaldovej ulici na komunitný priestor pre mládež a seniorov."
+      },
+      "sourceIds": [
+        "vajnory-vlcek-candidate-program-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1507,6 +1539,16 @@
         "vajnory-history-2022-municipal-newspaper"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-bsk-city-council-6-11-programme_statements",
+      "candidateId": "draft-bsk-city-council-6-11",
+      "category": "programme_statements",
+      "status": "found",
+      "sourceIds": [
+        "vajnory-vlcek-candidate-program-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

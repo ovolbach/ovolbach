@@ -1,0 +1,50 @@
+{
+  "citySlug": "bratislava-vajnory",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "programme_statements"
+  ],
+  "method": "Konkrétne návrhy overené v indexovanom texte kandidátskej stránky. Východiskové coverage programme_statements bolo pending. Vyhľadanie mena a ID v žurnáloch a dátach nenašlo tieto predtým overené návrhy.",
+  "identityChecks": [
+    {
+      "candidateId": "draft-bsk-city-council-6-11",
+      "evidence": "Kandidátska stránka uvádza meno Michal Vlček, funkciu starostu Vajnor a kandidatúry na starostu s číslom 2 a mestského poslanca s číslom 11 vo voľbách 2026. Úradný zoznam starostov potvrdzuje meno, funkciu a číslo 2; schválené dáta obsahujú obe kandidatúry pod rovnakým ID.",
+      "sourceIds": [
+        "vajnory-vlcek-candidate-program-2026",
+        "draft-bratislava-vajnory-mayor-2026"
+      ],
+      "limits": "Kandidátska stránka neuvádza vek. Priame otvorenie stránky webovým nástrojom neuspelo; prečítaný bol indexovaný text."
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-bsk-city-council-6-11-safety-program",
+      "candidateId": "draft-bsk-city-council-6-11",
+      "category": "programme_statements",
+      "sourceIds": [
+        "vajnory-vlcek-candidate-program-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-city-council-6-11-saldova-community-space",
+      "candidateId": "draft-bsk-city-council-6-11",
+      "category": "programme_statements",
+      "sourceIds": [
+        "vajnory-vlcek-candidate-program-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "vajnory-vlcek-candidate-program-2026",
+      "reviewedEvidence": "Indexovaný text kandidátskej stránky prečítaný cez webový vyhľadávač 20. 12. 2026; priame otvorenie zlyhalo, HTTP stav a hash neboli merané. Stránka uvádza voľby 2026 a program do roku 2030; dátum publikovania nie je zistený."
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/bratislavsky-kraj/2026/kandidat/michal-vlcek/",
+    "/bratislava-vajnory/2026/kandidat/michal-vlcek/"
+  ]
+}
