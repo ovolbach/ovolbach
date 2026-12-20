@@ -1,0 +1,75 @@
+{
+  "citySlug": "malacky",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové historické skutočnosti. Porovnané pôvodné baseline coverage a /tmp/ovolbach-current-coverage.json aj aktuálna báza sixth-after-future-cycle; ak pre danú sekciu v aktuálnom prehľade nie je záznam, zostáva otvorená. Predchádzajúce zistenia sa neopakovali; osobné mená, spoločnosť a dokument vyhľadané v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu.",
+  "baselineCoverage": {
+    "bratislavsky-kraj/draft-bsk-region-council-12-3/employment_business": "pending",
+    "bratislavsky-kraj/draft-national-bratislavsky-kraj-malacky-city-council-4-3/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-bsk-region-council-12-3-kulturak-register-2025",
+      "candidateId": "draft-bsk-region-council-12-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "malacky-kulturak-register-2025",
+        "malacky-city-chronicle-kulturak-2023"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-malacky-city-council-4-3-kulturak-register-2025",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-4-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "malacky-kulturak-register-2025",
+        "malacky-city-chronicle-kulturak-2023"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "malacky-kulturak-register-2025",
+      "evidence": "Úradný Obchodný vestník 115/2025, deň vydania 18.06.2025: konateľ Kulturák, s.r.o. Ing. Milan Ondrovič, PhD.; člen dozornej rady Mgr. Martin Macejka. Výpis uvádza dátumy narodenia umožňujúce porovnať veky ku dňu volieb 2026 a obec."
+    },
+    {
+      "id": "malacky-city-chronicle-kulturak-2023",
+      "evidence": "Mestská kronika za rok 2023, strana 15: pri založení Kulturák, s.r.o. uvádza konateľa Milana Ondroviča ako zástupcu primátora a člena dozornej rady Martina Macejku ako poslanca. Je identifikačným a historickým dokladom, nie dokladom funkcií v roku 2025."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "malacky-city-candidates-2026",
+        "finance-national-councillors-2026",
+        "malacky-kulturak-register-2025",
+        "malacky-city-chronicle-kulturak-2023"
+      ],
+      "evidence": "Úradná kandidátna listina a obchodný register zodpovedajú menom, mestom a vekom ku dňu volieb 2026 (Ondrovič 47, Macejka 44). Ondrovič má zhodné tituly Ing., PhD. Pri Macejkovi zhodný titul Mgr., register neuvádza ďalší titul PhD. Kandidatúra Ondroviča používa už v mestskej schéme krajské ID; nijaké ID sa nezlučujú. Presné dátumy narodenia ani adresy z registra sa nezverejňujú.",
+      "matches": [
+        {
+          "candidateId": "draft-bsk-region-council-12-3",
+          "name": "Milan Ondrovič",
+          "ageAtElection2026": 47
+        },
+        {
+          "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-4-3",
+          "name": "Martin Macejka",
+          "ageAtElection2026": 44
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Zápis registra dokladá stav uvedený k dátumu vydania 18.06.2025, nepreukazuje aktuálne funkcie ani trvanie po tomto dátume.",
+    "Obchodný vestník aj mestská kronika boli prečítané vo webovom textovom zobrazení; snímky strán pri kontrole neboli dostupné.",
+    "Pri Martinovi Macejkovi register z roku 2025 uvádza titul Mgr., kandidátna listina 2026 navyše PhD.; čas získania ďalšieho titulu sa neuvádza."
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}

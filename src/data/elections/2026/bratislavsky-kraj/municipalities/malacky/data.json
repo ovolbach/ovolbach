@@ -1877,6 +1877,42 @@
         "malacky-city-council-candidates-2018"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-bsk-region-council-12-3-kulturak-register-2025",
+      "candidateId": "draft-bsk-region-council-12-3",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Konateľ spoločnosti"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 18. júna 2025 je Milan Ondrovič uvedený ako konateľ spoločnosti Kulturák, s.r.o."
+      },
+      "period": "2025-06-18",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "malacky-kulturak-register-2025",
+        "malacky-city-chronicle-kulturak-2023"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-malacky-city-council-4-3-kulturak-register-2025",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-4-3",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Člen dozornej rady spoločnosti"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 18. júna 2025 je Martin Macejka uvedený ako člen dozornej rady spoločnosti Kulturák, s.r.o."
+      },
+      "period": "2025-06-18",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "malacky-kulturak-register-2025",
+        "malacky-city-chronicle-kulturak-2023"
+      ]
     }
   ],
   "researchCoverage": [
@@ -2301,6 +2337,28 @@
       "sourceIds": [
         "malacky-city-council-candidates-2018"
       ]
+    },
+    {
+      "id": "coverage-draft-bsk-region-council-12-3-employment_business",
+      "candidateId": "draft-bsk-region-council-12-3",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "malacky-kulturak-register-2025",
+        "malacky-city-chronicle-kulturak-2023"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-bratislavsky-kraj-malacky-city-council-4-3-employment_business",
+      "candidateId": "draft-national-bratislavsky-kraj-malacky-city-council-4-3",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "malacky-kulturak-register-2025",
+        "malacky-city-chronicle-kulturak-2023"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
