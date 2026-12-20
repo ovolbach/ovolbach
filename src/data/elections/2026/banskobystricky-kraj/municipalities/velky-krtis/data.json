@@ -1650,6 +1650,23 @@
         "velky-krtis-minutes-2022-12-15"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-velky-krtis-city-council-1-7-socialna-poistovna-pobocka-2023",
+      "candidateId": "draft-national-banskobystricky-kraj-velky-krtis-city-council-1-7",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Riaditeľ pobočky Sociálnej poisťovne"
+      },
+      "text": {
+        "sk": "Správa Sociálnej poisťovne predložená v apríli 2023 ho uvádza ako riaditeľa pobočky vo Veľkom Krtíši."
+      },
+      "period": "2023",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "velky-krtis-social-insurance-audit-2023"
+      ]
     }
   ],
   "researchCoverage": [
@@ -1874,6 +1891,16 @@
         "velky-krtis-minutes-2022-12-15"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-velky-krtis-city-council-1-7-employment_business",
+      "candidateId": "draft-national-banskobystricky-kraj-velky-krtis-city-council-1-7",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "velky-krtis-social-insurance-audit-2023"
+      ]
     }
   ]
 }

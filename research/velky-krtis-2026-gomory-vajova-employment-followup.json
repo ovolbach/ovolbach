@@ -1,0 +1,65 @@
+{
+  "citySlug": "velky-krtis",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Pôvodné coverage aj staršie lokálne a celoštátne research žurnály preverené. Vybrané konkrétne pracoviská v týchto pending sekciách neboli predtým uzatvorené. Celoštátny regionálny žurnál uvádza Gömöryho zápis z roku 2022 len ako pending discovery, nie ako dokončené overenie; neobsahuje konkrétne pracovisko Sociálnej poisťovne v roku 2023.",
+  "baselineCoverage": [
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-velky-krtis-city-council-1-7/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-velky-krtis-city-council-1-7-socialna-poistovna-pobocka-2023",
+      "candidateId": "draft-national-banskobystricky-kraj-velky-krtis-city-council-1-7",
+      "category": "employment_business",
+      "sourceIds": [
+        "velky-krtis-social-insurance-audit-2023"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "velky-krtis-social-insurance-audit-2023",
+      "evidence": "Správa hlavného kontrolóra predložená dozornej rade 18. apríla 2023 uvádza na strane 9 Mgr. Ondreja Gömöryho, LL.M. ako riaditeľa pobočky Sociálnej poisťovne Veľký Krtíš. Údaj je v extrahovanom texte PDF; pokus nástroja web o screenshot skončil chybou."
+    }
+  ],
+  "identitySources": [
+    {
+      "candidateId": "draft-national-banskobystricky-kraj-velky-krtis-city-council-1-7",
+      "url": "https://www.dolneplachtince.sk/wp/wp-content/uploads/2022/10/zoznam-kandidatov-kraj.pdf#page=1",
+      "basis": "Mestská kandidátka 2026 uvádza Mgr. Ondreja Gömöryho, LL.M., MBA, 45 rokov; oficiálna krajská kandidátka 2022 má rovnaké meno, mesto, titul Mgr., vek 41 a profesiu riaditeľa poisťovne; správa inštitúcie 2023 spája meno a tituly Mgr./LL.M. s pobočkou vo Veľkom Krtíši."
+    }
+  ],
+  "limitations": [
+    "Údaj o riaditeľovi sa viaže na správu predloženú v apríli 2023; nepotvrdzuje súčasnú funkciu ani presný deň nástupu alebo skončenia.",
+    "PDF správy poisťovne bolo prečítané ako extrahovaný text; nástroj web pri pokuse o screenshot oznámil chybu, a preto vizuálna kontrola snímky nebola vykonaná."
+  ],
+  "withheld": [
+    {
+      "candidateId": "draft-national-banskobystricky-kraj-velky-krtis-peter-plavec",
+      "reason": "Nový možný fakt o poverení zástupcu primátora v období 2022–2026 nebol zahrnutý: doterajší public_office je found a prednosť majú pending sekcie.",
+      "url": "https://www.velky-krtis.sk/zastupca-primatora-0.html"
+    },
+    {
+      "candidateId": "draft-national-banskobystricky-kraj-velky-krtis-city-council-2-29",
+      "category": "employment_business",
+      "status": "pending",
+      "reason": "Nezávislé posúdenie nenašlo dostatočné potvrdenie totožnosti a dátumu indexovaného školského zoznamu; staršia dostupná kópia stránky meno neobsahuje. Zatiaľ sa nezverejňuje.",
+      "leads": [
+        "https://zspolnavk.edupage.org/teachers/",
+        "https://ives.minv.sk/rmno/detail/13542110123738424142"
+      ]
+    }
+  ],
+  "independentReview": {
+    "status": "confirmed_gomory_vajova_withheld",
+    "checkedAt": "2026-12-20",
+    "note": "Nezávislé posúdenie potvrdilo záznam o Gömörym; Vajová ostáva pending pre nedostatočné potvrdenie totožnosti a datovania školskej stránky."
+  }
+}
