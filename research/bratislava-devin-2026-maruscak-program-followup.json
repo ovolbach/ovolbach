@@ -16,7 +16,7 @@
         "devin-maruscak-city-newspaper-2025",
         "draft-bratislava-devin-mayor-2026"
       ],
-      "limits": "Kandidátska stránka neuvádza vek ani titul. Priame otvorenie stránky webovým nástrojom neuspelo; prečítaný bol indexovaný text."
+      "limits": "Indexovaný text kandidátskej stránky uvádza vek 62 rokov, nie titul; priame otvorenie stránky webovým nástrojom neuspelo."
     }
   ],
   "claims": [
@@ -50,5 +50,10 @@
   "withheld": [],
   "profiles": [
     "/bratislava-devin/2026/kandidat/pavol-maruscak/"
-  ]
+  ],
+  "independentReview": {
+    "status": "passed",
+    "checkedAt": "2026-12-20",
+    "note": "Nezávisle overený indexovaný volebný program; návrhy sú pripísané kandidátovi a výsledok sa netvrdí. Index obsahuje aj vek 62 rokov, ktorý zodpovedá kandidátke."
+  }
 }
