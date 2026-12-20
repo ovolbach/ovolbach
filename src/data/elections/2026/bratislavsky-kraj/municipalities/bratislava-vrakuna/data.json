@@ -1074,6 +1074,40 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-bsk-region-council-3-5-olo-2010-2011",
+      "candidateId": "draft-bsk-region-council-3-5",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "OLO"
+      },
+      "text": {
+        "sk": "Podľa životopisu na stránke mestskej časti pôsobil Martin Kuruc v rokoch 2010 až 2011 ako obchodný riaditeľ spoločnosti OLO, a.s."
+      },
+      "period": "2010–2011",
+      "sourceIds": [
+        "vrakuna-official-mayor-office-kuruc-2026"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-bsk-region-council-3-5-medissimo-2011-2014",
+      "candidateId": "draft-bsk-region-council-3-5",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Medissimo Bratislava"
+      },
+      "text": {
+        "sk": "Podľa životopisu na stránke mestskej časti pôsobil Martin Kuruc v rokoch 2011 až 2014 ako technický riaditeľ Medissimo Bratislava."
+      },
+      "period": "2011–2014",
+      "sourceIds": [
+        "vrakuna-official-mayor-office-kuruc-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1373,6 +1407,16 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-bsk-region-council-3-5-employment_business",
+      "candidateId": "draft-bsk-region-council-3-5",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "vrakuna-official-mayor-office-kuruc-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
