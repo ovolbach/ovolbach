@@ -1758,6 +1758,74 @@
         "revuca-council-resolutions-2022-company-boards"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-revuca-city-council-1-12-dorcak-financial-director-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-12",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Finančný riaditeľ"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Dušan Dorčák uvedený ako finančný riaditeľ."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "revuca-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-revuca-city-council-1-13-fabova-state-employee-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-13",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Štátna zamestnankyňa"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Martina Fabová uvedená ako štátna zamestnankyňa."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "revuca-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-revuca-city-council-1-20-herich-state-employee-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-20",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Štátny zamestnanec"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Matej Herich uvedený ako štátny zamestnanec."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "revuca-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-revuca-city-council-1-51-zgravcak-self-employed-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-51",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Živnostník"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Michal Žgravčák uvedený ako živnostník."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "revuca-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2101,6 +2169,46 @@
       "sourceIds": [
         "revuca-city-consolidated-report-2023-companies",
         "revuca-council-resolutions-2022-company-boards"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-revuca-city-council-1-12-employment-2018-list",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-12",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "revuca-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-revuca-city-council-1-13-employment-2018-list",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-13",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "revuca-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-revuca-city-council-1-20-employment-2018-list",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-20",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "revuca-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-revuca-city-council-1-51-employment-2018-list",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-51",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "revuca-council-candidates-2018-occupations"
       ]
     }
   ]

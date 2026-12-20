@@ -1,0 +1,78 @@
+{
+  "citySlug": "revuca",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestský zoznam kandidátov z 19. septembra 2018 uvádza mená, tituly, vek, povolania a volebné obvody. Pri porovnaní s mestským zoznamom 2026 sa zhodujú mená, mesto, volebný obvod 1 a vekový posun o 8 rokov: Dorčák 50/58, Fabová 31/39, Herich 28/36 a Žgravčák 39/47; pri príslušných osobách aj tituly Ing. PhD., Mgr. a Bc. Kontrolované boli žurnály, alternatívne ID v dátach a pôvodné pokrytie. Výsledky volieb sa nedopĺňajú. Oba mestské PDF boli načítané cez Apify web-fetch (HTTP 200) a overené v extrahovanom texte; originálne obrazy strán neboli pri tejto kontrole vizuálne overené.",
+  "baselineCoverage": [
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-revuca-city-council-1-12/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-revuca-city-council-1-13/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-revuca-city-council-1-20/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-revuca-city-council-1-51/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-revuca-city-council-1-12-dorcak-financial-director-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-12",
+      "category": "employment_business",
+      "sourceIds": [
+        "revuca-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-revuca-city-council-1-13-fabova-state-employee-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-13",
+      "category": "employment_business",
+      "sourceIds": [
+        "revuca-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-revuca-city-council-1-20-herich-state-employee-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-20",
+      "category": "employment_business",
+      "sourceIds": [
+        "revuca-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-revuca-city-council-1-51-zgravcak-self-employed-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-51",
+      "category": "employment_business",
+      "sourceIds": [
+        "revuca-council-candidates-2018-occupations"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "revuca-council-candidates-2018-occupations",
+      "evidence": "Mestský zoznam 2018, strany 1–2: Dorčák – finančný riaditeľ; Fabová – štátna zamestnankyňa; Herich – štátny zamestnanec; Žgravčák – živnostník. Extrahovaný text obsahuje pri poslednom slove chybu rozpoznania „živnostmic“; prepis Dnes24 uvádza „živnostník“."
+    }
+  ],
+  "identitySources": [
+    "https://www.revuca.sk/download_file_f.php?id=2464246",
+    "https://bystrica.dnes24.sk/okres/revuca/velky-prehlad-pre-revucanov-toto-su-mena-ludi-ktori-kandiduju-na-poslancov-310212"
+  ],
+  "limitations": [
+    "Povolania sú prevzaté z kandidátneho zoznamu z roku 2018; zdroj nepreukazuje presný začiatok, ukončenie ani ich nepretržité alebo súčasné vykonávanie.",
+    "Zoznam neuvádza zamestnávateľov, pracoviská ani predmet živnosti; tieto údaje sa netvrdia.",
+    "PDF boli čítané v automaticky extrahovanom texte, vizuálna kontrola sa neuskutočnila. Pri Žgravčákovi sa chybný prepis slova „živnostmic“ koriguje podľa prepisu Dnes24; nejde o nezávislý primárny zdroj."
+  ],
+  "withheld": []
+}
