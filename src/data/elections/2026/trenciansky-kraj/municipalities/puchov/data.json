@@ -2419,6 +2419,91 @@
       ],
       "checkedAt": "2026-12-20",
       "period": "2023-01-19"
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-1-3-kovarova-orderly-2022",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-1-3",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Sanitárka"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Milada Kovářová uvedená ako sanitárka."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "puchov-council-registration-2022-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-2-5-kmosena-manager-2022",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-2-5",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Manažér"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Ľuboš Kmošena uvedený ako manažér."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "puchov-council-registration-2022-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-2-8-taraba-director-2022",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-2-8",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Konateľ"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Stanislav Taraba uvedený ako konateľ."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "puchov-council-registration-2022-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-4-2-bercik-purchaser-2022",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-4-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Nákupca"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Roman Berčík uvedený ako nákupca."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "puchov-council-registration-2022-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-4-10-mateicka-technical-economic-2022",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-4-10",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Technicko-hospodársky pracovník"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Róbert Mateička uvedený ako technicko-hospodársky pracovník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "puchov-council-registration-2022-occupations"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2866,6 +2951,56 @@
       "checkedAt": "2026-12-20",
       "sourceIds": [
         "puchov-kultura-commercial-bulletin-2023"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-puchov-city-council-1-3-employment-2022-list",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-1-3",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "puchov-council-registration-2022-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-puchov-city-council-2-5-employment-2022-list",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-2-5",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "puchov-council-registration-2022-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-puchov-city-council-2-8-employment-2022-list",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-2-8",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "puchov-council-registration-2022-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-puchov-city-council-4-2-employment-2022-list",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-4-2",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "puchov-council-registration-2022-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-puchov-city-council-4-10-employment-2022-list",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-4-10",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "puchov-council-registration-2022-occupations"
       ]
     }
   ]

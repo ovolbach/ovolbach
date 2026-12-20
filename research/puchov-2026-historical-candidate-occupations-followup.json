@@ -1,0 +1,93 @@
+{
+  "citySlug": "puchov",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestský zoznam kandidátov z 12. septembra 2022 uvádza mená, tituly, vek, povolania a volebné obvody. Porovnanie s mestským zoznamom z roku 2026 podporuje totožnosť zhodou mena, mesta a vekovým posunom o štyri roky: Kovářová 45/49, Kmošena 49/53, Taraba 39/43, Berčík 46/50 a Mateička 25/29. Pri Tarabovi a Berčíkovi je v oboch zoznamoch titul Ing. Volebné obvody 2022/2026 sú 1/1, 2/2, 2/2, 6/4 a 5/4. Skontrolované sú aj alternatívne ID, žurnály a pôvodné pokrytie; predtým overené volebné výsledky a mandáty sa neopakujú. PDF 2022 bolo prečítané v extrahovanom texte webového nástroja; zoznam 2026 v indexovanom texte mesta, priame otvorenie stránky zlyhalo.",
+  "baselineCoverage": [
+    {
+      "key": "trenciansky-kraj/draft-national-trenciansky-kraj-puchov-city-council-1-3/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "trenciansky-kraj/draft-national-trenciansky-kraj-puchov-city-council-2-5/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "trenciansky-kraj/draft-national-trenciansky-kraj-puchov-city-council-2-8/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "trenciansky-kraj/draft-national-trenciansky-kraj-puchov-city-council-4-2/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "trenciansky-kraj/draft-national-trenciansky-kraj-puchov-city-council-4-10/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-1-3-kovarova-orderly-2022",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-1-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "puchov-council-registration-2022-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-2-5-kmosena-manager-2022",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-2-5",
+      "category": "employment_business",
+      "sourceIds": [
+        "puchov-council-registration-2022-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-2-8-taraba-director-2022",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-2-8",
+      "category": "employment_business",
+      "sourceIds": [
+        "puchov-council-registration-2022-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-4-2-bercik-purchaser-2022",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-4-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "puchov-council-registration-2022-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-city-council-4-10-mateicka-technical-economic-2022",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-city-council-4-10",
+      "category": "employment_business",
+      "sourceIds": [
+        "puchov-council-registration-2022-occupations"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "puchov-council-registration-2022-occupations",
+      "evidence": "Mestský zoznam kandidátov 2022: Kovářová – sanitárka; Kmošena – manažér; Taraba – konateľ; Berčík – nákupca; Mateička – technicko-hospodársky pracovník."
+    }
+  ],
+  "identitySources": [
+    "https://www.puchov.sk/spojene-volby-2026-v-puchove--kompletny-sprievodca-pre-volicov-oznam/mid/399570/ma0/166004/.html",
+    "https://www.puchov.sk/zoznam-kandidatov-na-primatora-mesta-a-na-poslancov-mestskeho-zastupitelstva-mesta-puchov-oznam/mid/399570/ma0/166004/.html"
+  ],
+  "limitations": [
+    "Povolania sú prevzaté z kandidátneho zoznamu z roku 2022; zdroj nepreukazuje presný začiatok, ukončenie ani ich nepretržité alebo súčasné vykonávanie.",
+    "Zoznam neuvádza názov zamestnávateľov ani pracovísk; tieto údaje sa netvrdia.",
+    "Berčík a Mateička kandidovali v iných číslach volebných obvodov v roku 2022 a 2026; totožnosť podporujú mená, mesto, vek a u Berčíka aj titul Ing.",
+    "PDF 2022 nebolo vizuálne kontrolované; priamy prístup k mestskej stránke 2026 zlyhal a jej text bol overený v indexovaných výsledkoch vyhľadávania."
+  ],
+  "withheld": [
+    "Marián Mišún v tejto dávke nie je zaradený: v dátach má komunálne a krajské ID a prípad si vyžaduje samostatné posúdenie oboch profilov."
+  ]
+}
