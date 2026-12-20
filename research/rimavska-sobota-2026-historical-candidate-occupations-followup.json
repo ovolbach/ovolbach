@@ -1,0 +1,89 @@
+{
+  "citySlug": "rimavska-sobota",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestský zoznam kandidátov z roku 2018 uvádza mená, tituly, vek, povolania a volebné obvody. Porovnanie s už schválenou kandidátkou 2026 podporuje totožnosť zhodou mien, obce a volebného obvodu aj vekovým posunom o 8 rokov: Demeter 36/44, Matzenauer 41/49, Sebők 43/51, Főző 41/49 a Juhászová 57/65. Tituly Ing., PaedDr. a Mgr. sú pri príslušných osobách zhodné v oboch zoznamoch. Kontrolované boli žurnály, alternatívne ID v dátach a pôvodné pokrytie. 2026 zoznam bol prevzatý zo schválených údajov; jeho pôvodný mestský odkaz sa pri tejto kontrole nepodarilo priamo otvoriť. Výsledky volieb sa nedopĺňajú.",
+  "baselineCoverage": [
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-rimavska-sobota-city-council-1-3/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-rimavska-sobota-city-council-1-8/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-rimavska-sobota-city-council-1-10/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-rimavska-sobota-city-council-2-6/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-rimavska-sobota-city-council-2-7/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-1-3-demeter-commercial-director-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-1-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "rimavska-sobota-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-1-8-matzenauer-it-manager-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-1-8",
+      "category": "employment_business",
+      "sourceIds": [
+        "rimavska-sobota-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-1-10-sebok-deputy-director-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-1-10",
+      "category": "employment_business",
+      "sourceIds": [
+        "rimavska-sobota-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-2-6-fozo-secondary-school-professor-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-2-6",
+      "category": "employment_business",
+      "sourceIds": [
+        "rimavska-sobota-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-2-7-juhaszova-secondary-school-teacher-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-2-7",
+      "category": "employment_business",
+      "sourceIds": [
+        "rimavska-sobota-council-candidates-2018-occupations"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "rimavska-sobota-council-candidates-2018-occupations",
+      "evidence": "Mestský zoznam 21. 9. 2018, strana 1: Demeter – obchodný riaditeľ RISO-R s.r.o.; Matzenauer – IT manažér; Sebők – zástupca riaditeľa; Főző – stredoškolský profesor; Juhászová – stredoškolská učiteľka."
+    }
+  ],
+  "identitySources": [
+    "https://www.rimavskasobota.sk/download_file_f.php?id=2465132"
+  ],
+  "limitations": [
+    "Povolania sú prevzaté z kandidátneho zoznamu z roku 2018; zdroj nepreukazuje presný začiatok, ukončenie ani ich nepretržité alebo súčasné vykonávanie.",
+    "Pri Sebőkovi zoznam neuvádza názov organizácie, kde pôsobil ako zástupca riaditeľa; tento údaj sa netvrdí.",
+    "Pôvodný mestský odkaz na kandidátku 2026 pri tejto kontrole nebol dostupný; porovnanie s rokom 2026 vychádza z už schválených údajov projektu."
+  ],
+  "withheld": []
+}
