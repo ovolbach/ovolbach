@@ -2617,6 +2617,40 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-national-kosicky-kraj-michalovce-city-council-1-2-technical-university-assistant-2009-2010",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-city-council-1-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Práca na vysokej škole"
+      },
+      "text": {
+        "sk": "Podľa profesijných údajov zverejnených vysokou školou pôsobila v rokoch 2009 až 2010 ako odborná asistentka na Technickej univerzite vo Zvolene."
+      },
+      "period": "2009–2010",
+      "sourceIds": [
+        "michalovce-barkasi-university-career"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-michalovce-city-council-1-2-secondary-school-biology-2016-2017",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-city-council-1-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Pôsobenie v školstve"
+      },
+      "text": {
+        "sk": "Podľa profesijných údajov zverejnených vysokou školou učila v rokoch 2016 až 2017 biológiu na elokovanom pracovisku Strednej odbornej školy Kežmarok v Malčiciach."
+      },
+      "period": "2016–2017",
+      "sourceIds": [
+        "michalovce-barkasi-university-career"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2821,6 +2855,16 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-michalovce-city-council-1-2-employment_business",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-city-council-1-2",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "michalovce-barkasi-university-career"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

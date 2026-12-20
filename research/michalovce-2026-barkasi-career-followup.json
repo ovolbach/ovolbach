@@ -1,0 +1,49 @@
+{
+  "citySlug": "michalovce",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Primárny profesijný dokument zverejnený vysokou školou a aktuálna organizačná stránka vysokej školy. Totožnosť spája meno Daniela Barkasi, tituly RNDr., Mgr. a PhD., vysokoškolská pedagogika, Michalovce a rok narodenia 1982 zodpovedajúci 44 rokom v kandidatúre 2026. Univerzita uvádza aj neskorší titul docent, ktorý je v zozname kandidátov.",
+  "baselineCoverage": [
+    {
+      "key": "kosicky-kraj/draft-national-kosicky-kraj-michalovce-city-council-1-2/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-kosicky-kraj-michalovce-city-council-1-2-technical-university-assistant-2009-2010",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-city-council-1-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "michalovce-barkasi-university-career"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-michalovce-city-council-1-2-secondary-school-biology-2016-2017",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-city-council-1-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "michalovce-barkasi-university-career"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "michalovce-barkasi-university-career",
+      "evidence": "Strana 1: odborná asistentka Technickej univerzity vo Zvolene 2009–2010 a učiteľka biológie SOŠ Kežmarok, elokované pracovisko Malčice, 2016–2017. Dokument uvádza rok narodenia 1982 a Michalovce."
+    }
+  ],
+  "identitySources": [
+    "https://www.vssvalzbety.sk/ibmdt/organizacna-struktura/",
+    "https://www.michalovce.sk/sk/clanok/zoznam-poslancov"
+  ],
+  "limitations": [
+    "Obdobia sú v profesijnom dokumente uvedené len v rokoch; presné dni a údaje o súčasnej funkcii neodvodzujeme.",
+    "Pri profesijných údajoch ide o údaje osoby zverejnené školou, preto sú takto pripísané."
+  ],
+  "withheld": []
+}
