@@ -1,0 +1,112 @@
+{
+  "citySlug": "stropkov",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Úradné mestské kandidátne zoznamy 2022 a 2026 uvádzajú mená, tituly, vek a povolanie. Zhoduje sa mesto, meno, titul a vekový posun o štyri roky: Cinová Mgr. 47/51, Hubáč Mgr. 41/45, Jakubčo Bc. 42/46, Kurucová Ing. 56/60, Majiroš 33/37, Mihok Mgr. 61/65 a Zajtko Ing. 55/59. V roku 2022 bolo desať mestských obvodov, v roku 2026 iba jeden; obvod sa preto neporovnáva. Jakubčo má spoločné mestské a krajské ID. Pôvodný baseline, aktuálne mestské aj krajské profily a žurnály boli skontrolované; volebné výsledky ani verejné funkcie sa nepridávajú. PDF 2022 bolo prečítané v indexovanom texte webového nástroja; PDF 2026 cez Apify web-fetch (HTTP 200), extrahovaný text.",
+  "baselineCoverage": [
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-stropkov-city-council-1-4/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-stropkov-city-council-1-11/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-stropkov-emil-jakubco/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-stropkov-city-council-1-24/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-stropkov-city-council-1-28/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-stropkov-city-council-1-31/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-stropkov-city-council-1-53/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-stropkov-city-council-1-4-cinova-trade-office-2022",
+      "candidateId": "draft-national-presovsky-kraj-stropkov-city-council-1-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "stropkov-council-registration-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stropkov-city-council-1-11-hubac-social-coordinator-2022",
+      "candidateId": "draft-national-presovsky-kraj-stropkov-city-council-1-11",
+      "category": "employment_business",
+      "sourceIds": [
+        "stropkov-council-registration-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stropkov-emil-jakubco-jakubco-hospital-attendant-2022",
+      "candidateId": "draft-national-presovsky-kraj-stropkov-emil-jakubco",
+      "category": "employment_business",
+      "sourceIds": [
+        "stropkov-council-registration-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stropkov-city-council-1-24-kurucova-office-head-2022",
+      "candidateId": "draft-national-presovsky-kraj-stropkov-city-council-1-24",
+      "category": "employment_business",
+      "sourceIds": [
+        "stropkov-council-registration-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stropkov-city-council-1-28-majiros-restaurant-manager-2022",
+      "candidateId": "draft-national-presovsky-kraj-stropkov-city-council-1-28",
+      "category": "employment_business",
+      "sourceIds": [
+        "stropkov-council-registration-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stropkov-city-council-1-31-mihok-primary-teacher-2022",
+      "candidateId": "draft-national-presovsky-kraj-stropkov-city-council-1-31",
+      "category": "employment_business",
+      "sourceIds": [
+        "stropkov-council-registration-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stropkov-city-council-1-53-zajtko-road-transport-head-2022",
+      "candidateId": "draft-national-presovsky-kraj-stropkov-city-council-1-53",
+      "category": "employment_business",
+      "sourceIds": [
+        "stropkov-council-registration-2022"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "stropkov-council-registration-2022",
+      "evidence": "Úradný mestský zoznam 2022: Cinová – vedúca odboru živnostenského podnikania okresného úradu; Hubáč – koordinátor sociálnej práce; Jakubčo – sanitár; Kurucová – vedúca organizačného odboru Okresného úradu Stropkov; Majiroš – prevádzkar reštaurácie; Mihok – učiteľ ZŠ; Zajtko – vedúci odboru cestnej dopravy a pozemných komunikácií okresného úradu."
+    }
+  ],
+  "identitySources": [
+    "https://www.stropkov.sk/download_file_f.php?id=2462423"
+  ],
+  "limitations": [
+    "Povolania sú stavom uvádzaným pri registrácii v roku 2022; zdroj neurčuje dátum nástupu ani konca a nepotvrdzuje súčasnú činnosť.",
+    "Priame snímky strán PDF neboli pre túto kontrolu vizuálne čítané.",
+    "Zhoda mena, veku, mesta a prípadného titulu podporuje totožnosť, nie je jedinečným identifikátorom."
+  ]
+}
