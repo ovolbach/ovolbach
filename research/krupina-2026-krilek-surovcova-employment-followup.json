@@ -1,0 +1,61 @@
+{
+  "citySlug": "krupina",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Krilek: oficiálny web Technickej univerzity uvádza vedúceho katedry s rovnakým menom a všetkými titulmi; kandidatúru, vek 37 rokov a pôsobenie na tej istej univerzite spája jeho volebný profil z roku 2018, oficiálny kandidátsky zoznam 2018 i zoznam 2026 potvrdzujú vek 37 a 45 rokov. ÚPV SR v roku 2025 pri autorovi s rovnakými titulmi uvádza Krupinu a TU vo Zvolene. Surovcová: mestská stránka poslancov a výskumná správa o centre v Krupine uvádzajú rovnaké meno, titul a kontaktný e-mail; v schválenom zozname kandidátov 2026 je Mgr. Anna Surovcová sociálna pracovníčka.",
+  "baselineCoverage": [
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-krupina-city-council-1-10/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-krupina-city-council-1-20/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-10-krilek-university-department",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-10",
+      "category": "employment_business",
+      "sourceIds": [
+        "krupina-krilek-tuzvo-kelt"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-20-surovcova-director-social-centre-2012",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-20",
+      "category": "employment_business",
+      "sourceIds": [
+        "krupina-surovcova-ivpr-monitoring-2012"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "krupina-krilek-tuzvo-kelt",
+      "evidence": "Kontaktná sekcia uvádza prof. Ing. Jozefa Krileka PhD. ako vedúceho Katedry environmentálnej a lesníckej techniky Fakulty techniky Technickej univerzity vo Zvolene."
+    },
+    {
+      "id": "krupina-surovcova-ivpr-monitoring-2012",
+      "evidence": "Správa vypracovaná pre MPSVR SR v decembri 2012, strana 40: Centrum sociálnych služieb Krupina; Mgr. Anna Surovcová je uvedená ako štatutárka a riaditeľka, ktorá vyplnila dotazník."
+    }
+  ],
+  "identitySources": [
+    "https://krupina.sk/data/web_files/2026/9/15755.pdf",
+    "https://krupina.sk/web_files/2018/11/4642.pdf#page=5",
+    "https://www.scribd.com/document/390886857/Otvorenej%C5%A1ia-Krupina-Program-pre-lep%C5%A1iu-Krupinu",
+    "https://www.indprop.gov.sk/swift_data/source/pdf/vestnik_upv_sr/2025/202513_v.pdf#page=12",
+    "https://krupina.sk/poslanci-mestskeho-zastupitelstva"
+  ],
+  "limitations": [
+    "Web katedry neuvádza dátum začiatku ani ukončenia funkcie; zaznamenaný je stav stránky pri overení, nie nepretržité obdobie.",
+    "Výskumná správa z roku 2012 nedokazuje trvanie ani súčasné vykonávanie funkcie Surovcovej. Vek v nej nie je uvedený; identitu podporuje kontaktný údaj z oficiálnej stránky mesta.",
+    "Kandidátsky profil Krileka z roku 2018 bol dostupný ako indexovaný text na Scribd; ÚPV SR a mestské dokumenty poskytujú ďalšie identifikačné väzby."
+  ],
+  "withheld": []
+}

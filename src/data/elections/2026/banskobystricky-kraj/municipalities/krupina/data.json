@@ -2088,6 +2088,39 @@
         "office": "regional_council",
         "outcome": "substitute"
       }
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-10-krilek-university-department",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-10",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vedúci katedry"
+      },
+      "text": {
+        "sk": "Web Katedry environmentálnej a lesníckej techniky Fakulty techniky Technickej univerzity vo Zvolene uvádza Jozefa Krileka ako vedúceho katedry."
+      },
+      "sourceIds": [
+        "krupina-krilek-tuzvo-kelt"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-krupina-city-council-1-20-surovcova-director-social-centre-2012",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-20",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Riaditeľka centra sociálnych služieb"
+      },
+      "text": {
+        "sk": "Výskumná správa Inštitútu pre výskum práce a rodiny z roku 2012 uvádza Annu Surovcovú ako riaditeľku Centra sociálnych služieb v Krupine."
+      },
+      "sourceIds": [
+        "krupina-surovcova-ivpr-monitoring-2012"
+      ],
+      "checkedAt": "2026-12-20",
+      "period": "2012"
     }
   ],
   "researchCoverage": [
@@ -2505,6 +2538,26 @@
         "krupina-substitute-councillors-2014"
       ],
       "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-krupina-city-council-1-10-employment-krupina-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-10",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "krupina-krilek-tuzvo-kelt"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-krupina-city-council-1-20-employment-krupina-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-krupina-city-council-1-20",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "krupina-surovcova-ivpr-monitoring-2012"
+      ]
     }
   ]
 }
