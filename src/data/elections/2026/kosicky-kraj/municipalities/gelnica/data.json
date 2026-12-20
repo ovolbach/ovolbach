@@ -1498,6 +1498,74 @@
         "gelnica-council-minutes-2018-december"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-city-council-2-3-schwartz-marketing-2022",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-2-3",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Marketingový pracovník"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Kamil Schwartz uvedený ako marketingový pracovník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "gelnica-history-2022-municipal-registration"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-city-council-4-2-hadkova-teacher-2022",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-4-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Učiteľka"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Andrea Hádková uvedená ako učiteľka."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "gelnica-history-2022-municipal-registration"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-city-council-5-3-klein-systems-consultant-2022",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-5-3",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Konzultant informačných systémov"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Ondrej Klein uvedený ako konzultant informačných systémov."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "gelnica-history-2022-municipal-registration"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-city-council-5-5-kuraj-housing-management-director-2022",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-5-5",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Riaditeľ správy domov"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Radoslav Kuraj uvedený ako riaditeľ správy domov."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "gelnica-history-2022-municipal-registration"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1816,6 +1884,46 @@
         "gelnica-council-minutes-2018-december"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-gelnica-city-council-2-3-employment-2022-list",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-2-3",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "gelnica-history-2022-municipal-registration"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-gelnica-city-council-4-2-employment-2022-list",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-4-2",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "gelnica-history-2022-municipal-registration"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-gelnica-city-council-5-3-employment-2022-list",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-5-3",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "gelnica-history-2022-municipal-registration"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-gelnica-city-council-5-5-employment-2022-list",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-5-5",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "gelnica-history-2022-municipal-registration"
+      ]
     }
   ]
 }
