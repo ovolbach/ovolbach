@@ -1,0 +1,64 @@
+{
+  "citySlug": "cadca",
+  "regionSlug": "zilinsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Overený pôvodný baseline coverage a staršie lokálne a celoštátne research žurnály; vybraná sekcia employment_business bola pending. Predchádzajúce záznamy sa týkali volebného záznamu a poslaneckého sľubu, nie konkrétneho úradu práce.",
+  "baselineCoverage": [
+    {
+      "key": "zilinsky-kraj/draft-national-zilinsky-kraj-cadca-city-council-4-24/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-zilinsky-kraj-cadca-city-council-4-24-cadca-labour-office-2024",
+      "candidateId": "draft-national-zilinsky-kraj-cadca-city-council-4-24",
+      "category": "employment_business",
+      "sourceIds": [
+        "cadca-simekova-turzovka-labour-office-2024"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "cadca-simekova-turzovka-labour-office-2024",
+      "evidence": "Príspevok Mesta Turzovka vložený 1. augusta 2024 o podujatí služby Dúha uvádza Ing. Pavlu Šimekovú, MBA, LL.M. ako riaditeľku ÚPSVaR Čadca a obsahuje aj jej vlastné vyjadrenie."
+    }
+  ],
+  "identitySources": [
+    {
+      "candidateId": "draft-national-zilinsky-kraj-cadca-city-council-4-24",
+      "url": "https://www.upsvr.gov.sk/ca/kontakty.html?page_id=530774",
+      "basis": "Mestská kandidátka 2026 uvádza Ing. Pavlu Šimekovú, MBA, LL.M., riaditeľku úradu práce v Čadci. Primárny mestský článok a kontaktná stránka tohto úradu majú rovnaké meno, všetky tri tituly, presnú jedinečnú riadiacu funkciu a mesto. Kandidátkina príslušnosť k úradu sa nevyvodzuje len z mena."
+    }
+  ],
+  "limitations": [
+    "Údaj o riaditeľke sa viaže na mestský článok z roku 2024; sám nepotvrdzuje nepretržité zastávanie funkcie ani súčasné zamestnanie.",
+    "Kontaktná stránka úradu je dostupná ako staršia kópia a dátum jej obsahu sa neurčuje podľa dátumu kontroly."
+  ],
+  "withheld": [
+    {
+      "candidateId": "draft-national-zilinsky-kraj-cadca-city-council-3-11",
+      "category": "employment_business",
+      "status": "pending",
+      "reason": "Akademický profil Martina Solika na Ostravskej univerzite a zhodné tituly nepostačujú na bezpečné prepojenie s konkrétnym kandidátom. Profesijná položka sa zatiaľ nezverejňuje.",
+      "leads": [
+        "https://prf.osu.cz/ksg/martin-solik/65540/",
+        "https://sk.linkedin.com/in/martin-solik-phd-mpa-799806191",
+        "https://www.mestocadca.sk/novinky/2026/po-30-rokoch-vstupuje-partnerstvo-cadce-a-torune-do-novej-etapy.html"
+      ],
+      "note": "V súvislosti s návštevou Torune sa v zdrojoch vyskytujú zápisy Solik a Solík; zhoda sama osebe nedokazuje totožnosť."
+    }
+  ],
+  "independentReview": {
+    "status": "pending",
+    "note": "Čaká na nezávislé overenie zdrojov a totožnosti. Solik zostáva pending."
+  },
+  "profiles": [
+    "/cadca/2026/kandidat/pavla-simekova/"
+  ]
+}

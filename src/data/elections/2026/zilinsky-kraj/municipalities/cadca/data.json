@@ -2225,6 +2225,23 @@
       "sourceIds": [
         "cadca-bobek-neurology-hospital-index"
       ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-cadca-city-council-4-24-cadca-labour-office-2024",
+      "candidateId": "draft-national-zilinsky-kraj-cadca-city-council-4-24",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Riaditeľka úradu práce"
+      },
+      "text": {
+        "sk": "Podľa mesta Turzovka bola v roku 2024 riaditeľkou Úradu práce, sociálnych vecí a rodiny Čadca."
+      },
+      "period": "2024",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "cadca-simekova-turzovka-labour-office-2024"
+      ]
     }
   ],
   "researchCoverage": [
@@ -2715,6 +2732,16 @@
         "cadca-bobek-neurology-hospital-index"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-cadca-city-council-4-24-employment_business",
+      "candidateId": "draft-national-zilinsky-kraj-cadca-city-council-4-24",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "cadca-simekova-turzovka-labour-office-2024"
+      ]
     }
   ]
 }
