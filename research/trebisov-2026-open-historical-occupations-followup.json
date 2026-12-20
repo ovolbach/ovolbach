@@ -1,0 +1,131 @@
+{
+  "citySlug": "trebisov",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Samostatná kontrola výhradne pôvodne otvorených sekcií, spoločnej mestskej registrácie 2018, totožnosti a všetkých alternatívnych ID a starších výskumných žurnálov. Predtým overené volebné výsledky sa nespracúvali.",
+  "baselineCoverage": {
+    "kosicky-kraj/draft-national-kosicky-kraj-trebisov-city-council-1-10/employment_business": "pending",
+    "kosicky-kraj/draft-national-kosicky-kraj-trebisov-city-council-1-23/employment_business": "pending",
+    "kosicky-kraj/draft-national-kosicky-kraj-trebisov-city-council-1-29/employment_business": "pending",
+    "kosicky-kraj/draft-national-kosicky-kraj-trebisov-city-council-1-33/employment_business": "pending",
+    "kosicky-kraj/draft-ksk-region-council-11-36/employment_business": "pending",
+    "kosicky-kraj/draft-national-kosicky-kraj-trebisov-city-council-2-5/employment_business": "pending",
+    "kosicky-kraj/draft-ksk-region-council-11-6/employment_business": "pending",
+    "kosicky-kraj/draft-national-kosicky-kraj-trebisov-city-council-2-45/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-1-10-registered-occupation-2018",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-1-10",
+      "category": "employment_business",
+      "sourceIds": [
+        "trebisov-2018-council-registration-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-1-23-registered-occupation-2018",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-1-23",
+      "category": "employment_business",
+      "sourceIds": [
+        "trebisov-2018-council-registration-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-1-29-registered-occupation-2018",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-1-29",
+      "category": "employment_business",
+      "sourceIds": [
+        "trebisov-2018-council-registration-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-1-33-registered-occupation-2018",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-1-33",
+      "category": "employment_business",
+      "sourceIds": [
+        "trebisov-2018-council-registration-occupations"
+      ]
+    },
+    {
+      "id": "draft-ksk-region-council-11-36-registered-occupation-2018",
+      "candidateId": "draft-ksk-region-council-11-36",
+      "category": "employment_business",
+      "sourceIds": [
+        "trebisov-2018-council-registration-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-2-5-registered-occupation-2018",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-2-5",
+      "category": "employment_business",
+      "sourceIds": [
+        "trebisov-2018-council-registration-occupations"
+      ]
+    },
+    {
+      "id": "draft-ksk-region-council-11-6-registered-occupation-2018",
+      "candidateId": "draft-ksk-region-council-11-6",
+      "category": "employment_business",
+      "sourceIds": [
+        "trebisov-2018-council-registration-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-2-45-registered-occupation-2018",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-2-45",
+      "category": "employment_business",
+      "sourceIds": [
+        "trebisov-2018-council-registration-occupations"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "trebisov-2018-council-registration-occupations",
+      "evidence": "Zoznam mestských kandidátov z 21. septembra 2018 uvádza Jozefa Gedeona ako štátneho zamestnanca, Jána Kučeru ako prevádzkového montéra, Romana Ostrožoviča ako IT špecialistu, Jindřicha Sosnu ako zástupcu náčelníka MsP, Martina Dzielavského ako podnikateľa a Františka Tomka ako inštruktora autoškoly."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/100_nr_sr/nr20_3kandidati/NR23_22.pdf#page=1",
+      "evidence": "Ministerská kandidátka 2023 uvádza Mgr. Jána Kučeru, 52 rokov, revízneho technika z Trebišova; v roku 2018 je Mgr., 47 rokov, prevádzkový montér a v roku 2026 Mgr., 55 rokov, technik."
+    },
+    {
+      "url": "https://www.trebisov.sk/fotogaleria/21201",
+      "evidence": "Mestský článok z marca 2018 uvádza Jindřicha Sosnu ako zástupcu náčelníka mestskej polície v Trebišove, v zhode so zoznamom z roku 2018."
+    },
+    {
+      "url": "https://www.hnonline.sk/volby2026/volby-do-vuc-2026/96307649-vuc-volby-2026-kosicky-kraj-zoznam-kandidatov-zupan-a-poslanci",
+      "evidence": "Krajský prepis 2026 spája Jindřicha Sosnu, 48 rokov, konateľa, Hlas, a Martina Dzielavského, 45 rokov, manažéra, Sme rodina, s Trebišovom. Mestské karty uvádzajú zhodné mená, tituly, veky, profesie a nominácie."
+    },
+    {
+      "url": "https://web.vucke.sk/files/dokumenty/zastupitelstvo/volby-2017/vo-c-11-zoznam-zaregistrovanych-kandidatov-z-ksk.pdf#page=4",
+      "evidence": "Krajská registrácia 2017: František Tomko, 55 rokov, inštruktor autoškoly, Trebišov; mestská registrácia 2018 uvádza 56 rokov a rovnaké povolanie, karta 2026 64 rokov a dôchodcu."
+    },
+    {
+      "url": "https://www.trebisov.sk/articles/file/15071#page=1",
+      "evidence": "Druhý mestský dokument rovnako uvádza údaje o kandidátoch 2018, vrátane veku 51 rokov pri Gedeonovi a 46 pri Ostrožovičovi; karty 2026 uvádzajú 59 a 54 rokov, zhodné mená, tituly a Trebišov."
+    }
+  ],
+  "limitations": [
+    "Povolania sú doslovne alebo rozvinutím skratky MsP pripísané mestskej registrácii 2018; aktuálne trvanie ani konkrétny zamestnávateľ v ostatných prípadoch sa netvrdia.",
+    "Sosna má v roku 2018 titul Bc., v oboch kartách 2026 Mgr.; zhodujú sa meno, vekový posun o osem rokov, mesto a obvod. Krajský a mestský profil Sosnu aj Dzielavského zodpovedá menom, titulom, vekom, mestom, profesiou a nomináciou.",
+    "Povolania kandidátov sa medzi rokmi môžu meniť; tento záznam nevytvára predpoklad o neprerušenom výkone.",
+    "Mestské PDF bolo čítané v indexovanom texte; nástroj nepovolil zobrazenie snímok."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/trebisov/2026/kandidat/jozef-gedeon/",
+    "/trebisov/2026/kandidat/jan-kucera/",
+    "/trebisov/2026/kandidat/roman-ostrozovic/",
+    "/trebisov/2026/kandidat/jindrich-sosna-2/",
+    "/trebisov/2026/kandidat/jindrich-sosna-1/",
+    "/trebisov/2026/kandidat/martin-dzielavsky-2/",
+    "/trebisov/2026/kandidat/martin-dzielavsky-1/",
+    "/trebisov/2026/kandidat/frantisek-tomko/"
+  ]
+}
