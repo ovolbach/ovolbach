@@ -25768,5 +25768,86 @@
       ],
       "checkedAt": "2026-12-13"
     }
+  ],
+  "campaignFinance": [
+    {
+      "id": "finance-draft-national-presovsky-kraj-kezmarok-marek-hovanak",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-marek-hovanak",
+      "electionDate": "2026-10-24",
+      "checkedAt": "2026-12-12",
+      "sourceIds": [
+        "finance-national-regional-councillors-2026",
+        "draft-psk-region-3-roster-2026",
+        "finance-national-mayors-2026",
+        "kezmarok-mayor-candidates-2026",
+        "finance-national-councillors-2026",
+        "kezmarok-council-3-candidates-2026",
+        "finance-national-chairs-2026"
+      ],
+      "legalSourceIds": [
+        "campaign-law-181-2014",
+        "campaign-faq-candidates-2026",
+        "campaign-faq-candidate-reports-2026",
+        "campaign-faq-parties-2026"
+      ],
+      "ownExpenses": "unknown",
+      "expenseSourceIds": [],
+      "campaignOperator": "unknown",
+      "operatorSourceIds": [],
+      "otherCandidacies": "not_exhaustive",
+      "candidacySearchNote": "V štyroch zoznamoch Ministerstva vnútra SR sme pod overeným menom potvrdili kandidatúru na primátora mesta Kežmarok, do mestského zastupiteľstva a do krajského zastupiteľstva. Ďalšie kandidatúry mimo overeného rozsahu zostávajú nepotvrdené.",
+      "headCandidacies": [
+        {
+          "office": "mayor",
+          "locality": "Kežmarok",
+          "independent": true,
+          "sourceIds": [
+            "finance-national-mayors-2026",
+            "kezmarok-mayor-candidates-2026"
+          ],
+          "populationUnknownReason": "Počet obyvateľov pre voľby nebol v tomto overení doložený."
+        }
+      ],
+      "partyIds": [],
+      "account": {
+        "status": "verified",
+        "iban": "SK4309000000005245899782",
+        "url": "https://www.transparentneucty.sk/#/ucet/SK4309000000005245899782",
+        "sourceIds": [
+          "kezmarok-hovanak-campaign-account-2026",
+          "campaign-accounts-candidates-2026"
+        ],
+        "verificationMethod": "candidate_site",
+        "identity": [
+          {
+            "attribute": "municipality",
+            "value": "Kežmarok",
+            "sourceIds": [
+              "kezmarok-hovanak-campaign-account-2026",
+              "finance-national-mayors-2026",
+              "kezmarok-mayor-candidates-2026"
+            ]
+          },
+          {
+            "attribute": "election",
+            "value": "Kandidatúra na primátora Kežmarku v roku 2026",
+            "sourceIds": [
+              "kezmarok-hovanak-campaign-account-2026",
+              "finance-national-mayors-2026",
+              "kezmarok-mayor-candidates-2026"
+            ]
+          },
+          {
+            "attribute": "occupation",
+            "value": "IT manažér v samospráve",
+            "sourceIds": [
+              "kezmarok-hovanak-campaign-2026",
+              "finance-national-mayors-2026",
+              "kezmarok-mayor-candidates-2026"
+            ]
+          }
+        ]
+      }
+    }
   ]
 }

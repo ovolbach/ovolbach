@@ -8839,5 +8839,143 @@
       ],
       "checkedAt": "2026-12-11"
     }
+  ],
+  "campaignFinance": [
+    {
+      "id": "finance-draft-national-zilinsky-kraj-namestovo-mayor-0-2",
+      "candidateId": "draft-national-zilinsky-kraj-namestovo-mayor-0-2",
+      "electionDate": "2026-10-24",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "namestovo-mayor-roster-2026",
+        "finance-national-mayors-2026",
+        "finance-national-councillors-2026",
+        "finance-national-chairs-2026",
+        "finance-national-regional-councillors-2026",
+        "namestovo-election-population-2026"
+      ],
+      "legalSourceIds": [
+        "campaign-law-181-2014",
+        "campaign-faq-candidates-2026",
+        "campaign-faq-candidate-reports-2026",
+        "campaign-faq-parties-2026"
+      ],
+      "ownExpenses": "unknown",
+      "expenseSourceIds": [],
+      "campaignOperator": "unknown",
+      "operatorSourceIds": [],
+      "otherCandidacies": "not_exhaustive",
+      "candidacySearchNote": "V štyroch zoznamoch Ministerstva vnútra SR sme pod overeným menom našli kandidatúru na primátora mesta Námestovo. Ďalšie kandidatúry mimo overeného rozsahu zostávajú nepotvrdené.",
+      "headCandidacies": [
+        {
+          "office": "mayor",
+          "locality": "Námestovo",
+          "population": 7235,
+          "independent": true,
+          "sourceIds": [
+            "finance-national-mayors-2026",
+            "namestovo-mayor-roster-2026",
+            "namestovo-election-population-2026"
+          ]
+        }
+      ],
+      "partyIds": [],
+      "account": {
+        "status": "verified",
+        "url": "https://ib.vub.sk/pch/transparentne-ucty?iban=SK1402000000007234083058",
+        "iban": "SK1402000000007234083058",
+        "sourceIds": [
+          "campaign-accounts-candidates-2026",
+          "finance-namestovo-tomovcik-candidate-site-2026"
+        ],
+        "identity": [
+          {
+            "attribute": "municipality",
+            "value": "Námestovo, kandidatúra na primátora",
+            "sourceIds": [
+              "namestovo-mayor-roster-2026",
+              "finance-namestovo-tomovcik-candidate-site-2026"
+            ]
+          },
+          {
+            "attribute": "occupation",
+            "value": "hlavný kontrolór mesta Námestovo",
+            "sourceIds": [
+              "namestovo-mayor-roster-2026",
+              "finance-namestovo-tomovcik-candidate-site-2026"
+            ]
+          }
+        ],
+        "verificationMethod": "candidate_site"
+      }
+    },
+    {
+      "id": "finance-draft-national-zilinsky-kraj-namestovo-mayor-0-1",
+      "candidateId": "draft-national-zilinsky-kraj-namestovo-mayor-0-1",
+      "electionDate": "2026-10-24",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "namestovo-mayor-roster-2026",
+        "finance-national-mayors-2026",
+        "finance-national-councillors-2026",
+        "finance-national-chairs-2026",
+        "finance-national-regional-councillors-2026",
+        "namestovo-election-population-2026"
+      ],
+      "legalSourceIds": [
+        "campaign-law-181-2014",
+        "campaign-faq-candidates-2026",
+        "campaign-faq-candidate-reports-2026",
+        "campaign-faq-parties-2026"
+      ],
+      "ownExpenses": "unknown",
+      "expenseSourceIds": [],
+      "campaignOperator": "unknown",
+      "operatorSourceIds": [],
+      "otherCandidacies": "not_exhaustive",
+      "candidacySearchNote": "V štyroch zoznamoch Ministerstva vnútra SR sme pod overeným menom našli kandidatúru na primátora mesta Námestovo. Rovnomenná kandidatúra v Snežnici má odlišný vek a povolanie; osoby sme nespojili. Ďalšie kandidatúry mimo overeného rozsahu zostávajú nepotvrdené.",
+      "headCandidacies": [
+        {
+          "office": "mayor",
+          "locality": "Námestovo",
+          "population": 7235,
+          "independent": true,
+          "sourceIds": [
+            "finance-national-mayors-2026",
+            "namestovo-mayor-roster-2026",
+            "namestovo-election-population-2026"
+          ]
+        }
+      ],
+      "partyIds": [],
+      "account": {
+        "status": "verified",
+        "url": "https://www.transparentneucty.sk/#/ucet/SK5109000000005246410440",
+        "iban": "SK5109000000005246410440",
+        "sourceIds": [
+          "campaign-accounts-candidates-2026",
+          "finance-namestovo-jasso-candidate-site-2026"
+        ],
+        "identity": [
+          {
+            "attribute": "municipality",
+            "value": "Námestovo, kandidatúra na primátora",
+            "sourceIds": [
+              "namestovo-mayor-roster-2026",
+              "finance-namestovo-jasso-candidate-site-2026"
+            ]
+          },
+          {
+            "attribute": "occupation",
+            "value": "učiteľ",
+            "sourceIds": [
+              "namestovo-mayor-roster-2026",
+              "finance-namestovo-jasso-candidate-site-2026"
+            ]
+          }
+        ],
+        "verificationMethod": "candidate_site"
+      }
+    }
   ]
 }

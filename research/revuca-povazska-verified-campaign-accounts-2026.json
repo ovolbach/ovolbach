@@ -1,0 +1,324 @@
+{
+  "checkedAt": "2026-12-13",
+  "state": "draft_independently_reviewed",
+  "people": [
+    {
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-mayor-0-2",
+      "accountIban": "SK4509000000005245298928",
+      "population": {
+        "sourceId": "finance-revuca-population-at-election-announcement-2026",
+        "count": 10720,
+        "referenceDate": "2026-06-24",
+        "publicationDate": "2026-06-24",
+        "sha256": "8cec958993a199ab93ceb5b3f6244e47934ea83e6619e7e771c98c55ec998838",
+        "httpStatus": 200,
+        "visuallyCheckedPhysicalPage": 1
+      },
+      "ministryLink": "https://transparentneucty.sk/#/ucet/SK4509000000005245298928",
+      "archive": {
+        "url": "https://web.archive.org/web/20261023045413id_/https://luciabusova.sk/",
+        "status": 200,
+        "finalUrl": "https://web.archive.org/web/20261023045413id_/https://luciabusova.sk/",
+        "sha256": "878bf7e20b9cb5e9e97f27e1713007c08dd297ccd1108acb3ce56b730a91114a",
+        "size": 46750,
+        "captureTimestamp": "2026-10-23T04:54:13Z",
+        "directOriginalStatus": 466,
+        "sourceId": "finance-revuca-candidate-campaign-archive-2026"
+      },
+      "municipalRoster": {
+        "sourceId": "revuca-mayor-roster-2026",
+        "url": "https://www.revuca.sk/download_file_f.php?id=2464239",
+        "sha256": "94c023b4f3f197eb148b01cd03e71c3e210294057b1d500a239e1c45338efd6f",
+        "visuallyCheckedPhysicalPage": 1,
+        "httpStatus": 200
+      },
+      "worksheetMatches": [
+        {
+          "workbook": "mayor",
+          "row": 3536,
+          "city": "Revúca",
+          "ballot": 2,
+          "age": 46,
+          "occupation": "prednostka mestského úradu",
+          "independent": true
+        }
+      ],
+      "officialBallot": {
+        "id": "draft-national-banskobystricky-kraj-revuca-mayor-0-2",
+        "candidateId": "draft-national-banskobystricky-kraj-revuca-mayor-0-2",
+        "electionId": "mayor",
+        "contestId": "2026-revuca-mayor",
+        "ballotNumber": 2,
+        "ageAtElection": 46,
+        "occupationOfficial": "prednostka mestského úradu",
+        "displayNameOfficial": "Lucia BÚŠOVÁ, Ing., MBA",
+        "affiliations": [],
+        "independent": true,
+        "sourceIds": [
+          "finance-national-mayors-2026",
+          "revuca-mayor-roster-2026"
+        ],
+        "independentLabel": "nezávislá kandidátka"
+      },
+      "olderEvidence": [],
+      "finance": {
+        "id": "finance-draft-national-banskobystricky-kraj-revuca-mayor-0-2",
+        "candidateId": "draft-national-banskobystricky-kraj-revuca-mayor-0-2",
+        "electionDate": "2026-10-24",
+        "checkedAt": "2026-12-13",
+        "sourceIds": [
+          "finance-national-mayors-2026",
+          "revuca-mayor-roster-2026",
+          "finance-national-councillors-2026",
+          "finance-national-chairs-2026",
+          "finance-national-regional-councillors-2026"
+        ],
+        "legalSourceIds": [
+          "campaign-law-181-2014",
+          "campaign-faq-candidates-2026",
+          "campaign-faq-candidate-reports-2026",
+          "campaign-faq-parties-2026"
+        ],
+        "ownExpenses": "unknown",
+        "expenseSourceIds": [],
+        "campaignOperator": "unknown",
+        "operatorSourceIds": [],
+        "otherCandidacies": "not_exhaustive",
+        "candidacySearchNote": "V štyroch zoznamoch Ministerstva vnútra SR sme pod overeným menom našli kandidatúru na primátora mesta Revúca. Ďalšie kandidatúry mimo overeného rozsahu zostávajú nepotvrdené.",
+        "headCandidacies": [
+          {
+            "office": "mayor",
+            "locality": "Revúca",
+            "population": 10720,
+            "independent": true,
+            "sourceIds": [
+              "finance-national-mayors-2026",
+              "revuca-mayor-roster-2026",
+              "finance-revuca-population-at-election-announcement-2026"
+            ]
+          }
+        ],
+        "partyIds": [],
+        "account": {
+          "status": "verified",
+          "iban": "SK4509000000005245298928",
+          "url": "https://www.transparentneucty.sk/#/ucet/SK4509000000005245298928",
+          "sourceIds": [
+            "campaign-accounts-candidates-2026",
+            "finance-revuca-candidate-campaign-archive-2026"
+          ],
+          "identity": [
+            {
+              "attribute": "office",
+              "value": "Kandidátka na primátorku Revúcej, č. 2",
+              "sourceIds": [
+                "revuca-mayor-roster-2026",
+                "finance-revuca-candidate-campaign-archive-2026"
+              ]
+            },
+            {
+              "attribute": "occupation",
+              "value": "prednostka mestského úradu",
+              "sourceIds": [
+                "revuca-mayor-roster-2026",
+                "finance-revuca-candidate-campaign-archive-2026"
+              ]
+            }
+          ],
+          "verificationMethod": "candidate_site"
+        }
+      }
+    },
+    {
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-mayor-0-1",
+      "accountIban": "SK9302000000007208576553",
+      "population": {
+        "sourceId": "finance-povazska-bystrica-population-at-election-announcement-2026",
+        "count": 36782,
+        "referenceDate": "2026-06-24",
+        "publicationDate": "2026-07-01",
+        "sha256": "5e71367b8e0fb5ea2b7e197e0e5fde0962d08b53a65d6fa0852d3f26e1429901",
+        "httpStatus": 200,
+        "visuallyCheckedPhysicalPage": 1
+      },
+      "ministryLink": "https://ib.vub.sk/pch/transparentne-ucty?iban=SK9302000000007208576553&CN",
+      "archive": {
+        "url": "https://web.archive.org/web/20261025131135id_/https://www.maroschudovsky.sk/podporte-nas/",
+        "status": 200,
+        "finalUrl": "https://web.archive.org/web/20261025131135id_/https://www.maroschudovsky.sk/podporte-nas/",
+        "sha256": "6ae75fd375817f23f4390bb64d3aad5bb408f328c4cc7ea5dedf22991b54d3b2",
+        "size": 25793,
+        "captureTimestamp": "2026-10-25T13:11:35Z",
+        "directOriginalStatus": 404,
+        "sourceId": "finance-povazska-bystrica-candidate-campaign-archive-2026"
+      },
+      "municipalRoster": {
+        "sourceId": "povazska-bystrica-mayor-candidates-2026",
+        "url": "https://www.povazska-bystrica.sk/download_file_f.php?id=2465700",
+        "sha256": "68987ba9d19119e91c9e55231929886071fcc810ec7baf1a9c572631ff2e013f",
+        "visuallyCheckedPhysicalPage": 1,
+        "httpStatus": 200
+      },
+      "worksheetMatches": [
+        {
+          "workbook": "mayor",
+          "row": 1150,
+          "city": "Považská Bystrica",
+          "ballot": 1,
+          "age": 37,
+          "occupation": "poradca v oblasti zahraničnej politiky a fungovania samospráv",
+          "independent": true
+        }
+      ],
+      "officialBallot": {
+        "id": "draft-national-trenciansky-kraj-povazska-bystrica-mayor-0-1",
+        "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-mayor-0-1",
+        "electionId": "mayor",
+        "contestId": "2026-povazska-bystrica-mayor",
+        "ballotNumber": 1,
+        "ageAtElection": 37,
+        "occupationOfficial": "poradca v oblasti zahraničnej politiky a fungovania samospráv",
+        "displayNameOfficial": "Maroš CHUDOVSKÝ, Mgr., PhD.",
+        "affiliations": [],
+        "independent": true,
+        "sourceIds": [
+          "finance-national-mayors-2026",
+          "povazska-bystrica-mayor-candidates-2026"
+        ]
+      },
+      "olderEvidence": [
+        {
+          "year": 2022,
+          "reportUrl": "https://www.maroschudovsky.sk/wp-content/uploads/2022/11/sprava_Chudovsky.pdf",
+          "sha256": "c407304664d72c0e57eed3ecd2988c87645467fca98beeba088503abfc663413",
+          "accountIban": "SK2809000000005189396485",
+          "scope": "Checked report heading and its published link. The lower archived form displays the earlier 2022 account. The separate campaign call above that form and the 2026 Ministry register agree on the new account."
+        },
+        {
+          "type": "candidate_identity_source",
+          "sourceId": "finance-povazska-bystrica-chudovsky-bio-2026",
+          "url": "https://www.maroschudovsky.sk/kto-som/",
+          "sha256": "67bcaca850e772c88d5996c9b087ced7d007a49320e560fb88394b8fe4f96ae7",
+          "httpStatus": 200
+        }
+      ],
+      "finance": {
+        "id": "finance-draft-national-trenciansky-kraj-povazska-bystrica-mayor-0-1",
+        "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-mayor-0-1",
+        "electionDate": "2026-10-24",
+        "checkedAt": "2026-12-13",
+        "sourceIds": [
+          "finance-national-mayors-2026",
+          "povazska-bystrica-mayor-candidates-2026",
+          "finance-national-councillors-2026",
+          "finance-national-chairs-2026",
+          "finance-national-regional-councillors-2026"
+        ],
+        "legalSourceIds": [
+          "campaign-law-181-2014",
+          "campaign-faq-candidates-2026",
+          "campaign-faq-candidate-reports-2026",
+          "campaign-faq-parties-2026"
+        ],
+        "ownExpenses": "unknown",
+        "expenseSourceIds": [],
+        "campaignOperator": "unknown",
+        "operatorSourceIds": [],
+        "otherCandidacies": "not_exhaustive",
+        "candidacySearchNote": "V štyroch zoznamoch Ministerstva vnútra SR sme pod overeným menom našli kandidatúru na primátora mesta Považská Bystrica. Ďalšie kandidatúry mimo overeného rozsahu zostávajú nepotvrdené.",
+        "headCandidacies": [
+          {
+            "office": "mayor",
+            "locality": "Považská Bystrica",
+            "population": 36782,
+            "independent": true,
+            "sourceIds": [
+              "finance-national-mayors-2026",
+              "povazska-bystrica-mayor-candidates-2026",
+              "finance-povazska-bystrica-population-at-election-announcement-2026"
+            ]
+          }
+        ],
+        "partyIds": [],
+        "account": {
+          "status": "verified",
+          "iban": "SK9302000000007208576553",
+          "url": "https://ib.vub.sk/pch/transparentne-ucty?iban=SK9302000000007208576553&CN",
+          "sourceIds": [
+            "campaign-accounts-candidates-2026",
+            "finance-povazska-bystrica-candidate-campaign-archive-2026"
+          ],
+          "identity": [
+            {
+              "attribute": "municipality",
+              "value": "Považská Bystrica, kandidatúra na primátora",
+              "sourceIds": [
+                "povazska-bystrica-mayor-candidates-2026",
+                "finance-povazska-bystrica-candidate-campaign-archive-2026"
+              ]
+            },
+            {
+              "attribute": "occupation",
+              "value": "skúsenosti s diplomaciou a spoluprácou so samosprávami",
+              "sourceIds": [
+                "finance-national-mayors-2026",
+                "finance-povazska-bystrica-chudovsky-bio-2026"
+              ]
+            }
+          ],
+          "verificationMethod": "candidate_site"
+        }
+      }
+    }
+  ],
+  "candidateIndex": {
+    "id": "campaign-accounts-candidates-2026",
+    "url": "https://www.minv.sk/?adresy-webovych-sidiel-osobitnych-platobnych-uctov-kandidati",
+    "httpStatus": 200,
+    "sha256": "02a9e3ab29531fe8e46b64e0ab764e9692a6613570e2fefabb2cd8d46f46de87",
+    "indexedEntries": 359,
+    "heading": "Adresy webových sídiel osobitných platobných účtov - kandidáti",
+    "checkedAt": "2026-12-13",
+    "priorHtmlSha256": "97bbe5b24889866f1419d086ed09de7ec5f5009150a54abddde14c2ea5667dcd",
+    "sameNormalizedHeadings": true
+  },
+  "registers": [
+    {
+      "id": "finance-national-mayors-2026",
+      "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/150_oso/OSO26_ZZK-Starosta.xlsx",
+      "httpStatus": 200,
+      "sha256": "3720a89a1c188dc7eb9cf9556d585055c49a0c4264f724c32fe3351571e859b4",
+      "kind": "mayor",
+      "rowCount": 6560,
+      "complete": true
+    },
+    {
+      "id": "finance-national-councillors-2026",
+      "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/150_oso/OSO26_ZZK-Poslanci.xlsx",
+      "httpStatus": 200,
+      "sha256": "b0ccb2832faa540af739a089ee719794beed8a1fbe449e89e5c09c216275b310",
+      "kind": "municipalCouncil",
+      "rowCount": 40184,
+      "complete": true
+    },
+    {
+      "id": "finance-national-chairs-2026",
+      "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/140_vuc/VUC26_ZZK-Predseda.xlsx",
+      "httpStatus": 200,
+      "sha256": "9f262d60f400ce22b637b33335964c473b3969d9030a2eed3dfce0cebf31cf3e",
+      "kind": "regionalChair",
+      "rowCount": 56,
+      "complete": true
+    },
+    {
+      "id": "finance-national-regional-councillors-2026",
+      "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/140_vuc/VUC26_ZZK-Poslanci.xlsx",
+      "httpStatus": 200,
+      "sha256": "9216341d47d6d1e55a7fdad6464f3fce0f8f8a3be29a27bb076726f71e800bed",
+      "kind": "regionalCouncil",
+      "rowCount": 2472,
+      "complete": true
+    }
+  ],
+  "scope": "The captures from candidate sites publish the exact 2026 account or its URL. The two official city rosters and notices establish identity, office and population. No bank balance, payment details, expenses, report publication, or campaign operator was verified here."
+}

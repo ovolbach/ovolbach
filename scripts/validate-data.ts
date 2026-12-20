@@ -3,6 +3,7 @@ import { validateDataset } from '../src/lib/validate-dataset';
 import { listPublishedRegionalContexts } from '../src/lib/regional-context';
 import type { GuideData } from '../src/lib/schemas';
 import { electionResult } from '../src/lib/election-results';
+import { isApprovedPublicFinance } from '../src/lib/public-finance-approval';
 import approvals from '../research/2026-national-publication-approvals.json' with { type: 'json' };
 
 const modeArgument = process.argv.find((argument) => argument.startsWith('--mode='));
@@ -47,7 +48,17 @@ function checkPublicSupplement(region: string, data: GuideData, base: GuideData)
     }
   }
   for (const row of data.campaignFinance) {
-    if (!fullResearch.has(row.candidateId)) report('unapproved_public_candidate_finance', row.id);
+    if (!fullResearch.has(row.candidateId) && !isApprovedPublicFinance(
+      region, row, approvals.additionalFinance, approvals.receiptDigests,
+    )) report('unapproved_public_candidate_finance', row.id);
+  }
+  for (const approval of approvals.additionalFinance.filter((item) => item.region === region)) {
+    const record = data.campaignFinance.find((item) => item.id === approval.financeId
+      && item.candidateId === approval.candidateId);
+    if (!record) report('missing_approved_public_candidate_finance', approval.financeId);
+    else if (!isApprovedPublicFinance(region, record, approvals.additionalFinance, approvals.receiptDigests)) {
+      report('invalid_public_candidate_finance_approval', approval.financeId);
+    }
   }
   const claims = new Map(data.claims.map((row) => [row.id, row]));
   for (const [section, ids] of approvedSections) {

@@ -1,0 +1,553 @@
+{
+  "checkedAt": "2026-12-13",
+  "state": "draft_independently_reviewed",
+  "people": [
+    {
+      "name": "Tibor Tomovčík",
+      "candidateId": "draft-national-zilinsky-kraj-namestovo-mayor-0-2",
+      "candidacyKey": "OSO2026_SK_tab0ad.csv:zilinsky-kraj:509868::2",
+      "ballotBefore": {
+        "id": "draft-national-zilinsky-kraj-namestovo-mayor-0-2",
+        "candidateId": "draft-national-zilinsky-kraj-namestovo-mayor-0-2",
+        "electionId": "mayor",
+        "contestId": "2026-namestovo-mayor",
+        "ballotNumber": 2,
+        "ageAtElection": 52,
+        "occupationOfficial": "hlavný kontrolór mesta",
+        "displayNameOfficial": "Tibor TOMOVČÍK, JUDr.",
+        "affiliations": [],
+        "independent": true,
+        "sourceIds": [
+          "finance-national-mayors-2026",
+          "namestovo-mayor-roster-2026"
+        ]
+      },
+      "resultBefore": {
+        "id": "draft-national-zilinsky-kraj-namestovo-mayor-0-2",
+        "status": "elected",
+        "sourceIds": [
+          "results-2026-mayor"
+        ],
+        "checkedAt": "2026-12-09",
+        "votes": 1617,
+        "percentage": "50.03"
+      },
+      "financeAfter": {
+        "id": "finance-draft-national-zilinsky-kraj-namestovo-mayor-0-2",
+        "candidateId": "draft-national-zilinsky-kraj-namestovo-mayor-0-2",
+        "electionDate": "2026-10-24",
+        "checkedAt": "2026-12-13",
+        "sourceIds": [
+          "namestovo-mayor-roster-2026",
+          "finance-national-mayors-2026",
+          "finance-national-councillors-2026",
+          "finance-national-chairs-2026",
+          "finance-national-regional-councillors-2026",
+          "namestovo-election-population-2026"
+        ],
+        "legalSourceIds": [
+          "campaign-law-181-2014",
+          "campaign-faq-candidates-2026",
+          "campaign-faq-candidate-reports-2026",
+          "campaign-faq-parties-2026"
+        ],
+        "ownExpenses": "unknown",
+        "expenseSourceIds": [],
+        "campaignOperator": "unknown",
+        "operatorSourceIds": [],
+        "otherCandidacies": "not_exhaustive",
+        "candidacySearchNote": "V štyroch zoznamoch Ministerstva vnútra SR sme pod overeným menom našli kandidatúru na primátora mesta Námestovo. Ďalšie kandidatúry mimo overeného rozsahu zostávajú nepotvrdené.",
+        "headCandidacies": [
+          {
+            "office": "mayor",
+            "locality": "Námestovo",
+            "population": 7235,
+            "independent": true,
+            "sourceIds": [
+              "finance-national-mayors-2026",
+              "namestovo-mayor-roster-2026",
+              "namestovo-election-population-2026"
+            ]
+          }
+        ],
+        "partyIds": [],
+        "account": {
+          "status": "verified",
+          "url": "https://ib.vub.sk/pch/transparentne-ucty?iban=SK1402000000007234083058",
+          "iban": "SK1402000000007234083058",
+          "sourceIds": [
+            "campaign-accounts-candidates-2026",
+            "finance-namestovo-tomovcik-candidate-site-2026"
+          ],
+          "identity": [
+            {
+              "attribute": "municipality",
+              "value": "Námestovo, kandidatúra na primátora",
+              "sourceIds": [
+                "namestovo-mayor-roster-2026",
+                "finance-namestovo-tomovcik-candidate-site-2026"
+              ]
+            },
+            {
+              "attribute": "occupation",
+              "value": "hlavný kontrolór mesta Námestovo",
+              "sourceIds": [
+                "namestovo-mayor-roster-2026",
+                "finance-namestovo-tomovcik-candidate-site-2026"
+              ]
+            }
+          ],
+          "verificationMethod": "candidate_site"
+        }
+      },
+      "nationwideMatch": {
+        "kind": "mayor",
+        "row": 2641,
+        "valuesByZeroBasedColumn": {
+          "0": "Námestovo",
+          "1": "Námestovo",
+          "2": "2",
+          "3": "Tibor",
+          "4": "Tomovčík",
+          "5": "JUDr.",
+          "6": "52",
+          "7": "hlavný kontrolór mesta",
+          "8": "Nezávislý kandidát",
+          "9": "507"
+        }
+      },
+      "excludedSameNameNationwideRow": null,
+      "municipalWitness": {
+        "candidacyKey": "OSO2026_SK_tab0ad.csv:zilinsky-kraj:509868::2",
+        "fieldsConfirmed": [
+          "district",
+          "ballotNumber",
+          "name",
+          "age",
+          "occupation",
+          "title",
+          "nominatingSubject"
+        ]
+      },
+      "candidateSite": {
+        "url": "https://tibortomovcik.sk/",
+        "sha256": "032f5debcdef171fe3f4b9a52476147262b7a3fd87a0146d7fa437ebf3d8fef1",
+        "publishedLink": "https://ib.vub.sk/pch/transparentne-ucty?iban=SK1402000000007234083058",
+        "iban": "SK1402000000007234083058",
+        "siteContext": [
+          "candidate for mayor of Námestovo",
+          "chief municipal controller",
+          "transparent account"
+        ],
+        "method": "candidate_site"
+      },
+      "ministryIndex": {
+        "sha256": "02a9e3ab29531fe8e46b64e0ab764e9692a6613570e2fefabb2cd8d46f46de87",
+        "sourceId": "campaign-accounts-candidates-2026",
+        "entryHref": "https://ib.vub.sk/pch/transparentne-ucty?iban=SK1402000000007234083058&CN",
+        "sameIban": true
+      },
+      "freshSourceChecks": [
+        {
+          "name": "candidate-site",
+          "url": "https://tibortomovcik.sk/",
+          "httpStatus": 200,
+          "finalUrl": "https://tibortomovcik.sk/",
+          "contentType": "text/html; charset=UTF-8",
+          "sha256": "032f5debcdef171fe3f4b9a52476147262b7a3fd87a0146d7fa437ebf3d8fef1",
+          "size": 140420,
+          "pdfMagic": false,
+          "zipMagic": false,
+          "html": true
+        },
+        {
+          "name": "mayor-roster",
+          "url": "https://www.namestovo.sk/uploads/fck/file/volby/Spojen%C3%A9%20vo%C4%BEby%20do%20org%C3%A1nov%20samospr%C3%A1vy%20obc%C3%AD%20a%20do%20org%C3%A1nov%20samospr%C3%A1vnych%20krajov%202026/Zoznam%20zaregistrovan%C3%BDch%20kandid%C3%A1tov%20pre%20vo%C4%BEby%20prim%C3%A1tora%20mesta%20N%C3%A1mestovo%2024.%20okt%C3%B3bra%202026.pdf",
+          "httpStatus": 200,
+          "finalUrl": "https://www.namestovo.sk/uploads/fck/file/volby/Spojen%C3%A9%20vo%C4%BEby%20do%20org%C3%A1nov%20samospr%C3%A1vy%20obc%C3%AD%20a%20do%20org%C3%A1nov%20samospr%C3%A1vnych%20krajov%202026/Zoznam%20zaregistrovan%C3%BDch%20kandid%C3%A1tov%20pre%20vo%C4%BEby%20prim%C3%A1tora%20mesta%20N%C3%A1mestovo%2024.%20okt%C3%B3bra%202026.pdf",
+          "contentType": "application/pdf",
+          "sha256": "084f9ed56c5a181df13e4d87727d98a4fdaf72a602403ac55fecc627baf3e878",
+          "size": 52446,
+          "pdfMagic": true,
+          "zipMagic": false,
+          "html": false
+        },
+        {
+          "name": "population-notice",
+          "url": "https://www.namestovo.sk/uploads/fck/file/volby/Spojen%C3%A9%20vo%C4%BEby%20do%20org%C3%A1nov%20samospr%C3%A1vy%20obc%C3%AD%20a%20do%20org%C3%A1nov%20samospr%C3%A1vnych%20krajov%202026/Zverejnenie%20po%C4%8Dtu%20obyvate%C4%BEov%20mesta%20N%C3%A1mestovo%20k%2024.06.2026.docx",
+          "httpStatus": 200,
+          "finalUrl": "https://www.namestovo.sk/uploads/fck/file/volby/Spojen%C3%A9%20vo%C4%BEby%20do%20org%C3%A1nov%20samospr%C3%A1vy%20obc%C3%AD%20a%20do%20org%C3%A1nov%20samospr%C3%A1vnych%20krajov%202026/Zverejnenie%20po%C4%8Dtu%20obyvate%C4%BEov%20mesta%20N%C3%A1mestovo%20k%2024.06.2026.docx",
+          "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "sha256": "e7320a67f2561147fcef6fd7ad83ac7971a55de29cf7c934d57d0cae6ee03207",
+          "size": 33020,
+          "pdfMagic": false,
+          "zipMagic": true,
+          "html": false
+        }
+      ]
+    },
+    {
+      "name": "Ľubomír Jaššo",
+      "candidateId": "draft-national-zilinsky-kraj-namestovo-mayor-0-1",
+      "candidacyKey": "OSO2026_SK_tab0ad.csv:zilinsky-kraj:509868::1",
+      "ballotBefore": {
+        "id": "draft-national-zilinsky-kraj-namestovo-mayor-0-1",
+        "candidateId": "draft-national-zilinsky-kraj-namestovo-mayor-0-1",
+        "electionId": "mayor",
+        "contestId": "2026-namestovo-mayor",
+        "ballotNumber": 1,
+        "ageAtElection": 29,
+        "occupationOfficial": "učiteľ",
+        "displayNameOfficial": "Ľubomír JAŠŠO, Mgr., MBA",
+        "affiliations": [],
+        "independent": true,
+        "sourceIds": [
+          "finance-national-mayors-2026",
+          "namestovo-mayor-roster-2026"
+        ]
+      },
+      "resultBefore": {
+        "id": "draft-national-zilinsky-kraj-namestovo-mayor-0-1",
+        "status": "votes_only",
+        "sourceIds": [
+          "results-2026-mayor"
+        ],
+        "checkedAt": "2026-12-09",
+        "votes": 1615,
+        "percentage": "49.96"
+      },
+      "financeAfter": {
+        "id": "finance-draft-national-zilinsky-kraj-namestovo-mayor-0-1",
+        "candidateId": "draft-national-zilinsky-kraj-namestovo-mayor-0-1",
+        "electionDate": "2026-10-24",
+        "checkedAt": "2026-12-13",
+        "sourceIds": [
+          "namestovo-mayor-roster-2026",
+          "finance-national-mayors-2026",
+          "finance-national-councillors-2026",
+          "finance-national-chairs-2026",
+          "finance-national-regional-councillors-2026",
+          "namestovo-election-population-2026"
+        ],
+        "legalSourceIds": [
+          "campaign-law-181-2014",
+          "campaign-faq-candidates-2026",
+          "campaign-faq-candidate-reports-2026",
+          "campaign-faq-parties-2026"
+        ],
+        "ownExpenses": "unknown",
+        "expenseSourceIds": [],
+        "campaignOperator": "unknown",
+        "operatorSourceIds": [],
+        "otherCandidacies": "not_exhaustive",
+        "candidacySearchNote": "V štyroch zoznamoch Ministerstva vnútra SR sme pod overeným menom našli kandidatúru na primátora mesta Námestovo. Rovnomenná kandidatúra v Snežnici má odlišný vek a povolanie; osoby sme nespojili. Ďalšie kandidatúry mimo overeného rozsahu zostávajú nepotvrdené.",
+        "headCandidacies": [
+          {
+            "office": "mayor",
+            "locality": "Námestovo",
+            "population": 7235,
+            "independent": true,
+            "sourceIds": [
+              "finance-national-mayors-2026",
+              "namestovo-mayor-roster-2026",
+              "namestovo-election-population-2026"
+            ]
+          }
+        ],
+        "partyIds": [],
+        "account": {
+          "status": "verified",
+          "url": "https://www.transparentneucty.sk/#/ucet/SK5109000000005246410440",
+          "iban": "SK5109000000005246410440",
+          "sourceIds": [
+            "campaign-accounts-candidates-2026",
+            "finance-namestovo-jasso-candidate-site-2026"
+          ],
+          "identity": [
+            {
+              "attribute": "municipality",
+              "value": "Námestovo, kandidatúra na primátora",
+              "sourceIds": [
+                "namestovo-mayor-roster-2026",
+                "finance-namestovo-jasso-candidate-site-2026"
+              ]
+            },
+            {
+              "attribute": "occupation",
+              "value": "učiteľ",
+              "sourceIds": [
+                "namestovo-mayor-roster-2026",
+                "finance-namestovo-jasso-candidate-site-2026"
+              ]
+            }
+          ],
+          "verificationMethod": "candidate_site"
+        }
+      },
+      "nationwideMatch": {
+        "kind": "mayor",
+        "row": 2640,
+        "valuesByZeroBasedColumn": {
+          "0": "Námestovo",
+          "1": "Námestovo",
+          "2": "1",
+          "3": "Ľubomír",
+          "4": "Jaššo",
+          "5": "Mgr., MBA",
+          "6": "29",
+          "7": "učiteľ",
+          "8": "Nezávislý kandidát",
+          "9": "507"
+        }
+      },
+      "excludedSameNameNationwideRow": {
+        "kind": "municipalCouncil",
+        "row": 15702,
+        "valuesByZeroBasedColumn": {
+          "0": "Kysucké Nové Mesto",
+          "1": "Snežnica",
+          "2": "1",
+          "3": "6",
+          "4": "Ľubomír",
+          "5": "Jaššo",
+          "6": "Ing.",
+          "7": "61",
+          "8": "produktový manažér",
+          "9": "Sloboda a solidarita",
+          "10": "504"
+        },
+        "reason": "The Snežnica council row is age 61 and occupation produktový manažér; the Námestovo mayor candidate is age 29 and occupation učiteľ. Municipality, age and occupation conflict; do not join the same-name rows."
+      },
+      "municipalWitness": {
+        "candidacyKey": "OSO2026_SK_tab0ad.csv:zilinsky-kraj:509868::1",
+        "fieldsConfirmed": [
+          "district",
+          "ballotNumber",
+          "name",
+          "age",
+          "occupation",
+          "title",
+          "nominatingSubject"
+        ]
+      },
+      "candidateSite": {
+        "url": "https://www.lubomirjasso.sk/",
+        "sha256": "a7d6d0a11c35ef23dd70ef96777d3919201c11ef5667f897940fdbb2219a33b5",
+        "publishedLink": "https://www.transparentneucty.sk/#/ucet/SK5109000000005246410440",
+        "iban": "SK5109000000005246410440",
+        "siteContext": [
+          "candidate for mayor of Námestovo",
+          "teacher",
+          "transparent account"
+        ],
+        "method": "candidate_site"
+      },
+      "ministryIndex": {
+        "sha256": "02a9e3ab29531fe8e46b64e0ab764e9692a6613570e2fefabb2cd8d46f46de87",
+        "sourceId": "campaign-accounts-candidates-2026",
+        "entryHref": "https://www.transparentneucty.sk/#/ucet/SK5109000000005246410440",
+        "sameIban": true
+      },
+      "freshSourceChecks": [
+        {
+          "name": "candidate-site",
+          "url": "https://www.lubomirjasso.sk/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.lubomirjasso.sk/",
+          "contentType": "text/html",
+          "sha256": "a7d6d0a11c35ef23dd70ef96777d3919201c11ef5667f897940fdbb2219a33b5",
+          "size": 280422,
+          "html": true
+        },
+        {
+          "name": "mayor-roster",
+          "url": "https://www.namestovo.sk/uploads/fck/file/volby/Spojen%C3%A9%20vo%C4%BEby%20do%20org%C3%A1nov%20samospr%C3%A1vy%20obc%C3%AD%20a%20do%20org%C3%A1nov%20samospr%C3%A1vnych%20krajov%202026/Zoznam%20zaregistrovan%C3%BDch%20kandid%C3%A1tov%20pre%20vo%C4%BEby%20prim%C3%A1tora%20mesta%20N%C3%A1mestovo%2024.%20okt%C3%B3bra%202026.pdf",
+          "httpStatus": 200,
+          "finalUrl": "https://www.namestovo.sk/uploads/fck/file/volby/Spojen%C3%A9%20vo%C4%BEby%20do%20org%C3%A1nov%20samospr%C3%A1vy%20obc%C3%AD%20a%20do%20org%C3%A1nov%20samospr%C3%A1vnych%20krajov%202026/Zoznam%20zaregistrovan%C3%BDch%20kandid%C3%A1tov%20pre%20vo%C4%BEby%20prim%C3%A1tora%20mesta%20N%C3%A1mestovo%2024.%20okt%C3%B3bra%202026.pdf",
+          "contentType": "application/pdf",
+          "sha256": "084f9ed56c5a181df13e4d87727d98a4fdaf72a602403ac55fecc627baf3e878",
+          "size": 52446,
+          "pdfMagic": true,
+          "zipMagic": false,
+          "html": false
+        },
+        {
+          "name": "population-notice",
+          "url": "https://www.namestovo.sk/uploads/fck/file/volby/Spojen%C3%A9%20vo%C4%BEby%20do%20org%C3%A1nov%20samospr%C3%A1vy%20obc%C3%AD%20a%20do%20org%C3%A1nov%20samospr%C3%A1vnych%20krajov%202026/Zverejnenie%20po%C4%8Dtu%20obyvate%C4%BEov%20mesta%20N%C3%A1mestovo%20k%2024.06.2026.docx",
+          "httpStatus": 200,
+          "finalUrl": "https://www.namestovo.sk/uploads/fck/file/volby/Spojen%C3%A9%20vo%C4%BEby%20do%20org%C3%A1nov%20samospr%C3%A1vy%20obc%C3%AD%20a%20do%20org%C3%A1nov%20samospr%C3%A1vnych%20krajov%202026/Zverejnenie%20po%C4%8Dtu%20obyvate%C4%BEov%20mesta%20N%C3%A1mestovo%20k%2024.06.2026.docx",
+          "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "sha256": "e7320a67f2561147fcef6fd7ad83ac7971a55de29cf7c934d57d0cae6ee03207",
+          "size": 33020,
+          "pdfMagic": false,
+          "zipMagic": true,
+          "html": false
+        }
+      ]
+    }
+  ],
+  "registers": [
+    {
+      "id": "finance-national-mayors-2026",
+      "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/150_oso/OSO26_ZZK-Starosta.xlsx",
+      "httpStatus": 200,
+      "sha256": "3720a89a1c188dc7eb9cf9556d585055c49a0c4264f724c32fe3351571e859b4",
+      "kind": "mayor",
+      "rowCount": 6560,
+      "complete": true
+    },
+    {
+      "id": "finance-national-councillors-2026",
+      "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/150_oso/OSO26_ZZK-Poslanci.xlsx",
+      "httpStatus": 200,
+      "sha256": "b0ccb2832faa540af739a089ee719794beed8a1fbe449e89e5c09c216275b310",
+      "kind": "municipalCouncil",
+      "rowCount": 40184,
+      "complete": true
+    },
+    {
+      "id": "finance-national-chairs-2026",
+      "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/140_vuc/VUC26_ZZK-Predseda.xlsx",
+      "httpStatus": 200,
+      "sha256": "9f262d60f400ce22b637b33335964c473b3969d9030a2eed3dfce0cebf31cf3e",
+      "kind": "regionalChair",
+      "rowCount": 56,
+      "complete": true
+    },
+    {
+      "id": "finance-national-regional-councillors-2026",
+      "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/140_vuc/VUC26_ZZK-Poslanci.xlsx",
+      "httpStatus": 200,
+      "sha256": "9216341d47d6d1e55a7fdad6464f3fce0f8f8a3be29a27bb076726f71e800bed",
+      "kind": "regionalCouncil",
+      "rowCount": 2472,
+      "complete": true
+    }
+  ],
+  "numberOfResidentsForElection": 7235,
+  "populationReferenceDate": "2026-06-24",
+  "municipalSnapshotDates": [
+    {
+      "configPath": "src/data/elections/2026/zilinsky-kraj/municipalities/namestovo/config.json",
+      "before": "2026-12-12",
+      "after": "2026-12-13"
+    }
+  ],
+  "localRosterReceipt": "namestovo-2026-local-roster-reconciliation.json",
+  "limitations": [
+    "The candidate-owned sites disclose the same campaign account numbers as the dated Ministry index. The sources do not establish expenses, campaign operator, account activity or the filing of a report. Other candidacies outside the scoped search remain unverified."
+  ],
+  "additionalCampaignAccountSourcesPending": {
+    "checkedAt": "2026-12-13",
+    "classification": "HOLD; no proposed finance records",
+    "ministryCandidateIndex": {
+      "sha256": "02a9e3ab29531fe8e46b64e0ab764e9692a6613570e2fefabb2cd8d46f46de87"
+    },
+    "freshFetch": [
+      {
+        "name": "busova_site",
+        "url": "https://luciabusova.sk/",
+        "error": "HTTP Error 466: "
+      },
+      {
+        "name": "busova_roster",
+        "url": "https://www.revuca.sk/download_file_f.php?id=2464239",
+        "status": 200,
+        "finalUrl": "https://www.revuca.sk/download_file_f.php?id=2464239",
+        "contentType": "application/pdf;charset=utf-8",
+        "size": 84546,
+        "sha256": "94c023b4f3f197eb148b01cd03e71c3e210294057b1d500a239e1c45338efd6f",
+        "pdf": true
+      },
+      {
+        "name": "chudovsky_site",
+        "url": "https://www.maroschudovsky.sk/podporte-nas/",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "name": "chudovsky_roster",
+        "url": "https://www.povazska-bystrica.sk/download_file_f.php?id=2465700",
+        "status": 200,
+        "finalUrl": "https://www.povazska-bystrica.sk/download_file_f.php?id=2465700",
+        "contentType": "application/pdf;charset=utf-8",
+        "size": 32122,
+        "sha256": "68987ba9d19119e91c9e55231929886071fcc810ec7baf1a9c572631ff2e013f",
+        "pdf": true
+      },
+      {
+        "name": "chudovsky_pop1",
+        "url": "https://www.povazska-bystrica.sk/download_file_f.php?id=2441200",
+        "status": 200,
+        "finalUrl": "https://www.povazska-bystrica.sk/download_file_f.php?id=2441200",
+        "contentType": "application/pdf;charset=utf-8",
+        "size": 161421,
+        "sha256": "4d649a27ebc11918e12abf6770a0f22d6e3267fe88561e23fee8422b086394b1",
+        "pdf": true
+      },
+      {
+        "name": "chudovsky_pop2",
+        "url": "https://www.povazska-bystrica.sk/download_file_f.php?id=2434058",
+        "status": 200,
+        "finalUrl": "https://www.povazska-bystrica.sk/download_file_f.php?id=2434058",
+        "contentType": "application/pdf;charset=utf-8",
+        "size": 91325,
+        "sha256": "5e71367b8e0fb5ea2b7e197e0e5fde0962d08b53a65d6fa0852d3f26e1429901",
+        "pdf": true
+      }
+    ],
+    "candidates": [
+      {
+        "candidateId": "draft-national-banskobystricky-kraj-revuca-mayor-0-2",
+        "name": "Lucia Búšová",
+        "basic": "found",
+        "existingFinance": false,
+        "nationalExactNameMatches": [
+          {
+            "workbook": "mayor",
+            "row": 3536,
+            "city": "Revúca",
+            "ballot": 2,
+            "age": 46,
+            "occupation": "prednostka mestského úradu",
+            "independent": true
+          }
+        ],
+        "rosterKey": "OSO2026_SK_tab0ad.csv:banskobystricky-kraj:526142::2",
+        "rosterSourceId": "revuca-mayor-roster-2026",
+        "ministryEntry": "https://transparentneucty.sk/#/ucet/SK4509000000005245298928",
+        "candidateSite": "https://luciabusova.sk/",
+        "candidateSiteObservedVia": "Web search cached page, crawled three weeks ago",
+        "limitation": "Direct candidate website HTTPS returned HTTP 466 on 2026-12-13. Cached page calls it her transparent account but exact link target could not be established; bank shell removes URL fragment. Do not equate bank domain or name alone with account ownership."
+      },
+      {
+        "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-mayor-0-1",
+        "name": "Maroš Chudovský",
+        "basic": "found",
+        "existingFinance": false,
+        "nationalExactNameMatches": [
+          {
+            "workbook": "mayor",
+            "row": 1150,
+            "city": "Považská Bystrica",
+            "ballot": 1,
+            "age": 37,
+            "occupation": "poradca v oblasti zahraničnej politiky a fungovania samospráv",
+            "independent": true
+          }
+        ],
+        "rosterKey": "OSO2026_SK_tab0ad.csv:trenciansky-kraj:512842::1",
+        "rosterSourceId": "povazska-bystrica-mayor-candidates-2026",
+        "ministryEntry": "https://ib.vub.sk/pch/transparentne-ucty?iban=SK9302000000007208576553&CN",
+        "candidateSite": "https://www.maroschudovsky.sk/podporte-nas/",
+        "candidateSiteObservedVia": "Web search cached page, crawled last month",
+        "cachedPageIBAN": "SK9302000000007208576553",
+        "limitation": "Direct candidate website HTTPS returned HTTP 404 on 2026-12-13. Cached page also contains another account in a separate section. Neither current source nor definitive scope is asserted; do not treat cached page as freshly available."
+      }
+    ],
+    "scopeLimitations": [
+      "All national exact name matches checked across the four 2026 ministry workbooks.",
+      "Source evidence does not establish current account access, spending, campaign operator, reporting or exemption.",
+      "Local roster PDF bytes obtained directly and match the earlier individual roster receipt SHA."
+    ]
+  }
+}

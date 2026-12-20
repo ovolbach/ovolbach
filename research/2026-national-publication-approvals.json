@@ -22932,7 +22932,11 @@
     "snina-2026-kirnak-election-2022-followup.json": "99353d6ea7474d273e27779d3d7fcbe85a35c05cc8fb6dba303f88958b8f3bec",
     "stropkov-2026-brendza-klika-followup.json": "05c1f403fc773abad0d90868d5b45857315490fa15e92b986b7eca3c152a6d95",
     "medzilaborce-2026-kalinak-employment-followup.json": "4b0b5dbcdf9b8c112fd5b62e733ff2c85c47bd6c17627b269ff40dd8d61051d8",
-    "galanta-2026-professions-programme-followup.json": "31857839a336406f10e9eff375359e2504087fda7d57783dbda57e0abb9ec28f"
+    "galanta-2026-professions-programme-followup.json": "31857839a336406f10e9eff375359e2504087fda7d57783dbda57e0abb9ec28f",
+    "revuca-povazska-verified-campaign-accounts-2026.json": "f95b7e10ea98d76ae5c7af205fb59ede11ace943b02fa393f601e54901e93708",
+    "four-candidate-campaign-accounts-december-2026.json": "e51d6235d6cfccfb49c44328003f32eb16058703d342b87af5d25514e5ddbe62",
+    "kosice-stare-mesto-zolnaiova-three-ballots-and-account-2026.json": "3f0f172a5fe92e11fe01c184e576a6f268c7fb6e5c65407b5d26e88f2981a0a2",
+    "namestovo-two-campaign-accounts-2026.json": "d649c2f3008d2eade5fefee7e015d88a1c248504600a83de6c08963a3384d93b"
   },
   "officialArchives": {
     "oso": "85f96834885989cf2baed6942618decbf51de80e90e4bb6bfd6883a5d11702e2",
@@ -24952,5 +24956,61 @@
     ],
     "resultsTables": "Direct requests to volby.statistics.sk from the release runner timed out. The statistical office ZIP exports were fetched and matched the original SHA-256 values.",
     "registrationLists": "Michalovce candidate PDFs and the Košice district notice opened through the source browser despite a TLS error or timeout from the automated command. Direct Karlova Ves PDF links returned a TLS issuer error. Central official registration tables supply the ballot data."
-  }
+  },
+  "additionalFinance": [
+    {
+      "region": "banskobystricky-kraj",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-mayor-0-2",
+      "financeId": "finance-draft-national-banskobystricky-kraj-revuca-mayor-0-2",
+      "receipt": "revuca-povazska-verified-campaign-accounts-2026.json"
+    },
+    {
+      "region": "kosicky-kraj",
+      "candidateId": "draft-ksk-kosice-sidlisko-tahanovce-miroslav-spak",
+      "financeId": "finance-draft-ksk-kosice-sidlisko-tahanovce-miroslav-spak",
+      "receipt": "four-candidate-campaign-accounts-december-2026.json"
+    },
+    {
+      "region": "kosicky-kraj",
+      "candidateId": "draft-ksk-city-council-5-12",
+      "financeId": "finance-draft-ksk-city-council-5-12",
+      "receipt": "four-candidate-campaign-accounts-december-2026.json"
+    },
+    {
+      "region": "kosicky-kraj",
+      "candidateId": "draft-ksk-city-council-4-32",
+      "financeId": "finance-draft-ksk-city-council-4-32",
+      "receipt": "kosice-stare-mesto-zolnaiova-three-ballots-and-account-2026.json"
+    },
+    {
+      "region": "presovsky-kraj",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-marek-hovanak",
+      "financeId": "finance-draft-national-presovsky-kraj-kezmarok-marek-hovanak",
+      "receipt": "four-candidate-campaign-accounts-december-2026.json"
+    },
+    {
+      "region": "trenciansky-kraj",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-mayor-0-1",
+      "financeId": "finance-draft-national-trenciansky-kraj-povazska-bystrica-mayor-0-1",
+      "receipt": "revuca-povazska-verified-campaign-accounts-2026.json"
+    },
+    {
+      "region": "trenciansky-kraj",
+      "candidateId": "draft-national-trenciansky-kraj-prievidza-mayor-0-3",
+      "financeId": "finance-draft-national-trenciansky-kraj-prievidza-mayor-0-3",
+      "receipt": "four-candidate-campaign-accounts-december-2026.json"
+    },
+    {
+      "region": "zilinsky-kraj",
+      "candidateId": "draft-national-zilinsky-kraj-namestovo-mayor-0-2",
+      "financeId": "finance-draft-national-zilinsky-kraj-namestovo-mayor-0-2",
+      "receipt": "namestovo-two-campaign-accounts-2026.json"
+    },
+    {
+      "region": "zilinsky-kraj",
+      "candidateId": "draft-national-zilinsky-kraj-namestovo-mayor-0-1",
+      "financeId": "finance-draft-national-zilinsky-kraj-namestovo-mayor-0-1",
+      "receipt": "namestovo-two-campaign-accounts-2026.json"
+    }
+  ]
 }

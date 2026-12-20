@@ -17189,5 +17189,151 @@
       ],
       "checkedAt": "2026-12-10"
     }
+  ],
+  "campaignFinance": [
+    {
+      "id": "finance-draft-national-trenciansky-kraj-povazska-bystrica-mayor-0-1",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-mayor-0-1",
+      "electionDate": "2026-10-24",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "finance-national-mayors-2026",
+        "povazska-bystrica-mayor-candidates-2026",
+        "finance-national-councillors-2026",
+        "finance-national-chairs-2026",
+        "finance-national-regional-councillors-2026"
+      ],
+      "legalSourceIds": [
+        "campaign-law-181-2014",
+        "campaign-faq-candidates-2026",
+        "campaign-faq-candidate-reports-2026",
+        "campaign-faq-parties-2026"
+      ],
+      "ownExpenses": "unknown",
+      "expenseSourceIds": [],
+      "campaignOperator": "unknown",
+      "operatorSourceIds": [],
+      "otherCandidacies": "not_exhaustive",
+      "candidacySearchNote": "V štyroch zoznamoch Ministerstva vnútra SR sme pod overeným menom našli kandidatúru na primátora mesta Považská Bystrica. Ďalšie kandidatúry mimo overeného rozsahu zostávajú nepotvrdené.",
+      "headCandidacies": [
+        {
+          "office": "mayor",
+          "locality": "Považská Bystrica",
+          "population": 36782,
+          "independent": true,
+          "sourceIds": [
+            "finance-national-mayors-2026",
+            "povazska-bystrica-mayor-candidates-2026",
+            "finance-povazska-bystrica-population-at-election-announcement-2026"
+          ]
+        }
+      ],
+      "partyIds": [],
+      "account": {
+        "status": "verified",
+        "iban": "SK9302000000007208576553",
+        "url": "https://ib.vub.sk/pch/transparentne-ucty?iban=SK9302000000007208576553&CN",
+        "sourceIds": [
+          "campaign-accounts-candidates-2026",
+          "finance-povazska-bystrica-candidate-campaign-archive-2026"
+        ],
+        "identity": [
+          {
+            "attribute": "municipality",
+            "value": "Považská Bystrica, kandidatúra na primátora",
+            "sourceIds": [
+              "povazska-bystrica-mayor-candidates-2026",
+              "finance-povazska-bystrica-candidate-campaign-archive-2026"
+            ]
+          },
+          {
+            "attribute": "occupation",
+            "value": "skúsenosti s diplomaciou a spoluprácou so samosprávami",
+            "sourceIds": [
+              "finance-national-mayors-2026",
+              "finance-povazska-bystrica-chudovsky-bio-2026"
+            ]
+          }
+        ],
+        "verificationMethod": "candidate_site"
+      }
+    },
+    {
+      "id": "finance-draft-national-trenciansky-kraj-prievidza-mayor-0-3",
+      "candidateId": "draft-national-trenciansky-kraj-prievidza-mayor-0-3",
+      "electionDate": "2026-10-24",
+      "checkedAt": "2026-12-12",
+      "sourceIds": [
+        "finance-national-mayors-2026",
+        "prievidza-municipal-candidates-2026",
+        "finance-national-councillors-2026",
+        "finance-national-chairs-2026",
+        "finance-national-regional-councillors-2026"
+      ],
+      "legalSourceIds": [
+        "campaign-law-181-2014",
+        "campaign-faq-candidates-2026",
+        "campaign-faq-candidate-reports-2026",
+        "campaign-faq-parties-2026"
+      ],
+      "ownExpenses": "unknown",
+      "expenseSourceIds": [],
+      "campaignOperator": "unknown",
+      "operatorSourceIds": [],
+      "otherCandidacies": "not_exhaustive",
+      "candidacySearchNote": "V štyroch zoznamoch Ministerstva vnútra SR sme pod overeným menom potvrdili kandidatúru na primátora mesta Prievidza. Ďalšie kandidatúry mimo overeného rozsahu zostávajú nepotvrdené.",
+      "headCandidacies": [
+        {
+          "office": "mayor",
+          "locality": "Prievidza",
+          "independent": true,
+          "sourceIds": [
+            "finance-national-mayors-2026",
+            "prievidza-municipal-candidates-2026"
+          ],
+          "populationUnknownReason": "Počet obyvateľov pre voľby nebol v tomto overení doložený."
+        }
+      ],
+      "partyIds": [],
+      "account": {
+        "status": "verified",
+        "iban": "SK7075000000004035334586",
+        "url": "https://moja.csob.sk/transparent-accounts/3257dd1dfa62203eaa96981862be622c280333207f1e441249c9ce47d5c7b3f6",
+        "sourceIds": [
+          "prievidza-gigac-campaign-account-2026",
+          "campaign-accounts-candidates-2026"
+        ],
+        "verificationMethod": "candidate_site",
+        "identity": [
+          {
+            "attribute": "municipality",
+            "value": "Prievidza",
+            "sourceIds": [
+              "prievidza-gigac-campaign-account-2026",
+              "finance-national-mayors-2026",
+              "prievidza-municipal-candidates-2026"
+            ]
+          },
+          {
+            "attribute": "election",
+            "value": "Kandidatúra na primátora Prievidze v roku 2026",
+            "sourceIds": [
+              "prievidza-gigac-campaign-account-2026",
+              "finance-national-mayors-2026",
+              "prievidza-municipal-candidates-2026"
+            ]
+          },
+          {
+            "attribute": "occupation",
+            "value": "hovorca verejného ochrancu práv",
+            "sourceIds": [
+              "prievidza-gigac-campaign-account-2026",
+              "finance-national-mayors-2026",
+              "prievidza-municipal-candidates-2026"
+            ]
+          }
+        ]
+      }
+    }
   ]
 }

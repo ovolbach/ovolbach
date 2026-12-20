@@ -1,0 +1,736 @@
+{
+  "checkedAt": "2026-12-12",
+  "state": "draft_independently_reviewed",
+  "accountIndex": {
+    "url": "https://www.minv.sk/?adresy-webovych-sidiel-osobitnych-platobnych-uctov-kandidati",
+    "sha256": "97bbe5b24889866f1419d086ed09de7ec5f5009150a54abddde14c2ea5667dcd",
+    "indexedEntries": 359
+  },
+  "registers": [
+    {
+      "kind": "mayor",
+      "sha256": "3720a89a1c188dc7eb9cf9556d585055c49a0c4264f724c32fe3351571e859b4",
+      "rowCount": 6560,
+      "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/150_oso/OSO26_ZZK-Starosta.xlsx"
+    },
+    {
+      "kind": "municipalCouncil",
+      "sha256": "b0ccb2832faa540af739a089ee719794beed8a1fbe449e89e5c09c216275b310",
+      "rowCount": 40184,
+      "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/150_oso/OSO26_ZZK-Poslanci.xlsx"
+    },
+    {
+      "kind": "regionalChair",
+      "sha256": "9f262d60f400ce22b637b33335964c473b3969d9030a2eed3dfce0cebf31cf3e",
+      "rowCount": 56,
+      "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/140_vuc/VUC26_ZZK-Predseda.xlsx"
+    },
+    {
+      "kind": "regionalCouncil",
+      "sha256": "9216341d47d6d1e55a7fdad6464f3fce0f8f8a3be29a27bb076726f71e800bed",
+      "rowCount": 2472,
+      "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/140_vuc/VUC26_ZZK-Poslanci.xlsx"
+    }
+  ],
+  "people": [
+    {
+      "name": "Branislav Gigac",
+      "candidateId": "draft-national-trenciansky-kraj-prievidza-mayor-0-3",
+      "citySlug": "prievidza",
+      "configPath": "src/data/elections/2026/trenciansky-kraj/municipalities/prievidza/config.json",
+      "configBefore": {
+        "cityName": "Prievidza",
+        "status": "draft",
+        "snapshotDate": "2026-12-12",
+        "cityDistrictIds": [
+          "2026-prievidza-city-1",
+          "2026-prievidza-city-2",
+          "2026-prievidza-city-3",
+          "2026-prievidza-city-4",
+          "2026-prievidza-city-5"
+        ],
+        "contestIds": {
+          "mayor": "2026-prievidza-mayor",
+          "city-council": "2026-prievidza-city-council"
+        },
+        "regionalDistrictId": "tsk-region-7"
+      },
+      "exactPublishedIban": "SK7075000000004035334586",
+      "indexAccountUrl": "https://moja.csob.sk/transparent-accounts/3257dd1dfa62203eaa96981862be622c280333207f1e441249c9ce47d5c7b3f6",
+      "freshCandidateSources": [
+        {
+          "id": "prievidza-gigac-campaign-account-2026",
+          "url": "https://branogigac.sk/",
+          "httpStatus": 200,
+          "sha256": "041f48f54c2146aaca4e3e8e58e4408816ac4df1c2a37ab5aa95f9294692f377"
+        }
+      ],
+      "localSourceRecheck": {
+        "url": "https://prievidza.sk/zoznam-zaregistrovanych-kandidatov-volby-do-organov-samospravy/",
+        "sha256": "ebd5c9b0b6b58e807c1bdbcc5403a6671bcc1e10cb9a91dc3ddf9dcb1933b193",
+        "httpAndFinalUrl": "200 https://prievidza.sk/zoznam-zaregistrovanych-kandidatov-volby-do-organov-samospravy/"
+      },
+      "nationalRegisterMatches": [
+        {
+          "register": "mayor",
+          "worksheetRow": 1265
+        },
+        {
+          "register": "regionalCouncil",
+          "worksheetRow": 611
+        }
+      ],
+      "verifiedBallotIds": [
+        "draft-national-trenciansky-kraj-prievidza-mayor-0-3"
+      ],
+      "separateCandidacyProfileIds": [
+        "draft-national-trenciansky-kraj-region-council-7-19"
+      ],
+      "limitations": [
+        "Separate regional candidate ID draft-national-trenciansky-kraj-region-council-7-19 exists; do not merge without separate identity reconciliation.",
+        "ČSOB page opened as a JavaScript shell; ownership attribution follows the exact campaign-site URL and IBAN."
+      ],
+      "financeAfter": {
+        "id": "finance-draft-national-trenciansky-kraj-prievidza-mayor-0-3",
+        "candidateId": "draft-national-trenciansky-kraj-prievidza-mayor-0-3",
+        "electionDate": "2026-10-24",
+        "checkedAt": "2026-12-12",
+        "sourceIds": [
+          "finance-national-mayors-2026",
+          "prievidza-municipal-candidates-2026",
+          "finance-national-councillors-2026",
+          "finance-national-chairs-2026",
+          "finance-national-regional-councillors-2026"
+        ],
+        "legalSourceIds": [
+          "campaign-law-181-2014",
+          "campaign-faq-candidates-2026",
+          "campaign-faq-candidate-reports-2026",
+          "campaign-faq-parties-2026"
+        ],
+        "ownExpenses": "unknown",
+        "expenseSourceIds": [],
+        "campaignOperator": "unknown",
+        "operatorSourceIds": [],
+        "otherCandidacies": "not_exhaustive",
+        "candidacySearchNote": "V štyroch zoznamoch Ministerstva vnútra SR sme pod overeným menom potvrdili kandidatúru na primátora mesta Prievidza. Ďalšie kandidatúry mimo overeného rozsahu zostávajú nepotvrdené.",
+        "headCandidacies": [
+          {
+            "office": "mayor",
+            "locality": "Prievidza",
+            "independent": true,
+            "sourceIds": [
+              "finance-national-mayors-2026",
+              "prievidza-municipal-candidates-2026"
+            ],
+            "populationUnknownReason": "Počet obyvateľov pre voľby nebol v tomto overení doložený."
+          }
+        ],
+        "partyIds": [],
+        "account": {
+          "status": "verified",
+          "iban": "SK7075000000004035334586",
+          "url": "https://moja.csob.sk/transparent-accounts/3257dd1dfa62203eaa96981862be622c280333207f1e441249c9ce47d5c7b3f6",
+          "sourceIds": [
+            "prievidza-gigac-campaign-account-2026",
+            "campaign-accounts-candidates-2026"
+          ],
+          "verificationMethod": "candidate_site",
+          "identity": [
+            {
+              "attribute": "municipality",
+              "value": "Prievidza",
+              "sourceIds": [
+                "prievidza-gigac-campaign-account-2026",
+                "finance-national-mayors-2026",
+                "prievidza-municipal-candidates-2026"
+              ]
+            },
+            {
+              "attribute": "election",
+              "value": "Kandidatúra na primátora Prievidze v roku 2026",
+              "sourceIds": [
+                "prievidza-gigac-campaign-account-2026",
+                "finance-national-mayors-2026",
+                "prievidza-municipal-candidates-2026"
+              ]
+            },
+            {
+              "attribute": "occupation",
+              "value": "hovorca verejného ochrancu práv",
+              "sourceIds": [
+                "prievidza-gigac-campaign-account-2026",
+                "finance-national-mayors-2026",
+                "prievidza-municipal-candidates-2026"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Marek Hovaňák",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-marek-hovanak",
+      "citySlug": "kezmarok",
+      "configPath": "src/data/elections/2026/presovsky-kraj/municipalities/kezmarok/config.json",
+      "configBefore": {
+        "cityName": "Kežmarok",
+        "status": "draft",
+        "snapshotDate": "2026-12-11",
+        "cityDistrictIds": [
+          "2026-kezmarok-city-1",
+          "2026-kezmarok-city-2",
+          "2026-kezmarok-city-3"
+        ],
+        "contestIds": {
+          "mayor": "2026-kezmarok-mayor",
+          "city-council": "2026-kezmarok-city-council"
+        },
+        "regionalDistrictId": "2026-psk-region-3"
+      },
+      "exactPublishedIban": "SK4309000000005245899782",
+      "indexAccountUrl": "https://www.transparentneucty.sk/#/ucet/SK4309000000005245899782",
+      "freshCandidateSources": [
+        {
+          "id": "kezmarok-hovanak-campaign-account-2026",
+          "url": "https://www.marekkezmarok.sk/oznamenie-o-transparentnosti-politickej-reklamy.html",
+          "httpStatus": 200,
+          "sha256": "22b7b73cdf935eb103f38d1eed7b92e13c1fe12a7fe34a7f85a1da3aa06baa4f"
+        },
+        {
+          "id": "kezmarok-hovanak-campaign-2026",
+          "url": "https://marekkezmarok.sk/",
+          "httpStatus": 200,
+          "sha256": "02ce9a80484cd8601badd7d005961d9847657a158c3c78aeb876c735ffdbb685"
+        }
+      ],
+      "localSourceRecheck": {
+        "url": "https://www.kezmarok.sk/wp-content/uploads/2026/10/Zoznam-zaregistrovanych-kandidatov-pre-volby-primatora-mesta-Kezmarok.pdf",
+        "sha256": "9ee93a9da060b7e0e95fe7fc97a40bfb826e1c2e9a420c221788bda3e2928709",
+        "httpAndFinalUrl": "200 https://www.kezmarok.sk/wp-content/uploads/2026/10/Zoznam-zaregistrovanych-kandidatov-pre-volby-primatora-mesta-Kezmarok.pdf"
+      },
+      "nationalRegisterMatches": [
+        {
+          "register": "mayor",
+          "worksheetRow": 4404
+        },
+        {
+          "register": "municipalCouncil",
+          "worksheetRow": 26922
+        },
+        {
+          "register": "regionalCouncil",
+          "worksheetRow": 1739
+        }
+      ],
+      "verifiedBallotIds": [
+        "draft-national-presovsky-kraj-region-council-3-15",
+        "draft-national-presovsky-kraj-kezmarok-mayor-0-4",
+        "draft-national-presovsky-kraj-kezmarok-city-council-3-7"
+      ],
+      "separateCandidacyProfileIds": [],
+      "limitations": [
+        "Bank shell ownership was not independently inspected."
+      ],
+      "financeAfter": {
+        "id": "finance-draft-national-presovsky-kraj-kezmarok-marek-hovanak",
+        "candidateId": "draft-national-presovsky-kraj-kezmarok-marek-hovanak",
+        "electionDate": "2026-10-24",
+        "checkedAt": "2026-12-12",
+        "sourceIds": [
+          "finance-national-regional-councillors-2026",
+          "draft-psk-region-3-roster-2026",
+          "finance-national-mayors-2026",
+          "kezmarok-mayor-candidates-2026",
+          "finance-national-councillors-2026",
+          "kezmarok-council-3-candidates-2026",
+          "finance-national-chairs-2026"
+        ],
+        "legalSourceIds": [
+          "campaign-law-181-2014",
+          "campaign-faq-candidates-2026",
+          "campaign-faq-candidate-reports-2026",
+          "campaign-faq-parties-2026"
+        ],
+        "ownExpenses": "unknown",
+        "expenseSourceIds": [],
+        "campaignOperator": "unknown",
+        "operatorSourceIds": [],
+        "otherCandidacies": "not_exhaustive",
+        "candidacySearchNote": "V štyroch zoznamoch Ministerstva vnútra SR sme pod overeným menom potvrdili kandidatúru na primátora mesta Kežmarok, do mestského zastupiteľstva a do krajského zastupiteľstva. Ďalšie kandidatúry mimo overeného rozsahu zostávajú nepotvrdené.",
+        "headCandidacies": [
+          {
+            "office": "mayor",
+            "locality": "Kežmarok",
+            "independent": true,
+            "sourceIds": [
+              "finance-national-mayors-2026",
+              "kezmarok-mayor-candidates-2026"
+            ],
+            "populationUnknownReason": "Počet obyvateľov pre voľby nebol v tomto overení doložený."
+          }
+        ],
+        "partyIds": [],
+        "account": {
+          "status": "verified",
+          "iban": "SK4309000000005245899782",
+          "url": "https://www.transparentneucty.sk/#/ucet/SK4309000000005245899782",
+          "sourceIds": [
+            "kezmarok-hovanak-campaign-account-2026",
+            "campaign-accounts-candidates-2026"
+          ],
+          "verificationMethod": "candidate_site",
+          "identity": [
+            {
+              "attribute": "municipality",
+              "value": "Kežmarok",
+              "sourceIds": [
+                "kezmarok-hovanak-campaign-account-2026",
+                "finance-national-mayors-2026",
+                "kezmarok-mayor-candidates-2026"
+              ]
+            },
+            {
+              "attribute": "election",
+              "value": "Kandidatúra na primátora Kežmarku v roku 2026",
+              "sourceIds": [
+                "kezmarok-hovanak-campaign-account-2026",
+                "finance-national-mayors-2026",
+                "kezmarok-mayor-candidates-2026"
+              ]
+            },
+            {
+              "attribute": "occupation",
+              "value": "IT manažér v samospráve",
+              "sourceIds": [
+                "kezmarok-hovanak-campaign-2026",
+                "finance-national-mayors-2026",
+                "kezmarok-mayor-candidates-2026"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Miroslav Špak",
+      "candidateId": "draft-ksk-kosice-sidlisko-tahanovce-miroslav-spak",
+      "citySlug": "kosice-sidlisko-tahanovce",
+      "configPath": "src/data/elections/2026/kosicky-kraj/municipalities/kosice-sidlisko-tahanovce/config.json",
+      "configBefore": {
+        "cityName": "Košice - Sídlisko Ťahanovce",
+        "parentCitySlug": "kosice",
+        "cityPartName": "Sídlisko Ťahanovce",
+        "status": "draft",
+        "snapshotDate": "2026-12-12",
+        "cityDistrictIds": [
+          "2026-kosice-sidlisko-tahanovce-city-1"
+        ],
+        "regionalDistrictId": "2026-ksk-region-1",
+        "contestIds": {
+          "mayor": "2026-kosice-sidlisko-tahanovce-mayor",
+          "city-council": "2026-kosice-sidlisko-tahanovce-city-council"
+        }
+      },
+      "exactPublishedIban": "SK6575000000004035270850",
+      "indexAccountUrl": "https://moja.csob.sk/transparent-accounts/dd6edff2e7d4cd0bd8abb176dbde951f16b668517024a36e00a8836b56a1b60d",
+      "freshCandidateSources": [
+        {
+          "id": "kosice-sidlisko-tahanovce-spak-campaign-account-2026",
+          "url": "https://www.miroslavspak.sk/transparentnost/",
+          "httpStatus": 200,
+          "sha256": "b7bf2a95ff712fd23a0581ef19760af3ad0253ddff60f00256ab0280893ec9aa"
+        },
+        {
+          "id": "kosice-sidlisko-tahanovce-spak-campaign-2026",
+          "url": "https://www.miroslavspak.sk/",
+          "httpStatus": 200,
+          "sha256": "4c6953f192ba3c1e84fe061c16cb51b65753926b7cc04633434b1cc743bfd01b"
+        }
+      ],
+      "localSourceRecheck": {
+        "url": "https://tahanovce.sk/wp-content/uploads/2026/06/Zoznam-zaregistrovanych-kandidatov-volby-STAROSTU-MC-Kosice-Sidlisko-Tahanovce-bez-peciatky.pdf",
+        "sha256": "2b529f296a2b3b5a0dcfa6ca5bf6a68c355820ab6521fff3f9e8415f4c9fde9a",
+        "httpAndFinalUrl": "200 https://tahanovce.sk/wp-content/uploads/2026/06/Zoznam-zaregistrovanych-kandidatov-volby-STAROSTU-MC-Kosice-Sidlisko-Tahanovce-bez-peciatky.pdf"
+      },
+      "nationalRegisterMatches": [
+        {
+          "register": "mayor",
+          "worksheetRow": 5511
+        },
+        {
+          "register": "municipalCouncil",
+          "worksheetRow": 33396
+        },
+        {
+          "register": "municipalCouncil",
+          "worksheetRow": 34042
+        },
+        {
+          "register": "municipalCouncil",
+          "worksheetRow": 36694
+        },
+        {
+          "register": "regionalCouncil",
+          "worksheetRow": 2149
+        }
+      ],
+      "verifiedBallotIds": [
+        "draft-ksk-city-council-3-15",
+        "draft-ksk-region-council-1-39",
+        "draft-ksk-sidlisko-tahanovce-mayor-0-4",
+        "draft-ksk-sidlisko-tahanovce-city-council-1-26"
+      ],
+      "separateCandidacyProfileIds": [],
+      "limitations": [
+        "Candidate site identifies the account URL and IBAN; bank page returned a JavaScript shell.",
+        "The official mayor list has an empty signature and stamp field.",
+        "One normalized namesake, Miroslav Špák in Petrovce nad Laborcom, is a different registration and is excluded on conflicting age, municipality and occupation."
+      ],
+      "financeAfter": {
+        "id": "finance-draft-ksk-kosice-sidlisko-tahanovce-miroslav-spak",
+        "candidateId": "draft-ksk-kosice-sidlisko-tahanovce-miroslav-spak",
+        "electionDate": "2026-10-24",
+        "checkedAt": "2026-12-12",
+        "sourceIds": [
+          "draft-kosice-city-council-3-roster-2026",
+          "finance-national-councillors-2026",
+          "draft-ksk-council-1-roster-2026",
+          "finance-national-regional-councillors-2026",
+          "draft-kosice-sidlisko-tahanovce-mayor-2026",
+          "finance-national-mayors-2026",
+          "draft-kosice-sidlisko-tahanovce-council-2026",
+          "finance-national-chairs-2026"
+        ],
+        "legalSourceIds": [
+          "campaign-law-181-2014",
+          "campaign-faq-candidates-2026",
+          "campaign-faq-candidate-reports-2026",
+          "campaign-faq-parties-2026"
+        ],
+        "ownExpenses": "unknown",
+        "expenseSourceIds": [],
+        "campaignOperator": "unknown",
+        "operatorSourceIds": [],
+        "otherCandidacies": "not_exhaustive",
+        "candidacySearchNote": "V štyroch zoznamoch Ministerstva vnútra SR sme pod overeným menom potvrdili kandidatúru na starostu mestskej časti Košice – Sídlisko Ťahanovce, do miestneho, mestského aj krajského zastupiteľstva. Ďalšie kandidatúry mimo overeného rozsahu zostávajú nepotvrdené.",
+        "headCandidacies": [
+          {
+            "office": "mayor",
+            "locality": "Košice – Sídlisko Ťahanovce",
+            "independent": true,
+            "sourceIds": [
+              "draft-kosice-sidlisko-tahanovce-mayor-2026",
+              "finance-national-mayors-2026"
+            ],
+            "populationUnknownReason": "Počet obyvateľov pre voľby nebol v tomto overení doložený."
+          }
+        ],
+        "partyIds": [],
+        "account": {
+          "status": "verified",
+          "iban": "SK6575000000004035270850",
+          "url": "https://moja.csob.sk/transparent-accounts/dd6edff2e7d4cd0bd8abb176dbde951f16b668517024a36e00a8836b56a1b60d",
+          "sourceIds": [
+            "kosice-sidlisko-tahanovce-spak-campaign-account-2026",
+            "campaign-accounts-candidates-2026"
+          ],
+          "verificationMethod": "candidate_site",
+          "identity": [
+            {
+              "attribute": "municipality",
+              "value": "Košice – Sídlisko Ťahanovce",
+              "sourceIds": [
+                "kosice-sidlisko-tahanovce-spak-campaign-account-2026",
+                "draft-kosice-sidlisko-tahanovce-mayor-2026",
+                "finance-national-mayors-2026"
+              ]
+            },
+            {
+              "attribute": "election",
+              "value": "Kandidatúra na starostu Sídliska Ťahanovce v roku 2026",
+              "sourceIds": [
+                "kosice-sidlisko-tahanovce-spak-campaign-account-2026",
+                "draft-kosice-sidlisko-tahanovce-mayor-2026",
+                "finance-national-mayors-2026"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Patrícia Helfenová",
+      "candidateId": "draft-ksk-city-council-5-12",
+      "citySlug": "kosice-zapad",
+      "configPath": "src/data/elections/2026/kosicky-kraj/municipalities/kosice-zapad/config.json",
+      "configBefore": {
+        "cityName": "Košice - Západ",
+        "parentCitySlug": "kosice",
+        "cityPartName": "Západ",
+        "status": "draft",
+        "snapshotDate": "2026-12-11",
+        "cityDistrictIds": [
+          "2026-kosice-zapad-city-1",
+          "2026-kosice-zapad-city-2",
+          "2026-kosice-zapad-city-3"
+        ],
+        "regionalDistrictId": "2026-ksk-region-2",
+        "contestIds": {
+          "mayor": "2026-kosice-zapad-mayor",
+          "city-council": "2026-kosice-zapad-city-council"
+        }
+      },
+      "exactPublishedIban": "SK5083300000002202114048",
+      "indexAccountUrl": "https://ib.fio.sk/ib/transparent?a=2202114048",
+      "freshCandidateSources": [
+        {
+          "id": "kosice-zapad-helfenova-campaign-account-2026",
+          "url": "https://helfenova.sk/chcem-prispiet-pomoct/",
+          "httpStatus": 200,
+          "sha256": "68651e1abcc92bec979c7c3b7c4a0727a8d040c9eda49aeba9809741d5314fcb"
+        },
+        {
+          "id": "kosice-zapad-helfenova-campaign-2026",
+          "url": "https://helfenova.sk/",
+          "httpStatus": 200,
+          "sha256": "fe16e6fa9f95a051e4f47311721cf34a813bce9fb701d564d7eb57d23327b4b4"
+        }
+      ],
+      "localSourceRecheck": {
+        "url": "https://www.kosicezapad.sk/vysledky-volieb.html",
+        "sha256": "03ee811ebb6fd4d4b626fe135bb44f5f0ac3da294c6f368a1882674ef16d8e06",
+        "httpAndFinalUrl": "200 https://www.kosicezapad.sk/vysledky-volieb.html"
+      },
+      "nationalRegisterMatches": [
+        {
+          "register": "mayor",
+          "worksheetRow": 5544
+        },
+        {
+          "register": "municipalCouncil",
+          "worksheetRow": 33445
+        }
+      ],
+      "verifiedBallotIds": [
+        "draft-ksk-city-council-5-12",
+        "draft-ksk-zapad-mayor-0-3"
+      ],
+      "separateCandidacyProfileIds": [],
+      "limitations": [
+        "Directly retrieved candidate account page has matching SHA-256, but web tool could not open it.",
+        "The official linked municipal source is an election-results page; use the 2026 national registration workbook for the original ballot.",
+        "Bank page did not open through the web tool."
+      ],
+      "financeAfter": {
+        "id": "finance-draft-ksk-city-council-5-12",
+        "candidateId": "draft-ksk-city-council-5-12",
+        "electionDate": "2026-10-24",
+        "checkedAt": "2026-12-12",
+        "sourceIds": [
+          "draft-kosice-city-council-5-roster-2026",
+          "finance-national-councillors-2026",
+          "finance-national-mayors-2026",
+          "kosice-zapad-2026-mayor-results-official",
+          "finance-national-chairs-2026",
+          "finance-national-regional-councillors-2026"
+        ],
+        "legalSourceIds": [
+          "campaign-law-181-2014",
+          "campaign-faq-candidates-2026",
+          "campaign-faq-candidate-reports-2026",
+          "campaign-faq-parties-2026"
+        ],
+        "ownExpenses": "unknown",
+        "expenseSourceIds": [],
+        "campaignOperator": "unknown",
+        "operatorSourceIds": [],
+        "otherCandidacies": "not_exhaustive",
+        "candidacySearchNote": "V štyroch zoznamoch Ministerstva vnútra SR sme pod overeným menom potvrdili kandidatúru na starostku mestskej časti Košice – Západ a do Mestského zastupiteľstva v Košiciach. Ďalšie kandidatúry mimo overeného rozsahu zostávajú nepotvrdené.",
+        "headCandidacies": [
+          {
+            "office": "mayor",
+            "locality": "Košice – Západ",
+            "independent": true,
+            "sourceIds": [
+              "finance-national-mayors-2026",
+              "kosice-zapad-2026-mayor-results-official"
+            ],
+            "populationUnknownReason": "Počet obyvateľov pre voľby nebol v tomto overení doložený."
+          }
+        ],
+        "partyIds": [],
+        "account": {
+          "status": "verified",
+          "iban": "SK5083300000002202114048",
+          "url": "https://ib.fio.sk/ib/transparent?a=2202114048",
+          "sourceIds": [
+            "kosice-zapad-helfenova-campaign-account-2026",
+            "campaign-accounts-candidates-2026"
+          ],
+          "verificationMethod": "candidate_site",
+          "identity": [
+            {
+              "attribute": "municipality",
+              "value": "Košice – Západ",
+              "sourceIds": [
+                "kosice-zapad-helfenova-campaign-2026",
+                "finance-national-mayors-2026",
+                "kosice-zapad-2026-mayor-results-official"
+              ]
+            },
+            {
+              "attribute": "occupation",
+              "value": "manažérka",
+              "sourceIds": [
+                "kosice-zapad-helfenova-campaign-2026",
+                "finance-national-mayors-2026",
+                "kosice-zapad-2026-mayor-results-official"
+              ]
+            },
+            {
+              "attribute": "election",
+              "value": "Kandidatúra na starostku MČ Košice-Západ v roku 2026",
+              "sourceIds": [
+                "kosice-zapad-helfenova-campaign-account-2026",
+                "finance-national-mayors-2026",
+                "kosice-zapad-2026-mayor-results-official"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "limits": "The exact public campaign account was independently checked on the current candidate-owned site and the Ministry index. Source attribution establishes neither bank-side ownership verification nor spending, election-specific population, campaign operation, or an exemption. The extra Prievidza regional ID stays distinct.",
+  "heldLeads": [
+    {
+      "name": "Renáta Zolnaiová",
+      "reason": "The current live biography no longer exposes the campaign account seen in the indexed prior version. The distinct citywide profile and coalition remain separately recorded."
+    },
+    {
+      "name": "Peter Podbehlý",
+      "reason": "The personal campaign account page publication metadata begins in 2022 and the same page embeds both municipal election cycles. The 2026 index refers to the same account, but the campaign-page wording for this account lacks an unambiguous election year."
+    }
+  ],
+  "sharedKosiceContextSnapshots": {
+    "candidateId": "draft-ksk-kosice-sidlisko-tahanovce-miroslav-spak",
+    "configs": [
+      {
+        "configPath": "src/data/elections/2026/kosicky-kraj/municipalities/kosice/config.json",
+        "configBefore": {
+          "cityName": "Košice",
+          "status": "draft",
+          "snapshotDate": "2026-12-11",
+          "cityDistrictIds": [
+            "2026-kosice-city-1",
+            "2026-kosice-city-2",
+            "2026-kosice-city-3",
+            "2026-kosice-city-4",
+            "2026-kosice-city-5",
+            "2026-kosice-city-6",
+            "2026-kosice-city-7",
+            "2026-kosice-city-8",
+            "2026-kosice-city-9",
+            "2026-kosice-city-10",
+            "2026-kosice-city-11",
+            "2026-kosice-city-12",
+            "2026-kosice-city-13",
+            "2026-kosice-city-14"
+          ],
+          "regionalDistrictIds": [
+            "2026-ksk-region-1",
+            "2026-ksk-region-2",
+            "2026-ksk-region-3",
+            "2026-ksk-region-4",
+            "2026-ksk-region-5",
+            "2026-ksk-region-6"
+          ],
+          "municipalityRegionalDistrictIds": [
+            "2026-ksk-region-1",
+            "2026-ksk-region-2",
+            "2026-ksk-region-3",
+            "2026-ksk-region-4"
+          ],
+          "contestIds": {
+            "mayor": "2026-kosice-mayor",
+            "city-council": "2026-kosice-city-council"
+          }
+        }
+      },
+      {
+        "configPath": "src/data/elections/2026/kosicky-kraj/municipalities/kosice-dzungla/config.json",
+        "configBefore": {
+          "cityName": "Košice - Džungľa",
+          "parentCitySlug": "kosice",
+          "cityPartName": "Džungľa",
+          "status": "draft",
+          "snapshotDate": "2026-12-11",
+          "cityDistrictIds": [
+            "2026-kosice-dzungla-city-1"
+          ],
+          "regionalDistrictId": "2026-ksk-region-1",
+          "contestIds": {
+            "mayor": "2026-kosice-dzungla-mayor",
+            "city-council": "2026-kosice-dzungla-city-council"
+          }
+        }
+      },
+      {
+        "configPath": "src/data/elections/2026/kosicky-kraj/municipalities/kosice-kavecany/config.json",
+        "configBefore": {
+          "cityName": "Košice - Kavečany",
+          "parentCitySlug": "kosice",
+          "cityPartName": "Kavečany",
+          "status": "draft",
+          "snapshotDate": "2026-12-11",
+          "cityDistrictIds": [
+            "2026-kosice-kavecany-city-1"
+          ],
+          "regionalDistrictId": "2026-ksk-region-1",
+          "contestIds": {
+            "mayor": "2026-kosice-kavecany-mayor",
+            "city-council": "2026-kosice-kavecany-city-council"
+          }
+        }
+      },
+      {
+        "configPath": "src/data/elections/2026/kosicky-kraj/municipalities/kosice-sever/config.json",
+        "configBefore": {
+          "cityName": "Košice - Sever",
+          "parentCitySlug": "kosice",
+          "cityPartName": "Sever",
+          "status": "draft",
+          "snapshotDate": "2026-12-11",
+          "cityDistrictIds": [
+            "2026-kosice-sever-city-1"
+          ],
+          "regionalDistrictId": "2026-ksk-region-1",
+          "contestIds": {
+            "mayor": "2026-kosice-sever-mayor",
+            "city-council": "2026-kosice-sever-city-council"
+          }
+        }
+      },
+      {
+        "configPath": "src/data/elections/2026/kosicky-kraj/municipalities/kosice-tahanovce/config.json",
+        "configBefore": {
+          "cityName": "Košice - Ťahanovce",
+          "parentCitySlug": "kosice",
+          "cityPartName": "Ťahanovce",
+          "status": "draft",
+          "snapshotDate": "2026-12-11",
+          "cityDistrictIds": [
+            "2026-kosice-tahanovce-city-1"
+          ],
+          "regionalDistrictId": "2026-ksk-region-1",
+          "contestIds": {
+            "mayor": "2026-kosice-tahanovce-mayor",
+            "city-council": "2026-kosice-tahanovce-city-council"
+          }
+        }
+      }
+    ],
+    "scope": "The whole-city candidacy appears in each listed draft city or borough context; the current published contexts have separate manifests and data."
+  }
+}

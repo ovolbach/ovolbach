@@ -7609,5 +7609,359 @@
       ],
       "checkedAt": "2026-12-09"
     }
+  ],
+  "campaignFinance": [
+    {
+      "id": "finance-draft-ksk-kosice-sidlisko-tahanovce-miroslav-spak",
+      "candidateId": "draft-ksk-kosice-sidlisko-tahanovce-miroslav-spak",
+      "electionDate": "2026-10-24",
+      "checkedAt": "2026-12-12",
+      "sourceIds": [
+        "draft-kosice-city-council-3-roster-2026",
+        "finance-national-councillors-2026",
+        "draft-ksk-council-1-roster-2026",
+        "finance-national-regional-councillors-2026",
+        "draft-kosice-sidlisko-tahanovce-mayor-2026",
+        "finance-national-mayors-2026",
+        "draft-kosice-sidlisko-tahanovce-council-2026",
+        "finance-national-chairs-2026"
+      ],
+      "legalSourceIds": [
+        "campaign-law-181-2014",
+        "campaign-faq-candidates-2026",
+        "campaign-faq-candidate-reports-2026",
+        "campaign-faq-parties-2026"
+      ],
+      "ownExpenses": "unknown",
+      "expenseSourceIds": [],
+      "campaignOperator": "unknown",
+      "operatorSourceIds": [],
+      "otherCandidacies": "not_exhaustive",
+      "candidacySearchNote": "V štyroch zoznamoch Ministerstva vnútra SR sme pod overeným menom potvrdili kandidatúru na starostu mestskej časti Košice – Sídlisko Ťahanovce, do miestneho, mestského aj krajského zastupiteľstva. Ďalšie kandidatúry mimo overeného rozsahu zostávajú nepotvrdené.",
+      "headCandidacies": [
+        {
+          "office": "mayor",
+          "locality": "Košice – Sídlisko Ťahanovce",
+          "independent": true,
+          "sourceIds": [
+            "draft-kosice-sidlisko-tahanovce-mayor-2026",
+            "finance-national-mayors-2026"
+          ],
+          "populationUnknownReason": "Počet obyvateľov pre voľby nebol v tomto overení doložený."
+        }
+      ],
+      "partyIds": [],
+      "account": {
+        "status": "verified",
+        "iban": "SK6575000000004035270850",
+        "url": "https://moja.csob.sk/transparent-accounts/dd6edff2e7d4cd0bd8abb176dbde951f16b668517024a36e00a8836b56a1b60d",
+        "sourceIds": [
+          "kosice-sidlisko-tahanovce-spak-campaign-account-2026",
+          "campaign-accounts-candidates-2026"
+        ],
+        "verificationMethod": "candidate_site",
+        "identity": [
+          {
+            "attribute": "municipality",
+            "value": "Košice – Sídlisko Ťahanovce",
+            "sourceIds": [
+              "kosice-sidlisko-tahanovce-spak-campaign-account-2026",
+              "draft-kosice-sidlisko-tahanovce-mayor-2026",
+              "finance-national-mayors-2026"
+            ]
+          },
+          {
+            "attribute": "election",
+            "value": "Kandidatúra na starostu Sídliska Ťahanovce v roku 2026",
+            "sourceIds": [
+              "kosice-sidlisko-tahanovce-spak-campaign-account-2026",
+              "draft-kosice-sidlisko-tahanovce-mayor-2026",
+              "finance-national-mayors-2026"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "finance-draft-ksk-city-council-5-12",
+      "candidateId": "draft-ksk-city-council-5-12",
+      "electionDate": "2026-10-24",
+      "checkedAt": "2026-12-12",
+      "sourceIds": [
+        "draft-kosice-city-council-5-roster-2026",
+        "finance-national-councillors-2026",
+        "finance-national-mayors-2026",
+        "kosice-zapad-2026-mayor-results-official",
+        "finance-national-chairs-2026",
+        "finance-national-regional-councillors-2026"
+      ],
+      "legalSourceIds": [
+        "campaign-law-181-2014",
+        "campaign-faq-candidates-2026",
+        "campaign-faq-candidate-reports-2026",
+        "campaign-faq-parties-2026"
+      ],
+      "ownExpenses": "unknown",
+      "expenseSourceIds": [],
+      "campaignOperator": "unknown",
+      "operatorSourceIds": [],
+      "otherCandidacies": "not_exhaustive",
+      "candidacySearchNote": "V štyroch zoznamoch Ministerstva vnútra SR sme pod overeným menom potvrdili kandidatúru na starostku mestskej časti Košice – Západ a do Mestského zastupiteľstva v Košiciach. Ďalšie kandidatúry mimo overeného rozsahu zostávajú nepotvrdené.",
+      "headCandidacies": [
+        {
+          "office": "mayor",
+          "locality": "Košice – Západ",
+          "independent": true,
+          "sourceIds": [
+            "finance-national-mayors-2026",
+            "kosice-zapad-2026-mayor-results-official"
+          ],
+          "populationUnknownReason": "Počet obyvateľov pre voľby nebol v tomto overení doložený."
+        }
+      ],
+      "partyIds": [],
+      "account": {
+        "status": "verified",
+        "iban": "SK5083300000002202114048",
+        "url": "https://ib.fio.sk/ib/transparent?a=2202114048",
+        "sourceIds": [
+          "kosice-zapad-helfenova-campaign-account-2026",
+          "campaign-accounts-candidates-2026"
+        ],
+        "verificationMethod": "candidate_site",
+        "identity": [
+          {
+            "attribute": "municipality",
+            "value": "Košice – Západ",
+            "sourceIds": [
+              "kosice-zapad-helfenova-campaign-2026",
+              "finance-national-mayors-2026",
+              "kosice-zapad-2026-mayor-results-official"
+            ]
+          },
+          {
+            "attribute": "occupation",
+            "value": "manažérka",
+            "sourceIds": [
+              "kosice-zapad-helfenova-campaign-2026",
+              "finance-national-mayors-2026",
+              "kosice-zapad-2026-mayor-results-official"
+            ]
+          },
+          {
+            "attribute": "election",
+            "value": "Kandidatúra na starostku MČ Košice-Západ v roku 2026",
+            "sourceIds": [
+              "kosice-zapad-helfenova-campaign-account-2026",
+              "finance-national-mayors-2026",
+              "kosice-zapad-2026-mayor-results-official"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "finance-draft-ksk-city-council-4-32",
+      "candidateId": "draft-ksk-city-council-4-32",
+      "electionDate": "2026-10-24",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "draft-kosice-stare-mesto-mayor-2026",
+        "finance-national-mayors-2026",
+        "draft-kosice-stare-mesto-council-2026",
+        "finance-national-councillors-2026",
+        "draft-kosice-city-council-4-roster-2026",
+        "kosice-zolnaiova-campaign-archive-2026",
+        "finance-national-chairs-2026",
+        "finance-national-regional-councillors-2026"
+      ],
+      "legalSourceIds": [
+        "campaign-law-181-2014",
+        "campaign-faq-candidates-2026",
+        "campaign-faq-candidate-reports-2026",
+        "campaign-faq-parties-2026"
+      ],
+      "ownExpenses": "unknown",
+      "expenseSourceIds": [],
+      "campaignOperator": "unknown",
+      "operatorSourceIds": [],
+      "otherCandidacies": "not_exhaustive",
+      "candidacySearchNote": "V štyroch zoznamoch Ministerstva vnútra SR sme pod overeným menom našli tri kandidatúry: na starostku a poslankyňu MČ Košice – Staré Mesto a na poslankyňu mesta Košice. Ďalšie kandidatúry mimo overeného rozsahu zostávajú nepotvrdené.",
+      "headCandidacies": [
+        {
+          "office": "mayor",
+          "locality": "Košice – Staré Mesto",
+          "population": 21317,
+          "independent": false,
+          "sourceIds": [
+            "draft-kosice-stare-mesto-mayor-2026",
+            "finance-national-mayors-2026",
+            "kosice-stare-mesto-election-population-2026"
+          ]
+        }
+      ],
+      "partyIds": [
+        "demokraticka-strana-obcianski-demokrati-slovenska",
+        "hnutie-slovensko",
+        "kdh-krestanskodemokraticke-hnutie",
+        "nova",
+        "nr-party-madarske-forum",
+        "nr-party-magyar-szovetseg-madarska-aliancia",
+        "obcianska-konzervativna-strana",
+        "psk-party-strana-romskej-koalicie-srk",
+        "sloboda-a-solidarita"
+      ],
+      "account": {
+        "status": "verified",
+        "iban": "SK1583300000002703512431",
+        "url": "https://ib.fio.sk/ib/transparent?a=2703512431",
+        "sourceIds": [
+          "campaign-accounts-candidates-2026",
+          "kosice-zolnaiova-fio-campaign-account-2026",
+          "kosice-zolnaiova-campaign-archive-2026"
+        ],
+        "verificationMethod": "direct",
+        "identity": [
+          {
+            "attribute": "election",
+            "value": "Starostka MČ Košice – Staré Mesto, č. 5; poslankyňa MČ, obvod 3, č. 19; poslankyňa mesta Košice, obvod 4, č. 32",
+            "sourceIds": [
+              "kosice-zolnaiova-campaign-archive-2026",
+              "draft-kosice-stare-mesto-mayor-2026",
+              "draft-kosice-stare-mesto-council-2026",
+              "draft-kosice-city-council-4-roster-2026"
+            ]
+          },
+          {
+            "attribute": "occupation",
+            "value": "projektová manažérka",
+            "sourceIds": [
+              "kosice-zolnaiova-campaign-archive-2026",
+              "draft-kosice-stare-mesto-mayor-2026",
+              "draft-kosice-city-council-4-roster-2026"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "financeParties": [
+    {
+      "id": "demokraticka-strana-obcianski-demokrati-slovenska",
+      "name": "Demokratická strana - Občianski demokrati Slovenska",
+      "electionDate": "2026-10-24",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "campaign-accounts-parties-2026",
+        "finance-party-register-208879"
+      ],
+      "account": {
+        "status": "not_listed"
+      }
+    },
+    {
+      "id": "hnutie-slovensko",
+      "name": "Hnutie SLOVENSKO",
+      "electionDate": "2026-10-24",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "campaign-accounts-parties-2026"
+      ],
+      "account": {
+        "status": "registered",
+        "url": "https://www.transparentneucty.sk/#/ucet/SK8309000000005248035293"
+      }
+    },
+    {
+      "id": "kdh-krestanskodemokraticke-hnutie",
+      "name": "KDH - Kresťanskodemokratické hnutie",
+      "electionDate": "2026-10-24",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "campaign-accounts-parties-2026"
+      ],
+      "account": {
+        "status": "registered",
+        "url": "https://www.transparentneucty.sk/#/ucet/SK7509000000005246166150"
+      }
+    },
+    {
+      "id": "nova",
+      "name": "NOVA",
+      "electionDate": "2026-10-24",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "campaign-accounts-parties-2026",
+        "finance-party-register-203999"
+      ],
+      "account": {
+        "status": "not_listed"
+      }
+    },
+    {
+      "id": "nr-party-madarske-forum",
+      "name": "Maďarské fórum",
+      "electionDate": "2026-10-24",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "campaign-accounts-parties-2026",
+        "finance-party-register-222639"
+      ],
+      "account": {
+        "status": "not_listed"
+      }
+    },
+    {
+      "id": "nr-party-magyar-szovetseg-madarska-aliancia",
+      "name": "Magyar Szövetség - Maďarská aliancia",
+      "electionDate": "2026-10-24",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "campaign-accounts-parties-2026"
+      ],
+      "account": {
+        "status": "registered",
+        "url": "https://moja.csob.sk/transparent-accounts/52b9f2e9bb4a2062709a3ecb89abdd4899ce35cdba52e58bbd03e2c5a52cd91b"
+      }
+    },
+    {
+      "id": "obcianska-konzervativna-strana",
+      "name": "Občianska konzervatívna strana",
+      "electionDate": "2026-10-24",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "campaign-accounts-parties-2026",
+        "finance-party-register-153111"
+      ],
+      "account": {
+        "status": "not_listed"
+      }
+    },
+    {
+      "id": "psk-party-strana-romskej-koalicie-srk",
+      "name": "Strana rómskej koalície - SRK",
+      "electionDate": "2026-10-24",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "campaign-accounts-parties-2026",
+        "finance-party-register-153184"
+      ],
+      "account": {
+        "status": "not_listed"
+      }
+    },
+    {
+      "id": "sloboda-a-solidarita",
+      "name": "Sloboda a Solidarita",
+      "electionDate": "2026-10-24",
+      "checkedAt": "2026-12-13",
+      "sourceIds": [
+        "campaign-accounts-parties-2026"
+      ],
+      "account": {
+        "status": "registered",
+        "url": "https://www.transparentneucty.sk/#/ucet/SK7109000000005244427206"
+      }
+    }
   ]
 }
