@@ -1,0 +1,48 @@
+{
+  "citySlug": "bratislava-zahorska-bystrica",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Konkrétne pracovné obdobia overené v životopise na oficiálnej stránke mestskej časti. Východiskové coverage employment_business bolo pending; vyhľadanie mena a ID v žurnáloch nenašlo tieto predtým overené pracovné obdobia.",
+  "identityChecks": [
+    {
+      "candidateId": "draft-bsk-bratislava-zahorskabystrica-jozef-krupa",
+      "evidence": "Úradná stránka uvádza Ing. Jozefa Krúpu, starostu Záhorskej Bystrice, narodeného v decembri 1962. Schválený zoznam 2026 uvádza Ing. Jozefa Krúpu, starostu, 63 rokov. Zhoduje sa meno, titul, funkcia, lokalita aj vek v deň volieb.",
+      "sourceIds": [
+        "zahorska-bystrica-krupa-official-career",
+        "draft-bratislava-zahorska-bystrica-combined-2026"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-bsk-bratislava-zahorskabystrica-jozef-krupa-slovensky-rozhlas-1987-1992",
+      "candidateId": "draft-bsk-bratislava-zahorskabystrica-jozef-krupa",
+      "category": "employment_business",
+      "sourceIds": [
+        "zahorska-bystrica-krupa-official-career"
+      ]
+    },
+    {
+      "id": "draft-bsk-bratislava-zahorskabystrica-jozef-krupa-denny-telegraf-1992",
+      "candidateId": "draft-bsk-bratislava-zahorskabystrica-jozef-krupa",
+      "category": "employment_business",
+      "sourceIds": [
+        "zahorska-bystrica-krupa-official-career"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "zahorska-bystrica-krupa-official-career",
+      "reviewedEvidence": "Oficiálna stránka mestskej časti prečítaná webovým nástrojom 20. 12. 2026; HTTP stav a hash neboli merané. Pracovné údaje sú pripísané životopisu; uvádza roky, nie mesiace."
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/bratislava-zahorska-bystrica/2026/kandidat/jozef-krupa/"
+  ]
+}

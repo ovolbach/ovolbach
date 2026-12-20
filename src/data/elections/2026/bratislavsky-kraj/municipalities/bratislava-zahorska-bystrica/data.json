@@ -584,6 +584,40 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-bsk-bratislava-zahorskabystrica-jozef-krupa-slovensky-rozhlas-1987-1992",
+      "candidateId": "draft-bsk-bratislava-zahorskabystrica-jozef-krupa",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Slovenský rozhlas"
+      },
+      "text": {
+        "sk": "Podľa životopisu na stránke mestskej časti pôsobil Jozef Krúpa v rokoch 1987 až 1992 v Slovenskom rozhlase ako redaktor a moderátor."
+      },
+      "period": "1987–1992",
+      "sourceIds": [
+        "zahorska-bystrica-krupa-official-career"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-bsk-bratislava-zahorskabystrica-jozef-krupa-denny-telegraf-1992",
+      "candidateId": "draft-bsk-bratislava-zahorskabystrica-jozef-krupa",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Denný telegraf"
+      },
+      "text": {
+        "sk": "Podľa životopisu na stránke mestskej časti pôsobil Jozef Krúpa v roku 1992 v Dennom telegrafe ako vedúci redaktor vnútropolitického oddelenia."
+      },
+      "period": "1992",
+      "sourceIds": [
+        "zahorska-bystrica-krupa-official-career"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -773,6 +807,16 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-bsk-bratislava-zahorskabystrica-jozef-krupa-employment_business",
+      "candidateId": "draft-bsk-bratislava-zahorskabystrica-jozef-krupa",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "zahorska-bystrica-krupa-official-career"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
