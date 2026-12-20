@@ -1723,6 +1723,41 @@
         "malacky-council-inaugural-resolution-2022"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bsk-region-council-12-6-economy-ministry-2011-2013",
+      "candidateId": "draft-bsk-region-council-12-6",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Práca na ministerstve hospodárstva"
+      },
+      "text": {
+        "sk": "Podľa životopisu zverejneného mestom pôsobil od augusta 2011 do júla 2013 na Ministerstve hospodárstva SR ako hlavný štátny radca v samostatnom odbore legislatívy."
+      },
+      "period": "2011–2013",
+      "sourceIds": [
+        "malacky-riha-city-biography"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-bsk-region-council-12-6-finance-ministry-2013-2014",
+      "candidateId": "draft-bsk-region-council-12-6",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Práca na ministerstve financií"
+      },
+      "text": {
+        "sk": "Podľa životopisu zverejneného mestom pôsobil od augusta 2013 do decembra 2014 na Ministerstve financií SR ako generálny štátny radca a vedúci oddelenia ostatných priamych daní a poplatkov."
+      },
+      "period": "2013–2014",
+      "sourceIds": [
+        "malacky-riha-city-biography",
+        "malacky-riha-candidate-2014"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2066,6 +2101,17 @@
         "malacky-council-inaugural-resolution-2022"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-bsk-region-council-12-6-employment_business",
+      "candidateId": "draft-bsk-region-council-12-6",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "malacky-riha-city-biography",
+        "malacky-riha-candidate-2014"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

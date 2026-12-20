@@ -1,0 +1,63 @@
+{
+  "citySlug": "malacky",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Samostatne overené dosiaľ neskúmané historické zamestnania v životopise zverejnenom mestom; obdobie na ministerstve financií podporuje aj vlastné vyjadrenie kandidáta v mestských novinách z 2014.",
+  "baselineCoverage": [
+    {
+      "key": "bratislavsky-kraj/draft-bsk-region-council-12-6/employment_business",
+      "status": "pending"
+    }
+  ],
+  "identityChecks": [
+    {
+      "candidateId": "draft-bsk-region-council-12-6",
+      "evidence": "Úradná kandidatúra z roku 2026 uvádza JUDr. Ing. Juraja Říhu, PhD., 41 rokov, primátora Malaciek. Mestská stránka uvádza rovnakého primátora a odkazuje na štruktúrovaný životopis; mestské noviny z 2014 uvádzajú zhodné meno a tituly pri kandidatúre na primátora.",
+      "sources": [
+        "https://malacky.sk/mesto/samosprava-mesta/primator-mesta/"
+      ],
+      "sourceIds": [
+        "malacky-mayor-candidates-2026",
+        "malacky-riha-city-biography",
+        "malacky-riha-candidate-2014"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-bsk-region-council-12-6-economy-ministry-2011-2013",
+      "candidateId": "draft-bsk-region-council-12-6",
+      "category": "employment_business",
+      "sourceIds": [
+        "malacky-riha-city-biography"
+      ]
+    },
+    {
+      "id": "draft-bsk-region-council-12-6-finance-ministry-2013-2014",
+      "candidateId": "draft-bsk-region-council-12-6",
+      "category": "employment_business",
+      "sourceIds": [
+        "malacky-riha-city-biography",
+        "malacky-riha-candidate-2014"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "malacky-riha-city-biography",
+      "evidence": "Životopis: Ministerstvo hospodárstva SR, 01.08.2011–31.07.2013, hlavný štátny radca; Ministerstvo financií SR, 01.08.2013–14.12.2014, generálny štátny radca a vedúci oddelenia ostatných priamych daní a poplatkov."
+    },
+    {
+      "id": "malacky-riha-candidate-2014",
+      "evidence": "Predvolebné vyjadrenie z 2014 potvrdzuje prácu na ministerstve financií a vedenie oddelenia zaoberajúceho sa financovaním miest a obcí."
+    }
+  ],
+  "limitations": [
+    "Údaje o minulých funkciách a obdobiach sú pripísané životopisu zverejnenému mestom; predvolebný text sám o sebe nepotvrdzuje celé obdobia."
+  ],
+  "withheld": []
+}
