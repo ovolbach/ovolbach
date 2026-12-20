@@ -1863,6 +1863,23 @@
         "zapad-pavelcak-city-professional-profile"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-ksk-zapad-city-council-2-4-registered-occupation-2018",
+      "candidateId": "draft-ksk-zapad-city-council-2-4",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v kandidátnej listine"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do miestneho zastupiteľstva v Košiciach-Západe z roku 2018 je jeho povolanie uvedené ako vedúci oddelenia dopravy Správy ciest KSK."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "kosice-zapad-2018-council-registration-occupations"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2167,6 +2184,16 @@
       "sourceIds": [
         "zapad-pavelcak-vsbm-profile-2024",
         "zapad-pavelcak-city-professional-profile"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-ksk-zapad-city-council-2-4-employment_business",
+      "candidateId": "draft-ksk-zapad-city-council-2-4",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "kosice-zapad-2018-council-registration-occupations"
       ],
       "checkedAt": "2026-12-20"
     }

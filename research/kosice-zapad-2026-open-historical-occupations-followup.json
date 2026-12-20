@@ -1,0 +1,104 @@
+{
+  "citySlug": "kosice-zapad",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Samostatná kontrola výhradne pôvodne otvorených sekcií, spoločnej miestnej registrácie 2018, totožnosti a všetkých alternatívnych ID a starších výskumných žurnálov. Predtým overené volebné výsledky sa nespracúvali.",
+  "baselineCoverage": {
+    "kosicky-kraj/draft-ksk-city-council-5-2/employment_business": "pending",
+    "kosicky-kraj/draft-ksk-zapad-city-council-2-4/employment_business": "pending",
+    "kosicky-kraj/draft-ksk-city-council-5-24/employment_business": "pending",
+    "kosicky-kraj/draft-ksk-city-council-5-3/employment_business": "pending",
+    "kosicky-kraj/draft-ksk-region-council-2-26/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-ksk-city-council-5-2-registered-occupation-2018",
+      "candidateId": "draft-ksk-city-council-5-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "kosice-zapad-2018-council-registration-occupations"
+      ]
+    },
+    {
+      "id": "draft-ksk-zapad-city-council-2-4-registered-occupation-2018",
+      "candidateId": "draft-ksk-zapad-city-council-2-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "kosice-zapad-2018-council-registration-occupations"
+      ]
+    },
+    {
+      "id": "draft-ksk-city-council-5-24-registered-occupation-2018",
+      "candidateId": "draft-ksk-city-council-5-24",
+      "category": "employment_business",
+      "sourceIds": [
+        "kosice-zapad-2018-council-registration-occupations"
+      ]
+    },
+    {
+      "id": "draft-ksk-city-council-5-3-registered-occupation-2018",
+      "candidateId": "draft-ksk-city-council-5-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "kosice-zapad-2018-council-registration-occupations"
+      ]
+    },
+    {
+      "id": "draft-ksk-region-council-2-26-registered-occupation-2018",
+      "candidateId": "draft-ksk-region-council-2-26",
+      "category": "employment_business",
+      "sourceIds": [
+        "kosice-zapad-2018-council-registration-occupations"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "kosice-zapad-2018-council-registration-occupations",
+      "evidence": "Miestny zoznam 27. septembra 2018 uvádza Mgr. Michala Badlíka, 32 rokov, ako príslušníka Zboru väzenskej a justičnej stráže; Františka Hrubého, 61 rokov, ako vedúceho oddelenia dopravy Správy ciest KSK; MVDr. Zdenka Liptáka, 52 rokov, ako fotografa a protikorupčného aktivistu (str. 1); Ing. Richarda Matiaščika, 44 rokov, ako operátora pozinkovacej linky (str. 2); Mgr. Petra Berinštera, 29 rokov, ako podnikateľa (str. 3)."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://archiv.kosicezapad.sk/resources/File/zoznam-kandidatov-poslanci-2022.pdf#page=2",
+      "evidence": "Miestny zoznam 2022 uvádza Ing. Richarda Matiaščika, 48 rokov, manažéra. V roku 2018 mal 44 a v roku 2026 52 rokov; súhlasia meno, titul a mestská časť."
+    },
+    {
+      "url": "https://michalbadlik.sk/",
+      "evidence": "Kandidátska stránka Michala Badlíka prepája v minulosti príslušníka ZVJS s vedúcim správy majetku, čo je povolanie v zozname 2026; stránka bola dostupná v indexovanom texte."
+    },
+    {
+      "url": "https://www.scksk.sk/web/media/ZoPS_85_06_2018_SNV-1.pdf#page=1",
+      "evidence": "Zmluva Správy ciest KSK z roku 2018 uvádza Františka Hrubého ako vedúceho oddelenia dopravy; v registráciách 2018 a 2026 zodpovedá meno, mestská časť, obvod 2, posun veku z 61 na 69 rokov a časť nominácie."
+    },
+    {
+      "url": "https://kosicednes.sk/zaujimavosti/pred-20-rokmi-a-dnes-zmena-vizaze-zdenko-liptak",
+      "evidence": "Rozhovor z roku 2020 uvádza košického poslanca Zdenka Liptáka, 54 rokov, fotografa a aktivistu; v zozname 2018 má MVDr. a 52 rokov, v profiloch 2026 MVDr. a 60 rokov."
+    },
+    {
+      "url": "https://archiv.kosicezapad.sk/resources/File/terasa-april-2019.pdf#page=6",
+      "evidence": "Miestny mesačník uvádza 29-ročného Petra Berinštera a 52-ročného Zdenka Liptáka medzi miestnymi poslancami obdobia 2018–2022, v zhode so zoznamom 2018 a vekovým posunom v profiloch 2026."
+    },
+    {
+      "url": "https://archiv.kosicezapad.sk/resources/File/volebne-noviny-2022.pdf#page=7",
+      "evidence": "Miestne volebné noviny uvádzajú Mgr. Petra Berinštera, 33 rokov, z Košíc-Západu, čo spája údaj zo zoznamu 2018 s profilom 2026."
+    }
+  ],
+  "limitations": [
+    "Povolania sú doslovne alebo gramatickou úpravou pripísané miestnej registrácii 2018; netvrdí sa ich aktuálne ani nepretržité trvanie.",
+    "Pri Zdenkovi Liptákovi zoznam uvádza aj aktivizmus; zverejnený fakt sa týka iba fotografickej profesie. Kandidátska stránka Badlíka sa podarila overiť len v indexovanom texte.",
+    "Miestne PDF bolo čítané v indexovanom texte; nástroj nepovolil zobrazenie snímok."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/kosicky-kraj/2026/kandidat/michal-badlik/",
+    "/kosice-zapad/2026/kandidat/frantisek-hruby/",
+    "/kosicky-kraj/2026/kandidat/zdenko-liptak/",
+    "/kosicky-kraj/2026/kandidat/peter-berinster/",
+    "/kosicky-kraj/2026/kandidat/richard-matiascik/"
+  ]
+}
