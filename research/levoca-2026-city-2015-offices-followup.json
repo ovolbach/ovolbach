@@ -1,0 +1,83 @@
+{
+  "citySlug": "levoca",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Kontrola výhradne pôvodne otvorených sekcií, mestskej výročnej správy, identity, starších žurnálov a alternatívnych ID v krajskej i mestskej časti. Predtým overené volebné výsledky sa nespracúvali.",
+  "baselineCoverage": {
+    "presovsky-kraj/draft-national-presovsky-kraj-levoca-miroslav-brincko/public_office": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-levoca-city-council-1-5/public_office": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-levoca-city-council-1-6/public_office": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-levoca-city-council-2-21/public_office": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-levoca-miroslav-brincko-city-office-annual-report-2015",
+      "candidateId": "draft-national-presovsky-kraj-levoca-miroslav-brincko",
+      "category": "public_office",
+      "sourceIds": [
+        "levoca-city-annual-report-2015-offices"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-5-city-office-annual-report-2015",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-5",
+      "category": "public_office",
+      "sourceIds": [
+        "levoca-city-annual-report-2015-offices"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-6-city-office-annual-report-2015",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-6",
+      "category": "public_office",
+      "sourceIds": [
+        "levoca-city-annual-report-2015-offices"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-21-city-office-annual-report-2015",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-21",
+      "category": "public_office",
+      "sourceIds": [
+        "levoca-city-annual-report-2015-offices"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "levoca-city-annual-report-2015-offices",
+      "evidence": "Výročná správa za rok 2015 uvádza v zložení MsZ od 15. 12. 2014 Miroslava Čurillu a MUDr. Pavla Ščurku; Mgr. Miroslava Brincka uvádza medzi členmi komisie výstavby, územného plánovania, životného prostredia, verejného poriadku a dopravy; PhDr. Mgr. Jozefa Cvoligu ako zástupcu primátora."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.levoca.sk/wp-content/uploads/2022/09/LIMKA1022.pdf#page=6",
+      "evidence": "Oficiálny mestský zoznam 2022 uvádza Mgr. Miroslava Brincka 61 rokov, Miroslava Čurillu 62, MUDr. Pavla Ščurku 55 a PhDr. Mgr. Jozefa Cvoligu 46. Už overené karty 2026 uvádzajú 65, 66, 59 a 49 rokov; súhlasia mená, mesto a uvedené tituly. Pri Cvoligovi je vzhľadom na dátumy volieb posun troch rokov veku možný."
+    },
+    {
+      "url": "https://volby.statistics.sk/osk/osk2013/staticcontent/kandidati/PO_poslanec.pdf#page=10",
+      "evidence": "Štatistický úrad v roku 2013 uvádza Mgr. Miroslava Brincka 52 rokov, PhDr. Mgr. Jozefa Cvoligu 37 a Miroslava Čurillu 53, všetkých z Levoče; zodpovedá kartám 2026 65, 49 a 66 rokov s možným dvanásťročným posunom pri Cvoligovi."
+    },
+    {
+      "url": "https://www.levoca.sk/wp-content/uploads/2024/02/LIMKA1217.pdf#page=5",
+      "evidence": "Mestský článok z roku 2017 potvrdzuje Jozefa Cvoligu ako bývalého zástupcu primátora."
+    }
+  ],
+  "limitations": [
+    "Výročná správa sa uvádza ako zdroj stavu, neurčuje sa dátum ukončenia mandátov ani neprerušený výkon do ďalších rokov.",
+    "Komisijný a poslanecký prehľad neobsahuje veky; totožnosť podporujú mená, mesto, tituly a samostatné kandidátne zoznamy s vekmi.",
+    "Dokumenty PDF boli čítané v indexovanom texte; nástroj nepovolil zobrazenie snímky výročnej správy.",
+    "Pri Jozefovi Cvoligovi je posun veku 2022–2026 tri roky; termíny volieb v októbri pripúšťajú tento posun. Výsledky volieb sa znovu nespracúvajú."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/levoca/2026/kandidat/miroslav-brincko/",
+    "/levoca/2026/kandidat/jozef-cvoliga/",
+    "/levoca/2026/kandidat/miroslav-curilla/",
+    "/levoca/2026/kandidat/pavol-scurka/"
+  ]
+}

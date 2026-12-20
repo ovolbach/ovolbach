@@ -2074,6 +2074,74 @@
         "levoca-kopnicky-university-career"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-miroslav-brincko-city-office-annual-report-2015",
+      "candidateId": "draft-national-presovsky-kraj-levoca-miroslav-brincko",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Komisia mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Vo výročnej správe za rok 2015 ho mesto uviedlo ako člena komisie pre výstavbu, územné plánovanie a životné prostredie, verejný poriadok a dopravu."
+      },
+      "period": "2015",
+      "sourceIds": [
+        "levoca-city-annual-report-2015-offices"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-5-city-office-annual-report-2015",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-5",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Zástupca primátora"
+      },
+      "text": {
+        "sk": "Výročná správa mesta za rok 2015 ho uvádza ako zástupcu primátora."
+      },
+      "period": "2015",
+      "sourceIds": [
+        "levoca-city-annual-report-2015-offices"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-6-city-office-annual-report-2015",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-6",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Mestské zastupiteľstvo"
+      },
+      "text": {
+        "sk": "Výročná správa mesta za rok 2015 ho uvádza v zložení mestského zastupiteľstva od 15. decembra 2014."
+      },
+      "period": "2015",
+      "sourceIds": [
+        "levoca-city-annual-report-2015-offices"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-2-21-city-office-annual-report-2015",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-21",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Mestské zastupiteľstvo"
+      },
+      "text": {
+        "sk": "Výročná správa mesta za rok 2015 ho uvádza v zložení mestského zastupiteľstva od 15. decembra 2014."
+      },
+      "period": "2015",
+      "sourceIds": [
+        "levoca-city-annual-report-2015-offices"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2505,6 +2573,46 @@
       "status": "found",
       "sourceIds": [
         "levoca-kopnicky-university-career"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-miroslav-brincko-public_office",
+      "candidateId": "draft-national-presovsky-kraj-levoca-miroslav-brincko",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "levoca-city-annual-report-2015-offices"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-1-5-public_office",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-5",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "levoca-city-annual-report-2015-offices"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-1-6-public_office",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-6",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "levoca-city-annual-report-2015-offices"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-2-21-public_office",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-2-21",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "levoca-city-annual-report-2015-offices"
       ],
       "checkedAt": "2026-12-20"
     }
