@@ -1,0 +1,62 @@
+{
+  "citySlug": "ilava",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové zistenia o komisiách. Predchádzajúce zistenia a výsledky volieb sa neopakovali; vyhľadané osobné mená, komisie a dokument v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu.",
+  "baselineCoverage": {
+    "trenciansky-kraj/draft-national-trenciansky-kraj-ilava-tibor-melis/public_office": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-ilava-city-council-3-4/public_office": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-ilava-tibor-melis-commission-chair-annual-report-2021",
+      "candidateId": "draft-national-trenciansky-kraj-ilava-tibor-melis",
+      "category": "public_office",
+      "sourceIds": [
+        "ilava-annual-report-2021-council-commissions"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-ilava-city-council-3-4-commission-chair-annual-report-2021",
+      "candidateId": "draft-national-trenciansky-kraj-ilava-city-council-3-4",
+      "category": "public_office",
+      "sourceIds": [
+        "ilava-annual-report-2021-council-commissions"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ilava-annual-report-2021-council-commissions",
+      "evidence": "Konsolidovaná výročná správa mesta Ilava za rok 2021, s. 8–9: Ing. Pavol Šupák je uvedený ako predseda finančno-majetkovej komisie a Ing. Tibor Meliš ako predseda komisie pre školstvo. Správa ich uvádza aj medzi mestskými poslancami."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "ilava-council-roster-2026"
+      ],
+      "evidence": "Predtým overené kandidátske listiny 2026 a staršie identifikácie: zhodné mená, tituly a mesto. Pôvodný journal ilava-nine-2025-municipal-disclosures.json porovnal kandidatúry 2022 a 2026 podľa veku (Šupák 58/62; Meliš 59/63), pričom oboch viedol medzi zvolenými poslancami 2022. Melišove mestské a primátorské kandidatúry sú už pod jedným candidateId podľa ilava-2026-verified-identities.json."
+    },
+    {
+      "url": "https://www.ilava.sk/kontakty/kontakty-podla-organizacnej-struktury/osoba-ing-pavol-supak-2.html",
+      "evidence": "Mestský profil Pavla Šupáka spája meno a titul s volebným obvodom 3, jeho povolaním v logistike a komisiou. Profil je nedatovaný; používa sa iba ako doplňujúca identifikácia."
+    },
+    {
+      "url": "https://www.ilava.sk/kontakty/kontakty-podla-organizacnej-struktury/osoba-ing-tibor-melis-109.html?lang=sk&zmena-vzhledu=1",
+      "evidence": "Mestský profil Tibora Meliša spája meno a titul s volebným obvodom 1. Profil je nedatovaný; používa sa iba ako doplňujúca identifikácia."
+    }
+  ],
+  "limitations": [
+    "Zistenia sú viazané na výročnú správu za rok 2021; netvrdia aktuálne funkcie ani ich presnú dĺžku.",
+    "PDF výročnej správy bolo dostupné vo webovom textovom výpise; snímku strany sa nepodarilo zobraziť.",
+    "Nedatované profily poslancov môžu byť zastarané; nevyvodzuje sa z nich súčasná funkcia po voľbách 2026."
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}
