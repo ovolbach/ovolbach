@@ -2187,6 +2187,43 @@
         "sala-archive-2022-commission-oaths"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-sala-mayor-0-1-police-chief-1991",
+      "candidateId": "draft-national-nitriansky-kraj-sala-mayor-0-1",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Prvý náčelník mestskej polície"
+      },
+      "text": {
+        "sk": "Dňa 27. marca 1991 bol vymenovaný za prvého náčelníka Mestskej polície v Šali."
+      },
+      "period": "1991",
+      "sourceIds": [
+        "sala-belicky-police-history",
+        "sala-belicky-chronicle-2011",
+        "sala-belicky-city-interview-2006"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-sala-mayor-0-1-city-office-2002-2006",
+      "candidateId": "draft-national-nitriansky-kraj-sala-mayor-0-1",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Prednosta mestského úradu"
+      },
+      "text": {
+        "sk": "Podľa mestského životopisu pôsobil v rokoch 2002 až 2006 ako prednosta Mestského úradu v Šali."
+      },
+      "period": "2002–2006",
+      "sourceIds": [
+        "sala-belicky-city-biography",
+        "sala-belicky-city-interview-2006"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2592,6 +2629,19 @@
         "sala-archive-2022-commission-oaths"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-sala-mayor-0-1-employment_business",
+      "candidateId": "draft-national-nitriansky-kraj-sala-mayor-0-1",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "sala-belicky-police-history",
+        "sala-belicky-chronicle-2011",
+        "sala-belicky-city-biography",
+        "sala-belicky-city-interview-2006"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

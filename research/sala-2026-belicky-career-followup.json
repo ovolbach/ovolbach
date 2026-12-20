@@ -1,0 +1,72 @@
+{
+  "citySlug": "sala",
+  "regionSlug": "nitriansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Samostatné overenie dosiaľ neskúmaných profesijných faktov v mestskom životopise, kronike, mestských novinách a histórii polície. Predošlé mestské denníky sa týkali volieb a sľubu.",
+  "baselineCoverage": [
+    {
+      "key": "nitriansky-kraj/draft-national-nitriansky-kraj-sala-mayor-0-1/employment_business",
+      "status": "pending"
+    }
+  ],
+  "identityChecks": [
+    {
+      "candidateId": "draft-national-nitriansky-kraj-sala-mayor-0-1",
+      "evidence": "Oficiálna kandidatúra z roku 2026 uvádza Mgr. Jozefa Belického, 59 rokov, primátora Šale. Mestský životopis uvádza Mgr. Jozefa Belického, primátora mesta, narodeného v roku 1967; policajná história spája primátora s funkciou prvého náčelníka a mestský rozhovor z 2006 spája náčelníka s funkciou prednostu.",
+      "sourceIds": [
+        "sala-mayor-roster-2026",
+        "sala-belicky-police-history",
+        "sala-belicky-city-biography",
+        "sala-belicky-city-interview-2006"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-nitriansky-kraj-sala-mayor-0-1-police-chief-1991",
+      "candidateId": "draft-national-nitriansky-kraj-sala-mayor-0-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "sala-belicky-police-history",
+        "sala-belicky-chronicle-2011",
+        "sala-belicky-city-interview-2006"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-sala-mayor-0-1-city-office-2002-2006",
+      "candidateId": "draft-national-nitriansky-kraj-sala-mayor-0-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "sala-belicky-city-biography",
+        "sala-belicky-city-interview-2006"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sala-belicky-police-history",
+      "evidence": "História mestskej polície výslovne spája prvého náčelníka so súčasným primátorom Jozefom Belickým."
+    },
+    {
+      "id": "sala-belicky-chronicle-2011",
+      "evidence": "Kronika, strana 28: menovanie za prvého náčelníka 27. marca 1991."
+    },
+    {
+      "id": "sala-belicky-city-biography",
+      "evidence": "Mestský životopis uvádza prednostu v rokoch 2002–2006; označenie súčasného primátora je historický údaj."
+    },
+    {
+      "id": "sala-belicky-city-interview-2006",
+      "evidence": "Mestské noviny, strana 9 PDF, apríl 2006: rozhovor s vtedajším prednostom a bývalým náčelníkom; uvádza aj dátum menovania."
+    }
+  ],
+  "limitations": [
+    "Mestský životopis zobrazuje historické vedenie mesta; nejde o doklad súčasnej funkcie.",
+    "Text kroniky a novín bol prečítaný ako text PDF; údaje o rozsahu pôsobenia sú pripísané mestskému životopisu."
+  ],
+  "withheld": []
+}
