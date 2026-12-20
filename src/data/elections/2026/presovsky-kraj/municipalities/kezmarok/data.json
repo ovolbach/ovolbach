@@ -1925,6 +1925,74 @@
         "kezmarok-municipal-commissions-2023"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-1-10-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-1-10",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v kandidátnej listine"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do mestského zastupiteľstva v Kežmarku z roku 2022 je jeho povolanie uvedené ako riaditeľ veľkoobchodu."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "kezmarok-council-candidates-2022"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-2-20-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-2-20",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v kandidátnej listine"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do mestského zastupiteľstva v Kežmarku z roku 2022 je jej povolanie uvedené ako banková pracovníčka."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "kezmarok-council-candidates-2022"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-3-8-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-3-8",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v kandidátnej listine"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do mestského zastupiteľstva v Kežmarku z roku 2022 je jeho povolanie uvedené ako ofsetový pracovník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "kezmarok-council-candidates-2022"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-marek-hovanak-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-marek-hovanak",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v kandidátnej listine"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do mestského zastupiteľstva v Kežmarku z roku 2022 je jeho povolanie uvedené ako správca IT."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "kezmarok-council-candidates-2022"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2303,6 +2371,46 @@
       "status": "found",
       "sourceIds": [
         "kezmarok-municipal-commissions-2023"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-kezmarok-city-council-1-10-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-1-10",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "kezmarok-council-candidates-2022"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-kezmarok-city-council-2-20-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-2-20",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "kezmarok-council-candidates-2022"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-kezmarok-city-council-3-8-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-3-8",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "kezmarok-council-candidates-2022"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-kezmarok-marek-hovanak-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-marek-hovanak",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "kezmarok-council-candidates-2022"
       ],
       "checkedAt": "2026-12-20"
     }

@@ -1,0 +1,90 @@
+{
+  "citySlug": "kezmarok",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Samostatná kontrola výhradne pôvodne otvorených sekcií, spoločnej mestskej registrácie 2022, totožnosti a všetkých alternatívnych ID a starších výskumných žurnálov. Predtým overené volebné výsledky sa nespracúvali.",
+  "baselineCoverage": {
+    "presovsky-kraj/draft-national-presovsky-kraj-kezmarok-city-council-1-10/employment_business": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-kezmarok-city-council-2-20/employment_business": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-kezmarok-city-council-3-8/employment_business": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-kezmarok-marek-hovanak/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-1-10-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-1-10",
+      "category": "employment_business",
+      "sourceIds": [
+        "kezmarok-council-candidates-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-2-20-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-2-20",
+      "category": "employment_business",
+      "sourceIds": [
+        "kezmarok-council-candidates-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-3-8-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-3-8",
+      "category": "employment_business",
+      "sourceIds": [
+        "kezmarok-council-candidates-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-marek-hovanak-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-marek-hovanak",
+      "category": "employment_business",
+      "sourceIds": [
+        "kezmarok-council-candidates-2022"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "kezmarok-council-candidates-2022",
+      "evidence": "Mestský zoznam 2022 uvádza Mgr. Ľuboslava Kovalského, 50 rokov, ako riaditeľa veľkoobchodu; Katarínu Šiškovú, 49 rokov, ako bankovú pracovníčku; Jozefa Juhásza, 49 rokov, ako ofsetového pracovníka; Mgr. Mareka Hovaňáka, 28 rokov, ako správcu IT."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.kezmarok.sk/wp-content/uploads/2022/09/NK_10_Tlac.pdf#page=18",
+      "evidence": "Mestské periodikum 10/2022 predstavuje Ľuboslava Kovalského ako kandidáta v mestskom obvode 1 a uvádza profesiu riaditeľa veľkoobchodu; profil 2026 uvádza obchodného riaditeľa."
+    },
+    {
+      "url": "https://www.kezmarok.sk/wp-content/uploads/2022/09/NK_10_Tlac.pdf#page=20",
+      "evidence": "Mestské periodikum 10/2022 uvádza Katarínu Šiškovú ako bankovú pracovníčku v obvode 2; 2022 mala 49 a v roku 2026 53 rokov, pričom zostal obvod 2."
+    },
+    {
+      "url": "https://www.kezmarok.sk/wp-content/uploads/2021/05/2014_18.pdf#page=2",
+      "evidence": "Mestské periodikum 2014 uvádza Jozefa Juhásza, 41 rokov, ofsetového pracovníka; v roku 2022 má 49 rokov a v roku 2026 53 rokov a profesiu operátora predtlačovej prípravy."
+    },
+    {
+      "url": "https://hnonline.sk/volby2026/volby-do-vuc-2026/96307624-vuc-volby-2026-presovsky-kraj-zoznam-kandidatov-zupan-a-poslanci",
+      "evidence": "Krajský prepis 2026 uvádza Mareka Hovaňáka, 32 rokov, IT manažéra v samospráve z Kežmarku; mestská kandidátka 2022 uvádza Mgr., 28 rokov a správcu IT. Mestské a krajské kandidatúry 2026 majú spoločné ID."
+    },
+    {
+      "url": "https://www.kezmarok.sk/poslanci/kategorie-poslancov/poslanecky-zbor-2022-2026/",
+      "evidence": "Mestský zoznam poslancov 2022–2026 podporuje totožnosť miestnych profilov Kovalského a Šiškovej; staršie overené výsledky ani počty hlasov sa opätovne nespracúvali."
+    }
+  ],
+  "limitations": [
+    "Povolania sú doslovne pripísané mestskej registrácii 2022; aktuálne ani nepretržité trvanie sa netvrdí.",
+    "Juhászov vek a meno boli predtým použité pri kontrole mestskej komisie, ale údaj o zamestnaní z roku 2022 podľa žurnálov kontrolovaný nebol.",
+    "2022 zoznam je mestská HTML stránka, pomocné mestské PDF boli čítané v indexovanom texte; nástroj nepovolil zobrazenie snímok."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/kezmarok/2026/kandidat/luboslav-kovalsky/",
+    "/kezmarok/2026/kandidat/katarina-siskova/",
+    "/kezmarok/2026/kandidat/jozef-juhasz/",
+    "/kezmarok/2026/kandidat/marek-hovanak/"
+  ]
+}
