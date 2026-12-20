@@ -1,4 +1,4 @@
-import { claimSchema, sourceSchema, type Claim, type Source } from './schemas';
+import { claimSchema, researchCoverageSchema, sourceSchema, type Claim, type Source } from './schemas';
 import { resolveSourceLinks } from './source-links';
 
 const exactMethodologyExplanation = 'Web nehodnotí ani neodporúča kandidátov. Nepoužíva skóre, poradia, víťazov, odznaky, sentiment ani odporúčania; zobrazuje len oddeliteľné zdrojované údaje v rovnakých kategóriách.';
@@ -141,8 +141,8 @@ function attributedEditorialText(path: string, value: string, context: Editorial
       if (path === 'src/data/sources.json') {
         const records = sourceSchema.array().parse(json);
         if (new Set(records.map((source) => source.id)).size !== records.length) throw new Error('duplicate source');
-        // Only original source metadata is exempt. Unknown fields fail strict parsing.
-        return JSON.stringify(records.map(({ title, url, author, publisher, ...record }) => record));
+        // Strict validation limits this exemption to source metadata and the structural ID.
+        return JSON.stringify(records.map(({ id, title, url, author, publisher, ...record }) => record));
       }
       const records = claimSchema.array().parse(json);
       return JSON.stringify(records.map((claim) => {
@@ -154,6 +154,25 @@ function attributedEditorialText(path: string, value: string, context: Editorial
       issues.add('invalid sourced data');
       return value;
     }
+  }
+  if (/^src\/data\/elections\/\d{4}\/[a-z0-9-]+\/municipalities\/[a-z0-9-]+\/data\.json$/u.test(path)) {
+    try {
+      const json: unknown = JSON.parse(value);
+      if (!json || typeof json !== 'object' || Array.isArray(json)) return value;
+      const data = json as Record<string, unknown>;
+      const hideResolvedIds = (record: unknown, kind: 'claim' | 'coverage'): unknown => {
+        const parsed = kind === 'claim' ? claimSchema.safeParse(record) : researchCoverageSchema.safeParse(record);
+        if (!parsed.success || parsed.data.sourceIds.length === 0) return record;
+        try { resolveSourceLinks(parsed.data.id, parsed.data.sourceIds, sources); }
+        catch { return record; }
+        return { ...(record as Record<string, unknown>), sourceIds: [] };
+      };
+      return JSON.stringify({
+        ...data,
+        ...(Array.isArray(data.claims) ? { claims: data.claims.map((record) => hideResolvedIds(record, 'claim')) } : {}),
+        ...(Array.isArray(data.researchCoverage) ? { researchCoverage: data.researchCoverage.map((record) => hideResolvedIds(record, 'coverage')) } : {}),
+      });
+    } catch { return value; }
   }
   if (!/\.html$/iu.test(path)) return value;
   // Match a single text-only element, verify its exact field against validated data.

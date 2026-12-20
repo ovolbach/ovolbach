@@ -1,12 +1,40 @@
 import { describe, expect, it } from 'vitest';
 import { findStaticSiteIssues } from '../../src/lib/static-site-gates';
-import { baseClaim, baseSource } from '../fixtures/guide-data';
+import { baseClaim, baseSource, pendingCoverage } from '../fixtures/guide-data';
 
 const source = { ...baseSource, title: 'Biography of a winner: best recommendation', url: 'https://example.com/biography/best-winner-recommendation' };
 const context = { sources: [source], claims: [] };
 const scan = (path: string, data: unknown, sources = [source]) => findStaticSiteIssues(path, JSON.stringify(data), new Set(), { sources, claims: [] });
 
 describe('precise sourced editorial gate', () => {
+  it('ignores validated source IDs in source records', () => {
+    const source = { ...baseSource, id: 'official-winners' };
+    expect(scan('src/data/sources.json', [source], [source])).toEqual([]);
+  });
+  it('ignores validated source IDs in municipal claim and coverage records', () => {
+    const source = { ...baseSource, id: 'official-winners' };
+    const city = 'src/data/elections/2026/zilinsky-kraj/municipalities/bytca/data.json';
+    const claim = { ...baseClaim, sourceIds: [source.id] };
+    const coverage = { ...pendingCoverage, sourceIds: [source.id] };
+    expect(scan(city, { claims: [claim], researchCoverage: [coverage] }, [source])).toEqual([]);
+  });
+  it('still scans visible text and fails closed on invalid or misplaced identifier fields', () => {
+    const source = { ...baseSource, id: 'official-winners' };
+    const city = 'src/data/elections/2026/zilinsky-kraj/municipalities/bytca/data.json';
+    const claim = { ...baseClaim, sourceIds: [source.id] };
+    const coverage = { ...pendingCoverage, sourceIds: [source.id] };
+    expect(scan(city, { claims: [{ ...claim, text: { sk: 'best winner' } }], researchCoverage: [coverage] }, [source])).toContain('prohibited public label');
+    expect(scan(city, { claims: [{ ...claim, text: { sk: source.id } }] }, [source])).toContain('prohibited public label');
+    expect(scan(city, { claims: [{ ...claim, unknownField: 'best winner' }] }, [source])).toContain('prohibited public label');
+    expect(scan(city, { claims: [{ ...claim, unknownField: 'harmless' }] }, [source])).toContain('prohibited public label');
+    expect(scan(city, { researchCoverage: [{ ...coverage, unknownField: 'harmless' }] }, [source])).toContain('prohibited public label');
+    expect(scan(city, { claims: [claim] }, [])).toContain('prohibited public label');
+    expect(scan(city, { claims: [{ ...claim, sourceIds: [source.id, 'missing'] }] }, [source])).toContain('prohibited public label');
+    expect(scan(city, { other: [{ sourceIds: [source.id] }] }, [source])).toContain('prohibited public label');
+    expect(scan('src/data/other.json', { claims: [claim] }, [source])).toContain('prohibited public label');
+    expect(scan('src/data/sources.json', [{ ...source, extra: 'best winner' }], [source])).toContain('prohibited public label');
+    expect(findStaticSiteIssues('dist/example/index.html', '<p>best winner</p>')).toContain('prohibited public label');
+  });
   it('allows an original Slovak ranking title only inside validated source metadata', () => {
     const original = { ...baseSource, title: 'Poradie kandidátov' };
     const attribution = { sources: [original], claims: [] };
