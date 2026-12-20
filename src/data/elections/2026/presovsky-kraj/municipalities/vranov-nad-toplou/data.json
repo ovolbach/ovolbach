@@ -3075,6 +3075,40 @@
         "vranov-2022-2026-city-council-list"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-vranov-nad-toplou-city-council-2-1-hospital-vranov-1996-2007",
+      "candidateId": "draft-national-presovsky-kraj-vranov-nad-toplou-city-council-2-1",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Práca vo vranovskej nemocnici"
+      },
+      "text": {
+        "sk": "Podľa správy habilitačnej komisie pracoval v rokoch 1996 až 2007 ako sekundárny lekár na oddelení anestéziológie a intenzívnej medicíny v nemocnici vo Vranove nad Topľou."
+      },
+      "period": "1996–2007",
+      "sourceIds": [
+        "vranov-candik-habilitation-commission-2021"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-vranov-nad-toplou-city-council-2-1-vusch-deputy-chief-2011-2015",
+      "candidateId": "draft-national-presovsky-kraj-vranov-nad-toplou-city-council-2-1",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Práca v Košiciach"
+      },
+      "text": {
+        "sk": "Podľa správy habilitačnej komisie bol v rokoch 2011 až 2015 zástupcom prednostu Kliniky anestéziológie a intenzívnej medicíny Východoslovenského ústavu srdcových a cievnych chorôb."
+      },
+      "period": "2011–2015",
+      "sourceIds": [
+        "vranov-candik-habilitation-commission-2021"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -3619,6 +3653,16 @@
         "vranov-2022-2026-city-council-list"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-vranov-nad-toplou-city-council-2-1-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-vranov-nad-toplou-city-council-2-1",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "vranov-candik-habilitation-commission-2021"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
