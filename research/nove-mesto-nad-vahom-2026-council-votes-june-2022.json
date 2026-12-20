@@ -1,0 +1,75 @@
+{
+  "citySlug": "nove-mesto-nad-vahom",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové zistenia o hlasovaní poslancov na zasadnutí 2022. Porovnané pôvodné baseline coverage a /tmp/ovolbach-current-coverage.json aj aktuálna báza seventh-after-future-cycle; neprítomnosť v aktuálnom prehľade znamená otvorenú sekciu. Osobné mená a dokument vyhľadané v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu; predchádzajúce zistenia a výsledky volieb sa neopakovali.",
+  "baselineCoverage": {
+    "trenciansky-kraj/draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-1-5/public_office": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-3-22/public_office": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-1-5-council-votes-june-2022",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-1-5",
+      "category": "public_office",
+      "sourceIds": [
+        "nmnv-council-votes-june-2022",
+        "nove-mesto-nad-vahom-municipal-ballot-2022-professions"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-3-22-council-votes-june-2022",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-3-22",
+      "category": "public_office",
+      "sourceIds": [
+        "nmnv-council-votes-june-2022",
+        "nove-mesto-nad-vahom-municipal-ballot-2022-professions"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nmnv-council-votes-june-2022",
+      "evidence": "Úradný záznam hlasovania z 22. zasadnutia MsZ dňa 28.06.2022, strana 1: hlasovanie o programe uvádza MUDr. Jána Hendricha a Mgr. Jána Vojteka v zozname hlasujúcich poslancov."
+    },
+    {
+      "id": "nove-mesto-nad-vahom-municipal-ballot-2022-professions",
+      "evidence": "Mestský zoznam kandidátov 2022, strany 2 a 3: MUDr. Ján Hendrich, 67, očný lekár; Mgr. Ján Vojtek, 36, právnik."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "nove-mesto-nad-vahom-roster-2026",
+        "nove-mesto-nad-vahom-municipal-ballot-2022-professions",
+        "nmnv-council-votes-june-2022"
+      ],
+      "evidence": "Predtým overené kandidátske listiny 2026 a mestské listiny 2022 umožňujú nadviazať osoby uvedené v hlasovaní cez celé mená, mesto, titul a štvorročný vekový odstup 67/71 a 36/40. U Hendricha je zhodné lekárske povolanie a u Vojteka právnické. V regionálnych kandidatúrach nebol nájdený iný ID pre týchto kandidátov.",
+      "matches": [
+        {
+          "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-1-5",
+          "name": "Ján Hendrich",
+          "ageAtElection2022": 67,
+          "ageAtElection2026": 71
+        },
+        {
+          "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-3-22",
+          "name": "Ján Vojtek",
+          "ageAtElection2022": 36,
+          "ageAtElection2026": 40
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Tvrdenia sú viazané na hlasovanie na jednom zasadnutí 28.06.2022; nepotvrdzujú aktuálny mandát ani jeho začiatok a koniec.",
+    "Dokumenty PDF boli dostupné vo webovom textovom zobrazení; snímky strán pri kontrole neboli dostupné."
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}

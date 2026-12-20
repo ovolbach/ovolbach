@@ -2600,6 +2600,42 @@
       "sourceIds": [
         "nove-mesto-nad-vahom-municipal-ballot-2022-professions"
       ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-1-5-council-votes-june-2022",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-1-5",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Hlasovanie na mestskom zastupiteľstve"
+      },
+      "text": {
+        "sk": "Záznam hlasovania z 28. júna 2022 uvádza Jána Hendricha medzi poslancami hlasujúcimi na zasadnutí Mestského zastupiteľstva v Novom Meste nad Váhom."
+      },
+      "period": "2022-06-28",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "nmnv-council-votes-june-2022",
+        "nove-mesto-nad-vahom-municipal-ballot-2022-professions"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-3-22-council-votes-june-2022",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-3-22",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Hlasovanie na mestskom zastupiteľstve"
+      },
+      "text": {
+        "sk": "Záznam hlasovania z 28. júna 2022 uvádza Jána Vojteka medzi poslancami hlasujúcimi na zasadnutí Mestského zastupiteľstva v Novom Meste nad Váhom."
+      },
+      "period": "2022-06-28",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "nmnv-council-votes-june-2022",
+        "nove-mesto-nad-vahom-municipal-ballot-2022-professions"
+      ]
     }
   ],
   "researchCoverage": [
@@ -3059,6 +3095,28 @@
       "category": "employment_business",
       "status": "found",
       "sourceIds": [
+        "nove-mesto-nad-vahom-municipal-ballot-2022-professions"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-1-5-public_office",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-1-5",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "nmnv-council-votes-june-2022",
+        "nove-mesto-nad-vahom-municipal-ballot-2022-professions"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-3-22-public_office",
+      "candidateId": "draft-national-trenciansky-kraj-nove-mesto-nad-vahom-city-council-3-22",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "nmnv-council-votes-june-2022",
         "nove-mesto-nad-vahom-municipal-ballot-2022-professions"
       ],
       "checkedAt": "2026-12-20"
