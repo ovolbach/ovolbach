@@ -1,0 +1,63 @@
+{
+  "citySlug": "partizanske",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Samostatné overenie nových historických profesijných faktov podľa osobného životopisu kandidáta; jeho pedagogickú činnosť všeobecne potvrdzuje profil konferencie univerzity. Predchádzajúce denníky sa týkali volieb, sľubov a verejných funkcií.",
+  "baselineCoverage": [
+    {
+      "key": "trenciansky-kraj/draft-national-trenciansky-kraj-partizanske-jozef-bozik/employment_business",
+      "status": "pending"
+    }
+  ],
+  "identityChecks": [
+    {
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-jozef-bozik",
+      "evidence": "Úradný zoznam kandidátov 2026 uvádza doc. PaedDr. Jozefa Božika, PhD., 50 rokov, primátora Partizánskeho. Osobný životopis uvádza zhodné meno a tituly, narodenie v roku 1976 a funkciu primátora; univerzitný konferenčný profil ho označuje primátorom a predsedom ZMOS.",
+      "sources": [
+        "https://www.partizanske.sk/oznamy/volby-2026--zoznam-zaregistrovanych-kandidatov.html"
+      ],
+      "sourceIds": [
+        "partizanske-mayor-roster-2026",
+        "partizanske-bozik-personal-biography",
+        "partizanske-bozik-university-profile"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-jozef-bozik-ukf-external-teacher-2005",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-jozef-bozik",
+      "category": "employment_business",
+      "sourceIds": [
+        "partizanske-bozik-personal-biography"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-jozef-bozik-trencin-external-teacher-2006",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-jozef-bozik",
+      "category": "employment_business",
+      "sourceIds": [
+        "partizanske-bozik-personal-biography"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "partizanske-bozik-personal-biography",
+      "evidence": "Osobný životopis uvádza externú pedagogickú činnosť na UKF Nitra 2005–2007 a na Trenčianskej univerzite 2006–2008."
+    },
+    {
+      "id": "partizanske-bozik-university-profile",
+      "evidence": "Univerzitný konferenčný profil uvádza primátora Partizánskeho ako pedagóga na viacerých vysokých školách, bez presných rokov."
+    }
+  ],
+  "limitations": [
+    "Údaje o konkrétnych školách a rokoch sú pripísané osobnému životopisu, univerzitný profil sám nepotvrdzuje tieto obdobia.",
+    "Roky nezakladajú presné dátumy nástupu alebo skončenia zamestnania."
+  ],
+  "withheld": []
+}
