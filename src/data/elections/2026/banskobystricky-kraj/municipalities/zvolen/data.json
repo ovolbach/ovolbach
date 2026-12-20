@@ -3267,6 +3267,39 @@
         "zvolen-city-council-voting-2026-04-27"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-city-council-1-18-labour-office-directory",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-1-18",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Pôsobenie na úrade práce"
+      },
+      "text": {
+        "sk": "Kontaktná stránka Úradu práce, sociálnych vecí a rodiny Zvolen ho uvádza ako riaditeľa odboru sociálnych vecí a rodiny."
+      },
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "zvolen-pollak-labour-office-directory"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-city-council-4-18-marina-director-2024",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-4-18",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Riaditeľ liečebného ústavu"
+      },
+      "text": {
+        "sk": "Podľa výročnej správy liečebného ústavu Marína v Kováčovej bol 15. septembra 2024 menovaný jeho riaditeľom."
+      },
+      "period": "2024-09-15",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "zvolen-moumani-marina-annual-report-2025"
+      ]
     }
   ],
   "researchCoverage": [
@@ -3843,6 +3876,26 @@
         "zvolen-city-council-voting-2026-04-27"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zvolen-city-council-1-18-employment_business",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-1-18",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "zvolen-pollak-labour-office-directory"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zvolen-city-council-4-18-employment_business",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-4-18",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "zvolen-moumani-marina-annual-report-2025"
+      ]
     }
   ]
 }

@@ -1,0 +1,74 @@
+{
+  "citySlug": "zvolen",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Overený pôvodný baseline coverage a staršie lokálne a celoštátne research žurnály; obe vybrané sekcie employment_business boli pending. Predchádzajúce záznamy sa týkali historických kandidátok, nie týchto pracovísk.",
+  "baselineCoverage": [
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-zvolen-city-council-1-18/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-zvolen-city-council-4-18/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-city-council-1-18-labour-office-directory",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-1-18",
+      "category": "employment_business",
+      "sourceIds": [
+        "zvolen-pollak-labour-office-directory"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-city-council-4-18-marina-director-2024",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-4-18",
+      "category": "employment_business",
+      "sourceIds": [
+        "zvolen-moumani-marina-annual-report-2025"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "zvolen-pollak-labour-office-directory",
+      "evidence": "Kontaktná stránka ÚPSVaR Zvolen uvádza PhDr. Marcela Polláka ako riaditeľa odboru sociálnych vecí a rodiny."
+    },
+    {
+      "id": "zvolen-moumani-marina-annual-report-2025",
+      "evidence": "Výročná správa štátneho podniku za rok 2025 (vypracovaná v marci 2026) v histórii a vedení uvádza menovanie Ing. Samira Moumaniho, RSc. za riaditeľa 15. septembra 2024."
+    }
+  ],
+  "identitySources": [
+    {
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-1-18",
+      "url": "https://www.upsvr.gov.sk/buxus/docs/urady/ZV/Plan_priorit_2026.pdf#page=2",
+      "basis": "Kandidátna listina 2026 uvádza PhDr. Marcela Polláka, riaditeľa odboru sociálnych vecí a rodiny, Zvolen. Kontaktná stránka úradu má rovnaké meno, titul, presnú funkciu a mesto. Plán ÚPSVaR Zvolen na rok 2026 uvádza rovnaké meno, titul a funkciu riaditeľa odboru; rok cieľa plánu nie je automaticky dátum jeho vydania."
+    },
+    {
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-4-18",
+      "url": "https://obchodnyvestnik.justice.gov.sk/ObchodnyVestnik/Formular/FormularDetail.aspx?IdFormular=4189822",
+      "basis": "Kandidátna listina 2026: Ing. Samir Moumani, RSc., 50 rokov, riaditeľ špecializovaného liečebného ústavu, Zvolen. Výročná správa uvádza rovnaké meno, oba tituly a presný typ inštitúcie. Obchodný vestník z roku 2024 uvádza toho istého riaditeľa, mesto Zvolen a rok narodenia zodpovedajúci veku 50 pri voľbách 2026."
+    }
+  ],
+  "limitations": [
+    "Kontaktná stránka úradu bola dostupná ako staršia kópia a neuvádza dátum vzniku obsahu; dátum kontroly sa nemá považovať za dátum výkonu funkcie. Aktuálne zamestnanie ani časové trvanie sa netvrdí.",
+    "Výročná správa uvádza Moumaniho menovanie v roku 2024; nedokazuje nepretržité zastávanie funkcie po dátume správy z marca 2026.",
+    "Správa podniku a obchodný vestník boli prečítané ako extrahovaný text; nástroj web pri pokuse o screenshot oznámil chybu, a preto vizuálna kontrola snímok nebola vykonaná.",
+    "V historickej regionálnej kandidátke sa vyskytuje meno Marcel Pollák so starostovskou funkciou v inej obci. Totožnosť s kandidátom sa bez ďalšieho dôkazu netvrdí a historická funkcia sa nepridáva."
+  ],
+  "independentReview": {
+    "status": "pending",
+    "note": "Čaká na nezávislé overenie zdrojov a totožnosti."
+  },
+  "profiles": [
+    "/zvolen/2026/kandidat/marcel-pollak/",
+    "/zvolen/2026/kandidat/samir-moumani/"
+  ]
+}
