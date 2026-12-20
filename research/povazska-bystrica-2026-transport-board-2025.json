@@ -1,0 +1,91 @@
+{
+  "citySlug": "povazska-bystrica",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové funkcie v spoločnosti. Predchádzajúce zistenia a výsledky volieb sa neopakovali; vyhľadané osobné mená a spoločnosť v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu.",
+  "baselineCoverage": {
+    "trenciansky-kraj/draft-national-trenciansky-kraj-povazska-bystrica-city-council-1-6/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-povazska-bystrica-city-council-3-4/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-5/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-3/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-povazska-bystrica-city-council-7-3/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-region-council-6-8/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-1-6-transport-company-supervisory-board-2025",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-1-6",
+      "category": "employment_business",
+      "sourceIds": [
+        "povazska-bystrica-transport-commercial-bulletin-2025"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-3-4-transport-company-supervisory-board-2025",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-3-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "povazska-bystrica-transport-commercial-bulletin-2025"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-5-transport-company-supervisory-board-2025",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-5",
+      "category": "employment_business",
+      "sourceIds": [
+        "povazska-bystrica-transport-commercial-bulletin-2025"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-3-transport-company-supervisory-board-2025",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "povazska-bystrica-transport-commercial-bulletin-2025"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-7-3-transport-company-supervisory-board-2025",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-7-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "povazska-bystrica-transport-commercial-bulletin-2025"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-region-council-6-8-transport-company-supervisory-board-2025",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-6-8",
+      "category": "employment_business",
+      "sourceIds": [
+        "povazska-bystrica-transport-commercial-bulletin-2025"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "povazska-bystrica-transport-commercial-bulletin-2025",
+      "evidence": "Obchodný vestník z 09.04.2025, Dopravný podnik mesta Považská Bystrica s.r.o. (IČO 53153073): Ľubomír Kubovič, František Martaus, Stanislav Kardoš, Peter Máťoš a Peter Zvak sú uvedení ako členovia dozornej rady. Vestník obsahuje osobné identifikačné údaje, ktoré sa tu nereprodukujú."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "povazska-bystrica-council-candidates-2026",
+        "draft-tsk-region-6-roster-2026"
+      ],
+      "evidence": "Predtým overené kandidátne listiny 2026: celé mená, mesto a vek 71, 69, 67, 39 a 55 rokov ku dňu volieb zodpovedajú jednotlivým údajom vo vestníku; pri štyroch kandidátoch súhlasia príslušné tituly. Mestský a regionálny profil Petra Máťoša majú zhodné meno, vek, titul, mesto a funkciu viceprimátora; pôvodný povazska-bystrica-2026-local-roster-reconciliation.json už priradil obom profilom rovnaké 2025 oznámenie a identifikoval jeho mestskú funkciu. ID a nominácie sa nezlučujú."
+    }
+  ],
+  "limitations": [
+    "Vestník je historický zápis z 09.04.2025. Netvrdí aktuálne členstvo ani dĺžku výkonu funkcií po tomto dátume.",
+    "PDF bolo prístupné ako textový výpis webu; vizuálna snímka strany pri tejto kontrole nebola dostupná.",
+    "Rovnaká informácia pri dvoch ID Petra Máťoša odráža oddelene vedené mestské a regionálne profily; ich nominácie sa nezamieňajú."
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}
