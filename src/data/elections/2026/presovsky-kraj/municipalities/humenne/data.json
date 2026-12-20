@@ -2859,6 +2859,76 @@
         "office": "regional_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-humenne-mayor-0-1-cultural-centre-director-2022",
+      "candidateId": "draft-national-presovsky-kraj-humenne-mayor-0-1",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Práca v kultúre"
+      },
+      "text": {
+        "sk": "V smernici Mestského kultúrneho strediska v Humennom zo 14. februára 2022 je uvedená ako riaditeľka strediska."
+      },
+      "period": "2022-02-14",
+      "sourceIds": [
+        "humenne-cultural-centre-directive-2022",
+        "humenne-helemikova-candidate-identity-2026"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-humenne-mayor-0-1-labour-office-director-2024",
+      "candidateId": "draft-national-presovsky-kraj-humenne-mayor-0-1",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Riaditeľka úradu práce"
+      },
+      "text": {
+        "sk": "Mesto Snina ju vo februári 2024 uviedlo ako riaditeľku Úradu práce, sociálnych vecí a rodiny v Humennom."
+      },
+      "period": "2024-02-26",
+      "sourceIds": [
+        "snina-visit-labour-office-2024"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-humenne-city-council-2-19-cultural-centre-director-2022",
+      "candidateId": "draft-national-presovsky-kraj-humenne-city-council-2-19",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Práca v kultúre"
+      },
+      "text": {
+        "sk": "V smernici Mestského kultúrneho strediska v Humennom zo 14. februára 2022 je uvedená ako riaditeľka strediska."
+      },
+      "period": "2022-02-14",
+      "sourceIds": [
+        "humenne-cultural-centre-directive-2022",
+        "humenne-helemikova-candidate-identity-2026"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-humenne-city-council-2-19-labour-office-director-2024",
+      "candidateId": "draft-national-presovsky-kraj-humenne-city-council-2-19",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Riaditeľka úradu práce"
+      },
+      "text": {
+        "sk": "Mesto Snina ju vo februári 2024 uviedlo ako riaditeľku Úradu práce, sociálnych vecí a rodiny v Humennom."
+      },
+      "period": "2024-02-26",
+      "sourceIds": [
+        "snina-visit-labour-office-2024"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -3348,6 +3418,30 @@
         "psk-results-2022"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-humenne-mayor-0-1-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-humenne-mayor-0-1",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "humenne-cultural-centre-directive-2022",
+        "snina-visit-labour-office-2024",
+        "humenne-helemikova-candidate-identity-2026"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-humenne-city-council-2-19-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-humenne-city-council-2-19",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "humenne-cultural-centre-directive-2022",
+        "snina-visit-labour-office-2024",
+        "humenne-helemikova-candidate-identity-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
