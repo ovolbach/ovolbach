@@ -1,0 +1,67 @@
+{
+  "citySlug": "hlohovec",
+  "regionSlug": "trnavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové historické skutočnosti. Porovnané pôvodné baseline coverage a /tmp/ovolbach-current-coverage.json aj aktuálna báza fifth-after-future-cycle; ak pre danú sekciu v aktuálnom prehľade nie je záznam, zostáva otvorená. Predchádzajúce zistenia sa neopakovali; osobné mená, spoločnosť a dokument vyhľadané v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu.",
+  "baselineCoverage": {
+    "trnavsky-kraj/draft-national-trnavsky-kraj-hlohovec-city-council-5-2/employment_business": "pending",
+    "trnavsky-kraj/draft-national-trnavsky-kraj-hlohovec-city-council-5-8/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-5-2-city-company-register-2024",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-5-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "hlohovec-mestska-zelen-register-2024"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-5-8-city-company-register-2024",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-5-8",
+      "category": "employment_business",
+      "sourceIds": [
+        "hlohovec-mestska-zelen-register-2024"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "hlohovec-mestska-zelen-register-2024",
+      "evidence": "Úradný Obchodný vestník 220/2024, deň vydania 13.11.2024: v dozornej rade spoločnosti Mestská zeleň Hlohovec, s.r.o. sú uvedené Mgr. Stanislava Brestovanská a doc. Ing. Žaneta Pauková, PhD. Výpis uvádza dátumy narodenia umožňujúce porovnať veky ku dňu volieb 2026, obec a tituly."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "hlohovec-council-roster-2026",
+        "finance-national-councillors-2026",
+        "hlohovec-mestska-zelen-register-2024"
+      ],
+      "evidence": "Úradná kandidátna listina a obchodný register zodpovedajú menom, mestom, titulom a vekom ku dňu volieb 2026 (Brestovanská 54, Pauková 50). Presné dátumy narodenia ani adresy z registra sa nezverejňujú.",
+      "matches": [
+        {
+          "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-5-2",
+          "name": "Stanislava Brestovanská",
+          "ageAtElection2026": 54
+        },
+        {
+          "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-5-8",
+          "name": "Žaneta Pauková",
+          "ageAtElection2026": 50
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Zápis registra dokladá stav uvedený k dátumu vydania 13.11.2024, nepreukazuje aktuálne funkcie ani trvanie po tomto dátume.",
+    "Obchodný vestník bol prečítaný vo webovom textovom zobrazení; snímka strany pri kontrole nebola dostupná."
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}

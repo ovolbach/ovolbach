@@ -2015,6 +2015,40 @@
         "hlohovec-city-council-candidates-2018"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-5-2-city-company-register-2024",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-5-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Členka dozornej rady spoločnosti"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 13. novembra 2024 je Stanislava Brestovanská uvedená ako členka dozornej rady spoločnosti Mestská zeleň Hlohovec, s.r.o."
+      },
+      "period": "2024-11-13",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "hlohovec-mestska-zelen-register-2024"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-5-8-city-company-register-2024",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-5-8",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Členka dozornej rady spoločnosti"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 13. novembra 2024 je Žaneta Pauková uvedená ako členka dozornej rady spoločnosti Mestská zeleň Hlohovec, s.r.o."
+      },
+      "period": "2024-11-13",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "hlohovec-mestska-zelen-register-2024"
+      ]
     }
   ],
   "researchCoverage": [
@@ -2393,6 +2427,26 @@
       "sourceIds": [
         "hlohovec-city-council-candidates-2018"
       ]
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-city-council-5-2-employment_business",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-5-2",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-mestska-zelen-register-2024"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-city-council-5-8-employment_business",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-5-8",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-mestska-zelen-register-2024"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
