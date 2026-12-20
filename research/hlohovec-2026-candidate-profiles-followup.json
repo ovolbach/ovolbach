@@ -99,7 +99,7 @@
     },
     {
       "id": "hlohovec-petrek-candidate-programme-2026",
-      "reviewedEvidence": "Kandidátsky web spracovaný webovým nástrojom 20. 12. 2026; profesijné údaje a návrh sú vlastným vyjadrením kandidáta."
+      "reviewedEvidence": "Kandidátsky web spracovaný webovým nástrojom 20. 12. 2026; jedna indexovaná verzia obsahuje návrh a profesijnú dráhu, druhá vek 33 rokov a číslo 5 v 1. obvode. Obe uvádzajú kandidáta na primátora Hlohovca. Profesijné údaje a návrh sú vlastným vyjadrením kandidáta."
     },
     {
       "id": "hlohovec-loskotova-director-appointment-2023",
@@ -111,9 +111,22 @@
     }
   ],
   "limitations": [
-    "Údaje z kandidátskych životopisov sú atribúciou ich autorom, nie nezávislým potvrdením jednotlivých predchádzajúcich pracovných pozícií. Presný dátum zverejnenia životopisu nie je určený; je uvedený ako kandidátsky dokument roku 2026.",
+    "Údaje z kandidátskych životopisov sú atribúciou ich autorom, nie nezávislým potvrdením jednotlivých predchádzajúcich pracovných pozícií. Dátum zostavenia životopisu Denisy Králičovej nie je potvrdený.",
     "Staršie mestské denníky a základná evidencia neobsahujú tieto konkrétne tvrdenia.",
     "Pokusy o screenshot PDF životopisu a mestského časopisu zlyhali vo webovom nástroji; overenie vychádza z jeho textového výpisu."
   ],
-  "withheld": []
+  "withheld": [],
+  "independentReview": {
+    "checkedAt": "2026-12-20",
+    "reviewer": "Samostatná nezávislá kontrola /root/review_city_north",
+    "result": "Potvrdené štyri tvrdenia a totožnosť; dátum vzniku životopisu nie je potvrdený. Petrekova stránka má rozdielne indexované verzie.",
+    "sourceIds": [
+      "hlohovec-kralicova-candidate-cv-2026",
+      "hlohovec-kralicova-school-profile",
+      "hlohovec-loskotova-director-appointment-2023",
+      "hlohovec-petrek-candidate-programme-2026",
+      "hlohovec-mayor-roster-2026",
+      "hlohovec-council-roster-2026"
+    ]
+  }
 }
