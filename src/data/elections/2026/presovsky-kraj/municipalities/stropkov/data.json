@@ -1489,6 +1489,64 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stropkov-mayor-0-1-cadastre-director-1998-2013",
+      "candidateId": "draft-national-presovsky-kraj-stropkov-mayor-0-1",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Práca v katastrálnej správe"
+      },
+      "text": {
+        "sk": "Podľa profesijného profilu mesta bol v rokoch 1998 až 2013 riaditeľom Správy katastra nehnuteľností v Stropkove."
+      },
+      "period": "1998–2013",
+      "sourceIds": [
+        "stropkov-brendza-mayor-bio",
+        "stropkov-brendza-cadastre-contract-2010"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stropkov-mayor-0-1-cadastre-department-head-2014",
+      "candidateId": "draft-national-presovsky-kraj-stropkov-mayor-0-1",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Práca v štátnej správe"
+      },
+      "text": {
+        "sk": "Mestský profesijný profil uvádza, že v roku 2014 po transformácii pôsobil ako vedúci katastrálneho odboru okresného úradu."
+      },
+      "period": "2014",
+      "sourceIds": [
+        "stropkov-brendza-mayor-bio"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stropkov-mayor-0-2-council-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-stropkov-mayor-0-2",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Vo voľbách do mestského zastupiteľstva v Stropkove v roku 2022 získal v obvode č. 1 31 platných hlasov a nebol zvolený."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "stropkov-council-registration-2022",
+        "stropkov-election-protocol-2022"
+      ],
+      "checkedAt": "2026-12-20",
+      "election": {
+        "contestId": "2022-stropkov-city-council",
+        "office": "municipal_council",
+        "outcome": "not_elected"
+      }
     }
   ],
   "researchCoverage": [
@@ -1692,6 +1750,28 @@
         "stropkov-council-inaugural-minutes-2022"
       ],
       "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-stropkov-mayor-0-1-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-stropkov-mayor-0-1",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "stropkov-brendza-mayor-bio",
+        "stropkov-brendza-cadastre-contract-2010"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-stropkov-mayor-0-2-previous_elections",
+      "candidateId": "draft-national-presovsky-kraj-stropkov-mayor-0-2",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "stropkov-council-registration-2022",
+        "stropkov-election-protocol-2022"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

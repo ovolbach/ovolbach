@@ -1,0 +1,85 @@
+{
+  "citySlug": "stropkov",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business",
+    "previous_elections"
+  ],
+  "method": "Primárny profesijný profil mesta, zmluva katastrálneho úradu a originálne volebné dokumenty mestskej volebnej komisie. Totožnosť Brendzu spája meno, titul a vykonávaná funkcia primátora s už schválenou kandidatúrou 2026. Klika je priradený podľa mena a titulu Mgr., mesta, povolania konateľ a veku 38 v 2022 a 42 v 2026.",
+  "baselineCoverage": [
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-stropkov-mayor-0-1/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-stropkov-mayor-0-2/previous_elections",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-stropkov-mayor-0-1-cadastre-director-1998-2013",
+      "candidateId": "draft-national-presovsky-kraj-stropkov-mayor-0-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "stropkov-brendza-mayor-bio",
+        "stropkov-brendza-cadastre-contract-2010"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stropkov-mayor-0-1-cadastre-department-head-2014",
+      "candidateId": "draft-national-presovsky-kraj-stropkov-mayor-0-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "stropkov-brendza-mayor-bio"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stropkov-mayor-0-2-council-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-stropkov-mayor-0-2",
+      "category": "previous_elections",
+      "sourceIds": [
+        "stropkov-council-registration-2022",
+        "stropkov-election-protocol-2022"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "stropkov-brendza-mayor-bio",
+      "evidence": "Životopis uvádza 1998–2013 riaditeľa správy katastra a 2014 vedúceho katastrálneho odboru."
+    },
+    {
+      "id": "stropkov-brendza-cadastre-contract-2010",
+      "evidence": "Prvá strana zmluvy z roku 2010 uvádza JUDr. Ondreja Brendzu ako riaditeľa správy katastra Stropkov."
+    },
+    {
+      "id": "stropkov-council-registration-2022",
+      "evidence": "Registrovaná kandidatúra do mestského zastupiteľstva 2022, obvod 1: Mgr. Maroš Klika, 38 rokov, konateľ."
+    },
+    {
+      "id": "stropkov-election-protocol-2022",
+      "evidence": "Strana 3: náhradník obvodu č. 1 Maroš Klika s 31 platnými hlasmi."
+    }
+  ],
+  "limitations": [
+    "Profesijná časová os 1998–2013 a 2014 je doložená mestským profilom; zmluva samostatne potvrdzuje funkciu v roku 2010.",
+    "Protokol používa kategóriu náhradník medzi nezvolenými kandidátmi; neuvádza sa následný nástup ani dnešný stav."
+  ],
+  "withheld": [],
+  "independentReview": {
+    "reviewer": "review_city_west",
+    "result": "Nezávisle potvrdené tri tvrdenia, priradenie oboch kandidátov a baseline pending.",
+    "sources": [
+      "https://www.stropkov.sk/primator-mesta-0.html",
+      "https://www.skgeodesy.sk/files/sk/slovensky/spravy-katastra/sprava-katastra-presov/informacie-sk/zmluvy/04_2010-ROEP_T.pdf",
+      "https://www.stropkov.sk/download_file_f.php?id=1757836",
+      "https://www.stropkov.sk/download_file_f.php?id=1735162"
+    ],
+    "limitations": [
+      "Text PDF bol dostupný, webový nástroj neposkytol snímky strán PDF; náhradník vo volebnom protokole nepreukazuje neskorší nástup do funkcie."
+    ]
+  }
+}
