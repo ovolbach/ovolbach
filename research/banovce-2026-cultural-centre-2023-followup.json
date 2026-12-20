@@ -1,0 +1,89 @@
+{
+  "citySlug": "banovce-nad-bebravou",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové funkcie v spoločnosti. Predchádzajúce zistenia a výsledky volieb sa neopakovali; vyhľadané osobné mená a spoločnosť v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu.",
+  "baselineCoverage": {
+    "trenciansky-kraj/draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-1-14/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-1-2/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-4-2/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-4-1/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-1-14-cultural-centre-register-2023",
+      "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-1-14",
+      "category": "employment_business",
+      "sourceIds": [
+        "banovce-cultural-centre-commercial-bulletin-2023"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-1-2-cultural-centre-register-2023",
+      "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-1-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "banovce-cultural-centre-commercial-bulletin-2023"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-4-2-cultural-centre-register-2023",
+      "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-4-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "banovce-cultural-centre-commercial-bulletin-2023"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-4-1-cultural-centre-register-2023",
+      "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-4-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "banovce-cultural-centre-commercial-bulletin-2023"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "banovce-cultural-centre-commercial-bulletin-2023",
+      "evidence": "Obchodný vestník 238/2023 z 14.12.2023, s. 1–2, spoločnosť Mestské kultúrne stredisko, spol. s r.o. (IČO 34103775): Martin Tuchyňa je uvedený ako konateľ; Mária Hajšová, Mária Peťovská a Pavol Koreň ako členovia dozornej rady. Obsahuje osobné identifikačné údaje, ktoré sa tu nereprodukujú."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "banovce-council-roster-copy-2026"
+      ],
+      "evidence": "Predtým overené kandidátne listiny 2026: celé mená, mesto, pri troch osobách príslušné tituly; ich vek ku dňu volieb zodpovedá dátumom narodenia uvedeným pri jednotlivých osobách vo vestníku. Martin Tuchyňa je aj na kandidatúre uvedený ako konateľ. U Márie Hajšovej sú regionálna a mestská kandidatúra už naviazané na rovnaký candidateId podľa banovce-2026-office-identities.json; nevytvára sa druhý profil."
+    }
+  ],
+  "limitations": [
+    "Vestník je historický zápis zo 14.12.2023. Netvrdí aktuálne funkcie ani ich trvanie po tomto dátume.",
+    "Údaje PDF boli prečítané cez textový výpis webu; vizuálna snímka strán pri tejto kontrole nebola k dispozícii.",
+    "Andrej Jakubík, Veronika Palušová a Mária Mäsiarová z rozhodnutia o komisiách nie sú zahrnutí, pretože spojenie osôb v rozhodnutí s kandidátmi nie je dostatočne doložené."
+  ],
+  "withheld": [
+    {
+      "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-1-4",
+      "category": "public_office",
+      "reason": "Nedostatočná priama väzba kandidáta na osobu uvedenú v mestskom rozhodnutí o komisii; sekcia zostáva otvorená."
+    },
+    {
+      "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-3-10",
+      "category": "public_office",
+      "reason": "Nedostatočná priama väzba kandidáta na osobu uvedenú v mestskom rozhodnutí o komisii; sekcia zostáva otvorená."
+    },
+    {
+      "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-2-6",
+      "category": "public_office",
+      "reason": "Nedostatočná priama väzba kandidáta na osobu uvedenú v mestskom rozhodnutí o komisii; sekcia zostáva otvorená."
+    }
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}
