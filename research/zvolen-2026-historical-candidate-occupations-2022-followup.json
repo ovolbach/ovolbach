@@ -1,0 +1,68 @@
+{
+  "citySlug": "zvolen",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestský zoznam kandidátov z roku 2022 uvádza mená, tituly, vek, povolania a volebné obvody. Pri porovnaní s mestským zoznamom 2026 sa zhodujú mená, mesto, rovnaké volebné obvody 2, 3 a 3 a vekový posun o štyri roky: Jurný 55/59, Kišfaluši 38/42 a Paľovová 58/62. U Jurného a Kišfalušiho sa zhoduje titul Ing. a u Paľovovej Mgr.; Kišfaluši má v roku 2026 navyše titul Mgr. Kišfaluši má spoločné ID komunálnej a krajskej kandidatúry. Kontrolované boli žurnály, alternatívne ID a pôvodné pokrytie. Predtým overené volebné výsledky sa nedopĺňajú. PDF 2022 bolo prečítané v extrahovanom texte webového nástroja. PDF 2026 bolo načítané cez Apify web-fetch (HTTP 200) a prečítané v extrahovanom texte u Kišfalušiho a Paľovovej; Jurného kandidátku podporuje schválený záznam a textový prepis ŠÚ SR. Originálne obrazy strán neboli pri tejto kontrole vizuálne overené.",
+  "baselineCoverage": [
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-zvolen-city-council-2-9/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-zvolen-dusan-kisfalusi/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-zvolen-city-council-3-20/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-city-council-2-9-jurny-operations-district-head-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-2-9",
+      "category": "employment_business",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-dusan-kisfalusi-kisfalusi-hotel-operations-director-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-dusan-kisfalusi",
+      "category": "employment_business",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-city-council-3-20-palovova-medical-consultant-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-3-20",
+      "category": "employment_business",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "zvolen-council-registration-2022-city",
+      "evidence": "Mestský zoznam kandidátov 2022: Jurný – vedúci obvodu prevádzky; Kišfaluši – prevádzkový riaditeľ hotela; Paľovová – medicínska konzultantka."
+    }
+  ],
+  "identitySources": [
+    "https://www.zvolen.sk/download_file_f.php?id=2468026",
+    "https://statistiky.sk/volby-2026/zvolen/jan-jurny"
+  ],
+  "limitations": [
+    "Povolania sú prevzaté z kandidátneho zoznamu z roku 2022; zdroj nepreukazuje presný začiatok, ukončenie ani ich nepretržité alebo súčasné vykonávanie.",
+    "Zoznam neuvádza zamestnávateľov, pracoviská, názov hotela ani prevádzky; tieto údaje sa netvrdia.",
+    "PDF boli čítané v automaticky extrahovanom texte; vizuálna kontrola sa neuskutočnila. Jurného riadok v extrakte PDF 2026 nebol nájdený a je podložený schválenou kandidátkou a prepisom ŠÚ SR."
+  ],
+  "withheld": [
+    "Laššáková má samostatné mestské a krajské ID a v tejto dávke sa nepridáva. Žilovej 2022 sa táto dávka nevenuje, keďže povolanie bolo použité pri predchádzajúcom overení kandidatúry."
+  ]
+}

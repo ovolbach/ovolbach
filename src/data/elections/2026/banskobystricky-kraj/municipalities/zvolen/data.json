@@ -3385,6 +3385,57 @@
         "zvolen-slizik-umb-professional-profile"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-city-council-2-9-jurny-operations-district-head-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-2-9",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vedúci obvodu prevádzky"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Ján Jurný uvedený ako vedúci obvodu prevádzky."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-dusan-kisfalusi-kisfalusi-hotel-operations-director-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-dusan-kisfalusi",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Prevádzkový riaditeľ hotela"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Dušan Kišfaluši uvedený ako prevádzkový riaditeľ hotela."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zvolen-city-council-3-20-palovova-medical-consultant-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-3-20",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Medicínska konzultantka"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Anna Paľovová uvedená ako medicínska konzultantka."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -4000,6 +4051,36 @@
       "checkedAt": "2026-12-20",
       "sourceIds": [
         "zvolen-slizik-umb-professional-profile"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zvolen-city-council-2-9-employment-2022-list",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-2-9",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zvolen-dusan-kisfalusi-employment-2022-list",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-dusan-kisfalusi",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zvolen-city-council-3-20-employment-2022-list",
+      "candidateId": "draft-national-banskobystricky-kraj-zvolen-city-council-3-20",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "zvolen-council-registration-2022-city"
       ]
     }
   ]
