@@ -915,6 +915,57 @@
         "office": "municipal_council",
         "outcome": "substitute"
       }
+    },
+    {
+      "id": "draft-ksk-saca-mayor-0-1-rvc-education-project-manager-1998-2006",
+      "candidateId": "draft-ksk-saca-mayor-0-1",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Práca vo vzdelávaní"
+      },
+      "text": {
+        "sk": "Podľa profesijného profilu zverejneného RVC Košice pracovala od júna 1998 do roku 2006 ako manažérka vzdelávania a projektov centra."
+      },
+      "period": "1998–2006",
+      "sourceIds": [
+        "saca-borosova-rvc-career-profile"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-ksk-saca-mayor-0-1-rvc-director-invitation-2024",
+      "candidateId": "draft-ksk-saca-mayor-0-1",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vedenie vzdelávacieho centra"
+      },
+      "text": {
+        "sk": "Regionálne vzdelávacie centrum Košice ju v pozvánke na podujatie v roku 2024 uviedlo ako svoju riaditeľku."
+      },
+      "period": "2024",
+      "sourceIds": [
+        "saca-borosova-rvc-invitation-2024"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-ksk-saca-mayor-0-1-saca-local-authority-priority-2026",
+      "candidateId": "draft-ksk-saca-mayor-0-1",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Právomoci a financovanie Šace"
+      },
+      "text": {
+        "sk": "V predvolebnom rozhovore v roku 2026 podporila väčšie právomoci a financovanie pre mestskú časť Šaca."
+      },
+      "period": "2026",
+      "sourceIds": [
+        "saca-borosova-election-interview-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1205,6 +1256,27 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-ksk-saca-mayor-0-1-employment-business",
+      "candidateId": "draft-ksk-saca-mayor-0-1",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "saca-borosova-rvc-career-profile",
+        "saca-borosova-rvc-invitation-2024"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-ksk-saca-mayor-0-1-programme-statements",
+      "candidateId": "draft-ksk-saca-mayor-0-1",
+      "category": "programme_statements",
+      "status": "found",
+      "sourceIds": [
+        "saca-borosova-election-interview-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

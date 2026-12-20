@@ -1,0 +1,82 @@
+{
+  "citySlug": "kosice-saca",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business",
+    "programme_statements"
+  ],
+  "method": "Samostatné overenie otvorených sekcií prostredníctvom profesijného profilu zverejneného vzdelávacím centrom, jeho pozvánky a rozhovoru s kandidátkou. Totožnosť spája meno Ľubomíra Borošová, titul Ing., vzdelávacie centrum v Košiciach, Šaca a rok narodenia zodpovedajúci veku 55 rokov v kandidátke 2026. Rozhovor menuje kandidátku, vek, funkciu a volebný obvod.",
+  "baselineCoverage": [
+    {
+      "key": "kosicky-kraj/draft-ksk-saca-mayor-0-1/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "kosicky-kraj/draft-ksk-saca-mayor-0-1/programme_statements",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-ksk-saca-mayor-0-1-rvc-education-project-manager-1998-2006",
+      "candidateId": "draft-ksk-saca-mayor-0-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "saca-borosova-rvc-career-profile"
+      ]
+    },
+    {
+      "id": "draft-ksk-saca-mayor-0-1-rvc-director-invitation-2024",
+      "candidateId": "draft-ksk-saca-mayor-0-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "saca-borosova-rvc-invitation-2024"
+      ]
+    },
+    {
+      "id": "draft-ksk-saca-mayor-0-1-saca-local-authority-priority-2026",
+      "candidateId": "draft-ksk-saca-mayor-0-1",
+      "category": "programme_statements",
+      "sourceIds": [
+        "saca-borosova-election-interview-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "saca-borosova-rvc-career-profile",
+      "evidence": "Profil uverejnený RVC Košice uvádza 06/1998–2006: manažérka vzdelávania a projektov RVC Košice; nasledujúca funkcia riaditeľky je datovaná od 2006."
+    },
+    {
+      "id": "saca-borosova-rvc-invitation-2024",
+      "evidence": "Pozvánka RVC na webinár 30.10.2024 uvádza Ing. Ľubomíru Borošovú ako riaditeľku RVC Košice."
+    },
+    {
+      "id": "saca-borosova-election-interview-2026",
+      "evidence": "V odpovedi na otázku o prioritách kandidátka uvádza väčšie právomoci a férovejšie financovanie pre Šacu."
+    }
+  ],
+  "identitySources": [
+    "https://www.saca.sk/download_file_f.php?id=1037827#page=3",
+    "https://www.saca.sk/zoznam-zaregistrovanych-kandidatov-pre-volby-do-mestskeho-zastupitelstva-oznam/mid/553570/ma0/all/.html",
+    "https://www.rvcvychod.sk/kosice/vstranka.php?id=2"
+  ],
+  "limitations": [
+    "Osobný profesijný profil bol čítaný v textovej vrstve PDF, obrazová snímka cez webový nástroj nebola dostupná; rozhovor bol overený v indexovanom texte vyhľadávača.",
+    "Zdroj uvádza pri práci manažérky iba rok ukončenia 2006, nie presný dátum.",
+    "Správa TASR z 21.08.2026 píše o 28 rokoch vedenia centra, zatiaľ čo profesijný profil uvádza funkciu riaditeľky od 2006. Presný začiatok vedenia preto nezverejňujeme: https://www.teraz.sk/import/o-post-starostky-sace-sa-bude-uchadza/986627-clanok.html .",
+    "Vyjadrenie o právomociach a financovaní je pripísané kandidátke a neznamená uskutočnenie zámeru.",
+    "V regionálnom datasete sú ďalšie dva kandidátne identifikátory s rovnakým menom, vekom a profesiou; existujúcu identitu ani tieto iné profily nemeníme."
+  ],
+  "withheld": [
+    {
+      "candidateId": "draft-ksk-saca-mayor-0-1",
+      "fact": "Presný začiatok vedenia RVC pre rozdielne časové údaje v zdrojoch."
+    }
+  ],
+  "profiles": [
+    "/kosice-saca/2026/kandidat/lubomira-borosova/"
+  ]
+}
