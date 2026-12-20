@@ -2218,6 +2218,91 @@
       "sourceIds": [
         "knm-stecher-school-inspection-february-2026"
       ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-17-sidlo-company-manager-2018",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-17",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Konateľ firmy"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Jaroslav Šidlo uvedený ako konateľ firmy."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "kysucke-nove-mesto-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-2-8-priecko-scientific-worker-2018",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-2-8",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vedecký pracovník a výškový špecialista"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Martin Priečko uvedený ako vedecký pracovník a výškový špecialista."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "kysucke-nove-mesto-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-2-golis-city-maintenance-worker-2018",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Pracovník údržby mesta"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Ľubomír Golis uvedený ako pracovník údržby mesta."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "kysucke-nove-mesto-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-frantisek-serik-serik-sales-referent-2018",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-frantisek-serik",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Obchodný referent"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je František Šerík uvedený ako obchodný referent."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "kysucke-nove-mesto-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-11-turcaniova-referent-coordinator-2018",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-11",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Referentka a koordinátorka"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Lena Turčániová uvedená ako referentka a koordinátorka."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "kysucke-nove-mesto-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2675,6 +2760,56 @@
       "checkedAt": "2026-12-20",
       "sourceIds": [
         "knm-stecher-school-inspection-february-2026"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-17-employment-2018-list",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-17",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "kysucke-nove-mesto-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-2-8-employment-2018-list",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-2-8",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "kysucke-nove-mesto-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-2-employment-2018-list",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-2",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "kysucke-nove-mesto-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-kysucke-nove-mesto-frantisek-serik-employment-2018-list",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-frantisek-serik",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "kysucke-nove-mesto-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-11-employment-2018-list",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-11",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "kysucke-nove-mesto-council-candidates-2018-occupations"
       ]
     }
   ]

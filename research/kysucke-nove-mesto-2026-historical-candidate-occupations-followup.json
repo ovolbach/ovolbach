@@ -1,0 +1,90 @@
+{
+  "citySlug": "kysucke-nove-mesto",
+  "regionSlug": "zilinsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestský zoznam kandidátov z roku 2018 uvádza mená, tituly, vek, povolania a volebné obvody. Pri porovnaní s už schválenou kandidátkou 2026 sa zhodujú mená, mesto a vekový posun o 8 rokov: Šidlo 34/42, Priečko 39/47, Golis 60/68, Šerík 37/45 a Turčániová 46/54; zhodujú sa aj príslušné tituly PhDr., PhD., Ing. a Mgr. Volebné obvody 2018/2026 sú 1/1, 6/2, 4/4, 4/4 a 5/4. Počet obvodov sa medzi rokmi zmenil. Kandidáta Šeríka spája spoločné ID oboch kandidatúr. Kontrolované boli žurnály, alternatívne ID v dátach a pôvodné pokrytie. Výsledky volieb sa nedopĺňajú. Kandidátka 2026 vychádza z už schválených údajov; mestský PDF odkaz sa pri tejto kontrole nepodarilo priamo otvoriť.",
+  "baselineCoverage": [
+    {
+      "key": "zilinsky-kraj/draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-17/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "zilinsky-kraj/draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-2-8/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "zilinsky-kraj/draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-2/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "zilinsky-kraj/draft-national-zilinsky-kraj-kysucke-nove-mesto-frantisek-serik/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "zilinsky-kraj/draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-11/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-17-sidlo-company-manager-2018",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-17",
+      "category": "employment_business",
+      "sourceIds": [
+        "kysucke-nove-mesto-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-2-8-priecko-scientific-worker-2018",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-2-8",
+      "category": "employment_business",
+      "sourceIds": [
+        "kysucke-nove-mesto-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-2-golis-city-maintenance-worker-2018",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "kysucke-nove-mesto-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-frantisek-serik-serik-sales-referent-2018",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-frantisek-serik",
+      "category": "employment_business",
+      "sourceIds": [
+        "kysucke-nove-mesto-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-11-turcaniova-referent-coordinator-2018",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-4-11",
+      "category": "employment_business",
+      "sourceIds": [
+        "kysucke-nove-mesto-council-candidates-2018-occupations"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "kysucke-nove-mesto-council-candidates-2018-occupations",
+      "evidence": "Mestský zoznam 2018: Šidlo – konateľ firmy; Priečko – vedecký pracovník, výškový špecialista; Golis – pracovník údržby mesta; Šerík – obchodný referent; Turčániová – referentka, koordinátorka."
+    }
+  ],
+  "identitySources": [
+    "https://www.kysuckenovemesto.sk/download_file_f.php?id=2484761",
+    "https://www.kysuckenovemesto.sk/volby-do-organov-uzemnej-samospravy-2026-24--oktober.html"
+  ],
+  "limitations": [
+    "Povolania sú prevzaté z kandidátneho zoznamu z roku 2018; zdroj nepreukazuje presný začiatok, ukončenie ani ich nepretržité alebo súčasné vykonávanie.",
+    "Zoznam neuvádza názov firmy Šidla ani zamestnávateľov Priečka, Šeríka a Turčániovej; tieto údaje sa netvrdia.",
+    "Pôvodný mestský PDF odkaz na kandidátku 2026 pri tejto kontrole nebol dostupný; porovnanie s rokom 2026 vychádza z už schválených údajov projektu. Mestská stránka výsledkov 2026 potvrdzuje mená a kandidatúry."
+  ],
+  "withheld": []
+}
