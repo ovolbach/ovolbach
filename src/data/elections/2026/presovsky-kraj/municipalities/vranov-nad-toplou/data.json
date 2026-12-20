@@ -3109,6 +3109,91 @@
         "vranov-candik-habilitation-commission-2021"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-vranov-nad-toplou-michal-jenco-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-vranov-nad-toplou-michal-jenco",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v roku 2022"
+      },
+      "text": {
+        "sk": "V krajskom zozname kandidátov z roku 2022 bol uvedený ako ekológ."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "psk-vranov-2022-regional-registered-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-vranov-nad-toplou-jozef-baran-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-vranov-nad-toplou-jozef-baran",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v roku 2022"
+      },
+      "text": {
+        "sk": "V krajskom zozname kandidátov z roku 2022 bol uvedený ako zamestnanec v samospráve."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "psk-vranov-2022-regional-registered-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-vranov-nad-toplou-city-council-3-15-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-vranov-nad-toplou-city-council-3-15",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v roku 2022"
+      },
+      "text": {
+        "sk": "V krajskom zozname kandidátov z roku 2022 bol uvedený ako podnikateľ."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "psk-vranov-2022-regional-registered-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-vranov-nad-toplou-city-council-4-10-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-vranov-nad-toplou-city-council-4-10",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v roku 2022"
+      },
+      "text": {
+        "sk": "V krajskom zozname kandidátov z roku 2022 bola uvedená ako vedúca pracovníčka verejnej správy."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "psk-vranov-2022-regional-registered-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-vranov-nad-toplou-city-council-5-8-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-vranov-nad-toplou-city-council-5-8",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v roku 2022"
+      },
+      "text": {
+        "sk": "V krajskom zozname kandidátov z roku 2022 bol uvedený ako učiteľ."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "psk-vranov-2022-regional-registered-occupations"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -3661,6 +3746,56 @@
       "status": "found",
       "sourceIds": [
         "vranov-candik-habilitation-commission-2021"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-vranov-nad-toplou-michal-jenco-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-vranov-nad-toplou-michal-jenco",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "psk-vranov-2022-regional-registered-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-vranov-nad-toplou-jozef-baran-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-vranov-nad-toplou-jozef-baran",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "psk-vranov-2022-regional-registered-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-vranov-nad-toplou-city-council-3-15-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-vranov-nad-toplou-city-council-3-15",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "psk-vranov-2022-regional-registered-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-vranov-nad-toplou-city-council-4-10-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-vranov-nad-toplou-city-council-4-10",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "psk-vranov-2022-regional-registered-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-vranov-nad-toplou-city-council-5-8-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-vranov-nad-toplou-city-council-5-8",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "psk-vranov-2022-regional-registered-occupations"
       ],
       "checkedAt": "2026-12-20"
     }

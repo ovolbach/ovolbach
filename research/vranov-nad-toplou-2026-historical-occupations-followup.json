@@ -1,0 +1,85 @@
+{
+  "citySlug": "vranov-nad-toplou",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Kontrola výhradne pôvodne otvorených sekcií, úradného krajského zoznamu kandidátov 2022, identity, starších žurnálov a alternatívnych ID v krajskej i mestskej časti. Predtým overené volebné výsledky a verejné funkcie sa nespracúvali.",
+  "baselineCoverage": {
+    "presovsky-kraj/draft-national-presovsky-kraj-vranov-nad-toplou-michal-jenco/employment_business": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-vranov-nad-toplou-jozef-baran/employment_business": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-vranov-nad-toplou-city-council-3-15/employment_business": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-vranov-nad-toplou-city-council-4-10/employment_business": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-vranov-nad-toplou-city-council-5-8/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-vranov-nad-toplou-michal-jenco-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-vranov-nad-toplou-michal-jenco",
+      "category": "employment_business",
+      "sourceIds": [
+        "psk-vranov-2022-regional-registered-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-vranov-nad-toplou-jozef-baran-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-vranov-nad-toplou-jozef-baran",
+      "category": "employment_business",
+      "sourceIds": [
+        "psk-vranov-2022-regional-registered-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-vranov-nad-toplou-city-council-3-15-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-vranov-nad-toplou-city-council-3-15",
+      "category": "employment_business",
+      "sourceIds": [
+        "psk-vranov-2022-regional-registered-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-vranov-nad-toplou-city-council-4-10-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-vranov-nad-toplou-city-council-4-10",
+      "category": "employment_business",
+      "sourceIds": [
+        "psk-vranov-2022-regional-registered-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-vranov-nad-toplou-city-council-5-8-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-vranov-nad-toplou-city-council-5-8",
+      "category": "employment_business",
+      "sourceIds": [
+        "psk-vranov-2022-regional-registered-occupations"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "psk-vranov-2022-regional-registered-occupations",
+      "evidence": "Oficiálny zoznam registrovaných kandidátov PSK pre obvod 13 z 22. 9. 2022: str. 1 Jozef Baran, 59, zamestnanec v samospráve a Zuzana Hurná, 49, vedúca pracovníčka verejnej správy; str. 2 Michal Jenčo, 30, ekológ a Ján Karol, 36, učiteľ; str. 3 Jozef Mihalčin, 63, podnikateľ. Všetci z Vranova nad Topľou."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://psk.sk/files/sk/samosprava/udaje/volby/volby-2022/kandidati-poslanci/final/13_zoznam-zaregistrovanych-kandidatov-volby-do-zastupitelstva_2022-09-22_.pdf",
+      "evidence": "Zoznam 2022 obsahuje mená, mesto, tituly a veky; už overené mestské karty 2026 uvádzajú zodpovedajúce veky Baran 63, Hurná 53, Jenčo 34, Karol 40 a Mihalčin 67. Tituly PhDr., Mgr. a Ing. sa zhodujú; Ján Karol v roku 2026 uvádza aj Bc."
+    }
+  ],
+  "limitations": [
+    "Zoznam uvádza profesiu pri registrácii v roku 2022; neustanovuje zamestnávateľa, rozsah činnosti ani dátumy začatia a ukončenia práce.",
+    "PDF bol prečítaný v indexovanom texte; nástroj nepovolil zobrazenie snímok strán.",
+    "Krajské a mestské ID Jána Karola a Jozefa Mihalčina boli preskúmané; employment_business zostáva v oboch prípadoch pôvodne pending. Uvádza sa iba mestský profil.",
+    "Predchádzajúci žurnál Vranova skúmal verejné funkcie niektorých kandidátov; tieto profesie sa v ňom nespracúvali."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/vranov-nad-toplou/2026/kandidat/michal-jenco/",
+    "/vranov-nad-toplou/2026/kandidat/jozef-baran/",
+    "/vranov-nad-toplou/2026/kandidat/jozef-mihalcin-2/",
+    "/vranov-nad-toplou/2026/kandidat/zuzana-hurna/",
+    "/vranov-nad-toplou/2026/kandidat/jan-karol-2/"
+  ]
+}
