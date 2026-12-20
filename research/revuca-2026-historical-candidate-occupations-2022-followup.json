@@ -1,0 +1,77 @@
+{
+  "citySlug": "revuca",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestský zoznam kandidátov zo 7. septembra 2022 uvádza mená, tituly, vek, povolania a volebné obvody. Pri porovnaní s mestským zoznamom 2026 sa zhodujú mená, mesto, volebný obvod 1 a vekový posun o štyri roky: Kováč 36/40, Palušáková 39/43, Pollák 41/45 a Repiský 37/41; u Palušákovej aj titul Bc. a u Repiského Mgr. Palušáková má spoločné ID komunálnej a krajskej kandidatúry. Kontrolované boli žurnály, alternatívne ID a pôvodné pokrytie. Výsledky volieb sa nedopĺňajú. PDF 2022 bolo prečítané v extrahovanom texte webového nástroja a PDF 2026 cez Apify web-fetch (HTTP 200); originálne obrazy strán neboli pri tejto kontrole vizuálne overené.",
+  "baselineCoverage": [
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-revuca-city-council-1-26/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-revuca-lenka-palusakova/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-revuca-city-council-1-39/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-revuca-city-council-1-41/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-revuca-city-council-1-26-kovac-driver-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-26",
+      "category": "employment_business",
+      "sourceIds": [
+        "revuca-municipal-council-roster-2022-print"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-revuca-lenka-palusakova-palusakova-professional-adviser-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-lenka-palusakova",
+      "category": "employment_business",
+      "sourceIds": [
+        "revuca-municipal-council-roster-2022-print"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-revuca-city-council-1-39-pollak-financial-agent-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-39",
+      "category": "employment_business",
+      "sourceIds": [
+        "revuca-municipal-council-roster-2022-print"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-revuca-city-council-1-41-repisky-management-systems-head-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-41",
+      "category": "employment_business",
+      "sourceIds": [
+        "revuca-municipal-council-roster-2022-print"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "revuca-municipal-council-roster-2022-print",
+      "evidence": "Mestský zoznam kandidátov 2022: Kováč – šofér; Palušáková – odborná poradkyňa; Pollák – finančný agent; Repiský – vedúci oddelenia manažérskych systémov."
+    }
+  ],
+  "identitySources": [
+    "https://www.revuca.sk/download_file_f.php?id=2464246"
+  ],
+  "limitations": [
+    "Povolania sú prevzaté z kandidátneho zoznamu z roku 2022; zdroj nepreukazuje presný začiatok, ukončenie ani ich nepretržité alebo súčasné vykonávanie.",
+    "Zoznam neuvádza zamestnávateľov, pracoviská ani názov firmy; tieto údaje sa netvrdia.",
+    "Obe PDF boli čítané v automaticky extrahovanom texte; vizuálna kontrola sa neuskutočnila."
+  ],
+  "withheld": []
+}

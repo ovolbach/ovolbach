@@ -1826,6 +1826,74 @@
         "revuca-council-candidates-2018-occupations"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-revuca-city-council-1-26-kovac-driver-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-26",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Šofér"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Radoslav Kováč uvedený ako šofér."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "revuca-municipal-council-roster-2022-print"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-revuca-lenka-palusakova-palusakova-professional-adviser-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-lenka-palusakova",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Odborná poradkyňa"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Lenka Palušáková uvedená ako odborná poradkyňa."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "revuca-municipal-council-roster-2022-print"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-revuca-city-council-1-39-pollak-financial-agent-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-39",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Finančný agent"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Roman Pollák uvedený ako finančný agent."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "revuca-municipal-council-roster-2022-print"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-revuca-city-council-1-41-repisky-management-systems-head-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-41",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vedúci oddelenia manažérskych systémov"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Miroslav Repiský uvedený ako vedúci oddelenia manažérskych systémov."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "revuca-municipal-council-roster-2022-print"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2209,6 +2277,46 @@
       "checkedAt": "2026-12-20",
       "sourceIds": [
         "revuca-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-revuca-city-council-1-26-employment-2022-list",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-26",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "revuca-municipal-council-roster-2022-print"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-revuca-lenka-palusakova-employment-2022-list",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-lenka-palusakova",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "revuca-municipal-council-roster-2022-print"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-revuca-city-council-1-39-employment-2022-list",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-39",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "revuca-municipal-council-roster-2022-print"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-revuca-city-council-1-41-employment-2022-list",
+      "candidateId": "draft-national-banskobystricky-kraj-revuca-city-council-1-41",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "revuca-municipal-council-roster-2022-print"
       ]
     }
   ]
