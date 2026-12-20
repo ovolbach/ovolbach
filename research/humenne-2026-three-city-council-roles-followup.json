@@ -1,0 +1,76 @@
+{
+  "citySlug": "humenne",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Kontrola výhradne pôvodne otvorených sekcií, správy mesta o ustanovujúcom zasadnutí, identity a starších výskumných záznamov. Už overené výsledky volieb sa neopakovali.",
+  "baselineCoverage": {
+    "presovsky-kraj/draft-national-presovsky-kraj-humenne-city-council-2-10/public_office": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-region-council-2-37/public_office": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-humenne-city-council-2-9/public_office": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-humenne-city-council-2-10-city-council-role-2022",
+      "candidateId": "draft-national-presovsky-kraj-humenne-city-council-2-10",
+      "category": "public_office",
+      "sourceIds": [
+        "humenne-2022-city-council-opening-report"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-region-council-2-37-city-council-role-2022",
+      "candidateId": "draft-national-presovsky-kraj-region-council-2-37",
+      "category": "public_office",
+      "sourceIds": [
+        "humenne-2022-city-council-opening-report"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-humenne-city-council-2-9-city-council-role-2022",
+      "candidateId": "draft-national-presovsky-kraj-humenne-city-council-2-9",
+      "category": "public_office",
+      "sourceIds": [
+        "humenne-2022-city-council-opening-report"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "humenne-2022-city-council-opening-report",
+      "evidence": "Oficiálna správa mesta aktualizovaná 23. 11. 2022 uvádza Silviu Cukrovanú ako predsedníčku klubu Spoločne pre Humenné, Mariannu Trebišovskú medzi členmi volebnej komisie mestského zastupiteľstva a Máriu Cehelskú ako poslankyňu poverenú zvolávať a viesť zasadnutia mestského zastupiteľstva. Záznam volebnej komisie sa vzťahuje na interné hlasovanie zastupiteľstva, nejde o mestskú volebnú komisiu pre komunálne voľby."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.hudcovce.sk/data/news_files/hudcovce.sk/32482/zoznam-zaregistrovanych-kandidatov-volby-do-zastupitelstva_2022_.pdf#page=1",
+      "evidence": "Oficiálny krajský zoznam 2022 uvádza Silviu Cukrovanú, Ing., 56 rokov, Humenné; predtým overená karta 2026 uvádza rovnaké meno, titul a mesto, vek 60 rokov."
+    },
+    {
+      "url": "https://www.humenne.sk/Samosprava-mesta/Mestske-zastupitelstvo/Komisie-MsZ/Zlozenie-stalych-komisii-MsZ/?mes=2&rok=2026",
+      "evidence": "Mestský zoznam komisií zobrazený v nástroji s aktualizáciou 07.11.2024 uvádza Bc. Mariannu Trebišovskú a RNDr. Máriu Cehelskú v Humennom, zhodne s titulmi a menami v predtým overených kartách 2026."
+    },
+    {
+      "url": "https://www.regionzemplin.sk/spojili-sa-pre-humenne-aby-predstavili-silny-program-rozvoja-a-prosperity-mesta/",
+      "evidence": "Kandidátna listina 2018 uvádza Máriu Cehelskú, RNDr., 66 rokov, poslankyňu v Humennom; predtým overená karta 2026 uvádza vek 74 rokov a zhodný titul a mesto."
+    },
+    {
+      "url": "https://statvcislach.sk/volby/obec/520004-humenne/",
+      "evidence": "Agregovaný volebný zoznam 2022 uvádza Mariannu Trebišovskú, 46 rokov; predtým overená karta 2026 uvádza 50 rokov a rovnaké mesto. Agregátor je pomocný zdroj pre vek a nepredstavuje nezávislé zistenie o funkcii komisie."
+    }
+  ],
+  "limitations": [
+    "Správa mesta opisuje zloženie a poverenie v novembri 2022; konkrétny dátum začiatku ani konca jednotlivých rolí z nej nevyplýva.",
+    "Mestský zoznam komisií je priebežne menená stránka; používa sa iba ako doplnok k identite, nie na určovanie súčasného členstva.",
+    "Údaje o kandidátkach 2026 pochádzajú z predtým overených kariet; predchádzajúce výsledky 2022 neboli znovu spracované."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/humenne/2026/kandidat/silvia-cukrovana/",
+    "/presovsky-kraj/2026/kandidat/marianna-trebisovska/",
+    "/humenne/2026/kandidat/maria-cehelska/"
+  ]
+}
