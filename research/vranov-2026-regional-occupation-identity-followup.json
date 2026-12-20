@@ -1,0 +1,67 @@
+{
+  "citySlug": "vranov-nad-toplou",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Prepojenie už overených povolaní 2022 z mestských profilov s pôvodne otvorenými krajskými profilmi porovnaním miestnej a krajskej kandidátky 2026; výsledky volieb ani už overené fakty sa znovu nespracúvajú.",
+  "baselineCoverage": {
+    "presovsky-kraj/draft-national-presovsky-kraj-region-council-13-21/employment_business": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-region-council-13-32/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-region-council-13-21-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-region-council-13-21",
+      "category": "employment_business",
+      "sourceIds": [
+        "psk-vranov-2022-regional-registered-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-region-council-13-32-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-region-council-13-32",
+      "category": "employment_business",
+      "sourceIds": [
+        "psk-vranov-2022-regional-registered-occupations"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "psk-vranov-2022-regional-registered-occupations",
+      "evidence": "Predtým overený krajský zoznam z 22. 9. 2022 uvádza Jána Karola ako učiteľa a Jozefa Mihalčina ako podnikateľa; podklad a prvé overenie sú v žurnále vranov-nad-toplou-2026-historical-occupations-followup.json."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/150_oso/OSO26_ZZK-Poslanci.xlsx",
+      "evidence": "Predtým overená mestská kandidátka 2026: Ján Karol, Mgr. Bc., 40 rokov, riaditeľ poisťovne; Jozef Mihalčin, Ing., 67 rokov, technik, Republika; obaja Vranov nad Topľou."
+    },
+    {
+      "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/140_vuc/VUC26_ZZK-Poslanci.xlsx",
+      "evidence": "Predtým overená krajská kandidátka 2026: Ján Karol, Mgr. Bc., 40 rokov, riaditeľ poisťovne, Vranov nad Topľou; Jozef Mihalčin, Ing., 67 rokov, podnikateľ, Vranov nad Topľou, Republika."
+    },
+    {
+      "url": "https://www.hnonline.sk/volby2026/volby-do-vuc-2026/96307624-vuc-volby-2026-presovsky-kraj-zoznam-kandidatov-zupan-a-poslanci",
+      "evidence": "Nezávisle dostupný prepis krajskej kandidátky 2026 opakuje meno, tituly, vek, obec, zamestnanie a nomináciu."
+    },
+    {
+      "url": "https://komunalne-volby.sk/presovsky-kraj/okres-vranov-nad-toplou/vranov-nad-toplou/kandidati-do-zastupitelstva-mesta-obce-vranov-nad-toplou-vo-volebnom-obvode-3/vranov-nad-toplou-volebny-obvod-3-prieskum-preferencii-kandidatov-do-zastupitelstva-2026/",
+      "evidence": "Dostupný prepis mestskej kandidátky uvádza Mihalčina ako Ing., 67 rokov, technika navrhnutého Republikou v meste Vranov nad Topľou."
+    }
+  ],
+  "limitations": [
+    "Jozef Mihalčin je v krajskej kandidátke 2026 označený ako podnikateľ, v mestskej ako technik. Profesia sa nepovažuje za zhodnú; totožnosť podporuje úplná zhoda mena, titulu, veku, mesta a navrhujúceho subjektu. Dvojitá profesia sa netvrdí.",
+    "Ján Karol sa zhoduje menom, titulmi, vekom, mestom a profesiou; v mestskej nominácii je koalícia Smer–Hlas a v krajskej Hlas.",
+    "Povolania 2022 sú pripísané kandidátnej listine; nepotvrdzujú zamestnávateľa ani trvanie.",
+    "Priame otvorenie mestského a krajského podkladu 2026 sa týmto webovým nástrojom nepodarilo; použité sú predtým overené existujúce údaje a dostupné prepisy."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/vranov-nad-toplou/2026/kandidat/jan-karol-1/",
+    "/vranov-nad-toplou/2026/kandidat/jozef-mihalcin-1/"
+  ]
+}

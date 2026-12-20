@@ -15517,6 +15517,40 @@
         "psk-oath-meeting-material-2026",
         "psk-second-council-minutes-2026"
       ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-region-council-13-21-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-region-council-13-21",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v roku 2022"
+      },
+      "text": {
+        "sk": "V krajskom zozname kandidátov z roku 2022 bol uvedený ako učiteľ."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "psk-vranov-2022-regional-registered-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-region-council-13-32-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-region-council-13-32",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v roku 2022"
+      },
+      "text": {
+        "sk": "V krajskom zozname kandidátov z roku 2022 bol uvedený ako podnikateľ."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "psk-vranov-2022-regional-registered-occupations"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -25767,6 +25801,26 @@
         "psk-second-council-minutes-2026"
       ],
       "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-region-council-13-21-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-region-council-13-21",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "psk-vranov-2022-regional-registered-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-region-council-13-32-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-region-council-13-32",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "psk-vranov-2022-regional-registered-occupations"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "campaignFinance": [
