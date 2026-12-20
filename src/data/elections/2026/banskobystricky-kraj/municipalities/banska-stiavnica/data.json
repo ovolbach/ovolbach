@@ -1580,6 +1580,40 @@
         "banska-stiavnica-city-report-2024-careers"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-8-bytova-sprava-register-2023",
+      "candidateId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-8",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Člen dozornej rady"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 27. apríla 2023 je Peter Ernek uvedený ako člen dozornej rady spoločnosti Bytová správa s.r.o."
+      },
+      "period": "2023-04-27",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "banska-stiavnica-bytova-sprava-register-2023"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-43-bytova-sprava-register-2023",
+      "candidateId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-43",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Člen dozornej rady"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 27. apríla 2023 je Lukáš Pellegrini uvedený ako člen dozornej rady spoločnosti Bytová správa s.r.o."
+      },
+      "period": "2023-04-27",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "banska-stiavnica-bytova-sprava-register-2023"
+      ]
     }
   ],
   "researchCoverage": [
@@ -1787,6 +1821,26 @@
       "sourceIds": [
         "banska-stiavnica-city-report-2024-careers"
       ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-8-employment_business",
+      "candidateId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-8",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "banska-stiavnica-bytova-sprava-register-2023"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-43-employment_business",
+      "candidateId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-43",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "banska-stiavnica-bytova-sprava-register-2023"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

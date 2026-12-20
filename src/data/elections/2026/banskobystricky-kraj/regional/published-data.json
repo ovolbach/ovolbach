@@ -12667,7 +12667,25 @@
     }
   ],
   "elections": [],
-  "claims": [],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-region-council-2-4-bytova-sprava-register-2023",
+      "candidateId": "draft-national-banskobystricky-kraj-region-council-2-4",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Člen dozornej rady"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 27. apríla 2023 je Lukáš Pellegrini uvedený ako člen dozornej rady spoločnosti Bytová správa s.r.o."
+      },
+      "period": "2023-04-27",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "banska-stiavnica-bytova-sprava-register-2023"
+      ]
+    }
+  ],
   "researchCoverage": [
     {
       "id": "coverage-draft-national-banskobystricky-kraj-banska-stiavnica-mayor-0-1-basic",
@@ -21743,6 +21761,16 @@
         "draft-bbsk-regional-roster-2026"
       ],
       "checkedAt": "2026-12-11"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-region-council-2-4-employment_business",
+      "candidateId": "draft-national-banskobystricky-kraj-region-council-2-4",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "banska-stiavnica-bytova-sprava-register-2023"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "campaignFinance": [

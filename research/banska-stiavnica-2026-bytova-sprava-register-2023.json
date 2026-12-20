@@ -1,0 +1,90 @@
+{
+  "citySlug": "banska-stiavnica",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové historické skutočnosti. Porovnané pôvodné baseline coverage a /tmp/ovolbach-current-coverage.json aj aktuálna báza sixth-after-future-cycle; neprítomnosť v aktuálnom prehľade znamená otvorenú sekciu. Mená, spoločnosť a dokument vyhľadané v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu; predchádzajúce zistenia sa neopakovali.",
+  "baselineCoverage": {
+    "banskobystricky-kraj/draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-8/employment_business": "pending",
+    "banskobystricky-kraj/draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-43/employment_business": "pending",
+    "banskobystricky-kraj/draft-national-banskobystricky-kraj-region-council-2-4/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-8-bytova-sprava-register-2023",
+      "candidateId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-8",
+      "category": "employment_business",
+      "sourceIds": [
+        "banska-stiavnica-bytova-sprava-register-2023"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-43-bytova-sprava-register-2023",
+      "candidateId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-43",
+      "category": "employment_business",
+      "sourceIds": [
+        "banska-stiavnica-bytova-sprava-register-2023"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-region-council-2-4-bytova-sprava-register-2023",
+      "candidateId": "draft-national-banskobystricky-kraj-region-council-2-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "banska-stiavnica-bytova-sprava-register-2023"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "banska-stiavnica-bytova-sprava-register-2023",
+      "evidence": "Úradný Obchodný vestník, deň vydania 27.04.2023: Peter Ernek a Lukáš Pellegrini sú uvedení ako členovia dozornej rady spoločnosti Bytová správa s.r.o. Údaje z registra umožňujú porovnať veky ku dňu volieb 2026 a obec."
+    },
+    {
+      "id": "banska-stiavnica-newspaper-council-2022",
+      "evidence": "Mestské Štiavnické noviny, strana 3: ustanovujúce zasadnutie MsZ v roku 2022 označuje Lukáša Pellegriniho za poslanca MsZ zvoleného do dozornej rady Bytová správa s.r.o.; uvádza aj poslanca Mgr. Petra Erneka. Prístupný bol indexovaný text PDF."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "banska-stiavnica-council-roster-2026",
+        "draft-bbsk-regional-roster-2026",
+        "finance-national-councillors-2026",
+        "finance-national-regional-councillors-2026",
+        "banska-stiavnica-bytova-sprava-register-2023",
+        "banska-stiavnica-newspaper-council-2022"
+      ],
+      "evidence": "Mestská listina a register sa zhodujú menom, mestom a vekom ku dňu volieb 2026 (Ernek 56, Pellegrini 38). Noviny výslovne spájajú poslanca Pellegriniho s dozornou radou a uvádzajú tiež poslanca Mgr. Erneka. Mestská a krajská kandidatúra Pellegriniho majú rozdielne ID a zhodujú sa menom, titulom Mgr., vekom, stranou Hlas a príbuzným povolaním manažér/oblastný manažér; krajská kandidatúra je v obvode Banská Štiavnica. Register titul Mgr. neuvádza; dátum jeho získania sa neodvodzuje. Osobné dátumy narodenia a adresy z registra sa nezverejňujú.",
+      "matches": [
+        {
+          "candidateId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-8",
+          "name": "Peter Ernek",
+          "ageAtElection2026": 56
+        },
+        {
+          "candidateId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-43",
+          "name": "Lukáš Pellegrini",
+          "ageAtElection2026": 38
+        },
+        {
+          "candidateId": "draft-national-banskobystricky-kraj-region-council-2-4",
+          "name": "Lukáš Pellegrini",
+          "ageAtElection2026": 38
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Zápis registra dokladá stav uvedený k dátumu vydania 27.04.2023, nepreukazuje aktuálne funkcie ani trvanie po tomto dátume.",
+    "Obchodný vestník bol prečítaný vo webovom textovom zobrazení; snímka strany pri kontrole nebola dostupná.",
+    "Indexovaný text mestských novín je dostupný vo webovom vyhľadávaní; nie je tým preukázaná dostupnosť celej stránky PDF.",
+    "Odlišné mestské a krajské ID Pellegriniho zostávajú v existujúcej schéme oddelené."
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}
