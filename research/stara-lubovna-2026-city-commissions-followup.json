@@ -1,0 +1,63 @@
+{
+  "citySlug": "stara-lubovna",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Kontrola výhradne pôvodne otvorených sekcií, spoločnej mestskej výročnej správy, identity, starších žurnálov a alternatívnych ID v krajskej i mestskej časti. Predtým overené volebné výsledky sa nespracúvali.",
+  "baselineCoverage": {
+    "presovsky-kraj/draft-national-presovsky-kraj-stara-lubovna-city-council-2-3/public_office": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-stara-lubovna-city-council-2-13/public_office": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-city-council-2-3-city-commission-report-2025",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-2-3",
+      "category": "public_office",
+      "sourceIds": [
+        "stara-lubovna-annual-report-2025-commissions"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-city-council-2-13-city-commission-report-2025",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-2-13",
+      "category": "public_office",
+      "sourceIds": [
+        "stara-lubovna-annual-report-2025-commissions"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "stara-lubovna-annual-report-2025-commissions",
+      "evidence": "Výročná správa mesta za rok 2025, strana 124: Ján Nemergut je uvedený ako poslanec medzi členmi finančno-ekonomickej komisie; Ing. Vladimír Gladiš medzi členmi komisie výstavby, regionálneho rozvoja a životného prostredia."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.staralubovna.sk/resources/File/zoznam-zaregistrovanych-kandidatov-pre-volby-do-msz.pdf",
+      "evidence": "Oficiálny mestský zoznam 2022 uvádza Ing. Vladimíra Gladiša, 55 rokov, stavebného inžiniera, a Jána Nemerguta, 25 rokov, účtovníka a podnikateľa. Predtým overené karty 2026 uvádzajú 59 rokov a stavebný dozor, resp. 29 rokov a účtovníka."
+    },
+    {
+      "url": "https://www.staralubovna.sk/komisia-vystavby-regionalneho-rozvoja-a-zivotneho-prostredia/",
+      "evidence": "Mestský zoznam komisie uvádza Ing. Vladimíra Gladiša ako člena z radov odborníkov vo volebnom období 2022–2026."
+    },
+    {
+      "url": "https://www.staralubovna.sk/financno-ekonomicka-komisia/",
+      "evidence": "Mestský zoznam finančno-ekonomickej komisie uvádza Jána Nemerguta ako člena z radov poslancov vo volebnom období 2022–2026."
+    }
+  ],
+  "limitations": [
+    "Výročná správa potvrdzuje uvedenie v zložení komisií za rok 2025; presný dátum začiatku a konca členstva sa netvrdí.",
+    "Výročná správa neuvádza vek členov. Totožnosť podporujú mená, mesto, profesia a mestský kandidátny zoznam 2022 so zodpovedajúcim vekom; pri Gladišovi aj titul Ing.",
+    "PDF výročnej správy bol prečítaný v indexovanom texte; nástroj nepovolil zobrazenie snímky. Mesto má aj samostatné čitateľné HTML zoznamy oboch komisií.",
+    "Predchádzajúci žurnál Jána Nemerguta obsahuje výsledok volieb 2022; ten sa znovu nespracúva."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/stara-lubovna/2026/kandidat/vladimir-gladis/",
+    "/stara-lubovna/2026/kandidat/jan-nemergut/"
+  ]
+}

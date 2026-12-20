@@ -1984,6 +1984,40 @@
         "stara-lubovna-bizovsky-hospital-register"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-city-council-2-3-city-commission-report-2025",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-2-3",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Komisia mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Podľa výročnej správy mesta za rok 2025 bol členom komisie výstavby, regionálneho rozvoja a životného prostredia."
+      },
+      "period": "2025",
+      "sourceIds": [
+        "stara-lubovna-annual-report-2025-commissions"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-city-council-2-13-city-commission-report-2025",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-2-13",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Komisia mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Podľa výročnej správy mesta za rok 2025 bol členom finančno-ekonomickej komisie mestského zastupiteľstva."
+      },
+      "period": "2025",
+      "sourceIds": [
+        "stara-lubovna-annual-report-2025-commissions"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2381,6 +2415,26 @@
       "status": "found",
       "sourceIds": [
         "stara-lubovna-bizovsky-hospital-register"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-stara-lubovna-city-council-2-3-public_office",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-2-3",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "stara-lubovna-annual-report-2025-commissions"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-stara-lubovna-city-council-2-13-public_office",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-2-13",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "stara-lubovna-annual-report-2025-commissions"
       ],
       "checkedAt": "2026-12-20"
     }
