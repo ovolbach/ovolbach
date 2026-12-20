@@ -1357,6 +1357,40 @@
         "sobrance-petro-centre-career"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-city-council-1-6-hospital-supervisory-board-proposal-2023",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-city-council-1-6",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Návrh zástupkyne mesta"
+      },
+      "text": {
+        "sk": "Mestské zastupiteľstvo 26. októbra 2023 schválilo návrh, aby zastupovala mesto v dozornej rade Regionálnej nemocnice Sobrance, n. o. Uznesenie bolo po pozastavení jeho výkonu potvrdené."
+      },
+      "period": "2023",
+      "sourceIds": [
+        "sobrance-hospital-board-resolution-114-2023"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-city-council-2-1-hospital-supervisory-board-proposal-2023",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-city-council-2-1",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Návrh zástupkyne mesta"
+      },
+      "text": {
+        "sk": "Mestské zastupiteľstvo 26. októbra 2023 schválilo návrh, aby zastupovala mesto v dozornej rade Regionálnej nemocnice Sobrance, n. o. Uznesenie bolo po pozastavení jeho výkonu potvrdené."
+      },
+      "period": "2023",
+      "sourceIds": [
+        "sobrance-hospital-board-resolution-114-2023"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1608,6 +1642,26 @@
       "status": "found",
       "sourceIds": [
         "sobrance-petro-centre-career"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-sobrance-city-council-1-6-public_office",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-city-council-1-6",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "sobrance-hospital-board-resolution-114-2023"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-sobrance-city-council-2-1-public_office",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-city-council-2-1",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "sobrance-hospital-board-resolution-114-2023"
       ],
       "checkedAt": "2026-12-20"
     }

@@ -1,0 +1,62 @@
+{
+  "citySlug": "sobrance",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Kontrola výhradne pôvodne otvorených sekcií, uznesenia zastupiteľstva, identity a starších výskumných záznamov. Už overené volebné výsledky sa neopakovali.",
+  "baselineCoverage": {
+    "kosicky-kraj/draft-national-kosicky-kraj-sobrance-city-council-1-6/public_office": "pending",
+    "kosicky-kraj/draft-national-kosicky-kraj-sobrance-city-council-2-1/public_office": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-city-council-1-6-hospital-supervisory-board-proposal-2023",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-city-council-1-6",
+      "category": "public_office",
+      "sourceIds": [
+        "sobrance-hospital-board-resolution-114-2023"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-city-council-2-1-hospital-supervisory-board-proposal-2023",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-city-council-2-1",
+      "category": "public_office",
+      "sourceIds": [
+        "sobrance-hospital-board-resolution-114-2023"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sobrance-hospital-board-resolution-114-2023",
+      "evidence": "Uznesenie č. 114 z 26. 10. 2023, s. 2, bod D: zastupiteľstvo schválilo zástupcov mesta do dozornej rady Regionálnej nemocnice Sobrance vrátane Ing. Jany Rokytovej, MBA, a Mgr. Lívie Bušovej. Záverečná poznámka výslovne uvádza potvrdenie uznesenia po uplatnení sistačného práva primátora. Uznesenie potvrdzuje schválenie návrhu, nie samo osebe faktický nástup alebo trvanie mandátu."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.sobrance.sk/clenovia-komisii-msz/ll/1/sm/129030/.html",
+      "evidence": "Mestský zoznam komisií zhodne uvádza Ing. Janu Rokytovú, MBA a Mgr. Líviu Bušovú v Sobranciach. Už overené karty 2026 uvádzajú rovnaké mená, tituly, mesto a zamestnanie."
+    },
+    {
+      "url": "https://www.sobrance.sk/download_file_f.php?id=2142761#page=1",
+      "evidence": "Zápisnica mestského zastupiteľstva 24. 10. 2024 uvádza Mgr. Líviu Bušovú ako zástupkyňu riaditeľky základnej školy v Sobranciach; profesia sa zhoduje s učiteľkou vo volebnej karte 2026."
+    },
+    {
+      "url": "https://sita.sk/komunalne-volby-sobrance-2018-kandidati-na-primatora-a-poslancov-mestskeho-zastupitelstva/",
+      "evidence": "Zoznam kandidátov 2018 uvádza Janu Rokytovú Ing., 47 rokov, Sobrance; predtým overená karta 2026 vek 55 rokov, Ing., MBA, Sobrance. Vekový posun o osem rokov zodpovedá."
+    }
+  ],
+  "limitations": [
+    "Rozhodnutie bolo čítané z indexovanej textovej vrstvy; snímky oboch strán sa nepodarilo zobraziť.",
+    "Údaje o kandidátkach 2026 pochádzajú z predtým overených kariet. Potvrdené uznesenie uvádza schválenie návrhu; nástup ani dobu pôsobenia v orgáne nepotvrdzuje.",
+    "Dátum následného potvrdenia po pozastavení výkonu v samotnom uznesení nie je uvedený; dátum 26. 10. 2023 patrí pôvodnému hlasovaniu."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/sobrance/2026/kandidat/jana-rokytova/",
+    "/sobrance/2026/kandidat/livia-busova/"
+  ]
+}
