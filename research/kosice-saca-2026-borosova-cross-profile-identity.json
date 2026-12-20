@@ -1,0 +1,86 @@
+{
+  "citySlug": "kosice-saca",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Prenesenie už overených skutočností z miestneho profilu na dva pôvodne otvorené profily po samostatnom overení totožnosti. Výsledky volieb ani predtým overené fakty sa znovu nespracúvali.",
+  "baselineCoverage": {
+    "kosicky-kraj/draft-ksk-city-council-9-1/public_office": "pending",
+    "kosicky-kraj/draft-ksk-region-council-2-5/public_office": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-ksk-city-council-9-1-development-commission-2025",
+      "candidateId": "draft-ksk-city-council-9-1",
+      "category": "public_office",
+      "sourceIds": [
+        "saca-local-news-development-commission-2025"
+      ]
+    },
+    {
+      "id": "draft-ksk-city-council-9-1-controller-selection-commission-2026",
+      "candidateId": "draft-ksk-city-council-9-1",
+      "category": "public_office",
+      "sourceIds": [
+        "saca-local-council-controller-election-commission-2026"
+      ]
+    },
+    {
+      "id": "draft-ksk-region-council-2-5-development-commission-2025",
+      "candidateId": "draft-ksk-region-council-2-5",
+      "category": "public_office",
+      "sourceIds": [
+        "saca-local-news-development-commission-2025"
+      ]
+    },
+    {
+      "id": "draft-ksk-region-council-2-5-controller-selection-commission-2026",
+      "candidateId": "draft-ksk-region-council-2-5",
+      "category": "public_office",
+      "sourceIds": [
+        "saca-local-council-controller-election-commission-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "saca-local-news-development-commission-2025",
+      "evidence": "Predtým overený občasník mestskej časti č. 1/2025 uvádza Borošovú ako predsedníčku komisie rozvoja a výstavby; článok je na strane 2 PDF id=2225839, nie na strane 3."
+    },
+    {
+      "id": "saca-local-council-controller-election-commission-2026",
+      "evidence": "Predtým overená zápisnica z 29. apríla 2026 uvádza schválenie Borošovej za členku volebnej komisie pre voľbu miestneho kontrolóra. Podklad v kosice-saca-2026-public-commissions-followup.json."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.hnonline.sk/volby2026/komunalne-volby-2026/96308803-komunalne-volby-2026-kosice-saca-kompletny-zoznam-kandidatov-na-primatora-a-poslancov",
+      "evidence": "Kandidátka na starostku Šace: Ing. Ľubomíra Borošová, vek 55, riaditeľka vzdelávacieho centra samosprávy, Košická strana."
+    },
+    {
+      "url": "https://ladislavlorinc.sk/tim/",
+      "evidence": "Mestský tím v Šaci uvádza Ing. Ľubomíru Borošovú, 55 rokov, riaditeľku vzdelávacieho centra."
+    },
+    {
+      "url": "https://www.hnonline.sk/volby2026/volby-do-vuc-2026/96307649-vuc-volby-2026-kosicky-kraj-zoznam-kandidatov-zupan-a-poslanci",
+      "evidence": "Krajská kandidátka uvádza Ing. Ľubomíru Borošovú, 55 rokov, riaditeľku vzdelávacieho centra, obec Košice-Šaca, Košickú stranu."
+    },
+    {
+      "url": "https://www.rvcvychod.sk/dokumenty/vs/2022_zivotopis_borosov_.pdf#page=1",
+      "evidence": "Profesijný profil centra spája Ing. Ľubomíru Borošovú, Košice-Šacu a vedenie vzdelávacieho centra."
+    }
+  ],
+  "limitations": [
+    "Tri karty sa zhodujú menom, titulom, vekom 55 rokov, profesiou, Košicami-Šacou a nomináciou Košickej strany.",
+    "Prenášajú sa iba už overené tvrdenia o zložení komisie v roku 2025 a schválení volebnej komisie 29. apríla 2026; ďalšie obdobie sa netvrdí.",
+    "Text PDF bol dostupný v indexe; nástroj nepovolil zobrazenie snímok."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/kosice/2026/kandidat/lubomira-borosova/",
+    "/kosicky-kraj/2026/kandidat/lubomira-borosova/"
+  ]
+}
