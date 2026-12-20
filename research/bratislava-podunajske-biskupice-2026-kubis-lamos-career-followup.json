@@ -1,0 +1,71 @@
+{
+  "citySlug": "bratislava-podunajske-biskupice",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestská kronika za rok 2018, strany 25–26, uvádza životopisy vtedajších miestnych poslancov. Pavol Kubiš má v kronike 54 rokov a zastupuje obvod 3; zoznam kandidátov 2026 uvádza Pavla Kubiša vo veku 62 rokov v tom istom obvode. Roman Lamoš má v kronike 35 rokov a titul Ing.; v roku 2026 kandiduje Ing. Roman Lamoš vo veku 43 rokov ako starosta. Mestské noviny z roku 2023 spájajú funkciu starostu s rovnakou projekčnou kariérou.",
+  "baselineCoverage": [
+    {
+      "key": "bratislavsky-kraj/draft-bsk-podunajske-biskupice-city-council-3-5/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "bratislavsky-kraj/draft-bsk-bratislava-podunajske-biskupice-roman-lamos/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-3-5-slovnaft-1984-2014",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-3-5",
+      "category": "employment_business",
+      "sourceIds": [
+        "biskupice-chronicle-2018-elected-profiles"
+      ]
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-3-5-parliamentary-assistant-2016",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-3-5",
+      "category": "employment_business",
+      "sourceIds": [
+        "biskupice-chronicle-2018-elected-profiles"
+      ]
+    },
+    {
+      "id": "draft-bsk-bratislava-podunajske-biskupice-roman-lamos-designer-2006",
+      "candidateId": "draft-bsk-bratislava-podunajske-biskupice-roman-lamos",
+      "category": "employment_business",
+      "sourceIds": [
+        "biskupice-chronicle-2018-elected-profiles"
+      ]
+    },
+    {
+      "id": "draft-bsk-bratislava-podunajske-biskupice-roman-lamos-chief-designer-chronicle-2018",
+      "candidateId": "draft-bsk-bratislava-podunajske-biskupice-roman-lamos",
+      "category": "employment_business",
+      "sourceIds": [
+        "biskupice-chronicle-2018-elected-profiles"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "biskupice-chronicle-2018-elected-profiles",
+      "evidence": "Strany 25–26: Pavol Kubiš, 54 rokov, Slovnaft 1984–2014, asistent poslanca od nástupu v roku 2016; Ing. Roman Lamoš, 35 rokov, projektant od roku 2006, neskôr hlavný projektant súkromnej poľnohospodárskej spoločnosti."
+    }
+  ],
+  "identitySources": [
+    "https://www.biskupice.sk/evt_file.php?file=15394&original=20260909_ZoznamZaregistrovanychKadidatov_Poslanci_MC_BA-PB_z.pdf",
+    "https://www.biskupice.sk/evt_file.php?file=15382&original=20260904_ZoznamZaregistrovanychKadidatov_Starosta_MC_BA-PB_z.pdf",
+    "https://www.biskupice.sk/modules/file_storage/download.php?file=d5213af8%7C1879&inline=1#page=2"
+  ],
+  "limitations": [
+    "Kronika je zápisom za rok 2018; presný dátum jej zostavenia sa netvrdí. Záznam nepreukazuje pokračovanie pracovných vzťahov do súčasnosti.",
+    "Dátum ani dĺžka funkcie hlavného projektanta a skončenie práce asistenta v kronike nie sú určené. Podobný text v mestských novinách v roku 2019 nie je nezávislým zdrojom biografických údajov.",
+    "Oficiálne zoznamy kandidátov 2026 boli prevzaté z už overených údajov projektu; priame otvorenie cez webový nástroj sa teraz nepodarilo."
+  ],
+  "withheld": []
+}

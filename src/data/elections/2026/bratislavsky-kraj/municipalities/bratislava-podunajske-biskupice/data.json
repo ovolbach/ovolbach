@@ -1995,6 +1995,73 @@
       "sourceIds": [
         "biskupice-veres-council-oath-2024"
       ]
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-3-5-slovnaft-1984-2014",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-3-5",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Pôsobenie v Slovnafte"
+      },
+      "text": {
+        "sk": "Podľa kroniky za rok 2018 pracoval v rokoch 1984 až 2014 na rôznych pozíciách v rafinérii Slovnaft, naposledy v operatívnom riadení výroby."
+      },
+      "period": "1984–2014",
+      "sourceIds": [
+        "biskupice-chronicle-2018-elected-profiles"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-bsk-podunajske-biskupice-city-council-3-5-parliamentary-assistant-2016",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-3-5",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Asistent poslanca Národnej rady SR"
+      },
+      "text": {
+        "sk": "Podľa kroniky za rok 2018 nastúpil v roku 2016 na pozíciu asistenta poslanca Národnej rady SR."
+      },
+      "period": "2016",
+      "sourceIds": [
+        "biskupice-chronicle-2018-elected-profiles"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-bsk-bratislava-podunajske-biskupice-roman-lamos-designer-2006",
+      "candidateId": "draft-bsk-bratislava-podunajske-biskupice-roman-lamos",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Projektovanie stavieb"
+      },
+      "text": {
+        "sk": "Podľa kroniky za rok 2018 začal v roku 2006 popri štúdiu pracovať ako projektant na projektoch občianskej vybavenosti a poľnohospodárskych stavieb."
+      },
+      "period": "2006",
+      "sourceIds": [
+        "biskupice-chronicle-2018-elected-profiles"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-bsk-bratislava-podunajske-biskupice-roman-lamos-chief-designer-chronicle-2018",
+      "candidateId": "draft-bsk-bratislava-podunajske-biskupice-roman-lamos",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Hlavný projektant"
+      },
+      "text": {
+        "sk": "Podľa kroniky za rok 2018 sa neskôr stal hlavným projektantom v súkromnej spoločnosti zaoberajúcej sa poľnohospodárstvom."
+      },
+      "sourceIds": [
+        "biskupice-chronicle-2018-elected-profiles"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2672,6 +2739,26 @@
       "checkedAt": "2026-12-19",
       "sourceIds": [
         "biskupice-veres-council-oath-2024"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-podunajske-biskupice-city-council-3-5-employment-chronicle-2018",
+      "candidateId": "draft-bsk-podunajske-biskupice-city-council-3-5",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "biskupice-chronicle-2018-elected-profiles"
+      ]
+    },
+    {
+      "id": "coverage-draft-bsk-bratislava-podunajske-biskupice-roman-lamos-employment-chronicle-2018",
+      "candidateId": "draft-bsk-bratislava-podunajske-biskupice-roman-lamos",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "biskupice-chronicle-2018-elected-profiles"
       ]
     }
   ]
