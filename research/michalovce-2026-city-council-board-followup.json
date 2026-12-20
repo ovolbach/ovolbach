@@ -1,0 +1,62 @@
+{
+  "citySlug": "michalovce",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Kontrola výhradne pôvodne otvorených sekcií, správy mesta o ustanovujúcom zasadnutí, identity a starších výskumných záznamov. Už overené výsledky volieb 2022 sa neopakovali.",
+  "baselineCoverage": {
+    "kosicky-kraj/draft-national-kosicky-kraj-michalovce-city-council-3-1/public_office": "pending",
+    "kosicky-kraj/draft-national-kosicky-kraj-michalovce-city-council-3-3/public_office": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-kosicky-kraj-michalovce-city-council-3-1-city-board-report-2026",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-city-council-3-1",
+      "category": "public_office",
+      "sourceIds": [
+        "michalovce-2026-city-assembly-report"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-michalovce-city-council-3-3-city-board-report-2026",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-city-council-3-3",
+      "category": "public_office",
+      "sourceIds": [
+        "michalovce-2026-city-assembly-report"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "michalovce-2026-city-assembly-report",
+      "evidence": "Oficiálna správa mesta z 10. 12. 2026 o ustanovujúcom zasadnutí 19. 11. 2026 uvádza Jaroslava Čúrneho a Zuzanu Dobranskú Harmanovú v zložení mestskej rady na nové volebné obdobie; text používa budúci čas „členmi budú“, preto netvrdíme dátum začiatku výkonu ani trvanie funkcie."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.michalovce.sk/userfiles/file/Dokumenty/V%C3%BDro%C4%8Dn%C3%A1%20spr%C3%A1va%20a%20z%C3%A1vere%C4%8Dn%C3%BD%20%C3%BA%C4%8Det/V%C3%BDro%C4%8Dn%C3%A1%20spr%C3%A1va%202022.pdf#page=8",
+      "evidence": "Mestská výročná správa uvádza poslancov Mgr. Jaroslava Čúrneho a JUDr. Zuzanu Dobranskú Harmanovú v treťom obvode, v súlade s predtým overenými kandidatúrami 2026 aj titulmi."
+    },
+    {
+      "url": "https://www.michalovce.sk/userfiles/file/Vo%C4%BEby/2022/Zoznam-kandidatov-poslancov-zastupitelstva-KSK-volebny-obvod-c-07.pdf#page=1",
+      "evidence": "Oficiálna kandidátka 2022 uvádza Zuzanu Dobranskú Harmanovú JUDr., 33 rokov, právničku z Michaloviec; predtým overená kandidátka 2026 vek 37 rokov a tú istú profesiu."
+    },
+    {
+      "url": "https://www.pravda.sk/sportweb/ostatne-sporty/clanok/674711-michalovce-hlavne-mesto-sportu-zavidiet-im-moze-presov-i-kosice-ani-bratislava-nie-je-100-percentna",
+      "evidence": "Článok z roku 2023 opisuje Jaroslava Čúrneho ako poslanca mesta a športového mediálneho pracovníka, v súlade s menom, miestom a povolaním v overenej kandidátke 2026."
+    }
+  ],
+  "limitations": [
+    "Oficiálna správa mesta používa budúci čas pri zložení mestskej rady. Nesľubuje sa dátum začiatku a konca výkonu ani sa netvrdí samostatne hlasovanie či prijatie funkcie.",
+    "Volebné záznamy 2022 boli kontrolované v predchádzajúcich žurnáloch iba ako identifikačná väzba; výsledky sa znovu nespracúvajú.",
+    "Údaje o kandidátoch 2026 pochádzajú z predtým overených kariet."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/michalovce/2026/kandidat/jaroslav-curny/",
+    "/michalovce/2026/kandidat/zuzana-dobranska-harmanova/"
+  ]
+}

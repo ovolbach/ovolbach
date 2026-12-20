@@ -2651,6 +2651,40 @@
         "michalovce-barkasi-university-career"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-michalovce-city-council-3-1-city-board-report-2026",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-city-council-3-1",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Mestská rada"
+      },
+      "text": {
+        "sk": "V správe o ustanovujúcom zasadnutí 19. novembra 2026 mesto uviedlo, že bude členom mestskej rady."
+      },
+      "period": "2026",
+      "sourceIds": [
+        "michalovce-2026-city-assembly-report"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-michalovce-city-council-3-3-city-board-report-2026",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-city-council-3-3",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Mestská rada"
+      },
+      "text": {
+        "sk": "V správe o ustanovujúcom zasadnutí 19. novembra 2026 mesto uviedlo, že bude členkou mestskej rady."
+      },
+      "period": "2026",
+      "sourceIds": [
+        "michalovce-2026-city-assembly-report"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2863,6 +2897,26 @@
       "status": "found",
       "sourceIds": [
         "michalovce-barkasi-university-career"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-michalovce-city-council-3-1-public_office",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-city-council-3-1",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "michalovce-2026-city-assembly-report"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-michalovce-city-council-3-3-public_office",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-city-council-3-3",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "michalovce-2026-city-assembly-report"
       ],
       "checkedAt": "2026-12-20"
     }
