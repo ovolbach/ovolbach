@@ -1621,6 +1621,74 @@
         "zlate-moravce-holub-announcement-2026"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-zlate-moravce-klaudia-ivanovicova-candidate-occupation-2022",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-klaudia-ivanovicova",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Manažérka kultúry MSKŠ"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do mestského zastupiteľstva z roku 2022 je Klaudia Ivanovičová uvedená ako manažérka kultúry MSKŠ."
+      },
+      "period": "2022",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "zlate-moravce-council-ballot-professions-2022"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-zlate-moravce-city-council-1-15-candidate-occupation-2022",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-city-council-1-15",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Robotník"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do mestského zastupiteľstva z roku 2022 je Ján Kocian uvedený ako robotník."
+      },
+      "period": "2022",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "zlate-moravce-council-ballot-professions-2022"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-zlate-moravce-martin-kovac-candidate-occupation-2022",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-martin-kovac",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Referent"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do mestského zastupiteľstva z roku 2022 je Martin Kováč uvedený ako referent."
+      },
+      "period": "2022",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "zlate-moravce-council-ballot-professions-2022"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-zlate-moravce-marek-holub-candidate-occupation-2022",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-marek-holub",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vedúci reaktorového bloku"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do mestského zastupiteľstva z roku 2022 je Marek Holub uvedený ako vedúci reaktorového bloku."
+      },
+      "period": "2022",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "zlate-moravce-council-ballot-professions-2022"
+      ]
     }
   ],
   "researchCoverage": [
@@ -1720,6 +1788,46 @@
       "sourceIds": [
         "zlate-moravce-holub-campaign-program",
         "zlate-moravce-holub-announcement-2026"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-zlate-moravce-klaudia-ivanovicova-employment_business",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-klaudia-ivanovicova",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "zlate-moravce-council-ballot-professions-2022"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-zlate-moravce-city-council-1-15-employment_business",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-city-council-1-15",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "zlate-moravce-council-ballot-professions-2022"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-zlate-moravce-martin-kovac-employment_business",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-martin-kovac",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "zlate-moravce-council-ballot-professions-2022"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-zlate-moravce-marek-holub-employment_business",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-marek-holub",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "zlate-moravce-council-ballot-professions-2022"
       ],
       "checkedAt": "2026-12-20"
     }

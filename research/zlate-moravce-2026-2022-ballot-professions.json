@@ -1,0 +1,110 @@
+{
+  "citySlug": "zlate-moravce",
+  "regionSlug": "nitriansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové historické skutočnosti. Porovnané pôvodné baseline coverage a /tmp/ovolbach-current-coverage.json; ak pre danú sekciu v aktuálnom prehľade nie je záznam, zostáva otvorená. Predchádzajúce zistenia sa neopakovali; osobné mená, povolania a dokument vyhľadané v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu.",
+  "baselineCoverage": {
+    "nitriansky-kraj/draft-national-nitriansky-kraj-zlate-moravce-klaudia-ivanovicova/employment_business": "pending",
+    "nitriansky-kraj/draft-national-nitriansky-kraj-zlate-moravce-city-council-1-15/employment_business": "pending",
+    "nitriansky-kraj/draft-national-nitriansky-kraj-zlate-moravce-martin-kovac/employment_business": "pending",
+    "nitriansky-kraj/draft-national-nitriansky-kraj-zlate-moravce-marek-holub/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-nitriansky-kraj-zlate-moravce-klaudia-ivanovicova-candidate-occupation-2022",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-klaudia-ivanovicova",
+      "category": "employment_business",
+      "sourceIds": [
+        "zlate-moravce-council-ballot-professions-2022"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-zlate-moravce-city-council-1-15-candidate-occupation-2022",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-city-council-1-15",
+      "category": "employment_business",
+      "sourceIds": [
+        "zlate-moravce-council-ballot-professions-2022"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-zlate-moravce-martin-kovac-candidate-occupation-2022",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-martin-kovac",
+      "category": "employment_business",
+      "sourceIds": [
+        "zlate-moravce-council-ballot-professions-2022"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-zlate-moravce-marek-holub-candidate-occupation-2022",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-marek-holub",
+      "category": "employment_business",
+      "sourceIds": [
+        "zlate-moravce-council-ballot-professions-2022"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "zlate-moravce-council-ballot-professions-2022",
+      "evidence": "Úradný mestský zoznam kandidátov pre voľby 29.10.2022: Klaudia Ivanovičová, PaedDr., 58 r., manažérka kultúry MSKŠ; Ján Kocian, 50 r., robotník; Martin Kováč, JUDr., 33 r., referent; Marek Holub, Ing., 41 r., vedúci reaktorového bloku."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "zlate-moravce-council-roster-2026",
+        "zlate-moravce-mayor-roster-2026",
+        "draft-nsk-region-8-roster-2026",
+        "zlate-moravce-council-ballot-professions-2022"
+      ],
+      "evidence": "Mestské kandidátky 2022 a 2026 sa pri osobách zhodujú menom a mestom; rozdiel vekov je štyri roky. Pri Ivanovičovej, Kováčovi a Holubovi sa zhodujú aj tituly. Predchádzajúci zlate-moravce-2026-verified-identities.json spája kandidátske pozície Holuba, Kováča a Ivanovičovej na spoločné ID; nepoužíva sa ako dôkaz povolaní 2022.",
+      "matches": [
+        {
+          "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-klaudia-ivanovicova",
+          "name": "Klaudia Ivanovičová",
+          "age2022": 58,
+          "age2026": 62
+        },
+        {
+          "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-city-council-1-15",
+          "name": "Ján Kocian",
+          "age2022": 50,
+          "age2026": 54
+        },
+        {
+          "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-martin-kovac",
+          "name": "Martin Kováč",
+          "age2022": 33,
+          "age2026": 37
+        },
+        {
+          "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-marek-holub",
+          "name": "Marek Holub",
+          "age2022": 41,
+          "age2026": 45
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Kandidátka uvádza povolanie v roku 2022; nepreukazuje súčasnú pracovnú pozíciu alebo konkrétne pracovisko, ani miesto reaktorového bloku.",
+    "Skratku MSKŠ preberáme zo zoznamu; nerozvíjame ju a nevyvodzujeme trvanie funkcie.",
+    "PDF je dostupné vo webovom textovom zobrazení; snímky strán sa nepodarilo zobraziť.",
+    "Konkrétne profesie Uhrinovej, Červeného a Eckhardtovej za rok 2022 sú už v predchádzajúcich research záznamoch a neopakovali sa.",
+    "Záznam Michal Galaba, 58 rokov, riaditeľ školy, sa neprepája s kandidátom Milanom Galabom: krstné mená sa líšia."
+  ],
+  "withheld": [
+    {
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-city-council-1-10",
+      "category": "employment_business",
+      "reason": "Nesúhlasí krstné meno v staršej a novšej kandidátke; identita nie je dostatočne doložená."
+    }
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}
