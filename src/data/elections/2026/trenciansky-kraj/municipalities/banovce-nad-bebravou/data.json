@@ -1680,6 +1680,40 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-banovce-david-holy-roads-plan-2022",
+      "candidateId": "draft-national-trenciansky-kraj-banovce-david-holy",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Plán opráv ciest"
+      },
+      "text": {
+        "sk": "Vo volebnom programe z roku 2022 navrhol vypracovať časový plán rekonštrukcie jednotlivých ciest a chodníkov."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "banovce-holy-campaign-ad-2022"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-banovce-david-holy-housing-seniors-2022",
+      "candidateId": "draft-national-trenciansky-kraj-banovce-david-holy",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Bývanie a služby pre seniorov"
+      },
+      "text": {
+        "sk": "Vo volebnom programe z roku 2022 navrhol podporovať výstavbu nájomného bývania a presadzovať vybudovanie domova pre seniorov."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "banovce-holy-campaign-ad-2022"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1937,6 +1971,16 @@
         "banovce-history-2022-official-protocol"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-banovce-david-holy-programme_statements",
+      "candidateId": "draft-national-trenciansky-kraj-banovce-david-holy",
+      "category": "programme_statements",
+      "status": "found",
+      "sourceIds": [
+        "banovce-holy-campaign-ad-2022"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

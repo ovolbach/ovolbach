@@ -1,0 +1,58 @@
+{
+  "citySlug": "banovce-nad-bebravou",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "programme_statements"
+  ],
+  "method": "Samostatne overené konkrétne dosiaľ neskúmané historické návrhy v kandidátom objednanej politickej inzercii z mestských novín v roku 2022. Výslovne sú časovo označené rokom 2022, netvrdí sa, že sú obsahom jeho programu 2026 alebo že sa uskutočnili.",
+  "baselineCoverage": [
+    {
+      "key": "trenciansky-kraj/draft-national-trenciansky-kraj-banovce-david-holy/programme_statements",
+      "status": "pending"
+    }
+  ],
+  "identityChecks": [
+    {
+      "candidateId": "draft-national-trenciansky-kraj-banovce-david-holy",
+      "evidence": "Úradný zoznam kandidátov 2022 uvádza Mgr. Dávida Holého, 35 rokov, notárskeho koncipienta, nezávislého kandidáta na primátora Bánoviec. Jeho politická inzercia v mestských novinách uvádza jeho meno a titul. Úradný zoznam 2026 uvádza rovnaké meno, titul, povolanie, mesto a nezávislú kandidatúru, vek 39 rokov.",
+      "sources": [
+        "https://www.banovce.sk/download_file_f.php?id=1740191#page=1"
+      ],
+      "sourceIds": [
+        "banovce-mayor-roster-copy-2026",
+        "banovce-holy-campaign-ad-2022"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-banovce-david-holy-roads-plan-2022",
+      "candidateId": "draft-national-trenciansky-kraj-banovce-david-holy",
+      "category": "programme_statements",
+      "sourceIds": [
+        "banovce-holy-campaign-ad-2022"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-banovce-david-holy-housing-seniors-2022",
+      "candidateId": "draft-national-trenciansky-kraj-banovce-david-holy",
+      "category": "programme_statements",
+      "sourceIds": [
+        "banovce-holy-campaign-ad-2022"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "banovce-holy-campaign-ad-2022",
+      "evidence": "Strana 7 vydania 17. októbra 2022: politická inzercia objednaná Mgr. Dávidom Holým obsahuje plán rekonštrukcie ciest a chodníkov, podporu nájomného bývania a návrh domova pre seniorov."
+    }
+  ],
+  "limitations": [
+    "Zdroj je kandidátom objednaná politická inzercia, nie nezávislé overenie realizácie; ide o program z roku 2022.",
+    "Text prečítaný z výpisu PDF; formulácie sa viažu na rok 2022, nie na aktuálne postoje kandidáta."
+  ],
+  "withheld": []
+}
