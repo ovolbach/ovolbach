@@ -1947,6 +1947,74 @@
         "hlohovec-petrek-candidate-programme-2026"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-2-10-juraj-siska-tradesman-2018",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-2-10",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Živnostník"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Juraj Šiška uvedený ako živnostník."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "hlohovec-city-council-candidates-2018"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-2-11-peter-siska-teacher-2018",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-2-11",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Učiteľ"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Peter Šiška uvedený ako učiteľ."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "hlohovec-city-council-candidates-2018"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-3-4-kovar-international-trade-head-2018",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-3-4",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vedúci oddelenia medzinárodných obchodných vzťahov"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Peter Kovář uvedený ako vedúci oddelenia medzinárodných obchodných vzťahov Trnavskej regionálnej komory Slovenskej obchodnej a priemyselnej komory."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "hlohovec-city-council-candidates-2018"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-6-4-minarcik-department-head-2018",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-6-4",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vedúci oddelenia"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Radovan Minarčík uvedený ako vedúci oddelenia."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "hlohovec-city-council-candidates-2018"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2285,6 +2353,46 @@
         "hlohovec-petrek-candidate-programme-2026"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-city-council-2-10-employment-2018-list",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-2-10",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "hlohovec-city-council-candidates-2018"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-city-council-2-11-employment-2018-list",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-2-11",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "hlohovec-city-council-candidates-2018"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-city-council-3-4-employment-2018-list",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-3-4",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "hlohovec-city-council-candidates-2018"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-city-council-6-4-employment-2018-list",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-6-4",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "hlohovec-city-council-candidates-2018"
+      ]
     }
   ]
 }

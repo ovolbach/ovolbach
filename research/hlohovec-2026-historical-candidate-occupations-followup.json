@@ -1,0 +1,77 @@
+{
+  "citySlug": "hlohovec",
+  "regionSlug": "trnavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestský zoznam kandidátov z 19. septembra 2018 uvádza mená, tituly, vek, povolania a volebné obvody. Pri porovnaní s mestským zoznamom 2026 sa zhodujú mená, mesto a vekový posun o 8 rokov: Juraj Šiška 34/42, Peter Šiška 60/68, Kovář 51/59, Minarčík 44/52; pri príslušných osobách aj tituly Ing. a Mgr. Volebné obvody 2018/2026 sú 2/2, 2/2, 2/3 a 6/6. Šiškovcov odlišujú krstné mená, vek a u Petra aj titul Ing. Kontrolované boli žurnály, alternatívne ID v dátach a pôvodné pokrytie. Výsledky volieb sa nedopĺňajú. PDF z roku 2018 poskytol webový nástroj v extrahovanom texte; PDF 2026 bolo načítané cez Apify web-fetch (HTTP 200) a overené v extrahovanom texte, stránky neboli pri tejto kontrole vizuálne overené.",
+  "baselineCoverage": [
+    {
+      "key": "trnavsky-kraj/draft-national-trnavsky-kraj-hlohovec-city-council-2-10/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "trnavsky-kraj/draft-national-trnavsky-kraj-hlohovec-city-council-2-11/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "trnavsky-kraj/draft-national-trnavsky-kraj-hlohovec-city-council-3-4/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "trnavsky-kraj/draft-national-trnavsky-kraj-hlohovec-city-council-6-4/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-2-10-juraj-siska-tradesman-2018",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-2-10",
+      "category": "employment_business",
+      "sourceIds": [
+        "hlohovec-city-council-candidates-2018"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-2-11-peter-siska-teacher-2018",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-2-11",
+      "category": "employment_business",
+      "sourceIds": [
+        "hlohovec-city-council-candidates-2018"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-3-4-kovar-international-trade-head-2018",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-3-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "hlohovec-city-council-candidates-2018"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-city-council-6-4-minarcik-department-head-2018",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-city-council-6-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "hlohovec-city-council-candidates-2018"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "hlohovec-city-council-candidates-2018",
+      "evidence": "Mestský zoznam 2018: Juraj Šiška – živnostník; Peter Šiška – učiteľ; Peter Kovář – vedúci oddelenia medzinárodných obchodných vzťahov Trnavskej regionálnej komory Slovenskej obchodnej a priemyselnej komory; Radovan Minarčík – vedúci oddelenia."
+    }
+  ],
+  "identitySources": [
+    "https://www.hlohovec.sk/download_file_f.php?id=2464181"
+  ],
+  "limitations": [
+    "Povolania sú prevzaté z kandidátneho zoznamu z roku 2018; zdroj nepreukazuje presný začiatok, ukončenie ani ich nepretržité alebo súčasné vykonávanie.",
+    "Zoznam neuvádza predmet živnosti Juraja Šišku, školu Petra Šišku, ani druh oddelenia alebo zamestnávateľa Minarčíka; tieto údaje sa netvrdia.",
+    "Peter Kovář má v roku 2018 volebný obvod 2 a v roku 2026 obvod 3; identitu podporuje meno, titul, mesto a vek. PDF boli čítané v automaticky extrahovanom texte, vizuálna kontrola sa neuskutočnila."
+  ],
+  "withheld": []
+}
