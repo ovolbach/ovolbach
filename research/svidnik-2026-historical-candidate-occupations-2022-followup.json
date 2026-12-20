@@ -1,0 +1,85 @@
+{
+  "citySlug": "svidnik",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestský zoznam 2022 obsahuje mená, vek, titul, povolanie a volebný obvod. Pri porovnaní s prepismi zoznamu kandidátov 2026 sa zhodujú mená, mesto, tituly Ing. pri Novákovi, Žakovi a Tyčovi a PhDr. pri Labunovi a vekový posun o štyri roky: Novák 32/36, Labun 48/52, Žak 45/49 a Tyč 37/41. Labun, Žak a Tyč zostali v rovnakých mestských obvodoch; Novák prešiel z obvodu 1 do 3, v oboch rokoch ho navrhlo KDH. Žak má spoločné mestské a krajské ID a jeho kandidatúru, vek aj titul potvrdzuje tiež úradná krajská listina 2026. Pôvodný baseline, aktuálne mestské aj krajské profily a žurnály boli skontrolované; volebné výsledky sa nepridávajú. Mestský dokument 2022 bol prečítaný na oficiálnej stránke mesta a PDF cez Apify web-fetch (HTTP 200). PDF 2026 je sken, Apify text neextrahoval; na porovnanie slúžia indexované prepisy kandidátok a krajský úradný zoznam.",
+  "baselineCoverage": [
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-svidnik-city-council-3-11/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-svidnik-city-council-2-8/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-svidnik-vladimir-zak/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-svidnik-city-council-3-13/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-city-council-3-11-novak-public-administration-2022",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-3-11",
+      "category": "employment_business",
+      "sourceIds": [
+        "svidnik-history-2022-official-roster"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-city-council-2-8-labun-self-employed-2022",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-2-8",
+      "category": "employment_business",
+      "sourceIds": [
+        "svidnik-history-2022-official-roster"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-vladimir-zak-zak-company-director-2022",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-vladimir-zak",
+      "category": "employment_business",
+      "sourceIds": [
+        "svidnik-history-2022-official-roster"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-city-council-3-13-tyc-self-employed-2022",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-3-13",
+      "category": "employment_business",
+      "sourceIds": [
+        "svidnik-history-2022-official-roster"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "svidnik-history-2022-official-roster",
+      "evidence": "Mestský zoznam registrovaných kandidátov 2022: Novák – vedúci zamestnanec verejnej správy; Labun a Tyč – SZČO; Žak – konateľ s.r.o."
+    }
+  ],
+  "identitySources": [
+    "https://www.svidnik.sk/download_file_f.php?id=1744784",
+    "https://www.svidnik.sk/download_file_f.php?id=2464860",
+    "https://www.obecokruhle.sk/download_file_f.php?id=2473548#page=2",
+    "https://statistiky.sk/volby-2026/svidnik/marcel-novak",
+    "https://statistiky.sk/volby-2026/svidnik/adrian-labun",
+    "https://komunalne-volby.sk/presovsky-kraj/okres-svidnik/svidnik/kandidati-do-zastupitelstva-mesta-obce-svidnik-vo-volebnom-obvode-3/svidnik-volebny-obvod-3-prieskum-preferencii-kandidatov-do-zastupitelstva-2026/",
+    "https://www.timpresvidnik.sk/"
+  ],
+  "limitations": [
+    "Povolania sú stavom uvádzaným pri registrácii v roku 2022; zdroj neurčuje pracovisko, dátum nástupu ani konca a nepotvrdzuje súčasnú činnosť.",
+    "PDF 2026 nebolo čitateľné automatickým extrahovaním; pre identitu mestských kandidátov slúžia indexované sekundárne prepisy a kandidátska stránka. PDF 2022 bolo prečítané ako extrahovaný text a na mestskej stránke.",
+    "Zhoda mena, veku, mesta, titulu a obvodu alebo navrhovateľa podporuje totožnosť, nie je jedinečným identifikátorom."
+  ],
+  "withheld": [
+    "Jana Mihaličová sa nepridáva, pretože predchádzajúci žurnál pri volebnej histórii už použil kompatibilné povolanie."
+  ]
+}

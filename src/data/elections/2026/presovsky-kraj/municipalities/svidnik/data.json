@@ -1748,6 +1748,74 @@
         "svidnik-history-2018-municipal-elected"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-city-council-3-11-novak-public-administration-2022",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-3-11",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie podľa kandidatúry v roku 2022"
+      },
+      "text": {
+        "sk": "Mestský zoznam registrovaných kandidátov z roku 2022 uvádza povolanie: vedúci zamestnanec verejnej správy."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "svidnik-history-2022-official-roster"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-city-council-2-8-labun-self-employed-2022",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-2-8",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie podľa kandidatúry v roku 2022"
+      },
+      "text": {
+        "sk": "Mestský zoznam registrovaných kandidátov z roku 2022 uvádza povolanie: SZČO."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "svidnik-history-2022-official-roster"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-vladimir-zak-zak-company-director-2022",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-vladimir-zak",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie podľa kandidatúry v roku 2022"
+      },
+      "text": {
+        "sk": "Mestský zoznam registrovaných kandidátov z roku 2022 uvádza povolanie: konateľ s.r.o.."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "svidnik-history-2022-official-roster"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-svidnik-city-council-3-13-tyc-self-employed-2022",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-3-13",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie podľa kandidatúry v roku 2022"
+      },
+      "text": {
+        "sk": "Mestský zoznam registrovaných kandidátov z roku 2022 uvádza povolanie: SZČO."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "svidnik-history-2022-official-roster"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2077,6 +2145,46 @@
       "status": "found",
       "sourceIds": [
         "svidnik-history-2018-municipal-elected"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-svidnik-city-council-3-11-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-3-11",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "svidnik-history-2022-official-roster"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-svidnik-city-council-2-8-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-2-8",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "svidnik-history-2022-official-roster"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-svidnik-vladimir-zak-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-vladimir-zak",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "svidnik-history-2022-official-roster"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-svidnik-city-council-3-13-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-svidnik-city-council-3-13",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "svidnik-history-2022-official-roster"
       ],
       "checkedAt": "2026-12-20"
     }
