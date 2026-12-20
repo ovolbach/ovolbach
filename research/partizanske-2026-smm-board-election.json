@@ -1,0 +1,120 @@
+{
+  "citySlug": "partizanske",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové rozhodnutie o voľbe v mestskej organizácii. Predchádzajúce zistenia a výsledky volieb sa neopakovali; vyhľadané osobné mená a organizácia v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu.",
+  "baselineCoverage": {
+    "trenciansky-kraj/draft-national-trenciansky-kraj-partizanske-city-council-1-4/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-partizanske-martin-mariani/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-partizanske-city-council-2-3/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-partizanske-city-council-3-1/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-partizanske-city-council-3-5/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-partizanske-city-council-4-4/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-partizanske-city-council-4-6/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-partizanske-city-council-6-6/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-1-4-smm-board-elected-2026",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-1-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "partizanske-council-resolutions-november-2026",
+        "partizanske-2026-city-organisations-proposal"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-martin-mariani-smm-board-elected-2026",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-martin-mariani",
+      "category": "employment_business",
+      "sourceIds": [
+        "partizanske-council-resolutions-november-2026",
+        "partizanske-2026-city-organisations-proposal"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-2-3-smm-board-elected-2026",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-2-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "partizanske-council-resolutions-november-2026",
+        "partizanske-2026-city-organisations-proposal"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-3-1-smm-board-elected-2026",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-3-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "partizanske-council-resolutions-november-2026",
+        "partizanske-2026-city-organisations-proposal"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-3-5-smm-board-elected-2026",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-3-5",
+      "category": "employment_business",
+      "sourceIds": [
+        "partizanske-council-resolutions-november-2026",
+        "partizanske-2026-city-organisations-proposal"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-4-4-smm-board-elected-2026",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-4-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "partizanske-council-resolutions-november-2026",
+        "partizanske-2026-city-organisations-proposal"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-4-6-smm-board-elected-2026",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-4-6",
+      "category": "employment_business",
+      "sourceIds": [
+        "partizanske-council-resolutions-november-2026",
+        "partizanske-2026-city-organisations-proposal"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-6-6-smm-board-elected-2026",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-6-6",
+      "category": "employment_business",
+      "sourceIds": [
+        "partizanske-council-resolutions-november-2026",
+        "partizanske-2026-city-organisations-proposal"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "partizanske-council-resolutions-november-2026",
+      "evidence": "Uznesenie 15/XI/2026 A, s. 5: MsZ volí do Správnej rady SMM, n. o., Partizánske osem menovaných osôb. Príloha č. 3 toho istého dokumentu označuje všetkých osem osôb ako poslancov jednotlivých mestských častí. V časti B sú len odporúčania iným organizáciám; tie sa tu neprezentujú ako schválené členstvo."
+    },
+    {
+      "id": "partizanske-2026-city-organisations-proposal",
+      "evidence": "Sprievodný materiál MsZ k bodu 10 z 24.11.2026 vysvetľuje na s. 1 skratku SMM, n. o. ako Správu majetku mesta, n. o., Partizánske. Samotný materiál je návrh a neslúži ako dôkaz prijatia rozhodnutia."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "partizanske-council-roster-2026"
+      ],
+      "evidence": "Predtým overené kandidátske listiny a výsledky 2026 v Partizánskom, v spojení s prílohou č. 3 uznesenia, identifikujú všetkých osem osôb podľa mena, mesta, príslušnej mestskej časti a pri štyroch aj titulu. Martin Mariani má už spojené mestské a regionálne kandidatúry pod jedným candidateId podľa pôvodného partizanske-three-crossballot-identity-review.json; kandidatúry a ich nominácie sa nezamieňajú."
+    }
+  ],
+  "limitations": [
+    "Tvrdenia sú viazané na rozhodnutie z 24.11.2026; nepotvrdzujú nepretržitý výkon funkcie na celé volebné obdobie.",
+    "Obe PDF boli prístupné ako textový výpis webu; priame otvorenie a vizuálna snímka strán sa nepodarili.",
+    "Uznesenie v ďalšej časti odporúča zvoliť osoby do iných orgánov; odporúčania sa nezamieňajú za uskutočnenú voľbu."
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}
