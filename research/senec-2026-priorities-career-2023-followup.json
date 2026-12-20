@@ -11,7 +11,7 @@
   "identityChecks": [
     {
       "candidateId": "draft-bsk-region-council-21-6",
-      "evidence": "Zoznam mesta 2026 uvádza Ing. Pavla Kvála ako primátora Senca. Mestský profil uvádza Ing. Pavla Kvála ako primátora v období 2022 – 2026. Číslo Senčana 2023 predstavuje vedenie mesta a uvádza jeho odpovede pod názvom Ing. Pavol Kváľ; odlišná diakritika v časopise je zaznamenaná.",
+      "evidence": "Zoznam mesta 2026 uvádza Ing. Pavla Kvála ako primátora Senca. Mestský profil uvádza Ing. Pavla Kvála ako primátora v období 2022 – 2026. Číslo Senčana 2023 predstavuje vedenie mesta a uvádza jeho odpovede; dve strojovo spracované verzie zobrazili názov ako Ing. Pavol Kvál a Ing. Pavol Kváľ. Originálne zobrazenie strany sa nepodarilo vizuálne overiť, rozdiel preto nemožno prisúdiť tlači ani prepisu.",
       "sourceIds": [
         "senec-mayor-candidates-2026",
         "senec-mayor-profile-2022-2026",
@@ -59,5 +59,14 @@
       "reviewedEvidence": "Mestské periodikum, november 2023, strana 2; vlastné odpovede Pavla Kvála a Juraja Gubániho. Text bol prečítaný 20. 12. 2026 cez webový nástroj. Pokus o screenshot webovým nástrojom zlyhal; HTTP stav a hash neboli merané. Tvrdenie o vedení stavebnej spoločnosti je výslovne pripísané samotnému Kválovi."
     }
   ],
-  "withheld": []
+  "withheld": [],
+  "independentReview": {
+    "checkedAt": "2026-12-20",
+    "reviewer": "Samostatná nezávislá kontrola /root/review_city_north",
+    "result": "Potvrdené tri tvrdenia a súvislosť s mestským vedením; vlastný strojový výpis menoval Pavla Kvála bez mäkčeňa. Vizuálny originál strany nebol dostupný.",
+    "sourceIds": [
+      "senec-city-interviews-kval-gubani-2023",
+      "senec-mayor-profile-2022-2026"
+    ]
+  }
 }
