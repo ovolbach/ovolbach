@@ -2211,6 +2211,57 @@
         "senec-history-2022-roster"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-senec-city-council-1-23-tourism-company-register-2025",
+      "candidateId": "draft-national-bratislavsky-kraj-senec-city-council-1-23",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Člen dozornej rady spoločnosti"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku zo 14. októbra 2025 je Róbert Podolský uvedený ako člen dozornej rady spoločnosti Správa cestovného ruchu Senec s. r. o."
+      },
+      "period": "2025-10-14",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "senec-tourism-company-register-2025"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-senec-city-council-2-4-tourism-company-register-2025",
+      "candidateId": "draft-national-bratislavsky-kraj-senec-city-council-2-4",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Člen dozornej rady spoločnosti"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku zo 14. októbra 2025 je Rudolf Bittner uvedený ako člen dozornej rady spoločnosti Správa cestovného ruchu Senec s. r. o."
+      },
+      "period": "2025-10-14",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "senec-tourism-company-register-2025"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-senec-city-council-3-8-tourism-company-register-2025",
+      "candidateId": "draft-national-bratislavsky-kraj-senec-city-council-3-8",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Člen dozornej rady spoločnosti"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku zo 14. októbra 2025 je Ján Pullman uvedený ako člen dozornej rady spoločnosti Správa cestovného ruchu Senec s. r. o."
+      },
+      "period": "2025-10-14",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "senec-tourism-company-register-2025"
+      ]
     }
   ],
   "researchCoverage": [
@@ -2650,6 +2701,36 @@
       "sourceIds": [
         "senec-history-2022-roster"
       ]
+    },
+    {
+      "id": "coverage-draft-national-bratislavsky-kraj-senec-city-council-1-23-employment_business",
+      "candidateId": "draft-national-bratislavsky-kraj-senec-city-council-1-23",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "senec-tourism-company-register-2025"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-bratislavsky-kraj-senec-city-council-2-4-employment_business",
+      "candidateId": "draft-national-bratislavsky-kraj-senec-city-council-2-4",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "senec-tourism-company-register-2025"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-bratislavsky-kraj-senec-city-council-3-8-employment_business",
+      "candidateId": "draft-national-bratislavsky-kraj-senec-city-council-3-8",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "senec-tourism-company-register-2025"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

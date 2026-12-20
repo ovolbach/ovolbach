@@ -1,0 +1,81 @@
+{
+  "citySlug": "senec",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové historické skutočnosti. Porovnané pôvodné baseline coverage a /tmp/ovolbach-current-coverage.json aj aktuálna báza sixth-after-future-cycle; ak pre danú sekciu v aktuálnom prehľade nie je záznam, zostáva otvorená. Predchádzajúce zistenia sa neopakovali; osobné mená, spoločnosť a dokument vyhľadané v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu.",
+  "baselineCoverage": {
+    "bratislavsky-kraj/draft-national-bratislavsky-kraj-senec-city-council-1-23/employment_business": "pending",
+    "bratislavsky-kraj/draft-national-bratislavsky-kraj-senec-city-council-2-4/employment_business": "pending",
+    "bratislavsky-kraj/draft-national-bratislavsky-kraj-senec-city-council-3-8/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-bratislavsky-kraj-senec-city-council-1-23-tourism-company-register-2025",
+      "candidateId": "draft-national-bratislavsky-kraj-senec-city-council-1-23",
+      "category": "employment_business",
+      "sourceIds": [
+        "senec-tourism-company-register-2025"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-senec-city-council-2-4-tourism-company-register-2025",
+      "candidateId": "draft-national-bratislavsky-kraj-senec-city-council-2-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "senec-tourism-company-register-2025"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-senec-city-council-3-8-tourism-company-register-2025",
+      "candidateId": "draft-national-bratislavsky-kraj-senec-city-council-3-8",
+      "category": "employment_business",
+      "sourceIds": [
+        "senec-tourism-company-register-2025"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "senec-tourism-company-register-2025",
+      "evidence": "Úradný Obchodný vestník 197/2025, deň vydania 14.10.2025: v dozornej rade spoločnosti Správa cestovného ruchu Senec s. r. o. sú uvedení Ing. Róbert Podolský, Ing. Rudolf Bittner a Ing. Ján Pullman. Výpis uvádza dátumy narodenia umožňujúce porovnať veky ku dňu volieb 2026, obec a tituly."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "senec-city-candidates-2026",
+        "finance-national-councillors-2026",
+        "senec-tourism-company-register-2025"
+      ],
+      "evidence": "Úradná kandidátna listina a obchodný register zodpovedajú menom, mestom, titulom a vekom ku dňu volieb 2026 (Podolský 62, Bittner 63, Pullman 48). Presné dátumy narodenia ani adresy z registra sa nezverejňujú.",
+      "matches": [
+        {
+          "candidateId": "draft-national-bratislavsky-kraj-senec-city-council-1-23",
+          "name": "Róbert Podolský",
+          "ageAtElection2026": 62
+        },
+        {
+          "candidateId": "draft-national-bratislavsky-kraj-senec-city-council-2-4",
+          "name": "Rudolf Bittner",
+          "ageAtElection2026": 63
+        },
+        {
+          "candidateId": "draft-national-bratislavsky-kraj-senec-city-council-3-8",
+          "name": "Ján Pullman",
+          "ageAtElection2026": 48
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Zápis registra dokladá stav uvedený k dátumu vydania 14.10.2025, nepreukazuje aktuálne funkcie ani trvanie po tomto dátume.",
+    "Obchodný vestník bol prečítaný vo webovom textovom zobrazení; snímky strán pri kontrole neboli dostupné."
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}
