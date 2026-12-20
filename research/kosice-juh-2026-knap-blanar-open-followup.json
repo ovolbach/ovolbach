@@ -1,0 +1,76 @@
+{
+  "citySlug": "kosice-juh",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business",
+    "programme_statements"
+  ],
+  "method": "Kontrola iba pôvodne otvorených sekcií, primárnych zdrojov a identity vo volebných zoznamoch. Predchádzajúce kontroly verejných funkcií sa neopakovali.",
+  "baselineCoverage": {
+    "kosicky-kraj/draft-ksk-region-council-4-15/employment_business": "pending",
+    "kosicky-kraj/draft-ksk-region-council-4-4/programme_statements": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-ksk-region-council-4-15-upjs-clinic-profile",
+      "candidateId": "draft-ksk-region-council-4-15",
+      "category": "employment_business",
+      "sourceIds": [
+        "kosice-juh-knap-upjs-profile"
+      ]
+    },
+    {
+      "id": "draft-ksk-region-council-4-15-cumulus-2004-2010",
+      "candidateId": "draft-ksk-region-council-4-15",
+      "category": "employment_business",
+      "sourceIds": [
+        "kosice-juh-knap-vss-professional-profile"
+      ]
+    },
+    {
+      "id": "draft-ksk-region-council-4-4-cleaning-priority",
+      "candidateId": "draft-ksk-region-council-4-4",
+      "category": "programme_statements",
+      "sourceIds": [
+        "kosice-juh-blanar-priorities"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "kosice-juh-knap-upjs-profile",
+      "evidence": "Profil UPJŠ uvádza plné meno a tituly, fakultu, kliniku a funkciu docenta. Bez uvedenia dátumu začiatku."
+    },
+    {
+      "id": "kosice-juh-knap-vss-professional-profile",
+      "evidence": "Profesijný CV, s. 1: rok narodenia 1974, vzdelanie a pracovné pôsobenie vrátane Cumulus s.r.o. 2004–2010 ako konateľ. Predchádzajúca funkcia je výslovne atribútovaná profilu."
+    },
+    {
+      "id": "kosice-juh-blanar-priorities",
+      "evidence": "Indexovaný text kandidátskej stránky: medzi prioritami vlastné kapacity mestskej časti na čistotu, údržbu zelene a menšie opravy."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.kosicejuh.sk/download/43987/",
+      "evidence": "Registrovaní kandidáti na starostu 2026: Knap, 52 rokov, vysokoškolský pedagóg, úplná zhoda titulov; Blanár, 56 rokov, prevádzkový manažér."
+    },
+    {
+      "url": "https://www.vysneopatske.sk/download_file_f.php?id=1741210#page=2",
+      "evidence": "Volebný zoznam KSK 2022 uvádza Knapa s rovnakými titulmi a vekom 48 rokov; na prvej strane uvádza Blanára, 52 rokov, Košice-Juh. Vekový posun zodpovedá roku 2026."
+    }
+  ],
+  "limitations": [
+    "Profesijný PDF bol čítaný z textovej vrstvy; snímku prvej strany sa nepodarilo zobraziť.",
+    "Priame otvorenie kandidátskej stránky Blanára v prehliadacom nástroji zlyhalo; dostupný bol indexovaný text. Dátum programu nie je určený.",
+    "Profil UPJŠ neuvádza dátum začiatku, preto sa nepoužíva časový údaj ani tvrdenie o nepretržitom pôsobení.",
+    "Zoznam starostov 2026 sa pri tejto kontrole nepodarilo priamo otvoriť; vek a povolanie sú prevzaté z už overeného záznamu. Zoznam KSK 2022 bol dostupný ako textová vrstva."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/kosicky-kraj/2026/kandidat/viliam-knap/",
+    "/kosicky-kraj/2026/kandidat/erich-blanar/"
+  ]
+}

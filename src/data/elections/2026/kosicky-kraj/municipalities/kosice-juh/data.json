@@ -1346,6 +1346,55 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-ksk-region-council-4-15-upjs-clinic-profile",
+      "candidateId": "draft-ksk-region-council-4-15",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Pracovisko na UPJŠ"
+      },
+      "text": {
+        "sk": "Univerzita Pavla Jozefa Šafárika v Košiciach ho vo svojom profile uvádza ako docenta Kliniky fyziatrie, balneológie a liečebnej rehabilitácie svojej lekárskej fakulty a UNLP."
+      },
+      "sourceIds": [
+        "kosice-juh-knap-upjs-profile"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-ksk-region-council-4-15-cumulus-2004-2010",
+      "candidateId": "draft-ksk-region-council-4-15",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Cumulus s.r.o."
+      },
+      "text": {
+        "sk": "V profesijnom profile uviedol, že v rokoch 2004 až 2010 pôsobil ako konateľ spoločnosti Cumulus s.r.o."
+      },
+      "period": "2004–2010",
+      "sourceIds": [
+        "kosice-juh-knap-vss-professional-profile"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-ksk-region-council-4-4-cleaning-priority",
+      "candidateId": "draft-ksk-region-council-4-4",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Čistota a drobné opravy"
+      },
+      "text": {
+        "sk": "Vo svojich prioritách podporil vlastné kapacity mestskej časti na čistotu, údržbu zelene a drobné opravy."
+      },
+      "sourceIds": [
+        "kosice-juh-blanar-priorities"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1623,6 +1672,27 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-ksk-region-council-4-15-employment_business",
+      "candidateId": "draft-ksk-region-council-4-15",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "kosice-juh-knap-upjs-profile",
+        "kosice-juh-knap-vss-professional-profile"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-ksk-region-council-4-4-programme_statements",
+      "candidateId": "draft-ksk-region-council-4-4",
+      "category": "programme_statements",
+      "status": "found",
+      "sourceIds": [
+        "kosice-juh-blanar-priorities"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
