@@ -135,5 +135,32 @@
     "Predchádzajúce záznamy mesta sa týkali volieb a verejných funkcií. V základnej evidencii boli dotknuté sekcie pending.",
     "Screenshot PDF životopisu cez webový nástroj nebol dostupný; kontrola vychádza z jeho textového výpisu."
   ],
-  "withheld": []
+  "withheld": [],
+  "independentReview": {
+    "checkedAt": "2026-12-20",
+    "reviewer": "Samostatná nezávislá kontrola /root/review_city_north",
+    "result": "Potvrdených päť tvrdení a priradenie kandidátov. Časť priamych otvorení zlyhala; kontrola vychádzala z indexovaných textových verzií. Jančovičov program nemá overený dátum zverejnenia.",
+    "sources": [
+      {
+        "url": "https://ladislavbabik.sk/",
+        "role": "Kandidátska vízia parkovania a dopravy."
+      },
+      {
+        "url": "https://peterjancovic.sk/volebny-program",
+        "role": "Nedatovaný volebný program, návrh štúdie Nálepkovej ulice; indexovaná verzia."
+      },
+      {
+        "url": "https://www.piestany.sk/e_download.php?file=data%2Feditor%2F52sk_1.pdf&original=zivotopis.pdf#page=1",
+        "role": "Mestský životopis a skoršia pracovná prax; kontrolovaná textová verzia PDF."
+      },
+      {
+        "url": "https://www.truni.sk/sites/default/files/perso/riaditel-studentskeho-domova-tu-vysledok-vyberoveho-konania.pdf",
+        "role": "Univerzitný výsledok výberového konania 6. februára 2025."
+      },
+      {
+        "url": "https://www.pnky.sk/aktuality/zaujem-o-post-primatora-piestan-oznamil-dalsi-kandidat/",
+        "role": "Identifikácia Romana Vajaša, kandidatúry a pracoviska."
+      }
+    ]
+  }
 }
