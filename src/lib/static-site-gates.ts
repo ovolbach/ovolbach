@@ -145,12 +145,12 @@ function workerScanText(path: string, value: string, context: EditorialContext):
   if (new Set(sources.map((source) => new URL(source.url).href)).size !== sources.length) return value;
   return value.replace(/<!--[^]*?-->|<(?:script|style)\b[^>]*>[^]*?<\/(?:script|style)>|<a\b[^>]*>/giu, (tag) => {
     if (!/^<a\b/iu.test(tag)) return tag;
-    const ids = [...tag.matchAll(/\bdata-source-id\s*=\s*"([^"]*)"/giu)];
-    const hrefs = [...tag.matchAll(/\bhref\s*=\s*"([^"]*)"/giu)];
+    const ids = [...tag.matchAll(/\sdata-source-id\s*=\s*"([^"]*)"/giu)];
+    const hrefs = [...tag.matchAll(/\shref\s*=\s*"([^"]*)"/giu)];
     if (ids.length !== 1 || hrefs.length !== 1) return tag;
     const source = sources.find((item) => item.id === decodeHtmlEntities(ids[0]![1]!));
     if (!source || decodeHtmlEntities(hrefs[0]![1]!) !== source.url) return tag;
-    return tag.replace(hrefs[0]![0], 'href=""');
+    return tag.replace(hrefs[0]![0], ' href=""');
   });
 }
 

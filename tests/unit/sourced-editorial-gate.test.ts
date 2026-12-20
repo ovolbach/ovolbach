@@ -28,6 +28,8 @@ describe('precise sourced editorial gate', () => {
     expect(findStaticSiteIssues(path, `${link}<script>clients.claim()</script>`, new Set(), context)).toContain('worker runtime');
     expect(findStaticSiteIssues(path, link.replace(urlSource.id, 'missing'), new Set(), context)).toContain('worker runtime');
     expect(findStaticSiteIssues(path, link.replace('file.pdf', 'other.pdf'), new Set(), context)).toContain('worker runtime');
+    expect(findStaticSiteIssues(path, link.replace(' href=', ' data-href='), new Set(), context)).toContain('worker runtime');
+    expect(findStaticSiteIssues(path, link.replace(' data-source-id=', ' x-data-source-id='), new Set(), context)).toContain('worker runtime');
     expect(findStaticSiteIssues(path, link, new Set(), { sources: [], claims: [] })).toContain('worker runtime');
     expect(findStaticSiteIssues(path, `<script>const s = '${link}'; clients.claim()</script>`, new Set(), context)).toContain('worker runtime');
     expect(findStaticSiteIssues(path, link.replace(urlSource.title, 'best winner'), new Set(), context)).toContain('prohibited public label');
