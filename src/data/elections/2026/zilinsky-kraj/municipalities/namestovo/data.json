@@ -1344,6 +1344,40 @@
         "finance-namestovo-tomovcik-candidate-site-2026"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-namestovo-city-council-1-21-candidate-theatre-2022",
+      "candidateId": "draft-national-zilinsky-kraj-namestovo-city-council-1-21",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Divadelná činnosť v roku 2022"
+      },
+      "text": {
+        "sk": "Lukáš Kubík v platenej predvolebnej inzercii z októbra 2022 uviedol, že vedie námestovské divadlo dNO."
+      },
+      "sourceIds": [
+        "namestovo-kubik-candidate-ad-2022"
+      ],
+      "checkedAt": "2026-12-20",
+      "period": "2022-10-21"
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-namestovo-city-council-1-39-literary-drama-teacher-2021",
+      "candidateId": "draft-national-zilinsky-kraj-namestovo-city-council-1-39",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Pedagogická činnosť v roku 2021"
+      },
+      "text": {
+        "sk": "Mestské noviny v apríli 2021 uviedli Máriu Vojtašákovú ako vyučujúcu literárno-dramatického odboru Základnej umeleckej školy Ignáca Kolčáka v Námestove."
+      },
+      "sourceIds": [
+        "namestovo-vojtasakova-drama-2021"
+      ],
+      "checkedAt": "2026-12-20",
+      "period": "2021-04-30"
     }
   ],
   "researchCoverage": [
@@ -1608,6 +1642,26 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-namestovo-city-council-1-21-employment_business",
+      "candidateId": "draft-national-zilinsky-kraj-namestovo-city-council-1-21",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "namestovo-kubik-candidate-ad-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-namestovo-city-council-1-39-employment_business",
+      "candidateId": "draft-national-zilinsky-kraj-namestovo-city-council-1-39",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "namestovo-vojtasakova-drama-2021"
+      ]
     }
   ]
 }

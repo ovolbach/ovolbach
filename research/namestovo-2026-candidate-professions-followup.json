@@ -1,0 +1,77 @@
+{
+  "citySlug": "namestovo",
+  "regionSlug": "zilinsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "baselineCoverage": "Všetky tri sekcie employment_business mali pred výskumom stav pending. Výsledné časovo vymedzené tvrdenia sa týkajú Lukáša Kubíka a Márie Vojtašákovej; tretia osoba je uvedená v withheld.",
+  "identityChecks": [
+    {
+      "candidateId": "draft-national-zilinsky-kraj-namestovo-city-council-1-21",
+      "evidence": "Kandidát 2026 má 37 rokov, povolanie architekt a režisér. V osobne objednanej inzercii 2022 sa Lukáš Kubík predstavuje ako 33-ročný architekt a divadelník v Námestove, ktorý vedie divadlo dNO. Zhoduje sa meno, vek a profesijný kontext; tvrdenie je obmedzené na rok 2022."
+    },
+    {
+      "candidateId": "draft-national-zilinsky-kraj-namestovo-city-council-1-39",
+      "evidence": "Úradná kandidátka 2026 uvádza Máriu Vojtašákovú, Mgr., DiS. art., učiteľku. Mestské noviny 2021 uvádzajú zhodné meno a tituly pri učiteľke literárno-dramatického odboru a vedúcej Námestovského ochotníckeho súboru. V roku 2023 nazývajú vedúcu rovnakého súboru Marikou Vojtašákovou a výslovne ju označujú ako učiteľku a poslankyňu. Obe stránky boli k dispozícii v indexovaných kópiách; priame otvorenie počas kontroly zlyhalo.",
+      "sourceIds": [
+        "namestovo-vojtasakova-drama-2021"
+      ],
+      "identityBridge": "https://www.namestovo.sk/uploads/fck/document/n%C3%A1mestov%C4%8Dan/namestovcan_2023_cislo_2.pdf#page=9"
+    }
+  ],
+  "sources": [
+    {
+      "id": "namestovo-kubik-candidate-ad-2022",
+      "url": "https://www.namestovo.sk/uploads/fck/document/n%C3%A1mestov%C4%8Dan/namestovcan_2022_cislo_5.pdf",
+      "reviewedEvidence": "Prečítané cez webový nástroj alebo index. HTTP stav a hash samostatne nemerané."
+    },
+    {
+      "id": "namestovo-vojtasakova-drama-2021",
+      "url": "https://www.namestovo.sk/uploads/fck/document/n%C3%A1mestov%C4%8Dan/namestovcan_2021_cislo_2.pdf#page=11",
+      "reviewedEvidence": "Mestské noviny z 30. 4. 2021, str. 11: učiteľka LDO a vedúca NOS; dostupná indexovaná kópia, priame otvorenie zlyhalo."
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-zilinsky-kraj-namestovo-city-council-1-21-candidate-theatre-2022",
+      "candidateId": "draft-national-zilinsky-kraj-namestovo-city-council-1-21",
+      "category": "employment_business",
+      "sourceIds": [
+        "namestovo-kubik-candidate-ad-2022"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-namestovo-city-council-1-39-literary-drama-teacher-2021",
+      "candidateId": "draft-national-zilinsky-kraj-namestovo-city-council-1-39",
+      "category": "employment_business",
+      "sourceIds": [
+        "namestovo-vojtasakova-drama-2021"
+      ]
+    }
+  ],
+  "withheld": [
+    {
+      "candidateId": "draft-national-zilinsky-kraj-namestovo-city-council-1-24",
+      "reason": "Školský dokument uvádza totožné meno, titul a profesiu, ale chýba dostatočný nezávislý doklad totožnosti s kandidátkou 2026. Údaj o pracovisku nezverejňujeme.",
+      "source": "https://cloud-2.edupage.org/cloud/Volebny_poriadok_Rady_skoly_2026.pdf?z%3AeqwkTQsbW05IxuGW7KC3cVc2btO4QhcN3yB5VZNZHq4hSkFXxSPi%2BPGNfUrbXnOpuNjpI3K6JVU%2FmAb%2Bx5oelg%3D%3D="
+    },
+    {
+      "candidateId": "draft-national-zilinsky-kraj-namestovo-city-council-1-39",
+      "reason": "Profil školy uvádza hudobný odbor a nástroje, avšak nezávislý 2021 dokument uvádza literárno-dramatický odbor; hudobný odbor a nástroje bez ďalšieho overenia nezverejňujeme. Historické tvrdenie o LDO je obmedzené na apríl 2021.",
+      "source": "https://www.zusno.sk/product/sk/mgr-maria-vojtasakova"
+    }
+  ],
+  "independentReview": {
+    "reviewer": "Nezávislý paralelný overovateľ",
+    "checkedAt": "2026-12-20",
+    "scope": "Totožnosť kandidátov a tri navrhované profesijné tvrdenia.",
+    "result": "Kubíkovo tvrdenie potvrdené ako vlastné vyjadrenie z roku 2022. Pre Vojtašákovú potvrdená historická výučba LDO v roku 2021 a identifikačné prepojenie cez súbor a mestské noviny 2023. Hudobný odbor a profesijný údaj o Pavčovej boli vyradené z dôvodov uvedených v withheld.",
+    "source": "https://www.namestovo.sk/uploads/fck/document/n%C3%A1mestov%C4%8Dan/namestovcan_2022_cislo_5.pdf#page=8",
+    "additionalSources": [
+      "https://www.namestovo.sk/uploads/fck/document/n%C3%A1mestov%C4%8Dan/namestovcan_2021_cislo_2.pdf#page=11",
+      "https://www.namestovo.sk/uploads/fck/document/n%C3%A1mestov%C4%8Dan/namestovcan_2023_cislo_2.pdf#page=9"
+    ]
+  }
+}
