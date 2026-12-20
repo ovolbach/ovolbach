@@ -1950,6 +1950,40 @@
         "office": "regional_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-mayor-0-2-project-manager-zakovce-2014",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-mayor-0-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Práca v projektovom manažmente"
+      },
+      "text": {
+        "sk": "V kandidátskom predstavení v roku 2014 uviedol, že osem rokov pracoval ako projektový manažér v Inštitúte Krista Veľkňaza v Žakovciach."
+      },
+      "period": "2014",
+      "sourceIds": [
+        "stara-lubovna-tomko-statement-2014"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-peter-bizovsky-hospital-director-register-2005",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-peter-bizovsky",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vedenie nemocnice"
+      },
+      "text": {
+        "sk": "Register mimovládnych neziskových organizácií uvádza Petra Bizovského ako riaditeľa Ľubovnianskej nemocnice od 4. augusta 2005."
+      },
+      "period": "od 2005",
+      "sourceIds": [
+        "stara-lubovna-bizovsky-hospital-register"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2329,6 +2363,26 @@
         "stara-lubovna-history-2022-regional-commission"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-stara-lubovna-mayor-0-2-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-mayor-0-2",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "stara-lubovna-tomko-statement-2014"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-stara-lubovna-peter-bizovsky-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-peter-bizovsky",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "stara-lubovna-bizovsky-hospital-register"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

@@ -1,0 +1,57 @@
+{
+  "citySlug": "stara-lubovna",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Primárne vyjadrenie kandidáta v mestských novinách v roku 2014 a výpis ministerského registra. Tomkova totožnosť: meno, titul PhDr., 32 rokov v novinovom profile po voľbách 2014 a 44 rokov v kandidatúre 2026, oboje v Starej Ľubovni. Totožnosť Bizovského: meno, titul MUDr., nemocnica v Starej Ľubovni a rok narodenia 1956 v registri zodpovedajú povolaniu a veku 70 v zozname kandidátov 2026; starší register obsahuje aj titul MPH.",
+  "baselineCoverage": [
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-stara-lubovna-mayor-0-2/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-stara-lubovna-peter-bizovsky/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-mayor-0-2-project-manager-zakovce-2014",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-mayor-0-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "stara-lubovna-tomko-statement-2014"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-peter-bizovsky-hospital-director-register-2005",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-peter-bizovsky",
+      "category": "employment_business",
+      "sourceIds": [
+        "stara-lubovna-bizovsky-hospital-register"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "stara-lubovna-tomko-statement-2014",
+      "evidence": "Strana 3: kandidát Ľuboš Tomko v roku 2014 sám uviedol 8 rokov práce projektového manažéra v Inštitúte Krista Veľkňaza v Žakovciach."
+    },
+    {
+      "id": "stara-lubovna-bizovsky-hospital-register",
+      "evidence": "Ministerský register uvádza MUDr. Petra Bizovského ako riaditeľa Ľubovnianskej nemocnice od 4. 8. 2005."
+    }
+  ],
+  "identitySources": [
+    "https://www.staralubovna.sk/resources/media/2014x43.pdf#page=1",
+    "https://www.lubovnianskanemocnica.sk/wp-content/uploads/2016/04/vypiszregistrano.pdf#page=1"
+  ],
+  "limitations": [
+    "Tomko opisuje osem rokov svojej práce v roku 2014; dátumy začatia a ukončenia neuvádza, neodvodzujeme ich ani súčasné pôsobenie.",
+    "Výpis registra je informatívny; dátum je začiatkom evidovanej funkcie, netvrdíme, že ide o dátum menovacieho aktu."
+  ],
+  "withheld": []
+}
