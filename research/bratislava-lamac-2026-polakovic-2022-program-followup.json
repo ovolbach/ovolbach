@@ -1,0 +1,54 @@
+{
+  "citySlug": "bratislava-lamac",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "programme_statements"
+  ],
+  "method": "Konkrétne návrhy overené v predvolebných novinách tímu Lepší Lamač z roku 2022. Sú označené ako historický spoločný program, bez tvrdenia o splnení. Východiskové coverage programme_statements bolo pending; hľadanie mena a ID v žurnáloch nenašlo tieto predtým overené body.",
+  "identityChecks": [
+    {
+      "candidateId": "draft-bsk-bratislava-lamac-igor-polakovic",
+      "evidence": "Predvolebné noviny z roku 2022 uvádzajú Igora Polakoviča ako kandidáta na starostu Lamača a mestského poslanca a objednávateľa novín. Oficiálna správa mestskej časti uvádza, že sa Igor Polakovič stal starostom po voľbách 2022; schválený zoznam 2026 uvádza rovnaké meno, starostu Lamača a vek 50 rokov.",
+      "sourceIds": [
+        "lamac-lepsi-lamac-program-2022",
+        "lamac-official-mayor-result-2022",
+        "draft-lamac-mayor-roster-2026"
+      ],
+      "limits": "Predvolebné noviny uvádzajú vek 47 rokov; dobový mestský zoznam uvádza 46. Dátumy, ku ktorým boli tieto veky určené, a príčina rozdielu nie sú overené; identifikácia sa opiera o meno, miesto, kandidatúru a oficiálne potvrdený úrad."
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-bsk-bratislava-lamac-igor-polakovic-program-2022-contract-audit",
+      "candidateId": "draft-bsk-bratislava-lamac-igor-polakovic",
+      "category": "programme_statements",
+      "sourceIds": [
+        "lamac-lepsi-lamac-program-2022"
+      ]
+    },
+    {
+      "id": "draft-bsk-bratislava-lamac-igor-polakovic-program-2022-community-centre",
+      "candidateId": "draft-bsk-bratislava-lamac-igor-polakovic",
+      "category": "programme_statements",
+      "sourceIds": [
+        "lamac-lepsi-lamac-program-2022"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "lamac-lepsi-lamac-program-2022",
+      "reviewedEvidence": "Predvolebný PDF prečítaný webovým nástrojom 20. 12. 2026; program je na strane 3, kandidát na strane 4. HTTP stav a hash neboli merané."
+    },
+    {
+      "id": "lamac-official-mayor-result-2022",
+      "reviewedEvidence": "Oficiálna mestská správa z roku 2022 overená vo webovom vyhľadávaní; HTTP stav a hash neboli merané."
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/bratislava-lamac/2026/kandidat/igor-polakovic/"
+  ]
+}

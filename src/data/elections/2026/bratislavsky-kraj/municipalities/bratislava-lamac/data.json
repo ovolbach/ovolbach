@@ -574,6 +574,40 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-bsk-bratislava-lamac-igor-polakovic-program-2022-contract-audit",
+      "candidateId": "draft-bsk-bratislava-lamac-igor-polakovic",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Program 2022: audit zmlúv"
+      },
+      "text": {
+        "sk": "Spoločný volebný program Lepší Lamač z roku 2022 s kandidátom Igorom Polakovičom navrhoval audit dlhodobých zmlúv mestskej časti a kontrolu dodržiavania ich podmienok."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "lamac-lepsi-lamac-program-2022"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-bsk-bratislava-lamac-igor-polakovic-program-2022-community-centre",
+      "candidateId": "draft-bsk-bratislava-lamac-igor-polakovic",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Program 2022: komunitné centrum"
+      },
+      "text": {
+        "sk": "Spoločný volebný program Lepší Lamač z roku 2022 s kandidátom Igorom Polakovičom navrhoval vytvoriť komunitné centrum pre všetky vekové kategórie a denný stacionár pre seniorov."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "lamac-lepsi-lamac-program-2022"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -732,6 +766,16 @@
         "lamac-results-2022-official",
         "lamac-district-2022-official"
       ]
+    },
+    {
+      "id": "coverage-draft-bsk-bratislava-lamac-igor-polakovic-programme_statements",
+      "candidateId": "draft-bsk-bratislava-lamac-igor-polakovic",
+      "category": "programme_statements",
+      "status": "found",
+      "sourceIds": [
+        "lamac-lepsi-lamac-program-2022"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
