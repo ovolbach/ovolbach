@@ -2353,6 +2353,38 @@
         "tsk-inaugural-official-news",
         "tsk-inaugural-attendance"
       ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-roman-hvizdak-public-meetings",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-roman-hvizdak",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Stretnutia s občanmi"
+      },
+      "text": {
+        "sk": "Vo svojich kandidátskych prioritách navrhuje pravidelné verejné stretnutia primátora v jednotlivých častiach mesta a informovanie o pripravovaných projektoch pred rozhodnutím."
+      },
+      "sourceIds": [
+        "puchov-hvizdak-candidate-2026"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-roman-hvizdak-decision-documents",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-roman-hvizdak",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Zverejňovanie podkladov"
+      },
+      "text": {
+        "sk": "Vo svojich kandidátskych prioritách navrhuje zverejňovať podklady k dôležitým rozhodnutiam vopred a nastaviť jasné pravidlá prideľovania dotácií."
+      },
+      "sourceIds": [
+        "puchov-hvizdak-candidate-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2771,6 +2803,16 @@
         "puchov-history-2022-municipal-oaths"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-puchov-roman-hvizdak-programme_statements",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-roman-hvizdak",
+      "category": "programme_statements",
+      "status": "found",
+      "sourceIds": [
+        "puchov-hvizdak-candidate-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

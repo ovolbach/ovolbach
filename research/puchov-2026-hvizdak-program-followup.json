@@ -1,0 +1,58 @@
+{
+  "citySlug": "puchov",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "programme_statements"
+  ],
+  "method": "Samostatne overené konkrétne dosiaľ neskúmané kandidátske priority vo vyhľadávačom indexovanom texte osobného webu. Predchádzajúce denníky sa týkali volieb, nie týchto návrhov.",
+  "baselineCoverage": [
+    {
+      "key": "trenciansky-kraj/draft-national-trenciansky-kraj-puchov-roman-hvizdak/programme_statements",
+      "status": "pending"
+    }
+  ],
+  "identityChecks": [
+    {
+      "candidateId": "draft-national-trenciansky-kraj-puchov-roman-hvizdak",
+      "evidence": "Úradný zoznam kandidátov 2026 uvádza Romana Hvizdáka, 50 rokov, riaditeľa občianskeho združenia ako nezávislého kandidáta na primátora Púchova. Osobný web je podpísaný Romanom Hvizdákom a uvádza kandidatúru na primátora Púchova vo voľbách 2026.",
+      "sources": [
+        "https://www.puchov.sk/zoznam-kandidatov-na-primatora-mesta-a-na-poslancov-mestskeho-zastupitelstva-mesta-puchov-oznam/mid/399570/ma0/166004/.html"
+      ],
+      "sourceIds": [
+        "puchov-city-ballots-2026",
+        "puchov-hvizdak-candidate-2026"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-roman-hvizdak-public-meetings",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-roman-hvizdak",
+      "category": "programme_statements",
+      "sourceIds": [
+        "puchov-hvizdak-candidate-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-puchov-roman-hvizdak-decision-documents",
+      "candidateId": "draft-national-trenciansky-kraj-puchov-roman-hvizdak",
+      "category": "programme_statements",
+      "sourceIds": [
+        "puchov-hvizdak-candidate-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "puchov-hvizdak-candidate-2026",
+      "evidence": "Indexovaná domovská stránka kandidáta uvádza pravidelné verejné stretnutia primátora v častiach mesta, informácie o projektoch pred rozhodnutím, včasné zverejňovanie podkladov a pravidlá dotácií."
+    }
+  ],
+  "limitations": [
+    "Priame otvorenie kandidátskeho webu zlyhalo; návrhy overené z indexovaného textu. Stránka uvádza voľby 2026, presný dátum jednotlivých textov nie je zistený.",
+    "Ide o návrhy kandidáta, nie potvrdenie ich uskutočnenia."
+  ],
+  "withheld": []
+}
