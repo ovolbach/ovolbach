@@ -1,0 +1,83 @@
+{
+  "citySlug": "nove-zamky",
+  "regionSlug": "nitriansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové historické skutočnosti. Porovnané pôvodné baseline coverage a /tmp/ovolbach-current-coverage.json aj aktuálna báza fifth-after-future-cycle; ak pre danú sekciu v aktuálnom prehľade nie je záznam, zostáva otvorená. Predchádzajúce zistenia sa neopakovali; osobné mená, spoločnosť a dokument vyhľadané v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu.",
+  "baselineCoverage": {
+    "nitriansky-kraj/draft-national-nitriansky-kraj-nove-zamky-city-council-6-5/employment_business": "pending",
+    "nitriansky-kraj/draft-national-nitriansky-kraj-nove-zamky-otokar-klein/employment_business": "pending",
+    "nitriansky-kraj/draft-national-nitriansky-kraj-nove-zamky-maria-malperova/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-nitriansky-kraj-nove-zamky-city-council-6-5-bytkomfort-register-2025",
+      "candidateId": "draft-national-nitriansky-kraj-nove-zamky-city-council-6-5",
+      "category": "employment_business",
+      "sourceIds": [
+        "nove-zamky-bytkomfort-register-2025"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-nove-zamky-otokar-klein-bytkomfort-register-2025",
+      "candidateId": "draft-national-nitriansky-kraj-nove-zamky-otokar-klein",
+      "category": "employment_business",
+      "sourceIds": [
+        "nove-zamky-bytkomfort-register-2025"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-nove-zamky-maria-malperova-bytkomfort-register-2025",
+      "candidateId": "draft-national-nitriansky-kraj-nove-zamky-maria-malperova",
+      "category": "employment_business",
+      "sourceIds": [
+        "nove-zamky-bytkomfort-register-2025"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nove-zamky-bytkomfort-register-2025",
+      "evidence": "Úradný Obchodný vestník 47/2025, deň vydania 10.03.2025: Bytkomfort, s.r.o.; štatutárny orgán konateľ Ing. Lukáš Štefánik, dozorná rada PhDr. Mgr. art. Otokar Klein a PaedDr. Mária Malperová. Výpis uvádza dátumy narodenia umožňujúce porovnať veky ku dňu volieb 2026, obce a tituly."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "finance-national-councillors-2026",
+        "finance-national-mayors-2026",
+        "finance-national-regional-councillors-2026",
+        "nove-zamky-bytkomfort-register-2025"
+      ],
+      "evidence": "Úradné kandidátne listiny a obchodný register zodpovedajú menom, mestom, titulmi a vekom ku dňu volieb 2026 (Štefánik 41, Klein 52, Malperová 76). Mestské a krajské kandidatúry Kleina a Malperovej sú v už overenom nove-zamky-2026-verified-identities.json vedené pod spoločnými ID; nemenia sa. Presné dátumy narodenia ani adresy z registra sa nezverejňujú.",
+      "matches": [
+        {
+          "candidateId": "draft-national-nitriansky-kraj-nove-zamky-city-council-6-5",
+          "name": "Lukáš Štefánik",
+          "ageAtElection2026": 41
+        },
+        {
+          "candidateId": "draft-national-nitriansky-kraj-nove-zamky-otokar-klein",
+          "name": "Otokar Klein",
+          "ageAtElection2026": 52
+        },
+        {
+          "candidateId": "draft-national-nitriansky-kraj-nove-zamky-maria-malperova",
+          "name": "Mária Malperová",
+          "ageAtElection2026": 76
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Zápis registra dokladá stav uvedený k dátumu vydania 10.03.2025, nepreukazuje aktuálne funkcie ani trvanie po tomto dátume.",
+    "Obchodný vestník je dostupný vo webovom textovom zobrazení; snímky strán sa nepodarilo zobraziť.",
+    "Starší zápis z roku 2015 o návrhoch nominácií sa nepoužíva na rozšírenie tvrdení."
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}

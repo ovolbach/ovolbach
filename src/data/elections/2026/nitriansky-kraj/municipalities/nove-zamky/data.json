@@ -2242,6 +2242,57 @@
         "nove-zamky-rajcaniova-school-report-2016"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-nove-zamky-city-council-6-5-bytkomfort-register-2025",
+      "candidateId": "draft-national-nitriansky-kraj-nove-zamky-city-council-6-5",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Konateľ spoločnosti"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 10. marca 2025 je Lukáš Štefánik uvedený ako konateľ spoločnosti Bytkomfort, s.r.o."
+      },
+      "period": "2025-03-10",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "nove-zamky-bytkomfort-register-2025"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-nove-zamky-otokar-klein-bytkomfort-register-2025",
+      "candidateId": "draft-national-nitriansky-kraj-nove-zamky-otokar-klein",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Člen dozornej rady spoločnosti"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 10. marca 2025 je Otokar Klein uvedený ako člen dozornej rady spoločnosti Bytkomfort, s.r.o."
+      },
+      "period": "2025-03-10",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "nove-zamky-bytkomfort-register-2025"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-nove-zamky-maria-malperova-bytkomfort-register-2025",
+      "candidateId": "draft-national-nitriansky-kraj-nove-zamky-maria-malperova",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Členka dozornej rady spoločnosti"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 10. marca 2025 je Mária Malperová uvedená ako členka dozornej rady spoločnosti Bytkomfort, s.r.o."
+      },
+      "period": "2025-03-10",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "nove-zamky-bytkomfort-register-2025"
+      ]
     }
   ],
   "researchCoverage": [
@@ -2667,6 +2718,36 @@
       "status": "found",
       "sourceIds": [
         "nove-zamky-rajcaniova-school-report-2016"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-nove-zamky-city-council-6-5-employment_business",
+      "candidateId": "draft-national-nitriansky-kraj-nove-zamky-city-council-6-5",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "nove-zamky-bytkomfort-register-2025"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-nove-zamky-otokar-klein-employment_business",
+      "candidateId": "draft-national-nitriansky-kraj-nove-zamky-otokar-klein",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "nove-zamky-bytkomfort-register-2025"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-nove-zamky-maria-malperova-employment_business",
+      "candidateId": "draft-national-nitriansky-kraj-nove-zamky-maria-malperova",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "nove-zamky-bytkomfort-register-2025"
       ],
       "checkedAt": "2026-12-20"
     }
