@@ -66,11 +66,17 @@
     "Profesijný PDF bol čítaný z textovej vrstvy; snímku prvej strany sa nepodarilo zobraziť.",
     "Priame otvorenie kandidátskej stránky Blanára v prehliadacom nástroji zlyhalo; dostupný bol indexovaný text. Dátum programu nie je určený.",
     "Profil UPJŠ neuvádza dátum začiatku, preto sa nepoužíva časový údaj ani tvrdenie o nepretržitom pôsobení.",
-    "Zoznam starostov 2026 sa pri tejto kontrole nepodarilo priamo otvoriť; vek a povolanie sú prevzaté z už overeného záznamu. Zoznam KSK 2022 bol dostupný ako textová vrstva."
+    "Zoznam starostov 2026 sa pri tejto kontrole nepodarilo priamo otvoriť; vek a povolanie sú prevzaté z už overeného záznamu. Zoznam KSK 2022 bol dostupný ako textová vrstva.",
+    "Profesijný profil VŠ sv. Alžbety uvádza pri funkcii konateľa začiatok v roku 2004, iný univerzitný profil rok 2003; nezhodný začiatok preto nezverejňujeme: https://haik.upjs.sk/data/vupch/LF/sk/viliam.knap.html"
   ],
   "withheld": [],
   "profiles": [
     "/kosicky-kraj/2026/kandidat/viliam-knap/",
     "/kosicky-kraj/2026/kandidat/erich-blanar/"
-  ]
+  ],
+  "independentReview": {
+    "status": "passed",
+    "checkedAt": "2026-12-20",
+    "note": "Nezávisle overené oba profesijné profily a indexovaný volebný rozhovor; nesúlad v začiatku funkcie konateľa je zapísaný a dátum nezačína tvrdenie. Návrh je pripísaný kandidátovi."
+  }
 }
