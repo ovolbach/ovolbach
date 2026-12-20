@@ -1,0 +1,80 @@
+{
+  "citySlug": "levoca",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Samostatná kontrola výhradne pôvodne otvorených sekcií, spoločnej krajskej registrácie 2022, totožnosti a alternatívnych ID i starších žurnálov. Predtým overené volebné výsledky sa nespracúvali.",
+  "baselineCoverage": {
+    "presovsky-kraj/draft-national-presovsky-kraj-levoca-miroslav-brincko/employment_business": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-levoca-city-council-1-5/employment_business": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-levoca-city-council-1-19/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-levoca-miroslav-brincko-regional-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-levoca-miroslav-brincko",
+      "category": "employment_business",
+      "sourceIds": [
+        "levoca-regional-candidate-occupations-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-5-regional-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-5",
+      "category": "employment_business",
+      "sourceIds": [
+        "levoca-regional-candidate-occupations-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-19-regional-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-19",
+      "category": "employment_business",
+      "sourceIds": [
+        "levoca-regional-candidate-occupations-2022"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "levoca-regional-candidate-occupations-2022",
+      "evidence": "Úradná krajská registrácia 22. 9. 2022, volebný obvod 4: Mgr. Miroslav Brincko, 61, bezpečnostný technik; PhDr. Mgr. Jozef Cvoliga, 46, riaditeľ; JUDr. Pavol Papcun, 41, právnik."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.levoca.sk/wp-content/uploads/2022/09/LIMKA1022.pdf#page=6",
+      "evidence": "Mestský zoznam 2022 uvádza Brincka a Cvoligu s tými istými menami, titulmi a vekom; Papcun v rovnakom vydaní na nasledujúcej strane má 41 rokov a titul JUDr. V predtým overených kartách 2026 sú veky 65, 49 a 45 rokov."
+    },
+    {
+      "url": "https://volby.statistics.sk/osk/osk2013/staticcontent/kandidati/PO_poslanec.pdf#page=10",
+      "evidence": "Štatistický úrad v roku 2013 uvádza Mgr. Miroslava Brincka 52 rokov a PhDr. Mgr. Jozefa Cvoligu 37 rokov z Levoče; predchádzajúca kontrola totožnosti v levoca-2026-city-2015-offices-followup.json."
+    },
+    {
+      "url": "https://www.teraz.sk/regiinalne-a-komunalne-volby-2/o-post-primatora-levoce-sa-bude-uchad/661408-clanok.html",
+      "evidence": "TASR spája Jozefa Cvoligu s Levočou a bývalou funkciou zástupcu primátora; v septembri 2022 uvádza vedenie pobočky Sociálnej poisťovne."
+    },
+    {
+      "url": "https://www.sns.sk/documents/kandidatna-listina-2023.pdf#page=3",
+      "evidence": "Registrácia SNS 2023 uvádza Mgr. Miroslava Brincka, 62 rokov, bezpečnostného technika z Levoče."
+    },
+    {
+      "url": "https://sita.sk/komunalne-volby-levoca-2018-kandidati-na-primatora-a-poslancov-mestskeho-zastupitelstva/",
+      "evidence": "Historický kandidátny prehľad uvádza JUDr. Pavla Papcuna v Levoči ako 37-ročného právnika v roku 2018; registrácia 2022 uvádza 41, karta 2026 45 rokov."
+    }
+  ],
+  "limitations": [
+    "Povolania sú doslovne pripísané registrácii z roku 2022; aktuálne trvanie ani konkrétny zamestnávateľ sa netvrdia.",
+    "Pri Cvoligovi je vzhľadom na dátumy volieb 29. októbra 2022 a 24. októbra 2026 možný trojročný rozdiel vo veku; 2013 záznam a totožné mená, mesto i tituly podporujú identitu.",
+    "PDF bol čítaný v indexovanom texte; nástroj nepovolil zobrazenie snímok. Mestský a krajský profil Brincka zdieľa jeden identifikátor; existujúce kandidatúry sa nemenia."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/levoca/2026/kandidat/miroslav-brincko/",
+    "/levoca/2026/kandidat/jozef-cvoliga/",
+    "/levoca/2026/kandidat/pavol-papcun/"
+  ]
+}

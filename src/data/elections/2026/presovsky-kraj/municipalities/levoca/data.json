@@ -2142,6 +2142,57 @@
         "levoca-city-annual-report-2015-offices"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-miroslav-brincko-regional-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-levoca-miroslav-brincko",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v kandidátnej listine"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do zastupiteľstva Prešovského samosprávneho kraja z roku 2022 je jeho povolanie uvedené ako bezpečnostný technik."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "levoca-regional-candidate-occupations-2022"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-5-regional-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-5",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v kandidátnej listine"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do zastupiteľstva Prešovského samosprávneho kraja z roku 2022 je jeho povolanie uvedené ako riaditeľ."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "levoca-regional-candidate-occupations-2022"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-19-regional-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-19",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v kandidátnej listine"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do zastupiteľstva Prešovského samosprávneho kraja z roku 2022 je jeho povolanie uvedené ako právnik."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "levoca-regional-candidate-occupations-2022"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2613,6 +2664,36 @@
       "status": "found",
       "sourceIds": [
         "levoca-city-annual-report-2015-offices"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-miroslav-brincko-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-levoca-miroslav-brincko",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "levoca-regional-candidate-occupations-2022"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-1-5-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-5",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "levoca-regional-candidate-occupations-2022"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-1-19-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-19",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "levoca-regional-candidate-occupations-2022"
       ],
       "checkedAt": "2026-12-20"
     }
