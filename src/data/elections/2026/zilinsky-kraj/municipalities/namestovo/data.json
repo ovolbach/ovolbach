@@ -1378,6 +1378,23 @@
       ],
       "checkedAt": "2026-12-20",
       "period": "2021-04-30"
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-namestovo-city-council-1-37-szaboova-assistant-2026",
+      "candidateId": "draft-national-zilinsky-kraj-namestovo-city-council-1-37",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Asistent poslankyne Národnej rady"
+      },
+      "text": {
+        "sk": "Národná rada SR ho uvádza ako asistenta poslankyne Andrey Szabóovej od 1. apríla 2026."
+      },
+      "period": "2026-04-01",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "namestovo-vajdiar-parliament-assistant-2026"
+      ]
     }
   ],
   "researchCoverage": [
@@ -1661,6 +1678,16 @@
       "checkedAt": "2026-12-20",
       "sourceIds": [
         "namestovo-vojtasakova-drama-2021"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-namestovo-city-council-1-37-employment_business",
+      "candidateId": "draft-national-zilinsky-kraj-namestovo-city-council-1-37",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "namestovo-vajdiar-parliament-assistant-2026"
       ]
     }
   ]

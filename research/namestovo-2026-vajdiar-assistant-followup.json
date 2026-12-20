@@ -1,0 +1,50 @@
+{
+  "citySlug": "namestovo",
+  "regionSlug": "zilinsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Overený pôvodný baseline coverage a staršie lokálne a celoštátne research žurnály; vybraná sekcia employment_business bola pending. Staršie záznamy obsahovali základný údaj z kandidátky a predbežné volebné zmienky, nie túto konkrétnu asistentúru.",
+  "baselineCoverage": [
+    {
+      "key": "zilinsky-kraj/draft-national-zilinsky-kraj-namestovo-city-council-1-37/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-zilinsky-kraj-namestovo-city-council-1-37-szaboova-assistant-2026",
+      "candidateId": "draft-national-zilinsky-kraj-namestovo-city-council-1-37",
+      "category": "employment_business",
+      "sourceIds": [
+        "namestovo-vajdiar-parliament-assistant-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "namestovo-vajdiar-parliament-assistant-2026",
+      "evidence": "Oficiálna stránka Národnej rady SR medzi asistentmi poslankyne Andrey Szabóovej uvádza Jozefa Vajdiara so začiatkom 1. apríla 2026."
+    }
+  ],
+  "identitySources": [
+    {
+      "candidateId": "draft-national-zilinsky-kraj-namestovo-city-council-1-37",
+      "url": "https://www.nrsr.sk/web/default.aspx?id=145106&sid=foz%2Fdetails",
+      "basis": "Mestská kandidátka 2026 uvádza Mgr. Jozefa Vajdiara z Námestova ako asistenta poslankyne parlamentu. Stránka NR SR a jej doklad za august 2026 spájajú rovnaké meno, asistentúru poslankyne Szabóovej a Námestovo. Zhoduje sa konkrétna profesia a obec; finančný obsah a adresu dokladu ďalej nepreberáme."
+    }
+  ],
+  "limitations": [
+    "Parlamentný zoznam uvádza dátum začiatku a nemá vyplnený dátum ukončenia; tvrdenie nedokazuje nepretržité alebo súčasné vykonávanie funkcie po tomto dátume.",
+    "V staršom regionálnom zázname sa vyskytuje osoba s rovnakým menom, no iným titulom; bez ďalšieho dôkazu sa s kandidátom nespája."
+  ],
+  "independentReview": {
+    "status": "pending",
+    "note": "Čaká na nezávislé overenie zdrojov a totožnosti."
+  },
+  "profiles": [
+    "/namestovo/2026/kandidat/jozef-vajdiar/"
+  ]
+}
