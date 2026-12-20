@@ -1,0 +1,75 @@
+{
+  "citySlug": "levice",
+  "regionSlug": "nitriansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business",
+    "programme_statements"
+  ],
+  "method": "Samostatné overenie nových konkrétnych faktov: mestské noviny z roku 2015 a primárny kandidátsky web v indexovanej textovej verzii. Starý denník riešil predchádzajúci mandát Krtíka, nie túto prácu.",
+  "baselineCoverage": [
+    {
+      "key": "nitriansky-kraj/draft-national-nitriansky-kraj-levice-jan-krtik/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "nitriansky-kraj/draft-national-nitriansky-kraj-region-council-2-34/programme_statements",
+      "status": "pending"
+    }
+  ],
+  "identityChecks": [
+    {
+      "candidateId": "draft-national-nitriansky-kraj-levice-jan-krtik",
+      "evidence": "Kandidát 2026 RNDr. Ján Krtík, primátor; mestské noviny 2015 identifikujú RNDr. Jána Krtíka ako bývalého kandidáta na primátora a jeho zástupcu; mestské noviny 2018 ho uvádzajú ako nového primátora a predošlého zástupcu.",
+      "sources": [
+        "https://www.levice.sk/download_file_f.php?id=541066#page=3",
+        "https://www.levice.sk/download_file_f.php?id=1059272#page=4"
+      ]
+    },
+    {
+      "candidateId": "draft-national-nitriansky-kraj-region-council-2-34",
+      "evidence": "Stránka sa prezentuje ako web Márii Kuriačkovej, kandidátky na primátorku v Leviciach; mestský kandidátsky zoznam 2026 uvádza Mgr. Máriu Kuriačkovú, nezávislú kandidátku, a zhoduje sa aj kandidátka s rovnakým menom za mestský a krajský obvod. Program výslovne prezentuje ako program tímu.",
+      "sources": [
+        "https://spolusmelevice.sk/",
+        "https://spolusmelevice.sk/index.html"
+      ],
+      "sourceIds": [
+        "levice-mayor-roster-2026"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-nitriansky-kraj-levice-jan-krtik-school-director-1990",
+      "candidateId": "draft-national-nitriansky-kraj-levice-jan-krtik",
+      "category": "employment_business",
+      "sourceIds": [
+        "levice-krtik-city-news-2015"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-region-council-2-34-team-program-audits",
+      "candidateId": "draft-national-nitriansky-kraj-region-council-2-34",
+      "category": "programme_statements",
+      "sourceIds": [
+        "levice-kuriackova-program"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "levice-krtik-city-news-2015",
+      "evidence": "Mestské noviny február 2015, strana 3: odchod z funkcie riaditeľa SOŠ, vykonávanej od 1. februára 1990; bez názvu a sídla školy."
+    },
+    {
+      "id": "levice-kuriackova-program",
+      "evidence": "Indexovaný program tímu: v prvom roku audity majetku, bariér, ciest, chodníkov, ihrísk, zelene a sociálnych potrieb, následne zverejnenie priorít, nákladov a harmonogramu."
+    }
+  ],
+  "limitations": [
+    "Priame otvorenie kandidátskeho webu zlyhalo; program overený v indexovanej verzii. Dátum vydania programu nie je zistený.",
+    "Noviny 2015 oznamujú plánovaný prechod do funkcie viceprimátora, preto netvrdíme presný dátum skončenia vedenia školy ani konkrétny názov školy."
+  ],
+  "withheld": []
+}

@@ -2407,6 +2407,39 @@
         "office": "regional_council",
         "outcome": "substitute"
       }
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-levice-jan-krtik-school-director-1990",
+      "candidateId": "draft-national-nitriansky-kraj-levice-jan-krtik",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Riaditeľ strednej odbornej školy"
+      },
+      "text": {
+        "sk": "Podľa mestských novín v roku 2015 odchádzal z funkcie riaditeľa strednej odbornej školy, ktorú zastával od 1. februára 1990."
+      },
+      "period": "1990–2015",
+      "sourceIds": [
+        "levice-krtik-city-news-2015"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-region-council-2-34-team-program-audits",
+      "candidateId": "draft-national-nitriansky-kraj-region-council-2-34",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Návrhy tímu pre správu mesta"
+      },
+      "text": {
+        "sk": "Program tímu Spolu sme Levice navrhuje v prvom roku vykonať audity mestského majetku, ciest, chodníkov a ďalších oblastí a zverejniť priority, predpokladané náklady a harmonogram."
+      },
+      "sourceIds": [
+        "levice-kuriackova-program"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2802,6 +2835,26 @@
         "levice-council-inaugural-oaths-2022"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-levice-jan-krtik-employment_business",
+      "candidateId": "draft-national-nitriansky-kraj-levice-jan-krtik",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "levice-krtik-city-news-2015"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-region-council-2-34-programme_statements",
+      "candidateId": "draft-national-nitriansky-kraj-region-council-2-34",
+      "category": "programme_statements",
+      "status": "found",
+      "sourceIds": [
+        "levice-kuriackova-program"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
