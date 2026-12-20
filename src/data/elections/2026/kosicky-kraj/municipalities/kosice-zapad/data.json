@@ -1828,6 +1828,41 @@
         "office": "municipal_council",
         "outcome": "substitute"
       }
+    },
+    {
+      "id": "draft-ksk-zapad-city-council-1-17-vsbm-workplace-2024",
+      "candidateId": "draft-ksk-zapad-city-council-1-17",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Pracovisko VŠBM"
+      },
+      "text": {
+        "sk": "V profesijnom profile aktualizovanom 1. júla 2024 je ako jeho pracovisko uvedená Vysoká škola bezpečnostného manažérstva v Košiciach."
+      },
+      "period": "2024",
+      "sourceIds": [
+        "zapad-pavelcak-vsbm-profile-2024"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-ksk-zapad-city-council-1-17-tuchyna-service-2013-2018",
+      "candidateId": "draft-ksk-zapad-city-council-1-17",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vedúci servisu"
+      },
+      "text": {
+        "sk": "V profesijnom profile uviedol, že od augusta 2013 do decembra 2018 pôsobil ako vedúci servisu v spoločnosti TUCHYŇA VÝŤAHY s.r.o."
+      },
+      "period": "2013–2018",
+      "sourceIds": [
+        "zapad-pavelcak-vsbm-profile-2024",
+        "zapad-pavelcak-city-professional-profile"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2123,6 +2158,17 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-ksk-zapad-city-council-1-17-employment_business",
+      "candidateId": "draft-ksk-zapad-city-council-1-17",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "zapad-pavelcak-vsbm-profile-2024",
+        "zapad-pavelcak-city-professional-profile"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

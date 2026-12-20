@@ -1,0 +1,61 @@
+{
+  "citySlug": "kosice-zapad",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Kontrola výhradne pôvodne otvorenej sekcie, primárnych zdrojov a identity kandidáta. Predchádzajúca kontrola volebných výsledkov sa neopakovala.",
+  "baselineCoverage": {
+    "kosicky-kraj/draft-ksk-zapad-city-council-1-17/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-ksk-zapad-city-council-1-17-vsbm-workplace-2024",
+      "candidateId": "draft-ksk-zapad-city-council-1-17",
+      "category": "employment_business",
+      "sourceIds": [
+        "zapad-pavelcak-vsbm-profile-2024"
+      ]
+    },
+    {
+      "id": "draft-ksk-zapad-city-council-1-17-tuchyna-service-2013-2018",
+      "candidateId": "draft-ksk-zapad-city-council-1-17",
+      "category": "employment_business",
+      "sourceIds": [
+        "zapad-pavelcak-vsbm-profile-2024",
+        "zapad-pavelcak-city-professional-profile"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "zapad-pavelcak-vsbm-profile-2024",
+      "evidence": "Profesijná charakteristika aktualizovaná 1. 7. 2024, s. 1: meno, tituly, rok narodenia 1970, pracovisko VŠBM a vedúci servisu TUCHYŇA VÝŤAHY s.r.o. 08/2013–12/2018. Políčko pracovného zaradenia na škole je prázdne, preto konkrétnu školskú funkciu netvrdíme."
+    },
+    {
+      "id": "zapad-pavelcak-city-professional-profile",
+      "evidence": "Profesijný profil zverejnený mestom, s. 3: vedúci servisu TUCHYŇA VÝŤAHY s.r.o. od augusta 2013 do decembra 2018."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.vsbm.sk/data/VPCH/pavelcak_VPCH.pdf#page=1",
+      "evidence": "VŠBM uvádza Ing. Slavomíra Pavelčáka, PhD., LL.M, rok narodenia 1970; predtým overený volebný záznam 2026 zodpovedá rovnakému menu, titulom Ing. a PhD., veku 56 rokov, Košiciam a pedagogickému povolaniu. Ďalší titul LL.M je v dokumente doplnený."
+    },
+    {
+      "url": "https://static.kosice.sk/meeting/memorandum/15DLeYLpZXC9uE1E/BxLhSojL6kundH/y1YfmP4iCQVrOn2q/xi_mz_zapisnica_12_a_13_decembra_2019.pdf#page=70",
+      "evidence": "Mestský záznam 2019: meno, 49 rokov, Košice, vzdelanie na Technickej univerzite a rovnaké obdobie práce vedúceho servisu; mesto uvádza kandidatúru na náčelníka mestskej polície."
+    }
+  ],
+  "limitations": [
+    "Oba PDF boli čítané z textovej vrstvy; snímky príslušných strán boli v nástroji nedostupné.",
+    "Školský profil uvádza pracovisko, ale nie konkrétnu pozíciu. Netvrdíme začiatok ani nepretržité alebo súčasné pôsobenie.",
+    "Záznam profesijnej praxe má atribúciu zdroju."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/kosice-zapad/2026/kandidat/slavomir-pavelcak/"
+  ]
+}
