@@ -1327,6 +1327,74 @@
       ],
       "checkedAt": "2026-12-20",
       "period": "2020"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-11-janosik-teacher-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-11",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Učiteľ"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Pavel Jánošík uvedený ako učiteľ."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "poltar-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-17-kromholc-guard-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-17",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Dozorca"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Ján Kromholc uvedený ako dozorca."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "poltar-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-24-racko-zoplo-manager-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-24",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Manažér ZOPLO"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Zdenko Račko uvedený ako manažér ZOPLO."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "poltar-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-28-svingal-transport-manager-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-28",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vedúci dopravy"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Karol Švingál uvedený ako vedúci dopravy."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "poltar-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1664,6 +1732,46 @@
       "checkedAt": "2026-12-20",
       "sourceIds": [
         "poltar-technicke-sluzby-obchodny-vestnik-2024"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-poltar-city-council-1-11-employment-2018-list",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-11",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "poltar-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-poltar-city-council-1-17-employment-2018-list",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-17",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "poltar-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-poltar-city-council-1-24-employment-2018-list",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-24",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "poltar-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-poltar-city-council-1-28-employment-2018-list",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-28",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "poltar-council-candidates-2018-occupations"
       ]
     }
   ]

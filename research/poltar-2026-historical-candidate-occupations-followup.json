@@ -1,0 +1,77 @@
+{
+  "citySlug": "poltar",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestský zoznam kandidátov z roku 2018 uvádza mená, tituly, vek, povolania a volebné obvody. Pri porovnaní s mestským zoznamom 2026 sa zhodujú mená, mesto a vekový posun o 8 rokov: Jánošík 63/71, Kromholc 40/48, Račko 46/54 a Švingál 39/47; pri Jánošíkovi aj titul Mgr. Všetci štyria sú v roku 2026 vo volebnom obvode 1; v roku 2018 bol Kromholc v obvode 3 a ostatní v obvode 1. Kontrolované boli žurnály, alternatívne ID v dátach a pôvodné pokrytie. Výsledky volieb sa nedopĺňajú.",
+  "baselineCoverage": [
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-poltar-city-council-1-11/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-poltar-city-council-1-17/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-poltar-city-council-1-24/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-poltar-city-council-1-28/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-11-janosik-teacher-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-11",
+      "category": "employment_business",
+      "sourceIds": [
+        "poltar-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-17-kromholc-guard-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-17",
+      "category": "employment_business",
+      "sourceIds": [
+        "poltar-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-24-racko-zoplo-manager-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-24",
+      "category": "employment_business",
+      "sourceIds": [
+        "poltar-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-poltar-city-council-1-28-svingal-transport-manager-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-poltar-city-council-1-28",
+      "category": "employment_business",
+      "sourceIds": [
+        "poltar-council-candidates-2018-occupations"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "poltar-council-candidates-2018-occupations",
+      "evidence": "Mestský zoznam kandidátov 2018: Jánošík – učiteľ; Kromholc – dozorca; Račko – manažér ZOPLO; Švingál – vedúci dopravy."
+    }
+  ],
+  "identitySources": [
+    "https://www.poltar.sk/pre-obcanov/volby/volby-do-organov-samospravy-obci-a-vuc-2026/zoznam-zaregistrovanych-kandidatov-poslanec-kyna-4270sk.html"
+  ],
+  "limitations": [
+    "Povolania sú prevzaté z kandidátneho zoznamu z roku 2018; zdroj nepreukazuje presný začiatok, ukončenie ani ich nepretržité alebo súčasné vykonávanie.",
+    "Zoznam neuvádza pracovisko Jánošíka ani Kromholca, oblasť dozoru Kromholca ani zamestnávateľa Švingála; tieto údaje sa netvrdia. Skratka ZOPLO je prevzatá bez rozšírenia zo zdroja.",
+    "Kromholc je v roku 2018 uvedený v obvode 3 a v roku 2026 v obvode 1; totožnosť podporuje meno, mesto a vek."
+  ],
+  "withheld": []
+}
