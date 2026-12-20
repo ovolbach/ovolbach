@@ -1,0 +1,20 @@
+{
+  "checkedAt": "2026-12-09",
+  "state": "verified_account_other_finance_pending_draft_only",
+  "personId": "bytca-branislav-susolik",
+  "identityReceipt": "bytca-2026-verified-identities.json",
+  "accountReceipt": "bytca-susolik-2026-account-receipt.json",
+  "candidatePageRecheckSha256": "94c80eef1a136664953c78bef0acd46e3285a995995c32ac6582ae1178700b69",
+  "ministryIndexRecheckSha256": "4aa18ca27ad9b053ef1edb1fd9e0f3cfb0f539b46522b9745e340fa20bf25a13",
+  "populationSourceSha256": "cd81c33776ad0e1f5fb362ee266e075af82050b3eacd6205cf33de2a92ab6fa7",
+  "populationAsOf": "2026-06-24",
+  "population": 11733,
+  "lawSha256": "a6d19a828605bb725d448b54545a23680a04d058da505a77982c03701fe62f58",
+  "nationwideCandidacySearch": "national-2026-nationwide-finance-discovery.json",
+  "limitations": [
+    "The candidate-owned site links the account; this does not establish campaign operator, actual expenses, income or wealth.",
+    "The dated population is recorded exactly as stated, not inferred as the election-declaration date.",
+    "Four national lists were searched by normalized full name, but other spellings and later changes are not excluded.",
+    "No campaign report, transaction assessment or violation is inferred; other finance research and independent release review remain pending."
+  ]
+}

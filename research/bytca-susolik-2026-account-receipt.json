@@ -1,0 +1,40 @@
+{
+  "checkedAt": "2026-12-08",
+  "state": "account_verified_other_finance_research_pending",
+  "personId": "bytca-branislav-susolik",
+  "identityReceipt": "bytca-2026-verified-identities.json",
+  "candidateSource": {
+    "url": "https://www.susolik.sk/podporte-ma/",
+    "title": "Braňo Šušolík | Kandidát na primátora mesta Bytča",
+    "type": "candidate",
+    "selfReportedPublishedAt": "2026-09-01T14:14:38+00:00",
+    "selfReportedModifiedAt": "2026-09-01T15:50:29+00:00",
+    "sha256": "aa0b4fa8b9739fb25c9b80a5682b6f02d104b35e5a3322b7e8d9c04ac4e96455",
+    "observation": "The directly reopened candidate page identifies a mayoral campaign in Bytča and links to the listed Fio transparent account. Page dates are site metadata."
+  },
+  "bankSource": {
+    "url": "https://ib.fio.sk/ib/transparent?a=2903565810",
+    "publisher": "Fio banka",
+    "sha256": "41929c997994d0685d014926031d5afc4f0203b8aa8edd7d6bf7dbb9151eb5fa",
+    "observation": "The directly reopened bank page displayed the same account identifier and named Branislav Šušolík as the account owner. Transactions were not retained or assessed."
+  },
+  "verificationMethod": "candidate_site",
+  "limitations": [
+    "This receipt establishes attribution of the linked account, not campaign operator, total expenditure, income, wealth or a legal violation.",
+    "Candidate-specific duties, other candidacies, party finance and all other finance review remain pending."
+  ],
+  "ministrySource": {
+    "url": "https://www.minv.sk/?adresy-webovych-sidiel-osobitnych-platobnych-uctov-kandidati",
+    "publisher": "Ministerstvo vnútra Slovenskej republiky",
+    "sha256": "1a87c74c9c9c9082c24b170d4d354553f9db96ba32fb844bbc5cff112e92c5c6",
+    "checkedAt": "2026-12-08",
+    "observation": "The directly reopened candidate account index lists Branislav Šušolík and the same Fio bank link. Identity attribution also relies on the candidate-owned campaign page."
+  },
+  "recheck": {
+    "checkedAt": "2026-12-09",
+    "candidatePageSha256": "94c80eef1a136664953c78bef0acd46e3285a995995c32ac6582ae1178700b69",
+    "ministryIndexSha256": "4aa18ca27ad9b053ef1edb1fd9e0f3cfb0f539b46522b9745e340fa20bf25a13",
+    "outcome": "The candidate-owned page still links the same Fio account and identifies the Bytča mayoral candidacy. The ministry index also contains the name and same bank link."
+  },
+  "draftFinanceReceipt": "bytca-susolik-finance-draft-reconciliation.json"
+}

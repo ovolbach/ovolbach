@@ -1,0 +1,24 @@
+{
+  "checkedAt": "2026-12-09",
+  "state": "account_verified_other_finance_research_pending",
+  "personId": "bratislava-vajnory-juraj-ondruska",
+  "identityReceipt": "bratislava-staremesto-vajnory-2026-verified-identities.json",
+  "candidateSource": {
+    "url": "https://www.ondruska.sk/",
+    "title": "Juraj Ondruška – poslanec MČ Bratislava-Vajnory | Vajnorák",
+    "type": "candidate",
+    "sha256": "ed53d51a5d537051eb28e6a40e5a2a93c61bf7c0c39c0ba746b36d9d34d2cd0e",
+    "observation": "The directly reopened candidate-owned site identifies the candidate and both 2026 Vajnory candidacies, labels the linked account as campaign account and names its owner."
+  },
+  "bankSource": {
+    "url": "https://ib.fio.sk/ib/transparent?a=2301464529",
+    "publisher": "Fio banka",
+    "observation": "Exact account link published by the identified candidate. The bank page and transactions have not been independently reviewed."
+  },
+  "verificationMethod": "candidate_site",
+  "limitations": [
+    "The candidate site contains a campaign spending statement; this receipt is not an independent verification of expenditure, campaign operator, total spending, income or wealth.",
+    "Candidate-specific duties, other candidacies, party finance and other finance research remain pending.",
+    "No bank transactions or private contact details were retained."
+  ]
+}

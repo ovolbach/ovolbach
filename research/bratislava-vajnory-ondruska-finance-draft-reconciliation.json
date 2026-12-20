@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-12-09",
+  "state": "candidate_site_account_verified_other_finance_pending_draft_only",
+  "candidateId": "draft-bsk-bratislava-vajnory-juraj-ondruska",
+  "candidacyKeys": [
+    "OSO2026_SK_tab0ad.csv:bratislavsky-kraj:529362::1",
+    "OSO2026_SK_tab0bd.csv:bratislavsky-kraj:529362:1:19"
+  ],
+  "accountReceipt": "bratislava-vajnory-ondruska-2026-account-receipt.json",
+  "nationwideCandidacySearch": "bratislava-vajnory-ondruska-2026-nationwide-candidacies.json",
+  "candidatePageSha256": "ed53d51a5d537051eb28e6a40e5a2a93c61bf7c0c39c0ba746b36d9d34d2cd0e",
+  "populationSourceSha256": "6a5e831054765419672d7245a79d64f9a9a93738164e36d4426ac54009493c8e",
+  "population": 6300,
+  "populationReference": "ku dňu vyhlásenia volieb",
+  "accountUrl": "https://ib.fio.sk/ib/transparent?a=2301464529",
+  "limitations": [
+    "The candidate-owned site links the account; this does not establish campaign operator, actual expenses, income or wealth. The bank page and its transactions were not independently reviewed.",
+    "The population notice gives the election announcement as its reference point; no exact calendar date is inferred.",
+    "The four nationwide workbooks were searched by normalized full name, but other spellings and later changes are not excluded.",
+    "A candidate-published report was subsequently verified; its publication does not independently establish expenses, submission to authorities or compliance. Transaction assessment and independent release review remain pending."
+  ],
+  "reportReceipt": "bratislava-vajnory-ondruska-2026-finance-report-receipt.json"
+}

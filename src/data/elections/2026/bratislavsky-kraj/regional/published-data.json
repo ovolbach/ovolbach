@@ -3758,6 +3758,68 @@
           }
         ]
       }
+    },
+    {
+      "id": "draft-finance-vajnory-juraj-ondruska",
+      "candidateId": "draft-bsk-bratislava-vajnory-juraj-ondruska",
+      "electionDate": "2026-10-24",
+      "checkedAt": "2026-12-09",
+      "sourceIds": [
+        "draft-bratislava-vajnory-mayor-2026",
+        "vajnory-population-notice-2026",
+        "vajnory-ondruska-candidate-site-2026"
+      ],
+      "legalSourceIds": [
+        "campaign-law-181-2014",
+        "campaign-faq-candidates-2026",
+        "campaign-faq-candidate-reports-2026"
+      ],
+      "ownExpenses": "unknown",
+      "expenseSourceIds": [],
+      "campaignOperator": "unknown",
+      "operatorSourceIds": [],
+      "otherCandidacies": "not_exhaustive",
+      "candidacySearchNote": "V štyroch celoslovenských zoznamoch kandidátov boli pri normalizovanom mene nájdené dve overené kandidatúry vo Vajnoroch. Iné varianty mena ani neskoršie zmeny nie sú vylúčené.",
+      "headCandidacies": [
+        {
+          "office": "mayor",
+          "locality": "Bratislava - Vajnory",
+          "population": 6300,
+          "independent": true,
+          "sourceIds": [
+            "draft-bratislava-vajnory-mayor-2026",
+            "vajnory-population-notice-2026",
+            "finance-national-mayors-2026"
+          ]
+        }
+      ],
+      "partyIds": [],
+      "account": {
+        "status": "verified",
+        "url": "https://ib.fio.sk/ib/transparent?a=2301464529",
+        "sourceIds": [
+          "vajnory-ondruska-candidate-site-2026"
+        ],
+        "verificationMethod": "candidate_site",
+        "identity": [
+          {
+            "attribute": "municipality",
+            "value": "Bratislava - Vajnory",
+            "sourceIds": [
+              "vajnory-ondruska-candidate-site-2026",
+              "draft-bratislava-vajnory-mayor-2026"
+            ]
+          },
+          {
+            "attribute": "office",
+            "value": "kandidát na starostu mestskej časti",
+            "sourceIds": [
+              "vajnory-ondruska-candidate-site-2026",
+              "draft-bratislava-vajnory-mayor-2026"
+            ]
+          }
+        ]
+      }
     }
   ],
   "financeParties": [
