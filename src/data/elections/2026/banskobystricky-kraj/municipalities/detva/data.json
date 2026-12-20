@@ -1796,6 +1796,40 @@
       "sourceIds": [
         "detva-inaugural-resolutions-2026"
       ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-5-7-gymnazium-detva-2023-2024",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-5-7",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Riaditeľ gymnázia"
+      },
+      "text": {
+        "sk": "História Gymnázia v Detve ho v školskom roku 2023/2024 uvádza ako riaditeľa školy."
+      },
+      "period": "2023/2024",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "detva-gymnazium-history-lalik"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-jozef-pavlov-dejinami-skolstva-kniha-2024",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-jozef-pavlov",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Publikácia o dejinách školstva"
+      },
+      "text": {
+        "sk": "Podľa školskej správy sa 30. januára 2024 v Krajskej knižnici Ľudovíta Štúra vo Zvolene uskutočnilo stretnutie s Jozefom Pavlovom a uvedenie jeho knihy Dejiny školstva v Detve a Zvolene 1918 – 1945."
+      },
+      "period": "2024-01-30",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "zvolen-school-2023-2024-annual-report-pavlov"
+      ]
     }
   ],
   "researchCoverage": [
@@ -2059,6 +2093,26 @@
         "detva-inaugural-resolutions-2026"
       ],
       "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-detva-city-council-5-7-employment_business",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-5-7",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "detva-gymnazium-history-lalik"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-detva-jozef-pavlov-employment_business",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-jozef-pavlov",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "zvolen-school-2023-2024-annual-report-pavlov"
+      ]
     }
   ]
 }

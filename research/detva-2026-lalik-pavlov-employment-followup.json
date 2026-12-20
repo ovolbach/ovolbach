@@ -1,0 +1,70 @@
+{
+  "citySlug": "detva",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Pôvodné coverage aj staršie lokálne a celoštátne research žurnály preverené. Vybrané profesijné skutočnosti o týchto kandidátoch neboli predtým uzatvorené. Predošlé poznámky k Pavlovovej kandidatúre v roku 2014 sa neopakujú.",
+  "baselineCoverage": [
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-detva-city-council-5-7/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-detva-jozef-pavlov/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-5-7-gymnazium-detva-2023-2024",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-5-7",
+      "category": "employment_business",
+      "sourceIds": [
+        "detva-gymnazium-history-lalik"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-jozef-pavlov-dejinami-skolstva-kniha-2024",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-jozef-pavlov",
+      "category": "employment_business",
+      "sourceIds": [
+        "zvolen-school-2023-2024-annual-report-pavlov"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "detva-gymnazium-history-lalik",
+      "evidence": "História školy v zozname pracovníkov šk. roka 2023/2024 uvádza Mgr. Pavla Lalíka ako riaditeľa. Nástroj web zobrazil staršiu kópiu; školský rok nie je dôkazom súčasnej funkcie."
+    },
+    {
+      "id": "zvolen-school-2023-2024-annual-report-pavlov",
+      "evidence": "Školská správa na strane 10 opisuje besedu 30. januára 2024 s historikom PhDr. Jozefom Pavlovom, PhD. a uvedenie jeho knihy Dejiny školstva v Detve a Zvolene 1918–1945. Názov v nadpise skrátený; v odseku je meno uvedené celé."
+    }
+  ],
+  "identitySources": [
+    {
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-5-7",
+      "url": "https://www.detva.sk/download_file_f.php?id=510421#page=3",
+      "basis": "Mestská kandidátka 2014 uvádza Mgr. Pavla Lalíka, 55-ročného riaditeľa gymnázia v Detve. Kandidátka 2026 uvádza Mgr. Pavla Lalíka, učiteľa, 67 rokov. Školská stránka uvádza rovnaké meno, titul, obec a riaditeľskú funkciu."
+    },
+    {
+      "candidateId": "draft-national-banskobystricky-kraj-detva-jozef-pavlov",
+      "url": "https://www.sebedinbecov.sk/download_file_f.php?id=2477540#page=3",
+      "basis": "Oficiálna regionálna kandidátka 2026 uvádza PhDr. Jozefa Pavlova, PhD., historika z Detvy. Školská správa uvádza rovnaké meno, oba tituly, povolanie historika a knihu o Detve. Dátum narodenia správa neuvádza."
+    }
+  ],
+  "limitations": [
+    "Údaje sa viažu na školský rok 2023/2024 a školskú besedu v roku 2024; nedokazujú súčasné pracovné postavenie.",
+    "V školskej histórii sa v starších zoznamoch 2011/2012 a 2016/2017 objavuje pravopis Ľalík, no označenie riaditeľa pri roku 2023/2024 a mestská kandidátka uvádzajú Lalík.",
+    "PDF správa a zoznam 2014 boli prečítané ako extrahovaný text; pokusy nástroja web o screenshot skončili chybou. Vizuálna kontrola sa zatiaľ nevykonala."
+  ],
+  "withheld": [],
+  "independentReview": {
+    "status": "pending",
+    "note": "Nezávislé redakčné posúdenie totožnosti a zdrojov je ešte potrebné."
+  }
+}
