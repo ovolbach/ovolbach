@@ -1878,6 +1878,75 @@
       "sourceIds": [
         "hlohovec-council-inaugural-minutes-2026"
       ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-mayor-0-2-candidate-career-2026",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-mayor-0-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Profesijná dráha v školstve"
+      },
+      "text": {
+        "sk": "Vo svojom životopise z roku 2026 Denisa Králičová uvádza, že v rokoch 2014 – 2016 bola riaditeľkou základnej školy vo Veľkých Kostoľanoch a od roku 2016 vedie Základnú školu s materskou školou na Koperníkovej 24 v Hlohovci."
+      },
+      "period": "2014 – 2016; od 2016, podľa životopisu 2026",
+      "sourceIds": [
+        "hlohovec-kralicova-candidate-cv-2026",
+        "hlohovec-kralicova-school-profile"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-lucia-loskotova-culture-director-appointment-2023",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-lucia-loskotova",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vymenovanie za riaditeľku kultúrneho centra"
+      },
+      "text": {
+        "sk": "Podľa mestského periodika bola Lucia Loskotová po výberovom konaní opätovne vymenovaná za riaditeľku Mestského kultúrneho centra v Hlohovci s účinnosťou od 18. januára 2023."
+      },
+      "period": "2023-01-18",
+      "sourceIds": [
+        "hlohovec-loskotova-director-appointment-2023"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-lubomir-petrek-campaign-centre-2026",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-lubomir-petrek",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Návrh pre centrum mesta"
+      },
+      "text": {
+        "sk": "Ľubomír Petrek vo svojom volebnom programe navrhol uzavrieť časť parkoviska na námestí pre mestské podujatia, trhy a komunitné akcie."
+      },
+      "period": "2026",
+      "sourceIds": [
+        "hlohovec-petrek-candidate-programme-2026"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-lubomir-petrek-candidate-career-2026",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-lubomir-petrek",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Profesijná dráha podľa kandidáta"
+      },
+      "text": {
+        "sk": "Ľubomír Petrek na svojom kandidátskom webe uvádza, že v rokoch 2016 – 2017 pracoval ako marketingový manažér v Diplomat Dental v Piešťanoch a v rokoch 2019 – 2021 ako generálny manažér spoločnosti Patio Link Pet Doors v Sydney."
+      },
+      "period": "2016 – 2017; 2019 – 2021",
+      "sourceIds": [
+        "hlohovec-petrek-candidate-programme-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2175,6 +2244,47 @@
         "hlohovec-council-inaugural-minutes-2026"
       ],
       "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-mayor-0-2-employment_business",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-mayor-0-2",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-kralicova-candidate-cv-2026",
+        "hlohovec-kralicova-school-profile"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-lucia-loskotova-employment_business",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-lucia-loskotova",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-loskotova-director-appointment-2023"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-lubomir-petrek-programme_statements",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-lubomir-petrek",
+      "category": "programme_statements",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-petrek-candidate-programme-2026"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-hlohovec-lubomir-petrek-employment_business",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-lubomir-petrek",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "hlohovec-petrek-candidate-programme-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

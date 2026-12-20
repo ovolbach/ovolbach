@@ -1,0 +1,119 @@
+{
+  "citySlug": "hlohovec",
+  "regionSlug": "trnavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business",
+    "programme_statements"
+  ],
+  "method": "Samostatné overenie nových tvrdení podľa úradných a kandidátskych primárnych zdrojov. Tvrdenia z vlastných životopisov a volebného programu sa výslovne pripisujú kandidátom. Historické údaje sa neprezentujú ako súčasná funkcia.",
+  "baselineCoverage": {
+    "source": "/tmp/ovolbach-baseline-coverage.json",
+    "checked": [
+      {
+        "key": "trnavsky-kraj/draft-national-trnavsky-kraj-hlohovec-mayor-0-2/employment_business",
+        "status": "pending"
+      },
+      {
+        "key": "trnavsky-kraj/draft-national-trnavsky-kraj-hlohovec-lucia-loskotova/employment_business",
+        "status": "pending"
+      },
+      {
+        "key": "trnavsky-kraj/draft-national-trnavsky-kraj-hlohovec-lubomir-petrek/programme_statements",
+        "status": "pending"
+      },
+      {
+        "key": "trnavsky-kraj/draft-national-trnavsky-kraj-hlohovec-lubomir-petrek/employment_business",
+        "status": "pending"
+      }
+    ]
+  },
+  "identityChecks": [
+    {
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-mayor-0-2",
+      "evidence": "Úradný zoznam kandidátov 2026 uvádza PaedDr. Denisu Králičovú, LL.M., 56 rokov, riaditeľku ZŠ a MŠ; vlastný životopis kandidátky uvádza zodpovedajúce tituly a vek a školu na Koperníkovej. Mesto uvádza rovnakú osobu a tituly ako riaditeľku školy na tejto adrese.",
+      "sourceIds": [
+        "hlohovec-mayor-roster-2026",
+        "hlohovec-kralicova-candidate-cv-2026",
+        "hlohovec-kralicova-school-profile"
+      ]
+    },
+    {
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-lucia-loskotova",
+      "evidence": "Úradná kandidatúra 2026 uvádza Mgr. Luciu Loskotovú ako riaditeľku kultúrneho centra v Hlohovci; mestský časopis 2023 uvádza Luciu Loskotovú pri vymenovaní do tejto funkcie v tom istom meste.",
+      "sourceIds": [
+        "hlohovec-mayor-roster-2026",
+        "hlohovec-loskotova-director-appointment-2023"
+      ]
+    },
+    {
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-lubomir-petrek",
+      "evidence": "Kandidátska stránka uvádza Ing. Ľubomíra Petreka, podnikateľa vo veku 33 rokov a kandidatúru na primátora Hlohovca aj do mestského zastupiteľstva v 1. obvode pod číslom 5. Úradné kandidátne listiny 2026 obsahujú zhodné meno, titul, vek, povolanie a pozície.",
+      "sourceIds": [
+        "hlohovec-mayor-roster-2026",
+        "hlohovec-council-roster-2026",
+        "hlohovec-petrek-candidate-programme-2026"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-mayor-0-2-candidate-career-2026",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-mayor-0-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "hlohovec-kralicova-candidate-cv-2026",
+        "hlohovec-kralicova-school-profile"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-lucia-loskotova-culture-director-appointment-2023",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-lucia-loskotova",
+      "category": "employment_business",
+      "sourceIds": [
+        "hlohovec-loskotova-director-appointment-2023"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-lubomir-petrek-campaign-centre-2026",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-lubomir-petrek",
+      "category": "programme_statements",
+      "sourceIds": [
+        "hlohovec-petrek-candidate-programme-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-hlohovec-lubomir-petrek-candidate-career-2026",
+      "candidateId": "draft-national-trnavsky-kraj-hlohovec-lubomir-petrek",
+      "category": "employment_business",
+      "sourceIds": [
+        "hlohovec-petrek-candidate-programme-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "hlohovec-kralicova-candidate-cv-2026",
+      "reviewedEvidence": "Životopis na kandidátskej stránke, spracovaný webovým nástrojom 20. 12. 2026; pracovné údaje sú vlastným vyjadrením kandidátky."
+    },
+    {
+      "id": "hlohovec-petrek-candidate-programme-2026",
+      "reviewedEvidence": "Kandidátsky web spracovaný webovým nástrojom 20. 12. 2026; profesijné údaje a návrh sú vlastným vyjadrením kandidáta."
+    },
+    {
+      "id": "hlohovec-loskotova-director-appointment-2023",
+      "reviewedEvidence": "Mestský časopis február 2023, strana 1, cez webový nástroj 20. 12. 2026."
+    },
+    {
+      "id": "hlohovec-kralicova-school-profile",
+      "reviewedEvidence": "Mestský zoznam škôl cez webový nástroj 20. 12. 2026."
+    }
+  ],
+  "limitations": [
+    "Údaje z kandidátskych životopisov sú atribúciou ich autorom, nie nezávislým potvrdením jednotlivých predchádzajúcich pracovných pozícií. Presný dátum zverejnenia životopisu nie je určený; je uvedený ako kandidátsky dokument roku 2026.",
+    "Staršie mestské denníky a základná evidencia neobsahujú tieto konkrétne tvrdenia.",
+    "Pokusy o screenshot PDF životopisu a mestského časopisu zlyhali vo webovom nástroji; overenie vychádza z jeho textového výpisu."
+  ],
+  "withheld": []
+}
