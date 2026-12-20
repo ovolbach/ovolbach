@@ -10333,6 +10333,24 @@
       "sourceIds": [
         "tn-followup-05fe06bd541b5184"
       ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-region-council-1-10-council-votes-september-2022",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-1-10",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Hlasovanie na mestskom zastupiteľstve"
+      },
+      "text": {
+        "sk": "Uznesenia zo zasadnutia Mestského zastupiteľstva v Bánovciach nad Bebravou z 21. septembra 2022 uvádzajú Jána Kšiňana medzi hlasujúcimi poslancami."
+      },
+      "period": "2022-09-21",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "banovce-council-votes-september-2022",
+        "banovce-newspaper-ballot-2018"
+      ]
     }
   ],
   "researchCoverage": [
@@ -17388,6 +17406,17 @@
       "status": "found",
       "sourceIds": [
         "tn-followup-05fe06bd541b5184"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-region-council-1-10-public_office",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-1-10",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "banovce-council-votes-september-2022",
+        "banovce-newspaper-ballot-2018"
       ],
       "checkedAt": "2026-12-20"
     }

@@ -1,0 +1,95 @@
+{
+  "citySlug": "banovce-nad-bebravou",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové zistenia o hlasovaní poslancov na zasadnutí 2022. Porovnané pôvodné baseline coverage a /tmp/ovolbach-current-coverage.json aj aktuálna báza seventh-after-future-cycle; neprítomnosť v aktuálnom prehľade znamená otvorenú sekciu. Osobné mená a dokument vyhľadané v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu; predchádzajúce zistenia a výsledky volieb sa neopakovali.",
+  "baselineCoverage": {
+    "trenciansky-kraj/draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-1-8/public_office": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-region-council-1-10/public_office": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-1-9/public_office": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-1-8-council-votes-september-2022",
+      "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-1-8",
+      "category": "public_office",
+      "sourceIds": [
+        "banovce-council-votes-september-2022",
+        "banovce-newspaper-ballot-2018"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-region-council-1-10-council-votes-september-2022",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-1-10",
+      "category": "public_office",
+      "sourceIds": [
+        "banovce-council-votes-september-2022",
+        "banovce-newspaper-ballot-2018"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-1-9-council-votes-september-2022",
+      "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-1-9",
+      "category": "public_office",
+      "sourceIds": [
+        "banovce-council-votes-september-2022",
+        "banovce-newspaper-ballot-2018"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "banovce-council-votes-september-2022",
+      "evidence": "Úradné uznesenia z 29. zasadnutia MsZ dňa 21.09.2022: hlasovanie o uznesení č. 777 uvádza Jána Kšiňana a Richarda Makýša v zozname hlasujúcich poslancov."
+    },
+    {
+      "id": "banovce-newspaper-ballot-2018",
+      "evidence": "Mestské Bánovské noviny, 24.09.2018, strana 2, zverejňujú kandidátnu listinu miestnej volebnej komisie: Ing. Ján Kšiňan, PhD., 43 rokov; Ing. Richard Makýš, 58 rokov."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "banovce-council-roster-copy-2026",
+        "finance-national-councillors-2026",
+        "finance-national-regional-councillors-2026",
+        "draft-tsk-region-1-roster-2026",
+        "banovce-newspaper-ballot-2018",
+        "banovce-council-votes-september-2022"
+      ],
+      "evidence": "Predtým overené kandidátske listiny 2026 a mestský zoznam 2018 umožňujú nadviazať osoby uvedené v hlasovaní cez celé mená, mesto, titul a osemročný vekový odstup 43/51 a 58/66. Kšiňanova listina 2026 má navyše titul PhDr.; dátum jeho získania sa neodvodzuje. Mestská a krajská kandidatúra Kšiňana majú rozdielne ID a zhodujú sa menom, titulmi, vekom, mestom a presne uvedeným povolaním koordinátora výrobného plánovania. Pôvodný national-2026-identity-priority.json označil dvojicu pending_manual_review; na účely tohto tvrdenia sú uvedené znaky porovnané, ID sa nezlučujú.",
+      "matches": [
+        {
+          "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-1-8",
+          "name": "Ján Kšiňan",
+          "ageAtElection2018": 43,
+          "ageAtElection2026": 51
+        },
+        {
+          "candidateId": "draft-national-trenciansky-kraj-region-council-1-10",
+          "name": "Ján Kšiňan",
+          "ageAtElection2018": 43,
+          "ageAtElection2026": 51
+        },
+        {
+          "candidateId": "draft-national-trenciansky-kraj-banovce-nad-bebravou-city-council-1-9",
+          "name": "Richard Makýš",
+          "ageAtElection2018": 58,
+          "ageAtElection2026": 66
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Tvrdenia sú viazané na hlasovanie na jednom zasadnutí 21.09.2022; nepotvrdzujú aktuálny mandát ani jeho začiatok a koniec.",
+    "Dokumenty PDF boli dostupné vo webovom textovom zobrazení; snímky strán pri kontrole neboli dostupné.",
+    "Odlišné mestské a krajské ID Kšiňana zostávajú v existujúcej schéme oddelené."
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}
