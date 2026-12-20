@@ -1,0 +1,101 @@
+{
+  "citySlug": "senec",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestský zoznam kandidátov z 14. septembra 2022 uvádza mená, tituly, vek, povolania a obvody. Porovnanie s mestským zoznamom 2026 podporuje totožnosť zhodou mena, mesta, volebného obvodu a vekovým posunom o 4 roky: Bollová 44/48, Galambos 51/55, Holzmannová 32/36, Matlák 30/34, Németh 65/69 a Kmeť 51/55. Obvody sú 1/1, 1/1, 1/1, 1/1, 1/1 a 3/3. Tituly Ing., Mgr. a PhDr. pri príslušných osobách sa zhodujú; Holzmannová je v 2022 uvedená s titulom Bc. a v 2026 s titulom Mgr. Kontrolované boli žurnály, alternatívne ID v dátach a pôvodné pokrytie. Výsledky volieb sa nedopĺňajú. PDF 2022 poskytol webový nástroj v extrahovanom texte; oficiálny mestský zoznam 2026 bol načítaný cez Apify web-fetch (HTTP 200).",
+  "baselineCoverage": [
+    {
+      "key": "bratislavsky-kraj/draft-national-bratislavsky-kraj-senec-city-council-1-4/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "bratislavsky-kraj/draft-national-bratislavsky-kraj-senec-city-council-1-11/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "bratislavsky-kraj/draft-national-bratislavsky-kraj-senec-city-council-1-13/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "bratislavsky-kraj/draft-national-bratislavsky-kraj-senec-city-council-1-18/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "bratislavsky-kraj/draft-national-bratislavsky-kraj-senec-city-council-1-20/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "bratislavsky-kraj/draft-national-bratislavsky-kraj-senec-city-council-3-4/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-bratislavsky-kraj-senec-city-council-1-4-bollova-project-manager-2022",
+      "candidateId": "draft-national-bratislavsky-kraj-senec-city-council-1-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "senec-history-2022-roster"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-senec-city-council-1-11-galambos-teacher-2022",
+      "candidateId": "draft-national-bratislavsky-kraj-senec-city-council-1-11",
+      "category": "employment_business",
+      "sourceIds": [
+        "senec-history-2022-roster"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-senec-city-council-1-13-holzmannova-road-property-officer-2022",
+      "candidateId": "draft-national-bratislavsky-kraj-senec-city-council-1-13",
+      "category": "employment_business",
+      "sourceIds": [
+        "senec-history-2022-roster"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-senec-city-council-1-18-matlak-sales-representative-2022",
+      "candidateId": "draft-national-bratislavsky-kraj-senec-city-council-1-18",
+      "category": "employment_business",
+      "sourceIds": [
+        "senec-history-2022-roster"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-senec-city-council-1-20-nemeth-university-teacher-2022",
+      "candidateId": "draft-national-bratislavsky-kraj-senec-city-council-1-20",
+      "category": "employment_business",
+      "sourceIds": [
+        "senec-history-2022-roster"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-senec-city-council-3-4-kmet-package-free-shop-owner-2022",
+      "candidateId": "draft-national-bratislavsky-kraj-senec-city-council-3-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "senec-history-2022-roster"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "senec-history-2022-roster",
+      "evidence": "Mestský zoznam kandidátov 2022: Bollová – projektová manažérka; Galambos – pedagóg; Holzmannová – referentka správy majetku, správa ciest; Matlák – obchodný zástupca; Németh – vysokoškolská pedagogička; Kmeť – manažér, majiteľ bezobalového obchodu."
+    }
+  ],
+  "identitySources": [
+    "https://www.senec.sk/aktuality/2026/na-post-primatora-mesta-senec-boli-zaregistrovani-3-kandidati-a-na-poslancov-msz-v-senci-65-kandidatov/"
+  ],
+  "limitations": [
+    "Povolania sú prevzaté z kandidátneho zoznamu z roku 2022; zdroj nepreukazuje presný začiatok, ukončenie ani ich nepretržité alebo súčasné vykonávanie.",
+    "Zoznam neuvádza zamestnávateľov, názov vysokej školy Németh ani názov obchodu Kmeťa; tieto údaje sa netvrdia.",
+    "PDF 2022 bolo čítané v automaticky extrahovanom texte bez vizuálnej kontroly; 2026 údaje sú z oficiálnej mestskej stránky."
+  ],
+  "withheld": []
+}
