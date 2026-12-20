@@ -1752,6 +1752,78 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-mayor-0-4-termalsport-supervisory-board-2023",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-mayor-0-4",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Členstvo v dozornej rade"
+      },
+      "text": {
+        "sk": "Správa o činnosti spoločnosti TERMAĽŠPORT TS za rok 2023 uvádza Dušana Šoltésa ako člena jej dozornej rady."
+      },
+      "sourceIds": [
+        "tvrdosin-termalsport-annual-report-2023",
+        "tvrdosin-termalsport-commercial-bulletin-2022"
+      ],
+      "checkedAt": "2026-12-20",
+      "period": "2023"
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-city-council-1-11-termalsport-supervisory-board-2023",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-1-11",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Členstvo v dozornej rade"
+      },
+      "text": {
+        "sk": "Správa o činnosti spoločnosti TERMAĽŠPORT TS za rok 2023 uvádza Dušana Šoltésa ako člena jej dozornej rady."
+      },
+      "sourceIds": [
+        "tvrdosin-termalsport-annual-report-2023",
+        "tvrdosin-termalsport-commercial-bulletin-2022"
+      ],
+      "checkedAt": "2026-12-20",
+      "period": "2023"
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-city-council-6-4-termalsport-supervisory-board-2023",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-6-4",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Členstvo v dozornej rade"
+      },
+      "text": {
+        "sk": "Správa o činnosti spoločnosti TERMAĽŠPORT TS za rok 2023 uvádza Martina Tomagu ako člena jej dozornej rady."
+      },
+      "sourceIds": [
+        "tvrdosin-termalsport-annual-report-2023",
+        "tvrdosin-termalsport-commercial-bulletin-2022"
+      ],
+      "checkedAt": "2026-12-20",
+      "period": "2023"
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-city-council-7-3-termalsport-supervisory-board-2023",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-7-3",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Členstvo v dozornej rade"
+      },
+      "text": {
+        "sk": "Správa o činnosti spoločnosti TERMAĽŠPORT TS za rok 2023 uvádza Rastislava Medveckého ako člena jej dozornej rady."
+      },
+      "sourceIds": [
+        "tvrdosin-termalsport-annual-report-2023",
+        "tvrdosin-termalsport-commercial-bulletin-2022"
+      ],
+      "checkedAt": "2026-12-20",
+      "period": "2023"
     }
   ],
   "researchCoverage": [
@@ -2076,6 +2148,50 @@
         "tvrdosin-2014-elected-council"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-tvrdosin-mayor-0-4-termalsport-supervisory-board-2023",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-mayor-0-4",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "tvrdosin-termalsport-annual-report-2023",
+        "tvrdosin-termalsport-commercial-bulletin-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-tvrdosin-city-council-1-11-termalsport-supervisory-board-2023",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-1-11",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "tvrdosin-termalsport-annual-report-2023",
+        "tvrdosin-termalsport-commercial-bulletin-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-tvrdosin-city-council-6-4-termalsport-supervisory-board-2023",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-6-4",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "tvrdosin-termalsport-annual-report-2023",
+        "tvrdosin-termalsport-commercial-bulletin-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-tvrdosin-city-council-7-3-termalsport-supervisory-board-2023",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-7-3",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "tvrdosin-termalsport-annual-report-2023",
+        "tvrdosin-termalsport-commercial-bulletin-2022"
+      ]
     }
   ]
 }

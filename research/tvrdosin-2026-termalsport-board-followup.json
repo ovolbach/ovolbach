@@ -1,0 +1,89 @@
+{
+  "citySlug": "tvrdosin",
+  "regionSlug": "zilinsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové členstvo v spoločnosti. Predchádzajúce zistenia a výsledky volieb sa neopakovali; vyhľadané osobné mená a spoločnosť v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu.",
+  "baselineCoverage": {
+    "zilinsky-kraj/draft-national-zilinsky-kraj-tvrdosin-mayor-0-4/employment_business": "pending",
+    "zilinsky-kraj/draft-national-zilinsky-kraj-tvrdosin-city-council-1-11/employment_business": "pending",
+    "zilinsky-kraj/draft-national-zilinsky-kraj-tvrdosin-city-council-6-4/employment_business": "pending",
+    "zilinsky-kraj/draft-national-zilinsky-kraj-tvrdosin-city-council-7-3/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-mayor-0-4-termalsport-supervisory-board-2023",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-mayor-0-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "tvrdosin-termalsport-annual-report-2023",
+        "tvrdosin-termalsport-commercial-bulletin-2022"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-city-council-1-11-termalsport-supervisory-board-2023",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-1-11",
+      "category": "employment_business",
+      "sourceIds": [
+        "tvrdosin-termalsport-annual-report-2023",
+        "tvrdosin-termalsport-commercial-bulletin-2022"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-city-council-6-4-termalsport-supervisory-board-2023",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-6-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "tvrdosin-termalsport-annual-report-2023",
+        "tvrdosin-termalsport-commercial-bulletin-2022"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-city-council-7-3-termalsport-supervisory-board-2023",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-7-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "tvrdosin-termalsport-annual-report-2023",
+        "tvrdosin-termalsport-commercial-bulletin-2022"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "tvrdosin-termalsport-annual-report-2023",
+      "evidence": "Výročná správa za rok 2023, s. 1: mesto je jediným spoločníkom; Dušan Šoltés, Martin Tomaga a Rastislav Medvecký boli uvedení v dozornej rade pred 28. februárom 2023 aj po zmene zloženia od 28. februára 2023."
+    },
+    {
+      "id": "tvrdosin-termalsport-commercial-bulletin-2022",
+      "evidence": "Obchodný vestník z 8. septembra 2022, s. 2, uvádza v dozornej rade tieto tri osoby s dátumami narodenia a miestom pobytu Tvrdošín. Roky narodenia a ich vek ku dňu volieb zodpovedajú predtým overeným kandidátnym listinám 2026."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "tvrdosin-mayor-roster-2026",
+        "tvrdosin-council-roster-2026"
+      ],
+      "evidence": "Predtým overené kandidátne listiny uvádzajú zhodné celé mená, mesto a vek 58, 39 a 47 rokov; pri Šoltésovi a Tomagovi aj zhodné tituly. Dva mestské kandidátne profily Dušana Šoltésa majú totožné meno, vek a povolanie; zápis z roku 2014 ich už v pôvodnom journal-e priradil rovnakej osobe."
+    }
+  ],
+  "limitations": [
+    "Správa sa vzťahuje na rok 2023; netvrdí aktuálne členstvo v roku 2026 ani dĺžku výkonu funkcie mimo roku 2023.",
+    "Región má tretí samostatný profil Dušana Šoltésa s rovnakým vekom a povolaním; tento mestský follow-up ho neupravuje ani nezlučuje profily.",
+    "Text oboch PDF bol dostupný cez webový textový výpis; vizuálna snímka strany pri tejto kontrole nebola dostupná.",
+    "Zapisovateľ Matúš Gregorec zo školského dokumentu nebol pridaný: priama väzba na kandidáta nie je zatiaľ dostatočne doložená."
+  ],
+  "withheld": [
+    {
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-1-4",
+      "category": "employment_business",
+      "reason": "Nedostatočná priama väzba kandidáta na osobu v školskom dokumente; sekcia zostáva otvorená."
+    }
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}
