@@ -2422,6 +2422,39 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-3-5-school-director-2025-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-3-5",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Riaditeľ školy"
+      },
+      "text": {
+        "sk": "Správa za školský rok 2025/2026 ho uvádza ako riaditeľa Strednej odbornej školy technickej a agropotravinárskej v Rimavskej Sobote."
+      },
+      "period": "2025/2026",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "rimavska-sobota-hrinko-school-report-2025-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-4-11-private-school-director-profile",
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-4-11",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Riaditeľ školy"
+      },
+      "text": {
+        "sk": "Profil Súkromnej základnej školy v Rimavskej Sobote ho uvádza ako riaditeľa školy."
+      },
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "rimavska-sobota-molnar-school-profile"
+      ]
     }
   ],
   "researchCoverage": [
@@ -2832,6 +2865,26 @@
         "rimavska-sobota-history-2022-roster"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-rimavska-sobota-city-council-3-5-employment_business",
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-3-5",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "rimavska-sobota-hrinko-school-report-2025-2026"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-rimavska-sobota-city-council-4-11-employment_business",
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-4-11",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "rimavska-sobota-molnar-school-profile"
+      ]
     }
   ]
 }

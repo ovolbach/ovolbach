@@ -1,0 +1,74 @@
+{
+  "citySlug": "rimavska-sobota",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Overený pôvodný baseline coverage a staršie lokálne a celoštátne research žurnály; obe vybrané sekcie employment_business boli pending. Predchádzajúce záznamy sa týkali historických kandidátok a sľubov, nie týchto pracovísk.",
+  "baselineCoverage": [
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-rimavska-sobota-city-council-3-5/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-rimavska-sobota-city-council-4-11/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-3-5-school-director-2025-2026",
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-3-5",
+      "category": "employment_business",
+      "sourceIds": [
+        "rimavska-sobota-hrinko-school-report-2025-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-4-11-private-school-director-profile",
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-4-11",
+      "category": "employment_business",
+      "sourceIds": [
+        "rimavska-sobota-molnar-school-profile"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "rimavska-sobota-hrinko-school-report-2025-2026",
+      "evidence": "Výročná správa za školský rok 2025/2026 uvádza PaedDr. Mariana Hrinka ako riaditeľa Strednej odbornej školy technickej a agropotravinárskej v Rimavskej Sobote. V texte o zasadnutí 16. apríla 2026 sa uvádza v tejto funkcii."
+    },
+    {
+      "id": "rimavska-sobota-molnar-school-profile",
+      "evidence": "Profil Súkromnej základnej školy v Rimavskej Sobote medzi vedúcimi pracovníkmi uvádza RNDr. Pavla Molnára, PhD. ako riaditeľa."
+    }
+  ],
+  "identitySources": [
+    {
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-3-5",
+      "url": "https://vobraze.sk/dianie-v-regione/skolstvo/stredna-skola-v-r-sobote-ma-noveho-riaditela-sefuje-jej-hrinko/",
+      "basis": "Kandidátna listina 2026: PaedDr. Marian Hrinko, 57 rokov, riaditeľ školy, Rimavská Sobota. Správa školy má rovnaké meno, titul, funkciu a mesto. Regionálny článok zo 14. mája 2025 ho uvádza ako 55-ročného riaditeľa tej istej školy; vek je s údajom 57 rokov pri voľbách 2026 zlučiteľný podľa dátumu narodenín."
+    },
+    {
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-4-11",
+      "url": "https://vobraze.sk/dianie-v-regione/skolstvo/lubica-kubinakova-odisla-do-dochodku-nahradil-ju-mlady-matematikar-z-r-soboty/",
+      "basis": "Kandidátna listina 2026: Pavel Molnár, RNDr., PhD., 37 rokov, riaditeľ školy, Rimavská Sobota. Profil školy uvádza rovnaké meno, oba tituly, funkciu a mesto. Regionálny článok zo 6. septembra 2022 uvádza riaditeľa tej istej školy vo veku 33 rokov; vek je zlučiteľný s vekom pri voľbách 2026."
+    }
+  ],
+  "limitations": [
+    "Údaj o Hrinkovi sa vzťahuje na obsah školskej správy za školský rok 2025/2026; netvrdí sa aktuálna funkcia ani jej nepretržité trvanie.",
+    "Molnárov profil školy je dostupný ako staršia kópia a jeho obsah nemá dátum. Parameter URL s hodnotou 2025 ani dátum kontroly sa nepovažujú za dátum výkonu funkcie; súčasné zamestnanie sa netvrdí.",
+    "Výročná správa školy bola prečítaná ako extrahovaný text; nástroj web pri pokuse o screenshot oznámil chybu, a preto vizuálna kontrola snímky nebola vykonaná.",
+    "Veky z novinových textov podporujú totožnosť, ale prvotné školské zdroje vek neuvádzajú."
+  ],
+  "independentReview": {
+    "status": "pending",
+    "note": "Čaká na nezávislé overenie zdrojov a totožnosti."
+  },
+  "profiles": [
+    "/rimavska-sobota/2026/kandidat/marian-hrinko/",
+    "/rimavska-sobota/2026/kandidat/pavel-molnar/"
+  ]
+}
