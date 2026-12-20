@@ -2685,6 +2685,125 @@
         "michalovce-2026-city-assembly-report"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-michalovce-mayor-0-4-registered-occupation-2018",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-mayor-0-4",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v kandidátnej listine"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do mestského zastupiteľstva v Michalovciach z roku 2018 je jeho povolanie uvedené ako súkromný pedagóg."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "michalovce-2018-council-registration-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-michalovce-city-council-3-4-registered-occupation-2018",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-city-council-3-4",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v kandidátnej listine"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do mestského zastupiteľstva v Michalovciach z roku 2018 je jeho povolanie uvedené ako súkromný pedagóg."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "michalovce-2018-council-registration-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-michalovce-city-council-3-7-registered-occupation-2018",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-city-council-3-7",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v kandidátnej listine"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do mestského zastupiteľstva v Michalovciach z roku 2018 je jeho povolanie uvedené ako asistent poslanca NR SR."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "michalovce-2018-council-registration-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-michalovce-mayor-0-6-registered-occupation-2018",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-mayor-0-6",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v kandidátnej listine"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do mestského zastupiteľstva v Michalovciach z roku 2018 je jeho povolanie uvedené ako manažér."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "michalovce-2018-council-registration-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-michalovce-city-council-5-18-registered-occupation-2018",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-city-council-5-18",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v kandidátnej listine"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do mestského zastupiteľstva v Michalovciach z roku 2018 je jeho povolanie uvedené ako manažér."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "michalovce-2018-council-registration-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-michalovce-city-council-4-2-registered-occupation-2018",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-city-council-4-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v kandidátnej listine"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do mestského zastupiteľstva v Michalovciach z roku 2018 je jeho povolanie uvedené ako grafik."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "michalovce-2018-council-registration-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-michalovce-city-council-1-14-registered-occupation-2018",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-city-council-1-14",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v kandidátnej listine"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do mestského zastupiteľstva v Michalovciach z roku 2018 je jeho povolanie uvedené ako referent mestského úradu."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "michalovce-2018-council-registration-occupations"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2917,6 +3036,76 @@
       "status": "found",
       "sourceIds": [
         "michalovce-2026-city-assembly-report"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-michalovce-mayor-0-4-employment_business",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-mayor-0-4",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "michalovce-2018-council-registration-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-michalovce-city-council-3-4-employment_business",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-city-council-3-4",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "michalovce-2018-council-registration-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-michalovce-city-council-3-7-employment_business",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-city-council-3-7",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "michalovce-2018-council-registration-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-michalovce-mayor-0-6-employment_business",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-mayor-0-6",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "michalovce-2018-council-registration-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-michalovce-city-council-5-18-employment_business",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-city-council-5-18",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "michalovce-2018-council-registration-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-michalovce-city-council-4-2-employment_business",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-city-council-4-2",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "michalovce-2018-council-registration-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-michalovce-city-council-1-14-employment_business",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-city-council-1-14",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "michalovce-2018-council-registration-occupations"
       ],
       "checkedAt": "2026-12-20"
     }

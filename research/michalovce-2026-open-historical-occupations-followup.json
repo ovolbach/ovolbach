@@ -1,0 +1,165 @@
+{
+  "citySlug": "michalovce",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Samostatná kontrola výhradne pôvodne otvorených sekcií, spoločnej mestskej registrácie 2018, totožnosti a všetkých alternatívnych ID a starších výskumných žurnálov. Predtým overené volebné výsledky sa nespracúvali.",
+  "baselineCoverage": {
+    "kosicky-kraj/draft-national-kosicky-kraj-michalovce-mayor-0-4/employment_business": "pending",
+    "kosicky-kraj/draft-national-kosicky-kraj-michalovce-city-council-3-4/employment_business": "pending",
+    "kosicky-kraj/draft-ksk-region-council-7-14/employment_business": "pending",
+    "kosicky-kraj/draft-national-kosicky-kraj-michalovce-city-council-3-7/employment_business": "pending",
+    "kosicky-kraj/draft-ksk-region-council-7-25/employment_business": "pending",
+    "kosicky-kraj/draft-national-kosicky-kraj-michalovce-mayor-0-6/employment_business": "pending",
+    "kosicky-kraj/draft-national-kosicky-kraj-michalovce-city-council-5-18/employment_business": "pending",
+    "kosicky-kraj/draft-ksk-region-council-7-41/employment_business": "pending",
+    "kosicky-kraj/draft-national-kosicky-kraj-michalovce-city-council-4-2/employment_business": "pending",
+    "kosicky-kraj/draft-ksk-region-council-7-7/employment_business": "pending",
+    "kosicky-kraj/draft-national-kosicky-kraj-michalovce-city-council-1-14/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-kosicky-kraj-michalovce-mayor-0-4-registered-occupation-2018",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-mayor-0-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "michalovce-2018-council-registration-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-michalovce-city-council-3-4-registered-occupation-2018",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-city-council-3-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "michalovce-2018-council-registration-occupations"
+      ]
+    },
+    {
+      "id": "draft-ksk-region-council-7-14-registered-occupation-2018",
+      "candidateId": "draft-ksk-region-council-7-14",
+      "category": "employment_business",
+      "sourceIds": [
+        "michalovce-2018-council-registration-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-michalovce-city-council-3-7-registered-occupation-2018",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-city-council-3-7",
+      "category": "employment_business",
+      "sourceIds": [
+        "michalovce-2018-council-registration-occupations"
+      ]
+    },
+    {
+      "id": "draft-ksk-region-council-7-25-registered-occupation-2018",
+      "candidateId": "draft-ksk-region-council-7-25",
+      "category": "employment_business",
+      "sourceIds": [
+        "michalovce-2018-council-registration-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-michalovce-mayor-0-6-registered-occupation-2018",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-mayor-0-6",
+      "category": "employment_business",
+      "sourceIds": [
+        "michalovce-2018-council-registration-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-michalovce-city-council-5-18-registered-occupation-2018",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-city-council-5-18",
+      "category": "employment_business",
+      "sourceIds": [
+        "michalovce-2018-council-registration-occupations"
+      ]
+    },
+    {
+      "id": "draft-ksk-region-council-7-41-registered-occupation-2018",
+      "candidateId": "draft-ksk-region-council-7-41",
+      "category": "employment_business",
+      "sourceIds": [
+        "michalovce-2018-council-registration-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-michalovce-city-council-4-2-registered-occupation-2018",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-city-council-4-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "michalovce-2018-council-registration-occupations"
+      ]
+    },
+    {
+      "id": "draft-ksk-region-council-7-7-registered-occupation-2018",
+      "candidateId": "draft-ksk-region-council-7-7",
+      "category": "employment_business",
+      "sourceIds": [
+        "michalovce-2018-council-registration-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-michalovce-city-council-1-14-registered-occupation-2018",
+      "candidateId": "draft-national-kosicky-kraj-michalovce-city-council-1-14",
+      "category": "employment_business",
+      "sourceIds": [
+        "michalovce-2018-council-registration-occupations"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "michalovce-2018-council-registration-occupations",
+      "evidence": "Mestský zoznam z 25. septembra 2018 uvádza Mgr. Miroslava Dufinca, 45 rokov, ako súkromného pedagóga a Mgr. Milana Kaplana, 31 rokov, ako asistenta poslanca NR SR (str. 3); Mgr. Michala Paľovčíka, 33 rokov, ako referenta mestského úradu a JUDr. Ing. Erika Sibala, 34 rokov, ako manažéra (str. 5); Ing. Mareka Boku, 41 rokov, ako grafika (str. 6)."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.michalovce.sk/userfiles/file/Vo%C4%BEby/2026/ZOZNAM%20ZAREGISTROVAN%C3%9DCH%20KANDID%C3%81TOV%202026%20%282%29.pdf",
+      "evidence": "Mestská registrácia 2026 a príslušné profily 2026 majú zhodné mená a vekový posun o osem rokov; tituly sa zhodujú okrem Kaplana, ktorý má v roku 2026 dva tituly Mgr. a v roku 2018 jeden."
+    },
+    {
+      "url": "https://www.michalovce.sk/userfiles/file/Vo%C4%BEby/2026/ZOZNAM%20ZAREGISTROVAN%C3%9DCH%20KANDID%C3%81TOV.pdf",
+      "evidence": "Mestská registrácia kandidátov na primátora 2026 uvádza Dufinca a Sibala s rovnakým menom, titulom a vekom ako mestské poslanecké profily."
+    },
+    {
+      "url": "https://www.milankaplan.sk/o-mne/",
+      "evidence": "Kaplan na vlastnej stránke spája asistenta poslanca NR SR v rokoch 2016–2020 so zástupcom gymnázia od roku 2023 a s Michalovcami."
+    },
+    {
+      "url": "https://www.michalovce.sk/userfiles/file/Vo%C4%BEby/2022/Zoznam%20zareg%281%29.%20kandi.%20-%20poslanci%20jednotlivo.pdf#page=3",
+      "evidence": "Mestský zoznam 2022 uvádza Mgr. Michala Paľovčíka, 37 rokov, referenta, čo spája údaj z roku 2018 s profilom 2026."
+    },
+    {
+      "url": "https://www.zmos.sk/potrebujeme-poslancov-ktorych-vyberu-obcania-oznam/mid/575040/.html",
+      "evidence": "Združenie miest a obcí uvádza Mareka Boku ako vydavateľa Michalovských novín; ide o povolanie uvedené v mestskom profile 2026."
+    },
+    {
+      "url": "https://www.hnonline.sk/volby2026/volby-do-vuc-2026/96307649-vuc-volby-2026-kosicky-kraj-zoznam-kandidatov-zupan-a-poslanci",
+      "evidence": "Krajský prepis kandidátov 2026 a profily spájajú príslušné krajské a mestské karty menom, titulom, vekom, okresom a povolaním; pri Dufincovi a Kaplanovi aj uvedenou nomináciou."
+    }
+  ],
+  "limitations": [
+    "Povolania sú pripísané mestskej registrácii 2018, aktuálne trvanie sa netvrdí.",
+    "Boka a Paľovčík kandidovali v iných mestských obvodoch než v roku 2026; Kaplan má v roku 2026 druhý titul Mgr. Dufincova a Sibalova nominácia sa medzi úrovňami líši.",
+    "Registrácia 2018 už bola použitá pri výskume iných kandidátov a volebných výsledkov; tieto skôr overené údaje sa neopakujú.",
+    "Mestské PDF bolo čítané v indexovanom texte; nástroj nepovolil zobrazenie snímok."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/michalovce/2026/kandidat/miroslav-dufinec-3/",
+    "/michalovce/2026/kandidat/miroslav-dufinec-2/",
+    "/michalovce/2026/kandidat/miroslav-dufinec-1/",
+    "/michalovce/2026/kandidat/milan-kaplan-2/",
+    "/michalovce/2026/kandidat/milan-kaplan-1/",
+    "/michalovce/2026/kandidat/erik-sibal-3/",
+    "/michalovce/2026/kandidat/erik-sibal-2/",
+    "/michalovce/2026/kandidat/erik-sibal-1/",
+    "/michalovce/2026/kandidat/marek-boka-2/",
+    "/michalovce/2026/kandidat/marek-boka-1/",
+    "/michalovce/2026/kandidat/michal-palovcik/"
+  ]
+}
