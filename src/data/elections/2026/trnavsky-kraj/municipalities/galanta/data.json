@@ -2118,6 +2118,74 @@
         "galanta-council-candidates-2018-occupations"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-city-council-2-13-bysprav-register-2025",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-2-13",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Konateľ spoločnosti"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 29. apríla 2025 je Zoltán Kővágó uvedený ako konateľ spoločnosti BYSPRAV, spol. s r.o."
+      },
+      "period": "2025-04-29",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "galanta-bysprav-register-2025"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-city-council-1-6-bysprav-register-2025",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-1-6",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Člen dozornej rady spoločnosti"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 29. apríla 2025 je Mikuláš Horváth uvedený ako člen dozornej rady spoločnosti BYSPRAV, spol. s r.o."
+      },
+      "period": "2025-04-29",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "galanta-bysprav-register-2025"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-city-council-1-9-bysprav-register-2025",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-1-9",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Člen dozornej rady spoločnosti"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 29. apríla 2025 je Peter Wolf uvedený ako člen dozornej rady spoločnosti BYSPRAV, spol. s r.o."
+      },
+      "period": "2025-04-29",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "galanta-bysprav-register-2025"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-city-council-2-1-bysprav-register-2025",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-2-1",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Člen dozornej rady spoločnosti"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 29. apríla 2025 je Zsolt Barczi uvedený ako člen dozornej rady spoločnosti BYSPRAV, spol. s r.o."
+      },
+      "period": "2025-04-29",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "galanta-bysprav-register-2025"
+      ]
     }
   ],
   "researchCoverage": [
@@ -2649,6 +2717,46 @@
       "sourceIds": [
         "galanta-council-candidates-2018-occupations"
       ]
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-galanta-city-council-2-13-employment_business",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-2-13",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "galanta-bysprav-register-2025"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-galanta-city-council-1-6-employment_business",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-1-6",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "galanta-bysprav-register-2025"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-galanta-city-council-1-9-employment_business",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-1-9",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "galanta-bysprav-register-2025"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-galanta-city-council-2-1-employment_business",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-2-1",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "galanta-bysprav-register-2025"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

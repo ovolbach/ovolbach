@@ -1,0 +1,96 @@
+{
+  "citySlug": "galanta",
+  "regionSlug": "trnavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové historické skutočnosti. Porovnané pôvodné baseline coverage a /tmp/ovolbach-current-coverage.json aj aktuálna báza fifth-after-future-cycle; ak pre danú sekciu v aktuálnom prehľade nie je záznam, zostáva otvorená. Predchádzajúce zistenia sa neopakovali; osobné mená, spoločnosť a dokument vyhľadané v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu.",
+  "baselineCoverage": {
+    "trnavsky-kraj/draft-national-trnavsky-kraj-galanta-city-council-2-13/employment_business": "pending",
+    "trnavsky-kraj/draft-national-trnavsky-kraj-galanta-city-council-1-6/employment_business": "pending",
+    "trnavsky-kraj/draft-national-trnavsky-kraj-galanta-city-council-1-9/employment_business": "pending",
+    "trnavsky-kraj/draft-national-trnavsky-kraj-galanta-city-council-2-1/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-city-council-2-13-bysprav-register-2025",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-2-13",
+      "category": "employment_business",
+      "sourceIds": [
+        "galanta-bysprav-register-2025"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-city-council-1-6-bysprav-register-2025",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-1-6",
+      "category": "employment_business",
+      "sourceIds": [
+        "galanta-bysprav-register-2025"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-city-council-1-9-bysprav-register-2025",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-1-9",
+      "category": "employment_business",
+      "sourceIds": [
+        "galanta-bysprav-register-2025"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-city-council-2-1-bysprav-register-2025",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-2-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "galanta-bysprav-register-2025"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "galanta-bysprav-register-2025",
+      "evidence": "Úradný Obchodný vestník 81/2025, deň vydania 29.04.2025: konateľ spoločnosti BYSPRAV, spol. s r.o. Ing. Zoltán Kővágó; dozorná rada Ing. Mikuláš Horváth, JUDr. Peter Wolf, Mgr. Zsolt Barczi. Výpis uvádza dátumy narodenia umožňujúce porovnať veky ku dňu volieb 2026, obec a tituly."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "galanta-council-roster-2026",
+        "finance-national-councillors-2026",
+        "galanta-bysprav-register-2025"
+      ],
+      "evidence": "Úradná kandidátna listina a obchodný register zodpovedajú menom, mestom, titulom a vekom ku dňu volieb 2026 (Kővágó 58, Horváth 62, Wolf 44, Barczi 57). Peter Wolf z Galanty je JUDr., 44 rokov, na rozdiel od kandidáta Peter Wolf zo Skalice (Ing., 64 rokov); identity sa nezlučujú. Presné dátumy narodenia ani adresy z registra sa nezverejňujú.",
+      "matches": [
+        {
+          "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-2-13",
+          "name": "Zoltán Kővágó",
+          "ageAtElection2026": 58
+        },
+        {
+          "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-1-6",
+          "name": "Mikuláš Horváth",
+          "ageAtElection2026": 62
+        },
+        {
+          "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-1-9",
+          "name": "Peter Wolf",
+          "ageAtElection2026": 44
+        },
+        {
+          "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-2-1",
+          "name": "Zsolt Barczi",
+          "ageAtElection2026": 57
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Zápis registra dokladá stav uvedený k dátumu vydania 29.04.2025, nepreukazuje aktuálne funkcie ani trvanie po tomto dátume.",
+    "Obchodný vestník bol prečítaný vo webovom textovom zobrazení; snímky strán pri kontrole neboli dostupné.",
+    "Peter Wolf zo Skalice s iným titulom a vekom sa nestotožňuje s Petrom Wolfom z Galanty."
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}
