@@ -1,0 +1,101 @@
+{
+  "citySlug": "kosice-saca",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Samostatné overenie výhradne pôvodne otvorených sekcií, dvoch spoločných miestnych dokumentov, identity a starších žurnálov vrátane mestských a krajských alternatívnych ID. Predtým overené volebné výsledky sa nespracúvali.",
+  "baselineCoverage": {
+    "kosicky-kraj/draft-ksk-saca-mayor-0-1/public_office": "pending",
+    "kosicky-kraj/draft-ksk-saca-city-council-1-2/public_office": "pending",
+    "kosicky-kraj/draft-ksk-saca-city-council-1-12/public_office": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-ksk-saca-mayor-0-1-development-commission-2025",
+      "candidateId": "draft-ksk-saca-mayor-0-1",
+      "category": "public_office",
+      "sourceIds": [
+        "saca-local-news-development-commission-2025"
+      ]
+    },
+    {
+      "id": "draft-ksk-saca-mayor-0-1-controller-selection-commission-2026",
+      "candidateId": "draft-ksk-saca-mayor-0-1",
+      "category": "public_office",
+      "sourceIds": [
+        "saca-local-council-controller-election-commission-2026"
+      ]
+    },
+    {
+      "id": "draft-ksk-saca-city-council-1-2-development-commission-2025",
+      "candidateId": "draft-ksk-saca-city-council-1-2",
+      "category": "public_office",
+      "sourceIds": [
+        "saca-local-news-development-commission-2025"
+      ]
+    },
+    {
+      "id": "draft-ksk-saca-city-council-1-2-controller-selection-commission-2026",
+      "candidateId": "draft-ksk-saca-city-council-1-2",
+      "category": "public_office",
+      "sourceIds": [
+        "saca-local-council-controller-election-commission-2026"
+      ]
+    },
+    {
+      "id": "draft-ksk-saca-city-council-1-12-development-commission-2025",
+      "candidateId": "draft-ksk-saca-city-council-1-12",
+      "category": "public_office",
+      "sourceIds": [
+        "saca-local-news-development-commission-2025"
+      ]
+    },
+    {
+      "id": "draft-ksk-saca-city-council-1-12-controller-selection-commission-2026",
+      "candidateId": "draft-ksk-saca-city-council-1-12",
+      "category": "public_office",
+      "sourceIds": [
+        "saca-local-council-controller-election-commission-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "saca-local-news-development-commission-2025",
+      "evidence": "Informačný občasník mestskej časti č. 1/2025, strana 3: Ľubomíra Borošová ako predsedníčka a Eva Čečková a Ľudmila Liptáková ako členky komisie rozvoja a výstavby."
+    },
+    {
+      "id": "saca-local-council-controller-election-commission-2026",
+      "evidence": "Zápisnica z 29. 4. 2026: miestne zastupiteľstvo schválilo volebnú komisiu pre voľbu miestneho kontrolóra v zložení Ľudmila Liptáková predsedníčka, Eva Čečková a Ľubomíra Borošová členky."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.saca.sk/download_file_f.php?id=1743502#page=1",
+      "evidence": "Miestny zoznam 2022 uvádza Borošovú 51 rokov, Ing., riaditeľku; Čečkovú 37 rokov, MUDr., lekárku; Liptákovú 38 rokov, Ing., daňovú špecialistku. Karty 2026 uvádzajú zhodné mená, tituly a veky 55, 41 a 42; dve profesie sa zhodujú, Liptáková je referentkou controllingu a plánovania. Výsledky a počty hlasov sa znovu nespracúvali."
+    },
+    {
+      "url": "https://www.saca.sk/komisia-rozvoja-a-vystavby.html",
+      "evidence": "Oficiálna stránka mestskej časti uvádza rovnaké mená, tituly a úlohy v komisii rozvoja a výstavby."
+    },
+    {
+      "url": "https://www.saca.sk/poslanci-miestneho-zastupitelstva.html",
+      "evidence": "Miestny zoznam poslancov spája všetky tri mená a tituly s mestskou časťou Šaca."
+    }
+  ],
+  "limitations": [
+    "Údaj z občasníka zachytáva zloženie komisie v roku 2025; nepotvrdzuje členstvo po tomto období.",
+    "Uznesenie z roku 2026 potvrdzuje schválenie volebnej komisie pre voľbu miestneho kontrolóra; netvrdí sa dátum skončenia jej činnosti.",
+    "Dokumenty PDF boli čítané v indexovanom texte; nástroj nepovolil zobrazenie snímok.",
+    "Ľubomíra Borošová má aj mestské ID draft-ksk-city-council-9-1 a krajské ID draft-ksk-region-council-2-5: mená, vek 55, titul, profesia a nominácia sa zhodujú. Tieto ďalšie profily neboli v tejto dávke upravované."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/kosice-saca/2026/kandidat/lubomira-borosova/",
+    "/kosice-saca/2026/kandidat/eva-ceckova/",
+    "/kosice-saca/2026/kandidat/ludmila-liptakova/"
+  ]
+}
