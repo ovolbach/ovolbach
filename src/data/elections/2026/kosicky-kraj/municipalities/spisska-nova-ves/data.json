@@ -1947,6 +1947,43 @@
         "spisska-inaugural-session-city-2026"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-ksk-spisska-nova-ves-judita-ilasova-school-languages-2021-22",
+      "candidateId": "draft-ksk-spisska-nova-ves-judita-ilasova",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Práca v školstve"
+      },
+      "text": {
+        "sk": "V správe Základnej školy Komenského 2 v Spišskej Novej Vsi za školský rok 2021/2022 je uvedená ako vedúca predmetovej komisie cudzích jazykov."
+      },
+      "period": "2021/2022",
+      "sourceIds": [
+        "spisska-ilasova-school-report-2021-22",
+        "spisska-ilasova-school-team"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-ksk-spisska-nova-ves-judita-ilasova-language-club-council-2025-26",
+      "candidateId": "draft-ksk-spisska-nova-ves-judita-ilasova",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Odborné pôsobenie v školstve"
+      },
+      "text": {
+        "sk": "V zozname klubových rád na školský rok 2025/2026 je uvedená ako vedúca rady pre cudzie jazyky pri ZŠ Komenského 2 v Spišskej Novej Vsi."
+      },
+      "period": "2025/2026",
+      "sourceIds": [
+        "spisska-ilasova-school-council-2025-26",
+        "spisska-ilasova-school-report-2021-22",
+        "spisska-ilasova-school-team"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2220,6 +2257,18 @@
         "spisska-inaugural-session-city-2026"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-ksk-spisska-nova-ves-judita-ilasova-employment_business",
+      "candidateId": "draft-ksk-spisska-nova-ves-judita-ilasova",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "spisska-ilasova-school-report-2021-22",
+        "spisska-ilasova-school-council-2025-26",
+        "spisska-ilasova-school-team"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

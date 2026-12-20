@@ -1,0 +1,69 @@
+{
+  "citySlug": "spisska-nova-ves",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Primárna správa školy a zoznam klubových rád zverejnený obcou Smižany. Totožnosť podporujú rovnaké meno, titul, mesto a profesijná oblasť: predtým schválená kandidatúra z roku 2026 uvádza učiteľku anglického jazyka a kariérnu poradkyňu; tím školy uvádza Juditu Iľašovú pri jazykoch a výchovnom poradenstve. Indexovaný text zoznamu klubových rád uvádza priezvisko Ilašová; priamy text PDF uvádza Iľašová. Diakritika nebola vizuálne overená; totožnosť podporuje rovnaká škola, titul a funkcia jazykovej rady.",
+  "baselineCoverage": {
+    "key": "kosicky-kraj/draft-ksk-spisska-nova-ves-judita-ilasova/employment_business",
+    "status": "pending",
+    "source": "/tmp/ovolbach-baseline-coverage.json"
+  },
+  "claims": [
+    {
+      "id": "draft-ksk-spisska-nova-ves-judita-ilasova-school-languages-2021-22",
+      "candidateId": "draft-ksk-spisska-nova-ves-judita-ilasova",
+      "category": "employment_business",
+      "sourceIds": [
+        "spisska-ilasova-school-report-2021-22",
+        "spisska-ilasova-school-team"
+      ]
+    },
+    {
+      "id": "draft-ksk-spisska-nova-ves-judita-ilasova-language-club-council-2025-26",
+      "candidateId": "draft-ksk-spisska-nova-ves-judita-ilasova",
+      "category": "employment_business",
+      "sourceIds": [
+        "spisska-ilasova-school-council-2025-26",
+        "spisska-ilasova-school-report-2021-22",
+        "spisska-ilasova-school-team"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "spisska-ilasova-school-report-2021-22",
+      "evidence": "Strana 4: vedúca predmetovej komisie cudzích jazykov, školský rok 2021/2022."
+    },
+    {
+      "id": "spisska-ilasova-school-council-2025-26",
+      "evidence": "Strana 1: vedúca klubovej rady cudzieho jazyka 2025/2026, ZŠ Komenského 2."
+    },
+    {
+      "id": "spisska-ilasova-school-team",
+      "evidence": "Školský tím uvádza Juditu Iľašovú v jazykovej komisii a ako výchovnú poradkyňu."
+    }
+  ],
+  "limitations": [
+    "Časové údaje nepreukazujú nepretržité zastávanie funkcií. Indexovaný text zoznamu 2025/2026 uvádza Ilašová, priamy text PDF Iľašová; diakritika nebola vizuálne potvrdená.",
+    "Priamo otvorená verzia webu addyakram.sk sa líši od novejšej indexovanej verzie; návrhy Adnana Akrama preto nie sú súčasťou tohto doplnenia."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/spisska-nova-ves/2026/kandidat/judita-ilasova/"
+  ],
+  "independentReview": {
+    "checkedAt": "2026-12-20",
+    "reviewer": "review_city_west",
+    "finding": "Nezávisle overené oba školské údaje a totožnosť podľa mena, titulu, profesie, školy a lokality. Pri zozname 2025/2026 textové extrakcie zobrazili rozdielnu diakritiku; vizuálna kontrola nebola dostupná.",
+    "sources": [
+      "https://www.superzs.sk/wp-content/uploads/2023/08/HodnotiacaSprava2021_2022.pdf#page=4",
+      "https://www.smizany.sk/download_file_f.php?id=2096755#page=1",
+      "https://www.superzs.sk/tim/",
+      "https://www.porvaznik.sk/kandidat/judita-ilasova/"
+    ]
+  }
+}
