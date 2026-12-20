@@ -9,7 +9,6 @@
   "method": "Samostatná kontrola výhradne pôvodne otvorených sekcií, spoločnej mestskej registrácie 2022, totožnosti a alternatívnych ID a starších výskumných žurnálov. Predtým overené volebné výsledky sa nespracúvali.",
   "baselineCoverage": {
     "presovsky-kraj/draft-national-presovsky-kraj-stara-lubovna-city-council-1-3/employment_business": "pending",
-    "presovsky-kraj/draft-national-presovsky-kraj-region-council-10-5/employment_business": "pending",
     "presovsky-kraj/draft-national-presovsky-kraj-stara-lubovna-city-council-2-11/employment_business": "pending",
     "presovsky-kraj/draft-national-presovsky-kraj-stara-lubovna-city-council-2-14/employment_business": "pending",
     "presovsky-kraj/draft-national-presovsky-kraj-stara-lubovna-city-council-2-18/employment_business": "pending"
@@ -18,14 +17,6 @@
     {
       "id": "draft-national-presovsky-kraj-stara-lubovna-city-council-1-3-registered-occupation-2022",
       "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-1-3",
-      "category": "employment_business",
-      "sourceIds": [
-        "stara-lubovna-council-registration-2022"
-      ]
-    },
-    {
-      "id": "draft-national-presovsky-kraj-region-council-10-5-registered-occupation-2022",
-      "candidateId": "draft-national-presovsky-kraj-region-council-10-5",
       "category": "employment_business",
       "sourceIds": [
         "stara-lubovna-council-registration-2022"
@@ -87,11 +78,11 @@
     "2022 profesia Gladiša bola už zaznamenaná v predchádzajúcom žurnáli komisií ako podklad totožnosti a preto sa opätovne nespracúva."
   ],
   "withheld": [
-    "Pavol Fuchs sa nezaraďuje bez ďalšej opory totožnosti."
+    "Pavol Fuchs sa nezaraďuje bez ďalšej opory totožnosti.",
+    "Krajská karta Michala Filička je odložená pre konflikt s kontrolou zachovania krajských údajov; mestská karta zostáva v tejto dávke."
   ],
   "profiles": [
     "/stara-lubovna/2026/kandidat/michal-filicko-2/",
-    "/stara-lubovna/2026/kandidat/michal-filicko-1/",
     "/stara-lubovna/2026/kandidat/adriana-landorova/",
     "/stara-lubovna/2026/kandidat/patrik-nemergut/",
     "/stara-lubovna/2026/kandidat/klaudia-satkeova/"
@@ -99,6 +90,6 @@
   "independentReview": {
     "status": "passed",
     "checkedAt": "2026-12-20",
-    "note": "Nezávisle overené povolania podľa oficiálnych kandidátnych listín 2022 a totožnosť podľa listiny 2026, veku, titulu a mesta."
+    "note": "Nezávisle overené povolania podľa oficiálnych kandidátnych listín 2022 a totožnosť podľa listiny 2026, veku, titulu a mesta. Krajská karta odložená pre konflikt zachovania údajov."
   }
 }
