@@ -1984,6 +1984,57 @@
         "spisska-ilasova-school-team"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-spisska-nova-ves-city-council-2-7-employment-interview-2018",
+      "candidateId": "draft-national-kosicky-kraj-spisska-nova-ves-city-council-2-7",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Dejepis a občianska náuka"
+      },
+      "text": {
+        "sk": "V rozhovore z roku 2018 uviedol, že na základnej škole vyučuje dejepis a občiansku náuku."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "spisska-vianocne-rozhovory-2018"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-ksk-region-council-10-22-employment-interview-2018",
+      "candidateId": "draft-ksk-region-council-10-22",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Technická akadémia"
+      },
+      "text": {
+        "sk": "V rozhovore z roku 2018 uviedol, že je riaditeľom Technickej akadémie v Spišskej Novej Vsi."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "spisska-vianocne-rozhovory-2018"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-ksk-region-council-10-18-employment-interview-2018",
+      "candidateId": "draft-ksk-region-council-10-18",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Lekárska prax"
+      },
+      "text": {
+        "sk": "V rozhovore z roku 2018 uviedla, že pracuje ako lekárka pre deti a dorast a má súkromné ambulancie v Smižanoch a Hrabušiciach."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "spisska-vianocne-rozhovory-2018"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2267,6 +2318,36 @@
         "spisska-ilasova-school-report-2021-22",
         "spisska-ilasova-school-council-2025-26",
         "spisska-ilasova-school-team"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-spisska-nova-ves-city-council-2-7-employment_business",
+      "candidateId": "draft-national-kosicky-kraj-spisska-nova-ves-city-council-2-7",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "spisska-vianocne-rozhovory-2018"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-ksk-region-council-10-22-employment_business",
+      "candidateId": "draft-ksk-region-council-10-22",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "spisska-vianocne-rozhovory-2018"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-ksk-region-council-10-18-employment_business",
+      "candidateId": "draft-ksk-region-council-10-18",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "spisska-vianocne-rozhovory-2018"
       ],
       "checkedAt": "2026-12-20"
     }

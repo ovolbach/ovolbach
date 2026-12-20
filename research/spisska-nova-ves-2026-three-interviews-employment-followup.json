@@ -1,0 +1,68 @@
+{
+  "citySlug": "spisska-nova-ves",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Kontrola výhradne pôvodne otvorených sekcií, vlastných výpovedí v mestskom periodiku a identity v už overených profiloch kandidátov. Predchádzajúce výsledky volieb sa neopakovali.",
+  "baselineCoverage": {
+    "kosicky-kraj/draft-national-kosicky-kraj-spisska-nova-ves-city-council-2-7/employment_business": "pending",
+    "kosicky-kraj/draft-ksk-region-council-10-22/employment_business": "pending",
+    "kosicky-kraj/draft-ksk-region-council-10-18/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-kosicky-kraj-spisska-nova-ves-city-council-2-7-employment-interview-2018",
+      "candidateId": "draft-national-kosicky-kraj-spisska-nova-ves-city-council-2-7",
+      "category": "employment_business",
+      "sourceIds": [
+        "spisska-vianocne-rozhovory-2018"
+      ]
+    },
+    {
+      "id": "draft-ksk-region-council-10-22-employment-interview-2018",
+      "candidateId": "draft-ksk-region-council-10-22",
+      "category": "employment_business",
+      "sourceIds": [
+        "spisska-vianocne-rozhovory-2018"
+      ]
+    },
+    {
+      "id": "draft-ksk-region-council-10-18-employment-interview-2018",
+      "candidateId": "draft-ksk-region-council-10-18",
+      "category": "employment_business",
+      "sourceIds": [
+        "spisska-vianocne-rozhovory-2018"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "spisska-vianocne-rozhovory-2018",
+      "evidence": "Mesačník mesta 1čko 12/2018, s. 10: Andrej Cpin v prvej osobe uvádza vek 33 rokov a výučbu dejepisu a občianskej náuky na základnej škole; Ladislav Ruttkay uvádza funkciu riaditeľa Technickej akadémie v Spišskej Novej Vsi. Strana 11: Alena Pekarčíková v prvej osobe uvádza vek 46 rokov, prax lekárky pre deti a dorast a súkromné ambulancie v Smižanoch a Hrabušiciach."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.spisskanovaves.eu/storage/app/media/Icko/2018/Icko_12_2018_vF_embraco.pdf#page=10",
+      "evidence": "Cpin: v roku 2018 33 rokov, učiteľ, v predtým overenej kandidátke 2026 41 rokov, učiteľ; mená, mesto a profesia zodpovedajú. Ruttkay: meno, Spišská Nová Ves a riaditeľ školy v roku 2018 zodpovedajú kandidátovi RNDr., učiteľovi v roku 2026; titul RNDr. je pri rovnakom mene v zozname v tom istom čísle s. 3."
+    },
+    {
+      "url": "https://www.spisskanovaves.eu/storage/app/media/Icko/2018/Icko_12_2018_vF_embraco.pdf#page=11",
+      "evidence": "Pekarčíková: rok 2018 vek 46 rokov a lekárka, v predtým overenej kandidátke 2026 vek 54 rokov, lekárka MUDr.; v zozname toho istého čísla s. 3 je meno s titulom MUDr."
+    }
+  ],
+  "limitations": [
+    "Čítali sme textovú vrstvu PDF; zobrazenie snímok strán 10 a 11 sa v nástroji nepodarilo.",
+    "Povolania a pracoviská sú atribútované výpovediam z roku 2018; netvrdíme nepretržité alebo súčasné pôsobenie.",
+    "Pri Cpinovi interview neuvádza názov školy, preto ho nedopĺňame."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/spisska-nova-ves/2026/kandidat/andrej-cpin/",
+    "/kosicky-kraj/2026/kandidat/ladislav-ruttkay/",
+    "/kosicky-kraj/2026/kandidat/alena-pekarcikova/"
+  ]
+}
