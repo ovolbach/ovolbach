@@ -69,5 +69,13 @@
       }
     ],
     "limits": "Nemožno zistiť, či ide o dva alternatívne projekty, zmenu návrhu alebo rozličný opis toho istého projektu. Zdroje sa nezlučujú; verejný záznam výslovne pripisuje konkrétny návrh PR článku."
+  },
+  "finalDirectSourceCheck": {
+    "checkedAt": "2026-12-20",
+    "method": "Obidve stránky boli následne priamo načítané cez Apify web-fetch, HTTP 200. Univerzita uvádza kandidátku medzi profesormi. Platený PR článok výslovne opisuje rekonštrukciu bývalého gymnázia a vyhodnotenie parkovacieho systému. Rozdiel vo formulácii voči samostatnej stránke kandidátky ostáva zaznamenaný v independentReview.",
+    "sources": [
+      "https://fame.utb.cz/o-fakulte/zakladni-informace/struktura/ustavy/ustav-prumysloveho-inzenyrstvi-a-informacnich-systemu/kontakty/",
+      "https://www.zilinskyvecernik.sk/clanok/felicita-chromjakova-kysucke-nove-mesto-moze-fungovat-lepsie/18326/"
+    ]
   }
 }
