@@ -8498,7 +8498,25 @@
     }
   ],
   "elections": [],
-  "claims": [],
+  "claims": [
+    {
+      "id": "draft-national-trnavsky-kraj-region-council-6-16-skalica-smm-register-2023",
+      "candidateId": "draft-national-trnavsky-kraj-region-council-6-16",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Konateľ mestskej spoločnosti"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 8. februára 2023 je Milan Roman uvedený ako konateľ spoločnosti SPRÁVA MESTSKÉHO MAJETKU, s.r.o. v Skalici."
+      },
+      "period": "2023-02-08",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "skalica-smm-commercial-register-2023"
+      ]
+    }
+  ],
   "researchCoverage": [
     {
       "id": "coverage-draft-national-trnavsky-kraj-dunajska-streda-city-council-1-2-basic",
@@ -14085,6 +14103,16 @@
         "draft-ttsk-region-2-roster-2026"
       ],
       "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-region-council-6-16-employment_business",
+      "candidateId": "draft-national-trnavsky-kraj-region-council-6-16",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "skalica-smm-commercial-register-2023"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

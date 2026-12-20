@@ -1,0 +1,161 @@
+{
+  "citySlug": "skalica",
+  "regionSlug": "trnavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové historické skutočnosti. Predchádzajúce zistenia sa neopakovali; osobné mená, spoločnosť aj dokument vyhľadané v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu.",
+  "baselineCoverage": {
+    "trnavsky-kraj/draft-national-trnavsky-kraj-skalica-city-council-1-8/employment_business": "pending",
+    "trnavsky-kraj/draft-national-trnavsky-kraj-skalica-city-council-1-13/employment_business": "pending",
+    "trnavsky-kraj/draft-national-trnavsky-kraj-skalica-city-council-2-1/employment_business": "pending",
+    "trnavsky-kraj/draft-national-trnavsky-kraj-skalica-city-council-2-3/employment_business": "pending",
+    "trnavsky-kraj/draft-national-trnavsky-kraj-skalica-city-council-2-29/employment_business": "pending",
+    "trnavsky-kraj/draft-national-trnavsky-kraj-skalica-city-council-2-31/employment_business": "pending",
+    "trnavsky-kraj/draft-national-trnavsky-kraj-skalica-city-council-1-19/employment_business": "pending",
+    "trnavsky-kraj/draft-national-trnavsky-kraj-region-council-6-16/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-trnavsky-kraj-skalica-city-council-1-8-skalica-smm-register-2023",
+      "candidateId": "draft-national-trnavsky-kraj-skalica-city-council-1-8",
+      "category": "employment_business",
+      "sourceIds": [
+        "skalica-smm-commercial-register-2023"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-skalica-city-council-1-13-skalica-smm-register-2023",
+      "candidateId": "draft-national-trnavsky-kraj-skalica-city-council-1-13",
+      "category": "employment_business",
+      "sourceIds": [
+        "skalica-smm-commercial-register-2023"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-skalica-city-council-2-1-skalica-smm-register-2023",
+      "candidateId": "draft-national-trnavsky-kraj-skalica-city-council-2-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "skalica-smm-commercial-register-2023"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-skalica-city-council-2-3-skalica-smm-register-2023",
+      "candidateId": "draft-national-trnavsky-kraj-skalica-city-council-2-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "skalica-smm-commercial-register-2023"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-skalica-city-council-2-29-skalica-smm-register-2023",
+      "candidateId": "draft-national-trnavsky-kraj-skalica-city-council-2-29",
+      "category": "employment_business",
+      "sourceIds": [
+        "skalica-smm-commercial-register-2023"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-skalica-city-council-2-31-skalica-smm-register-2023",
+      "candidateId": "draft-national-trnavsky-kraj-skalica-city-council-2-31",
+      "category": "employment_business",
+      "sourceIds": [
+        "skalica-smm-commercial-register-2023"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-skalica-city-council-1-19-skalica-smm-register-2023",
+      "candidateId": "draft-national-trnavsky-kraj-skalica-city-council-1-19",
+      "category": "employment_business",
+      "sourceIds": [
+        "skalica-smm-commercial-register-2023"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-region-council-6-16-skalica-smm-register-2023",
+      "candidateId": "draft-national-trnavsky-kraj-region-council-6-16",
+      "category": "employment_business",
+      "sourceIds": [
+        "skalica-smm-commercial-register-2023"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "skalica-smm-commercial-register-2023",
+      "evidence": "Úradný Obchodný vestník 27/2023, deň vydania 08.02.2023, zápis spoločnosti SPRÁVA MESTSKÉHO MAJETKU, s.r.o.: Roman je uvedený ako konateľ; Kojš, Miša, Balážiková, Beňa, Špaček a Vaculka sú uvedení v dozornej rade. Údaje z registra zodpovedajú veku kandidátov ku dňu volieb 2026 a uvádzajú ich obec Skalica; pri relevantných osobách zodpovedajú aj tituly."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "skalica-council-roster-1-2026",
+        "skalica-council-roster-2-2026",
+        "draft-ttsk-region-6-roster-2026",
+        "skalica-smm-commercial-register-2023"
+      ],
+      "evidence": "Úradné kandidátske listiny 2026 a zápis registra sa zhodujú menom, mestom a vekom; pri Kojšovi, Mišovi a Balážikovej aj titulom. Romanove mestské a regionálne ID patria osobe zodpovedajúcej rovnakému menu, obci, veku, titulom a povolaniu; identity zostávajú v schéme oddelené. Nezverejňujeme presné dátumy narodenia ani adresy z registra.",
+      "matches": [
+        {
+          "candidateId": "draft-national-trnavsky-kraj-skalica-city-council-1-8",
+          "name": "Martin Kojš",
+          "ageAtElection2026": 47
+        },
+        {
+          "candidateId": "draft-national-trnavsky-kraj-skalica-city-council-1-13",
+          "name": "Štefan Miša",
+          "ageAtElection2026": 55
+        },
+        {
+          "candidateId": "draft-national-trnavsky-kraj-skalica-city-council-2-1",
+          "name": "Petra Balážiková",
+          "ageAtElection2026": 47
+        },
+        {
+          "candidateId": "draft-national-trnavsky-kraj-skalica-city-council-2-3",
+          "name": "Ľuboš Beňa",
+          "ageAtElection2026": 58
+        },
+        {
+          "candidateId": "draft-national-trnavsky-kraj-skalica-city-council-2-29",
+          "name": "Roman Špaček",
+          "ageAtElection2026": 51
+        },
+        {
+          "candidateId": "draft-national-trnavsky-kraj-skalica-city-council-2-31",
+          "name": "Peter Vaculka",
+          "ageAtElection2026": 46
+        },
+        {
+          "candidateId": "draft-national-trnavsky-kraj-skalica-city-council-1-19",
+          "name": "Milan Roman",
+          "ageAtElection2026": 54
+        },
+        {
+          "candidateId": "draft-national-trnavsky-kraj-region-council-6-16",
+          "name": "Milan Roman",
+          "ageAtElection2026": 54
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Zápis registra je doklad stavu ku dňu vydania 08.02.2023, nie o aktuálnom pôsobení ani o dĺžke výkonu funkcií.",
+    "Výpis PDF je dostupný vo webovom textovom zobrazení; snímku strany sa nepodarilo zobraziť.",
+    "Roman Špaček zo Skalice sa nestotožňuje s menovcom z Púchova; register a kandidátka Skalice sa zhodujú vekom aj mestom.",
+    "Martin Štepán je v registri s titulom Bc., zatiaľ čo kandidát z roku 2026 má titul Mgr.; bez ďalšieho spojenia identity zostáva jeho sekcia otvorená."
+  ],
+  "withheld": [
+    {
+      "candidateId": "draft-national-trnavsky-kraj-skalica-city-council-1-21",
+      "category": "employment_business",
+      "reason": "Odlišný titul v registri; chýba priame spojenie osôb."
+    }
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}
