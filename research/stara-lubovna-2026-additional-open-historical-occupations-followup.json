@@ -1,0 +1,99 @@
+{
+  "citySlug": "stara-lubovna",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Samostatná kontrola výhradne pôvodne otvorených sekcií, spoločnej mestskej registrácie 2022, totožnosti a alternatívnych ID a starších výskumných žurnálov. Predtým overené volebné výsledky sa nespracúvali.",
+  "baselineCoverage": {
+    "presovsky-kraj/draft-national-presovsky-kraj-stara-lubovna-city-council-1-3/employment_business": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-region-council-10-5/employment_business": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-stara-lubovna-city-council-2-11/employment_business": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-stara-lubovna-city-council-2-14/employment_business": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-stara-lubovna-city-council-2-18/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-city-council-1-3-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-1-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "stara-lubovna-council-registration-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-region-council-10-5-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-region-council-10-5",
+      "category": "employment_business",
+      "sourceIds": [
+        "stara-lubovna-council-registration-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-city-council-2-11-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-2-11",
+      "category": "employment_business",
+      "sourceIds": [
+        "stara-lubovna-council-registration-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-city-council-2-14-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-2-14",
+      "category": "employment_business",
+      "sourceIds": [
+        "stara-lubovna-council-registration-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stara-lubovna-city-council-2-18-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-stara-lubovna-city-council-2-18",
+      "category": "employment_business",
+      "sourceIds": [
+        "stara-lubovna-council-registration-2022"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "stara-lubovna-council-registration-2022",
+      "evidence": "Zoznam mesta 2022 uvádza Mgr. Michala Filička, 46 rokov, ako riaditeľa zariadenia sociálnych služieb (strana 1); Mgr. Adrianu Landorovú, 41 rokov, ako koordinátorku; Patrika Nemerguta, 29 rokov, ako projektového manažéra; PaedDr. Klaudiu Satkeovú, 57 rokov, ako riaditeľku gymnázia (strana 3)."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.staralubovna.sk/resources/File/zoznam-zaregistrovanych-kandidatov-do-msz-v-starej-lubovni.pdf",
+      "evidence": "Mestský zoznam 2026: Filičko, Mgr., 50 rokov, výkonný riaditeľ, obvod 1; Landorová, Mgr., 45, obvod 2; Nemergut, 33, obvod 2; Satkeová, PaedDr., 61, riaditeľka školy, obvod 2. Mestský zoznam 2022 má rovnaké mená, mesto a obvody, časový posun veku štyri roky a rovnaké tituly; pri Satkeovej sa zhoduje aj povolanie."
+    },
+    {
+      "url": "https://psk.sk/files/sk/samosprava/udaje/volby/volby-2022/kandidati-poslanci/final/10_zoznam-zaregistrovanych-kandidatov-volby-do-zastupitelstva_2022-09-22_.pdf#page=1",
+      "evidence": "Krajský zoznam 2022 uvádza Filička, Mgr., 46 rokov, Stará Ľubovňa, riaditeľa zariadenia sociálnych služieb. Mestská a krajská kandidatúra 2026 uvádza rovnaké meno, titul, 50 rokov a výkonného riaditeľa; obe ID sú odlišné a obe sekcie boli otvorené."
+    },
+    {
+      "url": "https://www.staralubovna.sk/zastupcovia-mesta-stara-lubovna-zriadovatela-v-radach-skl-a-skolskych-zariadeni/",
+      "evidence": "Mesto uvádza Michala Filička, Patrika Nemerguta a Klaudiu Satkeovú ako zástupcov v radách škôl vo volebnom období 2022–2026."
+    },
+    {
+      "url": "https://gymntvsl.edupage.org/teachers/",
+      "evidence": "Gymnázium v Starej Ľubovni uvádza PaedDr. Klaudiu Satkeovú ako riaditeľku; tento zdroj podporuje totožnosť, netvrdí sa presná dĺžka funkcie."
+    }
+  ],
+  "limitations": [
+    "Povolania sú pripísané mestskej registrácii 2022; začiatok, ukončenie ani nepretržité alebo súčasné vykonávanie sa netvrdí.",
+    "Zoznam 2022 bol prečítaný v extrahovanom texte PDF; vizuálna kontrola snímok sa nepodarila. Zoznam 2026 bol predtým sprístupnený cez Apify web-fetch; v tejto kontrole nebol dostupný priamym webovým nástrojom.",
+    "Landorová a Nemergut majú identitu podľa mena, miesta, volebného obvodu a posunu veku; pri Landorovej aj titulu Mgr.",
+    "2022 profesia Gladiša bola už zaznamenaná v predchádzajúcom žurnáli komisií ako podklad totožnosti a preto sa opätovne nespracúva."
+  ],
+  "withheld": [
+    "Pavol Fuchs sa nezaraďuje bez ďalšej opory totožnosti."
+  ],
+  "profiles": [
+    "/stara-lubovna/2026/kandidat/michal-filicko-2/",
+    "/stara-lubovna/2026/kandidat/michal-filicko-1/",
+    "/stara-lubovna/2026/kandidat/adriana-landorova/",
+    "/stara-lubovna/2026/kandidat/patrik-nemergut/",
+    "/stara-lubovna/2026/kandidat/klaudia-satkeova/"
+  ]
+}
