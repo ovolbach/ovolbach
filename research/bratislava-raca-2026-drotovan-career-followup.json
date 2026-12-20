@@ -1,0 +1,48 @@
+{
+  "citySlug": "bratislava-raca",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Konkrétne pracovné obdobia overené na oficiálnej stránke mestskej časti. Východiskové coverage employment_business bolo pending; vyhľadanie mena a ID v žurnáloch nenašlo tieto predtým overené pracovné obdobia.",
+  "identityChecks": [
+    {
+      "candidateId": "draft-bsk-raca-mayor-0-1",
+      "evidence": "Úradná stránka uvádza Mgr. Michala Drotována, narodeného v októbri 1981, starostu Bratislavy-Rače. Schválený zoznam kandidátov 2026 uvádza Mgr. Michala Drotována, starostu, vo veku 45 rokov; zhodujú sa meno, titul, funkcia, lokalita aj vek v deň volieb.",
+      "sourceIds": [
+        "raca-drotovan-official-career",
+        "draft-bratislava-raca-mayor-2026"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-bsk-raca-mayor-0-1-tempo-2006-2007",
+      "candidateId": "draft-bsk-raca-mayor-0-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "raca-drotovan-official-career"
+      ]
+    },
+    {
+      "id": "draft-bsk-raca-mayor-0-1-pbert-2007-2010",
+      "candidateId": "draft-bsk-raca-mayor-0-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "raca-drotovan-official-career"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "raca-drotovan-official-career",
+      "reviewedEvidence": "Oficiálna stránka mestskej časti prečítaná webovým nástrojom 20. 12. 2026; HTTP stav a hash neboli merané."
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/bratislava-raca/2026/kandidat/michal-drotovan/"
+  ]
+}
