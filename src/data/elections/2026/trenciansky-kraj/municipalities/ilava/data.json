@@ -1211,6 +1211,40 @@
         "ilava-konik-council-oath-2025",
         "ilava-council-roster-2026"
       ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-ilava-viktor-wiedermann-electrolux-2003-2008",
+      "candidateId": "draft-national-trenciansky-kraj-ilava-viktor-wiedermann",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "ELECTROLUX Slovensko"
+      },
+      "text": {
+        "sk": "V kandidátskom predstavení v roku 2014 uviedol Viktor Wiedermann, že v rokoch 2003 až 2008 pracoval v spoločnosti ELECTROLUX Slovensko ako key account manažér v divízii záhradnej a lesnej techniky."
+      },
+      "period": "2003–2008",
+      "sourceIds": [
+        "ilava-wiedermann-2014-candidate-presentation"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-ilava-viktor-wiedermann-sario-2008-2010",
+      "candidateId": "draft-national-trenciansky-kraj-ilava-viktor-wiedermann",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Agentúra SARIO"
+      },
+      "text": {
+        "sk": "V kandidátskom predstavení v roku 2018 uviedol Viktor Wiedermann, že v rokoch 2008 až 2010 pôsobil v agentúre SARIO v Bratislave ako vedúci oddelenia nehnuteľností."
+      },
+      "period": "2008–2010",
+      "sourceIds": [
+        "ilava-wiedermann-2018-candidate-presentation"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1458,6 +1492,17 @@
         "ilava-council-roster-2026"
       ],
       "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-ilava-viktor-wiedermann-employment_business",
+      "candidateId": "draft-national-trenciansky-kraj-ilava-viktor-wiedermann",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "ilava-wiedermann-2014-candidate-presentation",
+        "ilava-wiedermann-2018-candidate-presentation"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

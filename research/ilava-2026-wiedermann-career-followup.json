@@ -1,0 +1,53 @@
+{
+  "citySlug": "ilava",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Nové profesijné údaje overené v kandidátových vlastných predstaveniach uverejnených v mestskom mesačníku. Východiskové coverage employment_business bolo pending; existujúci mestský žurnál overoval volebné výsledky, nie tieto pracovné pôsobenia.",
+  "identityChecks": [
+    {
+      "candidateId": "draft-national-trenciansky-kraj-ilava-viktor-wiedermann",
+      "evidence": "Predstavenie z roku 2014 uvádza Ing. Viktora Wiedermanna, 45 rokov, kandidáta na primátora Ilavy. Mestský zoznam z roku 2018 uvádza rovnakého kandidáta, 49 rokov; jeho predstavenie uvádza 49 rokov a rovnaké profesijné pôsobenie v SARIO. Schválený zoznam 2026 uvádza Ing. Viktora Wiedermanna, primátora Ilavy, 57 rokov. Mená, titul, vek a mesto nadväzujú.",
+      "sourceIds": [
+        "ilava-wiedermann-2014-candidate-presentation",
+        "ilava-wiedermann-2018-candidate-presentation",
+        "ilava-mayor-roster-2026"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-ilava-viktor-wiedermann-electrolux-2003-2008",
+      "candidateId": "draft-national-trenciansky-kraj-ilava-viktor-wiedermann",
+      "category": "employment_business",
+      "sourceIds": [
+        "ilava-wiedermann-2014-candidate-presentation"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-ilava-viktor-wiedermann-sario-2008-2010",
+      "candidateId": "draft-national-trenciansky-kraj-ilava-viktor-wiedermann",
+      "category": "employment_business",
+      "sourceIds": [
+        "ilava-wiedermann-2018-candidate-presentation"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ilava-wiedermann-2014-candidate-presentation",
+      "reviewedEvidence": "Mestský PDF dokument prečítaný webovým nástrojom 20. 12. 2026. HTTP stav a hash neboli merané."
+    },
+    {
+      "id": "ilava-wiedermann-2018-candidate-presentation",
+      "reviewedEvidence": "Mestský PDF dokument prečítaný webovým nástrojom 20. 12. 2026. HTTP stav a hash neboli merané."
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/ilava/2026/kandidat/viktor-wiedermann/"
+  ]
+}
