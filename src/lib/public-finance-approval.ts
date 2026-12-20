@@ -8,6 +8,7 @@ export interface FinanceApproval {
   candidateId: string;
   financeId: string;
   receipt: string;
+  reviewState?: string;
 }
 
 type FinanceRecord = { id: string; candidateId: string };
@@ -29,7 +30,8 @@ export function isApprovedPublicFinance(
   const matching = approvals.filter((item) => item.region === region
     && item.candidateId === record.candidateId && item.financeId === record.id);
   if (matching.length !== 1) return false;
-  const { receipt } = matching[0]!;
+  const { receipt, reviewState } = matching[0]!;
+  if (reviewState !== undefined && reviewState !== 'draft_verified') return false;
   if (!/^[a-z0-9][a-z0-9-]*\.json$/u.test(receipt)) return false;
   const expected = digests[receipt];
   if (!expected || !/^[a-f0-9]{64}$/u.test(expected)) return false;
@@ -38,7 +40,7 @@ export function isApprovedPublicFinance(
     if (createHash('sha256').update(bytes).digest('hex') !== expected) return false;
     const evidence = JSON.parse(bytes.toString('utf8')) as unknown;
     if (evidence === null || typeof evidence !== 'object' || Array.isArray(evidence)
-      || !('state' in evidence) || evidence.state !== 'draft_independently_reviewed') return false;
+      || !('state' in evidence) || evidence.state !== (reviewState ?? 'draft_independently_reviewed')) return false;
     return containsRecord(evidence, record);
   } catch {
     return false;

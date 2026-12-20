@@ -43,4 +43,23 @@ describe('public finance approval', () => {
     rmSync(join(root, approval.receipt));
     expect(isApprovedPublicFinance('region-a', record, [approval], digests, root)).toBe(false);
   });
+
+  it.each(['draft_verified'] as const)('accepts explicitly approved %s records only from matching hashed receipts', (state) => {
+    const { root, record, approval } = fixture();
+    const text = JSON.stringify({ state, finance: record });
+    writeFileSync(join(root, approval.receipt), text);
+    const digests = { [approval.receipt]: createHash('sha256').update(text).digest('hex') };
+    expect(isApprovedPublicFinance('region-a', record, [{ ...approval, reviewState: state }], digests, root)).toBe(true);
+    expect(isApprovedPublicFinance('region-a', record, [approval], digests, root)).toBe(false);
+    const alteredRecord = { ...record, otherCandidacies: 'exhaustive' };
+    expect(isApprovedPublicFinance('region-a', alteredRecord, [{ ...approval, reviewState: state }], digests, root)).toBe(false);
+  });
+
+  it.each(['pending_review', 'draft_only', 'identity_and_account_reviewed', 'candidate_site_account_verified_other_finance_pending_draft_only'] as const)('rejects non-release state %s even with explicit approval', (state) => {
+    const { root, record, approval } = fixture();
+    const text = JSON.stringify({ state, finance: record });
+    writeFileSync(join(root, approval.receipt), text);
+    const digests = { [approval.receipt]: createHash('sha256').update(text).digest('hex') };
+    expect(isApprovedPublicFinance('region-a', record, [{ ...approval, reviewState: state } as unknown as FinanceApproval], digests, root)).toBe(false);
+  });
 });

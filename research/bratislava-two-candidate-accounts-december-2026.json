@@ -1,0 +1,520 @@
+{
+  "checkedAt": "2026-12-13",
+  "state": "draft_verified",
+  "candidateIndex": {
+    "id": "campaign-accounts-candidates-2026",
+    "url": "https://www.minv.sk/?adresy-webovych-sidiel-osobitnych-platobnych-uctov-kandidati",
+    "httpStatus": 200,
+    "sha256": "02a9e3ab29531fe8e46b64e0ab764e9692a6613570e2fefabb2cd8d46f46de87",
+    "indexedEntries": 359,
+    "heading": "Adresy webových sídiel osobitných platobných účtov - kandidáti",
+    "checkedAt": "2026-12-13",
+    "priorHtmlSha256": "97bbe5b24889866f1419d086ed09de7ec5f5009150a54abddde14c2ea5667dcd",
+    "sameNormalizedHeadings": true
+  },
+  "partyIndex": {
+    "id": "campaign-accounts-parties-2026",
+    "url": "https://www.minv.sk/?adresy-webovych-sidiel-osobitnych-platobnych-uctov-politicke-strany",
+    "sha256": "9223a6683584c845733237f4d4d1c3c3080044b1a8af0ce4835f8781ad44963d",
+    "checkedAt": "2026-12-13",
+    "httpStatus": 200,
+    "namedEntries": 25
+  },
+  "registers": [
+    {
+      "id": "finance-national-mayors-2026",
+      "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/150_oso/OSO26_ZZK-Starosta.xlsx",
+      "httpStatus": 200,
+      "sha256": "3720a89a1c188dc7eb9cf9556d585055c49a0c4264f724c32fe3351571e859b4",
+      "kind": "mayor",
+      "rowCount": 6560,
+      "complete": true
+    },
+    {
+      "id": "finance-national-councillors-2026",
+      "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/150_oso/OSO26_ZZK-Poslanci.xlsx",
+      "httpStatus": 200,
+      "sha256": "b0ccb2832faa540af739a089ee719794beed8a1fbe449e89e5c09c216275b310",
+      "kind": "municipalCouncil",
+      "rowCount": 40184,
+      "complete": true
+    },
+    {
+      "id": "finance-national-chairs-2026",
+      "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/140_vuc/VUC26_ZZK-Predseda.xlsx",
+      "httpStatus": 200,
+      "sha256": "9f262d60f400ce22b637b33335964c473b3969d9030a2eed3dfce0cebf31cf3e",
+      "kind": "regionalChair",
+      "rowCount": 56,
+      "complete": true
+    },
+    {
+      "id": "finance-national-regional-councillors-2026",
+      "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/140_vuc/VUC26_ZZK-Poslanci.xlsx",
+      "httpStatus": 200,
+      "sha256": "9216341d47d6d1e55a7fdad6464f3fce0f8f8a3be29a27bb076726f71e800bed",
+      "kind": "regionalCouncil",
+      "rowCount": 2472,
+      "complete": true
+    }
+  ],
+  "people": [
+    {
+      "candidateId": "draft-bsk-raca-mayor-0-2",
+      "ballots": [
+        {
+          "id": "draft-bsk-raca-mayor-0-2",
+          "candidateId": "draft-bsk-raca-mayor-0-2",
+          "electionId": "mayor",
+          "contestId": "2026-bratislava-raca-mayor",
+          "ballotNumber": 2,
+          "ageAtElection": 37,
+          "occupationOfficial": "projektový manažér, poslanec",
+          "displayNameOfficial": "Ján POLAKOVIČ, PhDr.",
+          "affiliations": [
+            "Spoločný cieľ"
+          ],
+          "independent": false,
+          "sourceIds": [
+            "draft-bratislava-raca-mayor-2026",
+            "finance-national-mayors-2026"
+          ]
+        }
+      ],
+      "ministerialRows": [
+        {
+          "key": "OSO2026_SK_tab0ad.csv:bratislavsky-kraj:529354::2",
+          "regionSlug": "bratislavsky-kraj",
+          "kind": "municipal-mayor",
+          "table": "OSO2026_SK_tab0ad.csv",
+          "localityCode": "529354",
+          "locality": "Bratislava - Rača",
+          "district": "",
+          "ballotNumber": "2",
+          "givenName": "Ján",
+          "familyName": "Polakovič",
+          "age": "37",
+          "occupation": "projektový manažér, poslanec",
+          "profileLinkState": "unresolved",
+          "officialTitle": "PhDr.",
+          "nominatingSubject": "Spoločný Cieľ",
+          "registrationNote": ""
+        }
+      ],
+      "worksheetMatches": [
+        {
+          "kind": "mayor",
+          "row": 28,
+          "valuesByZeroBasedColumn": {
+            "0": "Bratislava III",
+            "1": "Bratislava - Rača",
+            "2": "2",
+            "3": "Ján",
+            "4": "Polakovič",
+            "5": "PhDr.",
+            "6": "37",
+            "7": "projektový manažér, poslanec",
+            "8": "Spoločný cieľ",
+            "9": "103"
+          }
+        }
+      ],
+      "population": {
+        "sourceId": "finance-bratislava-raca-election-population-2026",
+        "url": "https://www.raca.sk/wp-content/uploads/2026/07/OZNAMENIE-o-pocte-obyvatelov-jun-2026.pdf",
+        "sha256": "8a2f0cda5c4b556785801c214492a0789c2660802ae2ecabb2a027a790e20d43",
+        "httpStatus": 200,
+        "populationDate": "2026-06-24",
+        "count": 27834
+      },
+      "sources": {
+        "candidateCampaign": {
+          "originalUrl": "https://spolocnyciel.sk/",
+          "archiveUrl": "https://web.archive.org/web/20260809034438id_/https://spolocnyciel.sk/",
+          "captureTimestamp": "2026-08-09T03:44:38Z",
+          "accessedAt": "2026-12-13",
+          "httpStatus": 200,
+          "sha256": "ea88723d7a981fc0d842b6a19fb13e9af09803fd45ae3f2ec5e12fce81060ba0",
+          "contentEvidence": [
+            "Ján Polakovič, candidate for mayor of Rača",
+            "past project manager and council member",
+            "transparent account IBAN SK0483300000002303532353"
+          ],
+          "directOriginalStatus": "HTTP 466"
+        },
+        "localBallots": [
+          {
+            "url": "https://www.raca.sk/wp-content/uploads/2026/09/Zoznam-zaregistrovanych-kandidatov-na-starostu-1.pdf",
+            "httpStatus": 200,
+            "sha256": "4588039e89ee025935e67723c78fb2b4acd8e2762b9dd77bc3a7950b36201d0d",
+            "page": 1
+          }
+        ],
+        "bankTechnicalDigest": "3880953ba7d51f455f1a1910584618f4ed729022e6ade62af0ce89fdab5f4d69"
+      },
+      "candidateIndex": {
+        "sha256": "02a9e3ab29531fe8e46b64e0ab764e9692a6613570e2fefabb2cd8d46f46de87",
+        "entryHref": "https://ib.fio.sk/ib/transparent?a=2303532353"
+      },
+      "partyRecord": {
+        "id": "draft-party-spolocny-ciel",
+        "name": "Spoločný cieľ",
+        "electionDate": "2026-10-24",
+        "checkedAt": "2026-12-13",
+        "sourceIds": [
+          "campaign-accounts-parties-2026"
+        ],
+        "account": {
+          "status": "registered",
+          "url": "https://ib.fio.sk/ib/transparent?a=2803612034"
+        }
+      },
+      "publishedIban": "SK0483300000002303532353",
+      "finance": {
+        "id": "finance-draft-bsk-raca-mayor-0-2",
+        "candidateId": "draft-bsk-raca-mayor-0-2",
+        "electionDate": "2026-10-24",
+        "checkedAt": "2026-12-13",
+        "sourceIds": [
+          "draft-bratislava-raca-mayor-2026",
+          "finance-national-mayors-2026",
+          "finance-national-councillors-2026",
+          "finance-national-chairs-2026",
+          "finance-national-regional-councillors-2026"
+        ],
+        "legalSourceIds": [
+          "campaign-law-181-2014",
+          "campaign-faq-candidates-2026",
+          "campaign-faq-candidate-reports-2026",
+          "campaign-faq-parties-2026"
+        ],
+        "ownExpenses": "unknown",
+        "expenseSourceIds": [],
+        "campaignOperator": "unknown",
+        "operatorSourceIds": [],
+        "otherCandidacies": "not_exhaustive",
+        "candidacySearchNote": "V štyroch zoznamoch Ministerstva vnútra SR sme pod overeným menom našli kandidatúru na starostu mestskej časti Bratislava-Rača. Ďalšie kandidatúry mimo overeného rozsahu zostávajú nepotvrdené.",
+        "headCandidacies": [
+          {
+            "office": "mayor",
+            "locality": "Bratislava-Rača",
+            "independent": false,
+            "sourceIds": [
+              "draft-bratislava-raca-mayor-2026",
+              "finance-national-mayors-2026",
+              "finance-bratislava-raca-election-population-2026"
+            ],
+            "population": 27834
+          }
+        ],
+        "partyIds": [
+          "draft-party-spolocny-ciel"
+        ],
+        "account": {
+          "status": "verified",
+          "iban": "SK0483300000002303532353",
+          "sourceIds": [
+            "campaign-accounts-candidates-2026",
+            "finance-raca-polakovic-candidate-archive-2026"
+          ],
+          "identity": [
+            {
+              "attribute": "municipality",
+              "value": "Bratislava-Rača, kandidatúra na starostu",
+              "sourceIds": [
+                "draft-bratislava-raca-mayor-2026",
+                "finance-raca-polakovic-candidate-archive-2026"
+              ]
+            },
+            {
+              "attribute": "occupation",
+              "value": "projektový manažér miestneho úradu v minulosti",
+              "sourceIds": [
+                "finance-national-mayors-2026",
+                "finance-raca-polakovic-candidate-archive-2026"
+              ]
+            }
+          ],
+          "verificationMethod": "candidate_site",
+          "url": "https://ib.fio.sk/ib/transparent?a=2303532353"
+        }
+      },
+      "snapshot": {
+        "before": "2026-12-11",
+        "after": "2026-12-13",
+        "municipality": "bratislava-raca"
+      }
+    },
+    {
+      "candidateId": "draft-bsk-bratislava-devinskanovaves-darius-krajcir",
+      "ballots": [
+        {
+          "id": "draft-bsk-city-council-7-3",
+          "candidateId": "draft-bsk-bratislava-devinskanovaves-darius-krajcir",
+          "electionId": "city-council",
+          "contestId": "2026-bratislava-city-council",
+          "ballotNumber": 3,
+          "ageAtElection": 39,
+          "occupationOfficial": "starosta",
+          "displayNameOfficial": "Dárius KRAJČÍR",
+          "affiliations": [
+            "Som Slovensko - strana obcí a miest"
+          ],
+          "independent": false,
+          "sourceIds": [
+            "draft-bratislava-city-council-roster-2026",
+            "finance-national-councillors-2026"
+          ],
+          "districtId": "2026-bratislava-city-7"
+        },
+        {
+          "id": "draft-bsk-devinska-nova-ves-mayor-0-1",
+          "candidateId": "draft-bsk-bratislava-devinskanovaves-darius-krajcir",
+          "electionId": "mayor",
+          "contestId": "2026-bratislava-devinska-nova-ves-mayor",
+          "ballotNumber": 1,
+          "ageAtElection": 39,
+          "occupationOfficial": "starosta",
+          "displayNameOfficial": "Dárius KRAJČÍR",
+          "affiliations": [
+            "Som Slovensko - strana obcí a miest"
+          ],
+          "independent": false,
+          "sourceIds": [
+            "draft-bratislava-devinska-nova-ves-mayor-2026",
+            "finance-national-mayors-2026"
+          ]
+        }
+      ],
+      "ministerialRows": [
+        {
+          "key": "OSO2026_SK_tab0ad.csv:bratislavsky-kraj:529371::1",
+          "regionSlug": "bratislavsky-kraj",
+          "kind": "municipal-mayor",
+          "table": "OSO2026_SK_tab0ad.csv",
+          "localityCode": "529371",
+          "locality": "Bratislava - Devínska Nová Ves",
+          "district": "",
+          "ballotNumber": "1",
+          "givenName": "Dárius",
+          "familyName": "Krajčír",
+          "age": "39",
+          "occupation": "starosta",
+          "profileLinkState": "unresolved",
+          "officialTitle": "",
+          "nominatingSubject": "SOM SLOVENSKO",
+          "registrationNote": ""
+        },
+        {
+          "key": "OSO2026_SK_tab0bx.csv:bratislavsky-kraj:582000:7:3",
+          "regionSlug": "bratislavsky-kraj",
+          "kind": "citywide-council",
+          "table": "OSO2026_SK_tab0bx.csv",
+          "localityCode": "582000",
+          "locality": "Bratislava",
+          "district": "7",
+          "ballotNumber": "3",
+          "givenName": "Dárius",
+          "familyName": "Krajčír",
+          "age": "39",
+          "occupation": "starosta",
+          "profileLinkState": "unresolved",
+          "officialTitle": "",
+          "nominatingSubject": "SOM SLOVENSKO",
+          "registrationNote": ""
+        }
+      ],
+      "worksheetMatches": [
+        {
+          "kind": "mayor",
+          "row": 35,
+          "valuesByZeroBasedColumn": {
+            "0": "Bratislava IV",
+            "1": "Bratislava - Devínska Nová Ves",
+            "2": "1",
+            "3": "Dárius",
+            "4": "Krajčír",
+            "6": "39",
+            "7": "starosta",
+            "8": "Som Slovensko - strana obcí a miest",
+            "9": "104"
+          }
+        },
+        {
+          "kind": "municipalCouncil",
+          "row": 133,
+          "valuesByZeroBasedColumn": {
+            "0": "Bratislava",
+            "1": "Bratislava",
+            "2": "7",
+            "3": "3",
+            "4": "Dárius",
+            "5": "Krajčír",
+            "7": "39",
+            "8": "starosta",
+            "9": "Som Slovensko - strana obcí a miest",
+            "10": "100"
+          }
+        }
+      ],
+      "population": {
+        "sourceId": "finance-bratislava-devinska-nova-ves-election-population-2026",
+        "url": "https://devinskanovaves-v2.moderneobce.sk/data/page/devinskanovaves.sk/31556/zverejnenie-poctu-obyvatelov-mestskej-casti-bratislava.docx",
+        "sha256": "7904f6502a5b940bf4a6d3d20f9813835c9f86614ca7a29e259874307a793c9e",
+        "httpStatus": 200,
+        "populationDate": "2026-06-24",
+        "count": 17914
+      },
+      "sources": {
+        "candidateCampaign": {
+          "url": "https://dariuskrajcir.sk/kontakt/",
+          "httpStatus": 200,
+          "sha256": "6f4b55843369360b0f57aea49898f952a4a0b50023b754ebe573287cced79500",
+          "title": "Kontakt – Dárius Krajčír",
+          "publishedLink": "https://www.transparentneucty.sk/#/ucet/SK2709000000005251863727",
+          "iban": "SK2709000000005251863727",
+          "context": "Own campaign; candidate is described as mayor of Bratislava-Devínska Nová Ves."
+        },
+        "localBallots": [
+          {
+            "sourceId": "draft-bratislava-devinska-nova-ves-mayor-2026",
+            "url": "https://devinskanovaves-v2.moderneobce.sk/data/page/devinskanovaves.sk/31556/zoznam-zaregistrovanych-kandidatov-pre-volby-starostu_.pdf",
+            "sha256": "9ce1ed55c0d92779b0de61cdf8cfd0096a767fed9b5d388ffb2247f335dcd907",
+            "httpStatus": 200,
+            "witness": {
+              "candidacyKey": "OSO2026_SK_tab0ad.csv:bratislavsky-kraj:529371::1",
+              "source": "mayor",
+              "fieldsConfirmed": [
+                "district",
+                "ballotNumber",
+                "name",
+                "age",
+                "occupation"
+              ]
+            },
+            "page": 1
+          },
+          {
+            "url": "https://bratislavask.s3.bratislava.sk/upload/Zoznam_registrovanych_kandidatov_do_Mestskeho_zastupitelstva_opravene_2026_58d93287ca.pdf",
+            "sha256": "fc85bb32c6887db482782eda18957107ab0511d5e2b1efe28fca5ee6111d19ca",
+            "httpStatus": 200,
+            "scope": "Accessible corrected city copy with individual witness",
+            "witness": {
+              "candidacyKey": "OSO2026_SK_tab0bx.csv:bratislavsky-kraj:582000:7:3",
+              "source": "councilAccessibleCopy",
+              "fieldsConfirmed": [
+                "district",
+                "ballotNumber",
+                "name",
+                "age",
+                "occupation"
+              ]
+            },
+            "page": 5
+          }
+        ],
+        "registeredPartyNameSource": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=228392"
+      },
+      "candidateIndex": {
+        "sha256": "02a9e3ab29531fe8e46b64e0ab764e9692a6613570e2fefabb2cd8d46f46de87",
+        "entryHref": "https://transparentneucty.sk/#/ucet/SK2709000000005251863727",
+        "sameIban": true
+      },
+      "partyRecord": {
+        "id": "som-slovensko-strana-obci-a-miest",
+        "name": "Som Slovensko - strana obcí a miest",
+        "electionDate": "2026-10-24",
+        "checkedAt": "2026-12-13",
+        "sourceIds": [
+          "campaign-accounts-parties-2026",
+          "campaign-faq-parties-2026",
+          "campaign-law-181-2014"
+        ],
+        "account": {
+          "status": "not_listed"
+        }
+      },
+      "publishedIban": "SK2709000000005251863727",
+      "finance": {
+        "id": "finance-draft-bsk-bratislava-devinskanovaves-darius-krajcir",
+        "candidateId": "draft-bsk-bratislava-devinskanovaves-darius-krajcir",
+        "electionDate": "2026-10-24",
+        "checkedAt": "2026-12-13",
+        "sourceIds": [
+          "draft-bratislava-devinska-nova-ves-mayor-2026",
+          "finance-national-mayors-2026",
+          "draft-bratislava-city-council-roster-2026",
+          "finance-national-councillors-2026",
+          "finance-national-chairs-2026",
+          "finance-national-regional-councillors-2026"
+        ],
+        "legalSourceIds": [
+          "campaign-law-181-2014",
+          "campaign-faq-candidates-2026",
+          "campaign-faq-candidate-reports-2026",
+          "campaign-faq-parties-2026"
+        ],
+        "ownExpenses": "unknown",
+        "expenseSourceIds": [],
+        "campaignOperator": "unknown",
+        "operatorSourceIds": [],
+        "otherCandidacies": "not_exhaustive",
+        "candidacySearchNote": "V štyroch zoznamoch Ministerstva vnútra SR sme pod overeným menom našli kandidatúru na starostu mestskej časti Bratislava-Devínska Nová Ves a do Mestského zastupiteľstva hlavného mesta SR Bratislavy (volebný obvod č. 7). Ďalšie kandidatúry mimo overeného rozsahu zostávajú nepotvrdené.",
+        "headCandidacies": [
+          {
+            "office": "mayor",
+            "locality": "Bratislava-Devínska Nová Ves",
+            "independent": false,
+            "sourceIds": [
+              "draft-bratislava-devinska-nova-ves-mayor-2026",
+              "finance-national-mayors-2026",
+              "finance-bratislava-devinska-nova-ves-election-population-2026"
+            ],
+            "population": 17914
+          }
+        ],
+        "partyIds": [
+          "som-slovensko-strana-obci-a-miest"
+        ],
+        "account": {
+          "status": "verified",
+          "url": "https://www.transparentneucty.sk/#/ucet/SK2709000000005251863727",
+          "iban": "SK2709000000005251863727",
+          "sourceIds": [
+            "campaign-accounts-candidates-2026",
+            "finance-devinska-krajcir-candidate-site-2026"
+          ],
+          "identity": [
+            {
+              "attribute": "municipality",
+              "value": "Bratislava-Devínska Nová Ves",
+              "sourceIds": [
+                "draft-bratislava-devinska-nova-ves-mayor-2026",
+                "finance-devinska-krajcir-candidate-site-2026"
+              ]
+            },
+            {
+              "attribute": "office",
+              "value": "starosta",
+              "sourceIds": [
+                "draft-bratislava-devinska-nova-ves-mayor-2026",
+                "finance-devinska-krajcir-candidate-site-2026"
+              ]
+            }
+          ],
+          "verificationMethod": "candidate_site"
+        }
+      },
+      "snapshot": {
+        "before": "2026-12-13",
+        "after": "2026-12-13",
+        "municipality": "bratislava-devinska-nova-ves"
+      }
+    }
+  ],
+  "limitations": [
+    "The account for Ján Polakovič is attested by the dated archived candidate campaign page and the Ministry reference. The original campaign website returned HTTP 466.",
+    "The Ministry party index contains a separate entry for Spoločný Cieľ. Under its short, current and former names, SOM SLOVENSKO did not appear in the 25-entry party index, which is recorded separately from Dárius Krajčír’s verified account.",
+    "The material establishes account attribution, candidacy and population. Actual spending, campaign operator, reporting and compliance are unverified. No transactions or addresses were collected into this receipt."
+  ]
+}

@@ -1,6 +1,6 @@
 ---
 import SourceLink from './SourceLink.astro';
-import { financeDutyText, financeSourceIds, getFinanceDuties, partyFinanceSourceIds, reportAvailabilityText, reportDeadline } from '../lib/campaign-finance';
+import { financeAccountAttribution, financeDutyText, financeSourceIds, getFinanceDuties, partyFinanceSourceIds, reportAvailabilityText, reportDeadline } from '../lib/campaign-finance';
 import type { CampaignFinance, FinanceParty, Source } from '../lib/schemas';
 import type { OfficialCandidacy } from '../lib/official-facts';
 
@@ -14,6 +14,7 @@ const deadline = reportDeadline(record.electionDate);
 const sourceIds = [...new Set([...financeSourceIds(record), ...parties.flatMap(partyFinanceSourceIds)])];
 const operatorLabels = { unknown: hasPartyNomination ? 'Z overených zdrojov nie je určené, či výdavky znáša kandidát, politická strana alebo obaja.' : 'Z overených zdrojov nie je určené, či kandidát vynakladá prostriedky na vlastnú kampaň.', candidate: 'Kandidát.', party: 'Politická strana.', both: 'Kandidát aj politická strana.', none: 'Kampaň sa nevedie.' };
 const { account: accountText, report: reportText } = financeDutyText(record, hasPartyNomination);
+const accountAttribution = financeAccountAttribution(record.account, sources);
 ---
 
 <section class="campaign-finance" data-campaign-finance aria-labelledby="campaign-finance-title">
@@ -28,6 +29,7 @@ const { account: accountText, report: reportText } = financeDutyText(record, has
           <>
             {record.account.url ? <a data-personal-account href={record.account.url} target="_blank" rel="noopener noreferrer">Otvoriť účet kandidáta (nové okno)</a>
               : <span data-personal-account>Overený účet kandidáta: {record.account.iban}</span>}
+            {accountAttribution && <p>{accountAttribution}</p>}
           </>
         ) : record.account.status === 'unverified' ? record.account.reason : (
           'V registri účtov kandidátov MV SR sa záznam pod týmto menom nenašiel. To nepotvrdzuje, že účet neexistuje alebo že došlo k porušeniu zákona.'

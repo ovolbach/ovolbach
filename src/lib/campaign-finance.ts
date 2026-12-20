@@ -1,4 +1,12 @@
-import type { CampaignFinance, FinanceParty } from './schemas';
+import type { CampaignFinance, FinanceParty, Source } from './schemas';
+
+export function financeAccountAttribution(account: CampaignFinance['account'], sources: Source[]): string | undefined {
+  if (account.status !== 'verified' || account.verificationMethod !== 'candidate_site') return undefined;
+  const archived = sources.some((source) => account.sourceIds.includes(source.id) && new URL(source.url).hostname === 'web.archive.org');
+  return archived
+    ? 'Prepojenie účtu s kandidátom vychádza aj z archivovanej stránky kandidáta.'
+    : 'Prepojenie účtu s kandidátom vychádza aj zo stránky kandidáta.';
+}
 
 export type FinanceDuty = 'required' | 'not_required' | 'conditional';
 
