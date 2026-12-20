@@ -337,6 +337,40 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-bsk-jarovce-mayor-0-1-program-2017-public-transport",
+      "candidateId": "draft-bsk-jarovce-mayor-0-1",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Regionálna doprava v roku 2017"
+      },
+      "text": {
+        "sk": "V predvolebnom rozhovore v roku 2017 navrhoval lepšie nadväzovanie spojov, taktovú dopravu a posilnenie najvyťaženejších liniek v Bratislavskom kraji."
+      },
+      "period": "2017",
+      "sourceIds": [
+        "jarovce-uhler-2017-campaign-interview"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-bsk-jarovce-mayor-0-1-program-2017-park-ride",
+      "candidateId": "draft-bsk-jarovce-mayor-0-1",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Záchytné parkoviská v roku 2017"
+      },
+      "text": {
+        "sk": "V predvolebnom rozhovore v roku 2017 navrhoval, aby záchytné parkoviská patrili do agendy spoločnosti Bratislavská integrovaná doprava."
+      },
+      "period": "2017",
+      "sourceIds": [
+        "jarovce-uhler-2017-campaign-interview"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -457,6 +491,16 @@
       "sourceIds": [
         "jarovce-results-2022-topky"
       ]
+    },
+    {
+      "id": "coverage-draft-bsk-jarovce-mayor-0-1-programme_statements",
+      "candidateId": "draft-bsk-jarovce-mayor-0-1",
+      "category": "programme_statements",
+      "status": "found",
+      "sourceIds": [
+        "jarovce-uhler-2017-campaign-interview"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

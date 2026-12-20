@@ -1,0 +1,53 @@
+{
+  "citySlug": "bratislava-jarovce",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "programme_statements"
+  ],
+  "method": "Konkrétne návrhy overené v predvolebnom rozhovore z októbra 2017, ktorého objednávateľom bol kandidát. Ide o vtedajšiu kandidatúru na predsedu kraja, nie o aktuálny starostovský program; realizácia sa netvrdí. Východiskové coverage programme_statements bolo pending. Vyhľadanie mena a ID v žurnáloch nenašlo tieto predtým overené výroky.",
+  "identityChecks": [
+    {
+      "candidateId": "draft-bsk-jarovce-mayor-0-1",
+      "evidence": "Predvolebný rozhovor uvádza Jozefa Uhlera ako kandidáta na predsedu kraja a objednávateľa; dobový úradný zoznam kandidátov uverejnený mestom Pezinok uvádza JUDr. Mgr. Jozefa Uhlera, 41 rokov, IT špecialistu z Jaroviec. Schválený zoznam starostov 2026 uvádza JUDr. Mgr. Jozefa Uhlera, 50 rokov, starostu Jaroviec. Zhoduje sa meno, oba tituly, lokalita a vek v deväťročnom odstupe.",
+      "sourceIds": [
+        "jarovce-uhler-2017-campaign-interview",
+        "jarovce-uhler-2017-regional-roster",
+        "draft-bratislava-jarovce-mayor-2026"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-bsk-jarovce-mayor-0-1-program-2017-public-transport",
+      "candidateId": "draft-bsk-jarovce-mayor-0-1",
+      "category": "programme_statements",
+      "sourceIds": [
+        "jarovce-uhler-2017-campaign-interview"
+      ]
+    },
+    {
+      "id": "draft-bsk-jarovce-mayor-0-1-program-2017-park-ride",
+      "candidateId": "draft-bsk-jarovce-mayor-0-1",
+      "category": "programme_statements",
+      "sourceIds": [
+        "jarovce-uhler-2017-campaign-interview"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "jarovce-uhler-2017-campaign-interview",
+      "reviewedEvidence": "Petržalské noviny zo 6. 10. 2017, strana 2, prečítané webovým nástrojom 20. 12. 2026; rozhovor je označený ako inzercia s objednávateľom Jozefom Uhlerom. HTTP stav a hash neboli merané."
+    },
+    {
+      "id": "jarovce-uhler-2017-regional-roster",
+      "reviewedEvidence": "Mestský Pezinčan 10/2017, strana 2, uverejňuje úradný zoznam kandidátov 2017; prečítané webovým nástrojom. HTTP stav a hash neboli merané."
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/bratislava-jarovce/2026/kandidat/jozef-uhler/"
+  ]
+}
