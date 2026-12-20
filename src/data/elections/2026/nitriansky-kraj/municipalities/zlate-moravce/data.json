@@ -1689,6 +1689,57 @@
       "sourceIds": [
         "zlate-moravce-council-ballot-professions-2022"
       ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-zlate-moravce-city-council-1-2-borcin-regional-construction-head-2018",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-city-council-1-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vedúci krajského odboru výstavby"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Erich Borčin uvedený ako vedúci krajského odboru výstavby."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "zlate-moravce-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-zlate-moravce-city-council-2-3-cimmermann-lawyer-2018",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-city-council-2-3",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Právnik"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Michal Cimmermann uvedený ako právnik."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "zlate-moravce-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-zlate-moravce-denisa-uhrinova-uhrinova-social-services-2018",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-denisa-uhrinova",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Sociálna pracovníčka"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Denisa Uhrinová uvedená ako sociálna pracovníčka."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "zlate-moravce-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1830,6 +1881,36 @@
         "zlate-moravce-council-ballot-professions-2022"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-zlate-moravce-city-council-1-2-employment-2018-list",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-city-council-1-2",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "zlate-moravce-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-zlate-moravce-city-council-2-3-employment-2018-list",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-city-council-2-3",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "zlate-moravce-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-zlate-moravce-denisa-uhrinova-employment-2018-list",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-denisa-uhrinova",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "zlate-moravce-council-candidates-2018-occupations"
+      ]
     }
   ]
 }

@@ -1,0 +1,68 @@
+{
+  "citySlug": "zlate-moravce",
+  "regionSlug": "nitriansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestský zoznam kandidátov z 18. septembra 2018 uvádza mená, tituly, vek, povolania a obvody. Porovnanie s mestským zoznamom 2026 podporuje totožnosť zhodou mena, mesta a vekovým posunom o 8 rokov: Borčin 51/59, Cimmermann 33/41 a Uhrinová 39/47. Pri príslušných osobách sa zhodujú tituly Ing., JUDr. a Mgr.; Cimmermann má v 2026 aj titul PhD. Volebné obvody 2018/2026 sú 2/1, 2/2 a 2/2. Uhrinová má spoločné ID pre komunálnu a primátorskú kandidatúru. Kontrolované boli žurnály, alternatívne ID v dátach a pôvodné pokrytie piatej dávky. Výsledky volieb sa nedopĺňajú. PDF 2018 poskytol webový nástroj v extrahovanom texte; PDF 2026 bol načítaný cez Apify web-fetch (HTTP 200) a overený v extrahovanom texte bez vizuálnej kontroly strán.",
+  "baselineCoverage": [
+    {
+      "key": "nitriansky-kraj/draft-national-nitriansky-kraj-zlate-moravce-city-council-1-2/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "nitriansky-kraj/draft-national-nitriansky-kraj-zlate-moravce-city-council-2-3/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "nitriansky-kraj/draft-national-nitriansky-kraj-zlate-moravce-denisa-uhrinova/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-nitriansky-kraj-zlate-moravce-city-council-1-2-borcin-regional-construction-head-2018",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-city-council-1-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "zlate-moravce-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-zlate-moravce-city-council-2-3-cimmermann-lawyer-2018",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-city-council-2-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "zlate-moravce-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-zlate-moravce-denisa-uhrinova-uhrinova-social-services-2018",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-denisa-uhrinova",
+      "category": "employment_business",
+      "sourceIds": [
+        "zlate-moravce-council-candidates-2018-occupations"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "zlate-moravce-council-candidates-2018-occupations",
+      "evidence": "Mestský zoznam kandidátov 2018: Borčin – vedúci krajského odboru výstavby; Cimmermann – právnik; Uhrinová – sociálna pracovníčka."
+    }
+  ],
+  "identitySources": [
+    "https://www.zlatemoravce.eu/download_file_f.php?id=2462209"
+  ],
+  "limitations": [
+    "Povolania sú prevzaté z kandidátneho zoznamu z roku 2018; zdroj nepreukazuje presný začiatok, ukončenie ani ich nepretržité alebo súčasné vykonávanie.",
+    "Zoznam neuvádza názov zamestnávateľov ani pracovísk; tieto údaje sa netvrdia.",
+    "Erich Borčin má v roku 2018 obvod 2 a v roku 2026 obvod 1; totožnosť podporuje meno, titul, mesto a vek. PDF boli čítané v automaticky extrahovanom texte; vizuálna kontrola sa neuskutočnila."
+  ],
+  "withheld": [
+    "Záznam Milan Galaba 2018 sa v tejto dávke nepridáva; žurnál 2022 už zaznamenal odlišné krstné meno Michal pri zázname podobného veku.",
+    "Záznam Ivan Debnár 2018 sa v tejto dávke nepridáva, pretože v zdrojoch a kandidátke vystupujú menovci."
+  ]
+}
