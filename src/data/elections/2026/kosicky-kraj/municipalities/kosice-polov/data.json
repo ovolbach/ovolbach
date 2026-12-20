@@ -605,6 +605,40 @@
         "office": "municipal_council",
         "outcome": "substitute"
       }
+    },
+    {
+      "id": "draft-ksk-polov-mayor-0-4-school-kindergarten-proposal-2026",
+      "candidateId": "draft-ksk-polov-mayor-0-4",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Prepojenie škôl"
+      },
+      "text": {
+        "sk": "V predvolebnom rozhovore v roku 2026 podporila hľadanie spôsobu prepojenia základnej a materskej školy s cieľom zachovať vzdelávanie detí v Poľove."
+      },
+      "period": "2026",
+      "sourceIds": [
+        "polov-candidates-interview-2026"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-ksk-polov-mayor-0-5-water-supply-priority-2026",
+      "candidateId": "draft-ksk-polov-mayor-0-5",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Rekonštrukcia vodovodu"
+      },
+      "text": {
+        "sk": "V predvolebnom rozhovore v roku 2026 označila presadenie rekonštrukcie vodovodu za najakútnejšiu výzvu miestnej infraštruktúry."
+      },
+      "period": "2026",
+      "sourceIds": [
+        "polov-candidates-interview-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -826,6 +860,26 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-ksk-polov-mayor-0-4-programme-statements",
+      "candidateId": "draft-ksk-polov-mayor-0-4",
+      "category": "programme_statements",
+      "status": "found",
+      "sourceIds": [
+        "polov-candidates-interview-2026"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-ksk-polov-mayor-0-5-programme-statements",
+      "candidateId": "draft-ksk-polov-mayor-0-5",
+      "category": "programme_statements",
+      "status": "found",
+      "sourceIds": [
+        "polov-candidates-interview-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

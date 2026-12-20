@@ -1,0 +1,59 @@
+{
+  "citySlug": "kosice-polov",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "programme_statements"
+  ],
+  "method": "Samostatné overenie otvorených sekcií v priamych odpovediach kandidátok v predvolebnom rozhovore. Nemcovú spája meno Gabriela Nemcová, vek 44 rokov, profesia majetkovej referentky a kandidatúra na starostku Poľova; Saxenu Výrostkovú spája celé meno, vek 43 rokov, profesia živnostníčky a kandidatúra na starostku Poľova.",
+  "baselineCoverage": [
+    {
+      "key": "kosicky-kraj/draft-ksk-polov-mayor-0-4/programme_statements",
+      "status": "pending"
+    },
+    {
+      "key": "kosicky-kraj/draft-ksk-polov-mayor-0-5/programme_statements",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-ksk-polov-mayor-0-4-school-kindergarten-proposal-2026",
+      "candidateId": "draft-ksk-polov-mayor-0-4",
+      "category": "programme_statements",
+      "sourceIds": [
+        "polov-candidates-interview-2026"
+      ]
+    },
+    {
+      "id": "draft-ksk-polov-mayor-0-5-water-supply-priority-2026",
+      "candidateId": "draft-ksk-polov-mayor-0-5",
+      "category": "programme_statements",
+      "sourceIds": [
+        "polov-candidates-interview-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "polov-candidates-interview-2026",
+      "evidence": "Rozhovor obsahuje samostatné odpovede Gabriely Nemcovej o hľadaní prepojenia základnej a materskej školy a Štefánie Saxeny Výrostkovej o presadení rekonštrukcie vodovodu."
+    }
+  ],
+  "identitySources": [
+    "https://nasekosice.sk/clanky/47338-polov-pozna-kandidatov-do-volieb-o-post-starostu-zabojuje-patica",
+    "https://www.hnonline.sk/volby2026/komunalne-volby-2026/96308795-komunalne-volby-2026-kosice-polov-kompletny-zoznam-kandidatov-na-primatora-a-poslancov",
+    "https://tnlive.sk/domace/clanok/1053953-starostkou-kosickej-mestskej-casti-polov-chce-byt-gabriela-nemcova"
+  ],
+  "limitations": [
+    "Rozhovor bol overený v indexovanom texte vyhľadávača; priamy prístup cez webový nástroj nebol dostupný.",
+    "Stanoviská sú pripísané kandidátkam a netvrdia realizáciu návrhov ani nezávislé zistenie o stave vodovodu.",
+    "Obe pôvodné sekcie programme_statements sú pending; vyhľadávanie v predchádzajúcich žurnáloch nenašlo tieto kandidátne identifikátory."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/kosice-polov/2026/kandidat/gabriela-nemcova/",
+    "/kosice-polov/2026/kandidat/stefania-saxena-vyrostkova/"
+  ]
+}
