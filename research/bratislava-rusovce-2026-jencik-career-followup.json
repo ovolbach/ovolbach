@@ -1,0 +1,53 @@
+{
+  "citySlug": "bratislava-rusovce",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Konkrétne pracovné obdobia overené v životopise zverejnenom Bratislavským samosprávnym krajom. Východiskové coverage employment_business bolo pending; vyhľadanie mena a ID v žurnáloch nenašlo tieto predtým overené pracovné obdobia.",
+  "identityChecks": [
+    {
+      "candidateId": "draft-bsk-bratislava-rusovce-radovan-jencik",
+      "evidence": "Životopis kraja uvádza Radovana Jenčíka ako starostu Bratislavy-Rusoviec od roku 2022. Oficiálna stránka mestskej časti uvádza rovnakého starostu a rok narodenia 1978; schválený zoznam 2026 uvádza Radovana Jenčíka, starostu, 48 rokov. Zhoduje sa meno, úrad, lokalita a vek.",
+      "sourceIds": [
+        "rusovce-jencik-bsk-commission-cv",
+        "rusovce-jencik-official-mayor-profile",
+        "draft-bratislava-rusovce-mayor-2026"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-bsk-bratislava-rusovce-radovan-jencik-statop-1997-1999",
+      "candidateId": "draft-bsk-bratislava-rusovce-radovan-jencik",
+      "category": "employment_business",
+      "sourceIds": [
+        "rusovce-jencik-bsk-commission-cv"
+      ]
+    },
+    {
+      "id": "draft-bsk-bratislava-rusovce-radovan-jencik-blahovcova-2005-2011",
+      "candidateId": "draft-bsk-bratislava-rusovce-radovan-jencik",
+      "category": "employment_business",
+      "sourceIds": [
+        "rusovce-jencik-bsk-commission-cv"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "rusovce-jencik-bsk-commission-cv",
+      "reviewedEvidence": "Oficiálny PDF kraja, strana 4, prečítaný webovým nástrojom 20. 12. 2026; HTTP stav a hash neboli merané. Údaje z životopisu sú pripísané ich zdroju."
+    },
+    {
+      "id": "rusovce-jencik-official-mayor-profile",
+      "reviewedEvidence": "Oficiálna stránka starostu prečítaná webovým nástrojom 20. 12. 2026; HTTP stav a hash neboli merané."
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/bratislava-rusovce/2026/kandidat/radovan-jencik/"
+  ]
+}

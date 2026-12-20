@@ -822,6 +822,40 @@
         "office": "municipal_council",
         "outcome": "substitute"
       }
+    },
+    {
+      "id": "draft-bsk-bratislava-rusovce-radovan-jencik-statop-1997-1999",
+      "candidateId": "draft-bsk-bratislava-rusovce-radovan-jencik",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "STATOP"
+      },
+      "text": {
+        "sk": "Podľa životopisu zverejneného Bratislavským samosprávnym krajom pôsobil Radovan Jenčík od novembra 1997 do apríla 1999 v spoločnosti STATOP, s. r. o., ako prijímací technik."
+      },
+      "period": "11/1997–04/1999",
+      "sourceIds": [
+        "rusovce-jencik-bsk-commission-cv"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-bsk-bratislava-rusovce-radovan-jencik-blahovcova-2005-2011",
+      "candidateId": "draft-bsk-bratislava-rusovce-radovan-jencik",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Firma Alena Blahovcová"
+      },
+      "text": {
+        "sk": "Podľa životopisu zverejneného Bratislavským samosprávnym krajom pôsobil Radovan Jenčík od januára 2005 do septembra 2011 vo firme Alena Blahovcová ako vedúci prevádzky."
+      },
+      "period": "01/2005–09/2011",
+      "sourceIds": [
+        "rusovce-jencik-bsk-commission-cv"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1120,6 +1154,16 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-bsk-bratislava-rusovce-radovan-jencik-employment_business",
+      "candidateId": "draft-bsk-bratislava-rusovce-radovan-jencik",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "rusovce-jencik-bsk-commission-cv"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
