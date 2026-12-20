@@ -1,0 +1,139 @@
+{
+  "citySlug": "piestany",
+  "regionSlug": "trnavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business",
+    "programme_statements"
+  ],
+  "method": "Samostatne overené výroky kandidátov na ich stránkach a profesijná história podľa životopisu zverejneného mestom. Konkrétne návrhy sa pripisujú kandidátom, bez tvrdenia o ich uskutočnení.",
+  "baselineCoverage": {
+    "source": "/tmp/ovolbach-baseline-coverage.json",
+    "checked": [
+      {
+        "key": "trnavsky-kraj/draft-national-trnavsky-kraj-piestany-mayor-0-1/programme_statements",
+        "status": "pending"
+      },
+      {
+        "key": "trnavsky-kraj/draft-national-trnavsky-kraj-piestany-peter-jancovic/programme_statements",
+        "status": "pending"
+      },
+      {
+        "key": "trnavsky-kraj/draft-national-trnavsky-kraj-piestany-peter-jancovic/employment_business",
+        "status": "pending"
+      },
+      {
+        "key": "trnavsky-kraj/draft-national-trnavsky-kraj-piestany-roman-vajas/programme_statements",
+        "status": "pending"
+      },
+      {
+        "key": "trnavsky-kraj/draft-national-trnavsky-kraj-piestany-roman-vajas/employment_business",
+        "status": "pending"
+      }
+    ]
+  },
+  "identityChecks": [
+    {
+      "candidateId": "draft-national-trnavsky-kraj-piestany-mayor-0-1",
+      "evidence": "Úradná kandidátka 2026 uvádza Ladislava Bábika ako kandidáta na primátora Piešťan, s profesiou vedúceho správy a údržby mestského majetku. Kandidátska stránka uvádza meno, tú istú kandidatúru, prácu pre mesto a riadenie mestskej infraštruktúry.",
+      "sourceIds": [
+        "piestany-mayor-roster-2026",
+        "piestany-babik-candidate-2026"
+      ]
+    },
+    {
+      "candidateId": "draft-national-trnavsky-kraj-piestany-peter-jancovic",
+      "evidence": "Úradná kandidatúra 2026 uvádza Petra Jančoviča, Mgr., PhD., primátora, 43 rokov. Životopis zverejnený mestom má rovnaké meno, tituly, funkciu a dátum narodenia zodpovedajúci veku. Osobná stránka ho uvádza ako opätovného kandidáta na primátora Piešťan.",
+      "sourceIds": [
+        "piestany-mayor-roster-2026",
+        "piestany-jancovic-city-cv",
+        "piestany-jancovic-candidate-programme"
+      ]
+    },
+    {
+      "candidateId": "draft-national-trnavsky-kraj-piestany-roman-vajas",
+      "evidence": "Úradný zoznam 2026 a osobný web uvádzajú Romana Vajaša ako kandidáta na primátora Piešťan. Web je osobná volebná prezentácia s víziou mesta a programom. Životopis na kandidátskom webe konkretizuje vedenie Študentského domova Petra Pázmaňa Trnavskej univerzity v Trnave; univerzita uvádza Mgr. Romana Vajaša, MBA, ako úspešného uchádzača na riaditeľa svojho študentského domova v roku 2025.",
+      "sourceIds": [
+        "piestany-mayor-roster-2026",
+        "piestany-vajas-candidate-programme",
+        "piestany-vajas-candidate-biography",
+        "piestany-vajas-truni-selection-2025"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-mayor-0-1-parking-vision",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-mayor-0-1",
+      "category": "programme_statements",
+      "sourceIds": [
+        "piestany-babik-candidate-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-peter-jancovic-nalepkova-parking-study",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-peter-jancovic",
+      "category": "programme_statements",
+      "sourceIds": [
+        "piestany-jancovic-candidate-programme"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-peter-jancovic-city-cv-work-2015-2017",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-peter-jancovic",
+      "category": "employment_business",
+      "sourceIds": [
+        "piestany-jancovic-city-cv"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-roman-vajas-market-roof",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-roman-vajas",
+      "category": "programme_statements",
+      "sourceIds": [
+        "piestany-vajas-candidate-programme"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-roman-vajas-truni-selection-2025",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-roman-vajas",
+      "category": "employment_business",
+      "sourceIds": [
+        "piestany-vajas-truni-selection-2025"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "piestany-babik-candidate-2026",
+      "reviewedEvidence": "Vlastná kandidátska stránka čítaná webovým nástrojom 20. 12. 2026; časť Vízia mesta, bod doprava a parkovanie."
+    },
+    {
+      "id": "piestany-jancovic-candidate-programme",
+      "reviewedEvidence": "Kandidátsky program čítaný v indexovanej textovej verzii webového nástroja 20. 12. 2026; priame otvorenie zlyhalo."
+    },
+    {
+      "id": "piestany-vajas-candidate-programme",
+      "reviewedEvidence": "Kandidátska stránka čítaná v indexovanej textovej verzii webového nástroja 20. 12. 2026; priame otvorenie zlyhalo."
+    },
+    {
+      "id": "piestany-jancovic-city-cv",
+      "reviewedEvidence": "Mestom zverejnený životopis, strana 1, čítaný webovým nástrojom 20. 12. 2026; ide o historickú profesijnú dráhu."
+    },
+    {
+      "id": "piestany-vajas-truni-selection-2025",
+      "reviewedEvidence": "Univerzitný výsledok výberového konania zo 6. 2. 2025 prečítaný 20. 12. 2026 cez webový nástroj. Uvádza úspešného uchádzača, nie dátum nástupu."
+    },
+    {
+      "id": "piestany-vajas-candidate-biography",
+      "reviewedEvidence": "Kandidátska autobiografia prečítaná v indexovanej textovej verzii webového nástroja 20. 12. 2026; priame otvorenie zlyhalo."
+    }
+  ],
+  "limitations": [
+    "Nie je zistený dátum zverejnenia či aktualizácie Jančovičovho programu; tvrdenie sa preto nenazýva programom konkrétneho volebného roku.",
+    "Predchádzajúce záznamy mesta sa týkali volieb a verejných funkcií. V základnej evidencii boli dotknuté sekcie pending.",
+    "Screenshot PDF životopisu cez webový nástroj nebol dostupný; kontrola vychádza z jeho textového výpisu."
+  ],
+  "withheld": []
+}

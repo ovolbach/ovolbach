@@ -2371,6 +2371,91 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-mayor-0-1-parking-vision",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-mayor-0-1",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Vízia dopravy a parkovania"
+      },
+      "text": {
+        "sk": "Ladislav Bábik na svojej kandidátskej stránke navrhuje zaviesť systém parkovania na okraji mesta a reguláciu dopravy s cieľom obmedziť počet áut v centre."
+      },
+      "period": "Kandidátska vízia",
+      "sourceIds": [
+        "piestany-babik-candidate-2026"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-peter-jancovic-nalepkova-parking-study",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-peter-jancovic",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Návrh pre Nálepkovu ulicu"
+      },
+      "text": {
+        "sk": "Volebný program Petra Jančoviča uvádza návrh vypracovať architektonickú štúdiu priestoru parkoviska na Nálepkovej ulici, ktorá má obsahovať aj návrh parkovacieho domu."
+      },
+      "period": "Volebný program",
+      "sourceIds": [
+        "piestany-jancovic-candidate-programme"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-peter-jancovic-city-cv-work-2015-2017",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-peter-jancovic",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Skoršia profesijná prax"
+      },
+      "text": {
+        "sk": "Životopis primátora zverejnený mestom uvádza Petra Jančoviča v rokoch 2015 – 2016 ako projektového manažéra spoločnosti JRK Waste Management a v rokoch 2016 – 2017 na mestskom úrade v Trnave v oblasti odpadového hospodárstva a komunálnych služieb."
+      },
+      "period": "2015 – 2017",
+      "sourceIds": [
+        "piestany-jancovic-city-cv"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-roman-vajas-market-roof",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-roman-vajas",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Návrh pre mestské trhovisko"
+      },
+      "text": {
+        "sk": "Roman Vajaš na svojej kandidátskej stránke uvádza medzi návrhmi prekrytie mestského trhoviska."
+      },
+      "period": "Volebný program",
+      "sourceIds": [
+        "piestany-vajas-candidate-programme"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-roman-vajas-truni-selection-2025",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-roman-vajas",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Výberové konanie na riaditeľa študentského domova"
+      },
+      "text": {
+        "sk": "Trnavská univerzita uviedla Romana Vajaša ako úspešného uchádzača vo výberovom konaní na riaditeľa svojho študentského domova, ktoré sa uskutočnilo 6. februára 2025."
+      },
+      "period": "2025-02-06",
+      "sourceIds": [
+        "piestany-vajas-truni-selection-2025"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2760,6 +2845,56 @@
         "piestany-history-2022-election-notice"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-piestany-mayor-0-1-programme_statements",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-mayor-0-1",
+      "category": "programme_statements",
+      "status": "found",
+      "sourceIds": [
+        "piestany-babik-candidate-2026"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-piestany-peter-jancovic-programme_statements",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-peter-jancovic",
+      "category": "programme_statements",
+      "status": "found",
+      "sourceIds": [
+        "piestany-jancovic-candidate-programme"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-piestany-peter-jancovic-employment_business",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-peter-jancovic",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "piestany-jancovic-city-cv"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-piestany-roman-vajas-programme_statements",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-roman-vajas",
+      "category": "programme_statements",
+      "status": "found",
+      "sourceIds": [
+        "piestany-vajas-candidate-programme"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-piestany-roman-vajas-employment_business",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-roman-vajas",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "piestany-vajas-truni-selection-2025"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
