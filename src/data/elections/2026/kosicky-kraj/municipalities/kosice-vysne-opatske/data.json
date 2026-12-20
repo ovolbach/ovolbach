@@ -763,6 +763,40 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-ksk-vysne-opatske-city-council-1-13-social-department-2024",
+      "candidateId": "draft-ksk-vysne-opatske-city-council-1-13",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vedenie sociálneho oddelenia"
+      },
+      "text": {
+        "sk": "Zápisnica komisie z mája 2024 ju uvádza ako vedúcu oddelenia sociálnych vecí, kultúry a športu mestskej časti Košice-Dargovských hrdinov."
+      },
+      "period": "2024-05",
+      "sourceIds": [
+        "opatske-platkova-department-commission-2024"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-ksk-vysne-opatske-mayor-0-3-pedestrian-bicycle-priority-2026",
+      "candidateId": "draft-ksk-vysne-opatske-mayor-0-3",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Pešie a cyklistické spojenia"
+      },
+      "text": {
+        "sk": "V predvolebnom rozhovore v roku 2026 uviedol ako hlavnú prioritu nové pešie a cyklistické spojenia Vyšného Opátskeho s okolitými mestskými časťami a centrom mesta."
+      },
+      "period": "2026",
+      "sourceIds": [
+        "opatske-salak-election-interview-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1006,6 +1040,26 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-ksk-vysne-opatske-city-council-1-13-employment-business",
+      "candidateId": "draft-ksk-vysne-opatske-city-council-1-13",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "opatske-platkova-department-commission-2024"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-ksk-vysne-opatske-mayor-0-3-programme-statements",
+      "candidateId": "draft-ksk-vysne-opatske-mayor-0-3",
+      "category": "programme_statements",
+      "status": "found",
+      "sourceIds": [
+        "opatske-salak-election-interview-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

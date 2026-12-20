@@ -1,0 +1,65 @@
+{
+  "citySlug": "kosice-vysne-opatske",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business",
+    "programme_statements"
+  ],
+  "method": "Samostatné overenie otvorených sekcií v zápisnici komisie a rozhovore s kandidátom. Platkovú spája meno Gabriela Platková, titul Mgr. a špecifická vedúca funkcia v sociálnych veciach, kultúre a športe, ktorú uvádza aj kandidátka 2026; zápisnica neuvádza vek. Saláka spája celé meno, vek 59 rokov, zamestnanie projektového manažéra a kandidatúra na starostu Vyšného Opátskeho.",
+  "baselineCoverage": [
+    {
+      "key": "kosicky-kraj/draft-ksk-vysne-opatske-city-council-1-13/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "kosicky-kraj/draft-ksk-vysne-opatske-mayor-0-3/programme_statements",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-ksk-vysne-opatske-city-council-1-13-social-department-2024",
+      "candidateId": "draft-ksk-vysne-opatske-city-council-1-13",
+      "category": "employment_business",
+      "sourceIds": [
+        "opatske-platkova-department-commission-2024"
+      ]
+    },
+    {
+      "id": "draft-ksk-vysne-opatske-mayor-0-3-pedestrian-bicycle-priority-2026",
+      "candidateId": "draft-ksk-vysne-opatske-mayor-0-3",
+      "category": "programme_statements",
+      "sourceIds": [
+        "opatske-salak-election-interview-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "opatske-platkova-department-commission-2024",
+      "evidence": "Zápisnica zo zasadnutia komisie 28.05.2024 na str. 3 uvádza Mgr. Gabrielu Platkovú ako vedúcu oddelenia sociálnych vecí, kultúry a športu Dargovských hrdinov."
+    },
+    {
+      "id": "opatske-salak-election-interview-2026",
+      "evidence": "V odpovedi na otázku o prioritách Ľuboš Salák uvádza nové pešie a cyklistické spojenia s okolitými mestskými časťami a centrom mesta."
+    }
+  ],
+  "identitySources": [
+    "https://volby.kosicednes.sk/mestske-casti/kandidat/gabriela-platkova",
+    "https://komunalne-volby.sk/kosice-vysne-opatske-zverejnovenie-na/mestska-cast-kosice-vysne-opatske-zverejnovenie-na-zoznam-kandidatov-pre-volby-starostov-a-primatorov-2026/",
+    "https://www.kosice-dh.sk/aktivity/denne-centrum/denne-centrum-cinnost-2022-a431-1486"
+  ],
+  "limitations": [
+    "Zápisnica bola čítaná v textovej vrstve PDF, obrazová snímka cez webový nástroj nebola dostupná; rozhovor bol overený v indexovanom texte vyhľadávača.",
+    "Zápisnica Platkovej neuvádza vek; totožnosť podporuje zhoda mena, titulu a špecifického pracovného zaradenia.",
+    "Funkcia je potvrdená pre máj 2024, nie jej začiatok ani aktuálnosť. Vyjadrenie Saláka nepredstavuje overenie realizácie navrhovaných spojení.",
+    "Pôvodný baseline uvádza obe kategórie pending; predchádzajúce žurnály neobsahujú tieto kandidátne identifikátory."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/kosice-vysne-opatske/2026/kandidat/gabriela-platkova/",
+    "/kosice-vysne-opatske/2026/kandidat/lubos-salak/"
+  ]
+}
