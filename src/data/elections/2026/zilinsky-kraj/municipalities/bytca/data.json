@@ -3332,6 +3332,78 @@
         "bytca-council-candidates-2018-occupations"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-bytca-city-council-2-1-municipal-election-2018",
+      "candidateId": "draft-bytca-city-council-2-1",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2018"
+      },
+      "text": {
+        "sk": "Vo voľbách do Mestského zastupiteľstva v Bytči v roku 2018 bol zvolený kandidát Miroslav Frolo."
+      },
+      "period": "2018",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "bytca-history-2018-municipal-results",
+        "bytca-council-candidates-2018-occupations",
+        "bytca-sita-municipal-candidates-2018"
+      ],
+      "election": {
+        "contestId": "2018-bytca-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-bytca-city-council-3-1-municipal-election-2018",
+      "candidateId": "draft-bytca-city-council-3-1",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2018"
+      },
+      "text": {
+        "sk": "Vo voľbách do Mestského zastupiteľstva v Bytči v roku 2018 bola zvolená kandidátka Mária Lee Fujdiaková."
+      },
+      "period": "2018",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "bytca-history-2018-municipal-results",
+        "bytca-council-candidates-2018-occupations",
+        "bytca-sita-municipal-candidates-2018"
+      ],
+      "election": {
+        "contestId": "2018-bytca-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-bytca-city-council-4-2-municipal-election-2018",
+      "candidateId": "draft-bytca-city-council-4-2",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2018"
+      },
+      "text": {
+        "sk": "Vo voľbách do Mestského zastupiteľstva v Bytči v roku 2018 bol zvolený kandidát Julius Lovás."
+      },
+      "period": "2018",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "bytca-history-2018-municipal-results",
+        "bytca-council-candidates-2018-occupations",
+        "bytca-sita-municipal-candidates-2018"
+      ],
+      "election": {
+        "contestId": "2018-bytca-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
     }
   ],
   "researchCoverage": [
@@ -4480,6 +4552,42 @@
       "sourceIds": [
         "bytca-council-candidates-2018-occupations"
       ]
+    },
+    {
+      "id": "coverage-draft-bytca-city-council-2-1-previous_elections",
+      "candidateId": "draft-bytca-city-council-2-1",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "bytca-history-2018-municipal-results",
+        "bytca-council-candidates-2018-occupations",
+        "bytca-sita-municipal-candidates-2018"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-bytca-city-council-3-1-previous_elections",
+      "candidateId": "draft-bytca-city-council-3-1",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "bytca-history-2018-municipal-results",
+        "bytca-council-candidates-2018-occupations",
+        "bytca-sita-municipal-candidates-2018"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-bytca-city-council-4-2-previous_elections",
+      "candidateId": "draft-bytca-city-council-4-2",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "bytca-history-2018-municipal-results",
+        "bytca-council-candidates-2018-occupations",
+        "bytca-sita-municipal-candidates-2018"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

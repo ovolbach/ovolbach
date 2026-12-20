@@ -1,0 +1,99 @@
+{
+  "citySlug": "bytca",
+  "regionSlug": "zilinsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové výsledky komunálnych volieb 2018. Porovnané pôvodné baseline coverage a /tmp/ovolbach-current-coverage.json aj aktuálna báza eighth-after-future-cycle; neprítomnosť v aktuálnom prehľade znamená otvorenú sekciu. Mená, alternatívne ID a dokument vyhľadané v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu; skôr overené zistenia sa neopakovali. Pri Frolovi používame už nezávisle overenú väzbu na mestskú kandidatúru 2018 zo žurnálu bytca-2026-historical-candidate-occupations-followup.json, znovu sa neskúma povolanie. Pri všetkých troch národný 2018 discovery uvádzal identityStatus pending.",
+  "baselineCoverage": {
+    "zilinsky-kraj/draft-bytca-city-council-2-1/previous_elections": "pending",
+    "zilinsky-kraj/draft-bytca-city-council-3-1/previous_elections": "pending",
+    "zilinsky-kraj/draft-bytca-city-council-4-2/previous_elections": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-bytca-city-council-2-1-municipal-election-2018",
+      "candidateId": "draft-bytca-city-council-2-1",
+      "category": "previous_elections",
+      "sourceIds": [
+        "bytca-history-2018-municipal-results",
+        "bytca-council-candidates-2018-occupations",
+        "bytca-sita-municipal-candidates-2018"
+      ]
+    },
+    {
+      "id": "draft-bytca-city-council-3-1-municipal-election-2018",
+      "candidateId": "draft-bytca-city-council-3-1",
+      "category": "previous_elections",
+      "sourceIds": [
+        "bytca-history-2018-municipal-results",
+        "bytca-council-candidates-2018-occupations",
+        "bytca-sita-municipal-candidates-2018"
+      ]
+    },
+    {
+      "id": "draft-bytca-city-council-4-2-municipal-election-2018",
+      "candidateId": "draft-bytca-city-council-4-2",
+      "category": "previous_elections",
+      "sourceIds": [
+        "bytca-history-2018-municipal-results",
+        "bytca-council-candidates-2018-occupations",
+        "bytca-sita-municipal-candidates-2018"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "bytca-history-2018-municipal-results",
+      "evidence": "Úradné oznámenie mestskej volebnej komisie o výsledkoch z 10.11.2018 uvádza medzi zvolenými Miroslava Frola, Mariu Lee Fujdiakovú a Juliusa Lovása. Uložená kópia /tmp/ovolbach-bytca-results-2018.pdf má SHA-256 b4eb132662c3972aa937551d31ff4fdfcc6d8de05c18de1eb31c78e06d1fc39d, zhodný s predchádzajúcim úradným dokladom v bytca-2018-verified-councillor-observations.json. Text toho istého oznámenia je indexovaný na https://test.bytca.sk/wp-content/uploads/2023/10/Vysledky-komunalnych-volieb-2018-PDF-96-KB.pdf."
+    },
+    {
+      "id": "bytca-council-candidates-2018-occupations",
+      "evidence": "Pôvodný mestský zoznam kandidátov 2018: PDF strana 3 Miroslav Frolo, 59, SMER-SD, obvod 2; strana 4 Lovás, 51, živnostník, SMER-SD, obvod 4, a Lee Fujdiaková, 28, nezávislá, obvod 6. Originálny URL sa cez web neotvoril. Uložená kópia /tmp/ovolbach-bytca-candidates-2018.pdf má SHA-256 604f53ff3ab05a4749363f47e118a8629a89a286ea220363a5abd08489e35708, zhodný so starším dokladom bytca-2018-verified-councillor-observations.json. Čítaný bol text PDF, nie obraz strany."
+    },
+    {
+      "id": "bytca-sita-municipal-candidates-2018",
+      "evidence": "SITA zverejnila zoznam 2018: Miroslav Frolo 59 rokov, Július Lovás 51 rokov a Mária Lee Fujdiaková 28 rokov, s rovnakými obvodmi a nomináciami ako v mestskom zozname; opravuje nejednoznačné automatické rozpoznanie krstných mien v textovej vrstve starého PDF."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "bytca-history-2018-municipal-results",
+        "bytca-council-candidates-2018-occupations",
+        "bytca-sita-municipal-candidates-2018",
+        "bytca-council-roster-2026"
+      ],
+      "evidence": "Kandidátky 2018 a 2026 sa zhodujú menom, mestom a vekovým odstupom 59/67, 28/36 a 51/59. Lovás je uvedený ako živnostník v oboch rokoch. Lee Fujdiaková je nezávislá v oboch rokoch, Frolo a Lovás majú v roku 2026 v koalícii aj SMER-SD. Pri Frolovi je obvod 2 zhodný, jeho totožnosť už bola nezávisle overená v rámci zamestnania. Automatická textová vrstva kópie pôvodného PDF číta krstné mená Lee Fujdiakovej a Lovása nepresne; SITA a mestské oznámenie výsledkov ich potvrdzujú, v druhom mene Lovása sa líši dĺžeň (Julius/Július). Mestská časť kandidátov sa medzi rokmi mohla vplyvom zmeny obvodov číselne líšiť. Regionálne alternatívne kandidátske ID pre túto trojicu sa v publikovanej báze nenašli.",
+      "matches": [
+        {
+          "candidateId": "draft-bytca-city-council-2-1",
+          "name": "Miroslav Frolo",
+          "ageAtElection2018": 59,
+          "ageAtElection2026": 67
+        },
+        {
+          "candidateId": "draft-bytca-city-council-3-1",
+          "name": "Mária Lee Fujdiaková",
+          "ageAtElection2018": 28,
+          "ageAtElection2026": 36
+        },
+        {
+          "candidateId": "draft-bytca-city-council-4-2",
+          "name": "Julius Lovás",
+          "ageAtElection2018": 51,
+          "ageAtElection2026": 59
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Údaje popisujú len zvolenie v roku 2018; nezakladajú tvrdenie o prijatí, súvislom trvaní mandátu alebo súčasnej funkcii.",
+    "Pri kontrole mestského zoznamu bola čítaná lokálna kópia textovej vrstvy PDF s overeným SHA-256; originál web neotvoril a obrazy strán neboli vizuálne kontrolované. Oznámenie výsledkov sa zobrazilo vo webovom indexe test.bytca.sk."
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}
