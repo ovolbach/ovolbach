@@ -162,5 +162,14 @@
         "role": "Identifikácia Romana Vajaša, kandidatúry a pracoviska."
       }
     ]
+  },
+  "finalDirectSourceCheck": {
+    "checkedAt": "2026-12-20",
+    "method": "Stránky kandidátov boli následne priamo načítané cez Apify web-fetch, HTTP 200. Nedatovaná stránka Jánčoviča obsahuje architektonickú štúdiu parkoviska na Nálepkovej; Vajašova stránka navrhuje prekrytie mestského trhoviska a stránka O mne dokladá jeho životopis.",
+    "sources": [
+      "https://peterjancovic.sk/volebny-program",
+      "https://romanvajas.sk/",
+      "https://romanvajas.sk/o-mne/"
+    ]
   }
 }
