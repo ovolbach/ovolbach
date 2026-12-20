@@ -1,0 +1,86 @@
+{
+  "citySlug": "namestovo",
+  "regionSlug": "zilinsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové výsledky komunálnych volieb v roku 2018. Porovnané pôvodné baseline coverage a /tmp/ovolbach-current-coverage.json aj aktuálna báza eighth-after-future-cycle; neprítomnosť v aktuálnom prehľade znamená otvorenú sekciu. Mená, alternatívne ID a dokument vyhľadané v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu; skôr overené zistenia sa neopakovali. Národný discovery 2018 uvádza Petra Koladu, ale identityStatus bol pending; nové overenie sa obmedzuje na tento dosiaľ otvorený výsledok.",
+  "baselineCoverage": {
+    "zilinsky-kraj/draft-national-zilinsky-kraj-namestovo-city-council-1-1/previous_elections": "pending",
+    "zilinsky-kraj/draft-national-zilinsky-kraj-namestovo-city-council-1-15/previous_elections": "pending",
+    "zilinsky-kraj/draft-national-zilinsky-kraj-namestovo-city-council-1-32/previous_elections": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-zilinsky-kraj-namestovo-city-council-1-1-municipal-election-2018",
+      "candidateId": "draft-national-zilinsky-kraj-namestovo-city-council-1-1",
+      "category": "previous_elections",
+      "sourceIds": [
+        "namestovo-municipal-election-results-2018",
+        "namestovo-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-namestovo-city-council-1-15-municipal-election-2018",
+      "candidateId": "draft-national-zilinsky-kraj-namestovo-city-council-1-15",
+      "category": "previous_elections",
+      "sourceIds": [
+        "namestovo-municipal-election-results-2018",
+        "namestovo-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-namestovo-city-council-1-32-municipal-election-2018",
+      "candidateId": "draft-national-zilinsky-kraj-namestovo-city-council-1-32",
+      "category": "previous_elections",
+      "sourceIds": [
+        "namestovo-municipal-election-results-2018",
+        "namestovo-council-roster-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "namestovo-municipal-election-results-2018",
+      "evidence": "Vyhlásenie výsledkov volieb zo dňa 12.11.2018: PDF strana 1 uvádza Ing. Petra Koladu, 40 rokov, inžiniera kvality (999 hlasov, zvolený); strana 2 medzi nezvolenými náhradníkmi Mgr. Petra Balušíka, 53 rokov, SZČO (499 hlasov, 12. náhradník) a Mgr. Annu Sumegovú, 53 rokov, špeciálnu pedagogičku (448 hlasov, 17. náhradníčka)."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "namestovo-municipal-election-results-2018",
+        "namestovo-council-roster-2026"
+      ],
+      "evidence": "Mestský dokument 2018 a overená kandidátka 2026 sa zhodujú menom, titulom, mestom, povolaním a osemročným vekovým odstupom 53/61, 40/48 a 53/61. Pri Koladovi aj Sumegovej sa zhoduje volebný subjekt. Povolania sú doslovne SZČO, inžinier kvality a špeciálna pedagogička. Uvedený výsledok národného discovery Koladu mal identitu pending a nebol skôr uzavretý. Regionálne alternatívne kandidátske ID pre túto trojicu sa v publikovanej báze nenašli.",
+      "matches": [
+        {
+          "candidateId": "draft-national-zilinsky-kraj-namestovo-city-council-1-1",
+          "name": "Peter Balušík",
+          "ageAtElection2018": 53,
+          "ageAtElection2026": 61
+        },
+        {
+          "candidateId": "draft-national-zilinsky-kraj-namestovo-city-council-1-15",
+          "name": "Peter Kolada",
+          "ageAtElection2018": 40,
+          "ageAtElection2026": 48
+        },
+        {
+          "candidateId": "draft-national-zilinsky-kraj-namestovo-city-council-1-32",
+          "name": "Anna Sumegová",
+          "ageAtElection2018": 53,
+          "ageAtElection2026": 61
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Údaje popisujú len výsledok volieb 10.11.2018; zvolenie samo osebe nepreukazuje prijatie alebo trvanie mandátu a náhradníctvo nedokazuje neskorší nástup.",
+    "PDF bol prístupný v textovom zobrazení webu; pokus o snímky strán nebol úspešný."
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}

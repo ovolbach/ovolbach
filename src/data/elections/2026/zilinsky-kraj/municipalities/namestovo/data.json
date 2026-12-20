@@ -1395,6 +1395,75 @@
       "sourceIds": [
         "namestovo-vajdiar-parliament-assistant-2026"
       ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-namestovo-city-council-1-1-municipal-election-2018",
+      "candidateId": "draft-national-zilinsky-kraj-namestovo-city-council-1-1",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2018"
+      },
+      "text": {
+        "sk": "Vo voľbách do Mestského zastupiteľstva v Námestove v roku 2018 získal Peter Balušík 499 hlasov; nebol zvolený a bol uvedený ako 12. náhradník."
+      },
+      "period": "2018",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "namestovo-municipal-election-results-2018",
+        "namestovo-council-roster-2026"
+      ],
+      "election": {
+        "contestId": "2018-namestovo-city-council",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-namestovo-city-council-1-15-municipal-election-2018",
+      "candidateId": "draft-national-zilinsky-kraj-namestovo-city-council-1-15",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2018"
+      },
+      "text": {
+        "sk": "Vo voľbách do Mestského zastupiteľstva v Námestove v roku 2018 získal Peter Kolada 999 hlasov a bol zvolený."
+      },
+      "period": "2018",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "namestovo-municipal-election-results-2018",
+        "namestovo-council-roster-2026"
+      ],
+      "election": {
+        "contestId": "2018-namestovo-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-namestovo-city-council-1-32-municipal-election-2018",
+      "candidateId": "draft-national-zilinsky-kraj-namestovo-city-council-1-32",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby mestského zastupiteľstva 2018"
+      },
+      "text": {
+        "sk": "Vo voľbách do Mestského zastupiteľstva v Námestove v roku 2018 získala Anna Sumegová 448 hlasov; nebola zvolená a bola uvedená ako 17. náhradníčka."
+      },
+      "period": "2018",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "namestovo-municipal-election-results-2018",
+        "namestovo-council-roster-2026"
+      ],
+      "election": {
+        "contestId": "2018-namestovo-city-council",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
     }
   ],
   "researchCoverage": [
@@ -1689,6 +1758,39 @@
       "sourceIds": [
         "namestovo-vajdiar-parliament-assistant-2026"
       ]
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-namestovo-city-council-1-1-previous_elections",
+      "candidateId": "draft-national-zilinsky-kraj-namestovo-city-council-1-1",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "namestovo-municipal-election-results-2018",
+        "namestovo-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-namestovo-city-council-1-15-previous_elections",
+      "candidateId": "draft-national-zilinsky-kraj-namestovo-city-council-1-15",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "namestovo-municipal-election-results-2018",
+        "namestovo-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-namestovo-city-council-1-32-previous_elections",
+      "candidateId": "draft-national-zilinsky-kraj-namestovo-city-council-1-32",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "namestovo-municipal-election-results-2018",
+        "namestovo-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
