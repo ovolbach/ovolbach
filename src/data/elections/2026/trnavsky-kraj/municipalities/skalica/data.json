@@ -1898,6 +1898,38 @@
         "office": "regional_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-skalica-juraj-mikus-roads-checks",
+      "candidateId": "draft-national-trnavsky-kraj-skalica-juraj-mikus",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Kontrola ciest a chodníkov"
+      },
+      "text": {
+        "sk": "V programe navrhuje pravidelnú kontrolu stavu ciest, chodníkov, osvetlenia a verejných priestranstiev a postupné odstraňovanie problémov podľa priorít."
+      },
+      "sourceIds": [
+        "skalica-mikus-candidate-program"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-skalica-juraj-mikus-sports-facilities",
+      "candidateId": "draft-national-trnavsky-kraj-skalica-juraj-mikus",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Podpora športovísk"
+      },
+      "text": {
+        "sk": "V programe navrhuje postupnú modernizáciu existujúcich športovísk, najmä zariadení využívaných deťmi, mládežou a obyvateľmi mesta."
+      },
+      "sourceIds": [
+        "skalica-mikus-candidate-program"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2161,6 +2193,16 @@
         "skalica-pobuda-mandate-notice-2026"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-skalica-juraj-mikus-programme_statements",
+      "candidateId": "draft-national-trnavsky-kraj-skalica-juraj-mikus",
+      "category": "programme_statements",
+      "status": "found",
+      "sourceIds": [
+        "skalica-mikus-candidate-program"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
