@@ -1,0 +1,110 @@
+{
+  "citySlug": "povazska-bystrica",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové historické skutočnosti. Porovnané pôvodné baseline coverage a /tmp/ovolbach-current-coverage.json aj aktuálna báza seventh-after-future-cycle; neprítomnosť v aktuálnom prehľade znamená otvorenú sekciu. Mená, spoločnosť a dokument vyhľadané v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu; predchádzajúce zistenia sa neopakovali.",
+  "baselineCoverage": {
+    "trenciansky-kraj/draft-national-trenciansky-kraj-povazska-bystrica-city-council-5-15/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-4/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-13/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-povazska-bystrica-city-council-8-1/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-povazska-bystrica-city-council-10-3/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-5-15-mestske-lesy-register-2024",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-5-15",
+      "category": "employment_business",
+      "sourceIds": [
+        "povazska-bystrica-mestske-lesy-register-2024"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-4-mestske-lesy-register-2024",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "povazska-bystrica-mestske-lesy-register-2024"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-13-mestske-lesy-register-2024",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-13",
+      "category": "employment_business",
+      "sourceIds": [
+        "povazska-bystrica-mestske-lesy-register-2024"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-8-1-mestske-lesy-register-2024",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-8-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "povazska-bystrica-mestske-lesy-register-2024"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-10-3-mestske-lesy-register-2024",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-10-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "povazska-bystrica-mestske-lesy-register-2024"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "povazska-bystrica-mestske-lesy-register-2024",
+      "evidence": "Úradný Obchodný vestník 187/2024, deň vydania 26.09.2024: František Matušík je uvedený ako konateľ a MUDr. Rudolf Karas, MUDr. Taťjana Žikavská, Pavol Bazala a JUDr. Milena Zahradová ako členovia dozornej rady Mestské lesy Považská Bystrica, s.r.o. Údaje z registra umožňujú porovnať veky ku dňu volieb 2026 a obec."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "povazska-bystrica-council-candidates-2026",
+        "finance-national-councillors-2026",
+        "povazska-bystrica-mestske-lesy-register-2024"
+      ],
+      "evidence": "Mestská listina a register sa zhodujú menom, mestom a vekom ku dňu volieb 2026 (Matušík 68, Karas 67, Žikavská 71, Bazala 59, Zahradová 62); pri Karasovi, Žikavskej a Zahradovej aj titulmi. Rovnomenný krajský kandidát František Matušík (43, starosta obce Domaniža; ID draft-national-trenciansky-kraj-region-council-6-9) je iná osoba a tvrdenie sa naň nevzťahuje. Presné dátumy narodenia a adresy z registra sa nezverejňujú.",
+      "matches": [
+        {
+          "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-5-15",
+          "name": "František Matušík",
+          "ageAtElection2026": 68
+        },
+        {
+          "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-4",
+          "name": "Rudolf Karas",
+          "ageAtElection2026": 67
+        },
+        {
+          "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-13",
+          "name": "Taťjana Žikavská",
+          "ageAtElection2026": 71
+        },
+        {
+          "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-8-1",
+          "name": "Pavol Bazala",
+          "ageAtElection2026": 59
+        },
+        {
+          "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-10-3",
+          "name": "Milena Zahradová",
+          "ageAtElection2026": 62
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Zápis registra dokladá stav uvedený k dátumu vydania 26.09.2024, nepreukazuje aktuálne funkcie ani trvanie po tomto dátume.",
+    "Obchodný vestník bol prečítaný vo webovom textovom zobrazení; snímka strany pri kontrole nebola dostupná.",
+    "Rovnomenný krajský kandidát František Matušík je iná osoba; nepriradzuje sa mu zistená funkcia."
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}

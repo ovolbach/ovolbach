@@ -3577,6 +3577,91 @@
       ],
       "checkedAt": "2026-12-20",
       "period": "2025-04-09"
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-5-15-mestske-lesy-register-2024",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-5-15",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Konateľ spoločnosti"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 26. septembra 2024 je František Matušík uvedený ako konateľ spoločnosti Mestské lesy Považská Bystrica, s.r.o."
+      },
+      "period": "2024-09-26",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "povazska-bystrica-mestske-lesy-register-2024"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-4-mestske-lesy-register-2024",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-4",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Člen dozornej rady"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 26. septembra 2024 je Rudolf Karas uvedený ako člen dozornej rady spoločnosti Mestské lesy Považská Bystrica, s.r.o."
+      },
+      "period": "2024-09-26",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "povazska-bystrica-mestske-lesy-register-2024"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-13-mestske-lesy-register-2024",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-13",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Členka dozornej rady"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 26. septembra 2024 je Taťjana Žikavská uvedená ako členka dozornej rady spoločnosti Mestské lesy Považská Bystrica, s.r.o."
+      },
+      "period": "2024-09-26",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "povazska-bystrica-mestske-lesy-register-2024"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-8-1-mestske-lesy-register-2024",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-8-1",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Člen dozornej rady"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 26. septembra 2024 je Pavol Bazala uvedený ako člen dozornej rady spoločnosti Mestské lesy Považská Bystrica, s.r.o."
+      },
+      "period": "2024-09-26",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "povazska-bystrica-mestske-lesy-register-2024"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-10-3-mestske-lesy-register-2024",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-10-3",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Členka dozornej rady"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 26. septembra 2024 je Milena Zahradová uvedená ako členka dozornej rady spoločnosti Mestské lesy Považská Bystrica, s.r.o."
+      },
+      "period": "2024-09-26",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "povazska-bystrica-mestske-lesy-register-2024"
+      ]
     }
   ],
   "researchCoverage": [
@@ -4331,6 +4416,56 @@
       "sourceIds": [
         "povazska-bystrica-transport-commercial-bulletin-2025"
       ]
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-povazska-bystrica-city-council-5-15-employment_business",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-5-15",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "povazska-bystrica-mestske-lesy-register-2024"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-4-employment_business",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-4-4",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "povazska-bystrica-mestske-lesy-register-2024"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-13-employment_business",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-6-13",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "povazska-bystrica-mestske-lesy-register-2024"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-povazska-bystrica-city-council-8-1-employment_business",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-8-1",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "povazska-bystrica-mestske-lesy-register-2024"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-povazska-bystrica-city-council-10-3-employment_business",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-city-council-10-3",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "povazska-bystrica-mestske-lesy-register-2024"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
