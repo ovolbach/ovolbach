@@ -1,0 +1,91 @@
+{
+  "citySlug": "roznava",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestský zoznam kandidátov z 13. septembra 2022 uvádza mená, tituly, vek, povolania a volebné obvody. Pri porovnaní s mestskými zoznamami 2026 sa zhodujú mená, mesto a vekový posun o štyri roky: Beke 60/64, Ružik 43/47, Breuer 36/40, Šíp 44/48 a Štefan 41/45. Zhodujú sa tituly Ing. pri Ružikovi a Štefanovi a Mgr. pri Breuerovi a Šípovi. Obvody 2022/2026 sú 1/1, 1/1, 2/2, 2/2 a 2/1. Štefan má spoločné ID komunálnej a primátorskej kandidatúry. Pri Bekem príspevok k ustanovujúcemu zasadnutiu 2026 dodatočne spája kandidáta so skoršou správou cintorína. Kontrolované boli žurnály, alternatívne ID a pôvodné pokrytie. Predtým overené volebné výsledky sa nedopĺňajú. PDF 2022 bolo prečítané v extrahovanom texte webového nástroja a PDF 2026 cez Apify web-fetch (HTTP 200); originálne obrazy strán neboli pri tejto kontrole vizuálne overené.",
+  "baselineCoverage": [
+    {
+      "key": "kosicky-kraj/draft-ksk-region-council-8-1/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "kosicky-kraj/draft-national-kosicky-kraj-roznava-city-council-1-19/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "kosicky-kraj/draft-ksk-region-council-8-6/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "kosicky-kraj/draft-national-kosicky-kraj-roznava-city-council-2-15/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "kosicky-kraj/draft-ksk-roznava-jan-stefan/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-ksk-region-council-8-1-beke-cemetery-administrator-2022",
+      "candidateId": "draft-ksk-region-council-8-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "roznava-history-2022-city-roster"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-roznava-city-council-1-19-ruzik-sales-representative-2022",
+      "candidateId": "draft-national-kosicky-kraj-roznava-city-council-1-19",
+      "category": "employment_business",
+      "sourceIds": [
+        "roznava-history-2022-city-roster"
+      ]
+    },
+    {
+      "id": "draft-ksk-region-council-8-6-breuer-entrepreneur-2022",
+      "candidateId": "draft-ksk-region-council-8-6",
+      "category": "employment_business",
+      "sourceIds": [
+        "roznava-history-2022-city-roster"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-roznava-city-council-2-15-sip-district-office-head-2022",
+      "candidateId": "draft-national-kosicky-kraj-roznava-city-council-2-15",
+      "category": "employment_business",
+      "sourceIds": [
+        "roznava-history-2022-city-roster"
+      ]
+    },
+    {
+      "id": "draft-ksk-roznava-jan-stefan-stefan-state-employee-2022",
+      "candidateId": "draft-ksk-roznava-jan-stefan",
+      "category": "employment_business",
+      "sourceIds": [
+        "roznava-history-2022-city-roster"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "roznava-history-2022-city-roster",
+      "evidence": "Mestský zoznam kandidátov 2022: Beke – úradník, správca cintorína; Ružik – obchodný zástupca; Breuer – podnikateľ; Šíp – prednosta okresného úradu; Štefan – štátny zamestnanec."
+    }
+  ],
+  "identitySources": [
+    "https://www.roznava.sk/files/2026-09-11-123621-poslanci1.pdf",
+    "https://www.roznava.sk/files/2026-09-11-123621-poslanci2.pdf",
+    "https://www.roznava.sk/files/2026-11-25-203213-MZ_ustanovuj__ce.pdf#page=12"
+  ],
+  "limitations": [
+    "Povolania sú prevzaté z kandidátneho zoznamu z roku 2022; zdroj nepreukazuje presný začiatok, ukončenie ani ich nepretržité alebo súčasné vykonávanie.",
+    "Zoznam neuvádza názov zamestnávateľov, pracovísk, úradu ani rozsah podnikania; tieto údaje sa netvrdia.",
+    "Pri Štefanovi sa zmenilo číslo obvodu; identitu podporuje meno, titul, mesto a vek. PDF boli čítané v automaticky extrahovanom texte; vizuálna kontrola sa neuskutočnila."
+  ],
+  "withheld": []
+}
