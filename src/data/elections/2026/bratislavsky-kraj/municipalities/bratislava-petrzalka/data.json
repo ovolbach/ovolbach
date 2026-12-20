@@ -3716,6 +3716,40 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-bsk-bratislava-petrzalka-daniel-klimovsky-olomouc-postdoc-2013-2015",
+      "candidateId": "draft-bsk-bratislava-petrzalka-daniel-klimovsky",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Univerzita Palackého"
+      },
+      "text": {
+        "sk": "Podľa univerzitnej charakteristiky absolvoval Daniel Klimovský v rokoch 2013 až 2015 postdoktorandské pôsobenie na Filozofickej fakulte Univerzity Palackého v Olomouci."
+      },
+      "period": "2013–2015",
+      "sourceIds": [
+        "petrzalka-klimovsky-uniba-academic-profile"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-bsk-bratislava-petrzalka-daniel-klimovsky-uniba-assistant-2014-2016",
+      "candidateId": "draft-bsk-bratislava-petrzalka-daniel-klimovsky",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Univerzita Komenského"
+      },
+      "text": {
+        "sk": "Podľa univerzitnej charakteristiky pôsobil Daniel Klimovský v rokoch 2014 až 2016 ako odborný asistent na Fakulte sociálnych a ekonomických vied Univerzity Komenského v Bratislave."
+      },
+      "period": "2014–2016",
+      "sourceIds": [
+        "petrzalka-klimovsky-uniba-academic-profile"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -4768,6 +4802,16 @@
         "petrzalka-history-2022-official-winners"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-bsk-bratislava-petrzalka-daniel-klimovsky-employment_business",
+      "candidateId": "draft-bsk-bratislava-petrzalka-daniel-klimovsky",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "petrzalka-klimovsky-uniba-academic-profile"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

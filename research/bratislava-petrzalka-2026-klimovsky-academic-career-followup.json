@@ -1,0 +1,53 @@
+{
+  "citySlug": "bratislava-petrzalka",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Konkrétne pracovné obdobia overené vo vedecko-pedagogickej charakteristike Univerzity Komenského. Východiskové coverage employment_business bolo pending; vyhľadanie mena a ID v žurnáloch nenašlo tieto predtým overené pracovné obdobia.",
+  "identityChecks": [
+    {
+      "candidateId": "draft-bsk-bratislava-petrzalka-daniel-klimovsky",
+      "evidence": "Univerzitná charakteristika uvádza doc. PhDr. Daniela Klimovského, PhD., narodeného 1979, vysokoškolského pedagóga. Mentorský profil tej istej univerzity uvádza zvolenie tejto osoby do miestneho zastupiteľstva Petržalky v roku 2022. Schválený zoznam 2026 uvádza rovnaké meno a tituly, 46 rokov a povolanie univerzitného pedagóga.",
+      "sourceIds": [
+        "petrzalka-klimovsky-uniba-academic-profile",
+        "petrzalka-klimovsky-uniba-mentor-profile",
+        "draft-bratislava-petrzalka-mayor-2026"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-bsk-bratislava-petrzalka-daniel-klimovsky-olomouc-postdoc-2013-2015",
+      "candidateId": "draft-bsk-bratislava-petrzalka-daniel-klimovsky",
+      "category": "employment_business",
+      "sourceIds": [
+        "petrzalka-klimovsky-uniba-academic-profile"
+      ]
+    },
+    {
+      "id": "draft-bsk-bratislava-petrzalka-daniel-klimovsky-uniba-assistant-2014-2016",
+      "candidateId": "draft-bsk-bratislava-petrzalka-daniel-klimovsky",
+      "category": "employment_business",
+      "sourceIds": [
+        "petrzalka-klimovsky-uniba-academic-profile"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "petrzalka-klimovsky-uniba-academic-profile",
+      "reviewedEvidence": "Oficiálna univerzitná charakteristika prečítaná webovým nástrojom 20. 12. 2026; tabuľka uvádza roky 2013–2015 a 2014–2016. HTTP stav a hash neboli merané."
+    },
+    {
+      "id": "petrzalka-klimovsky-uniba-mentor-profile",
+      "reviewedEvidence": "Oficiálny univerzitný mentorský profil prečítaný webovým nástrojom 20. 12. 2026 pre identifikáciu; HTTP stav a hash neboli merané."
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/bratislava-petrzalka/2026/kandidat/daniel-klimovsky/"
+  ]
+}
