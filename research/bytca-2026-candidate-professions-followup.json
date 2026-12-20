@@ -1,0 +1,111 @@
+{
+  "citySlug": "bytca",
+  "regionSlug": "zilinsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "baselineCoverage": "Pre všetky tri záznamy bol stav employment_business pending v /tmp/ovolbach-baseline-coverage.json. Výskumné denníky mesta obsahujú len iné fakty o voľbách a verejných funkciách.",
+  "identityChecks": [
+    {
+      "candidateId": "draft-bytca-miroslav-minarcik",
+      "evidence": "Úradný životopis primátora uvádza rovnaké meno a titul, výkon funkcie primátora od roku 2010 a narodenie 1966; kandidátna listina 2026 uvádza 59-ročného primátora. Hodnotíme historickú prácu 2003–2010, nie aktuálny pracovný stav.",
+      "sources": [
+        "bytca-mayor-roster-2026",
+        "bytca-minarcik-city-cv"
+      ]
+    },
+    {
+      "candidateId": "draft-bytca-city-council-1-35",
+      "evidence": "Kandidát 2026 je Mgr. art. Jozef Úradník, 73-ročný herec z Bytče. Príspevok Národného divadla Košice z decembra 2022 uvádza herca Jozefa Úradníka vo veku 70 rokov a jeho pôsobenie v divadle; rozhovor z roku 2025 ho výslovne spája s mestským zastupiteľstvom v Bytči.",
+      "sources": [
+        "bytca-council-roster-2026",
+        "bytca-uradnik-kosice-theatre-2022"
+      ],
+      "identityBridge": "https://bytcan.sk/2025/07/07/jozef-uradnik-z-kosic-do-bytce-z-javiska-do-verejneho-zivota/"
+    },
+    {
+      "candidateId": "draft-bytca-city-council-1-23",
+      "evidence": "Kandidátna listina mesta 2026 uvádza Mgr. Ivanu Mičúchovú Petrusovú, učiteľku základnej školy v Bytči. Stránka podporného tímu základnej školy v Bytči uvádza rovnaké úplné dvojité priezvisko, meno a titul; zoznam tanečného odboru SZUŠ DeArte v neďalekom Hlbokom nad Váhom uvádza rovnaké meno a titul. Dokumenty neuvádzajú vek, preto je identifikácia založená na celom mene, titule, pedagogickom kontexte a oblasti.",
+      "sources": [
+        "bytca-council-roster-2026",
+        "bytca-micuchova-school-dance-2024"
+      ],
+      "identityBridge": "https://sptzsmieru5.webnode.sk/",
+      "limits": "Indexované verzie SZUŠ sa líšia v označení roka; použitá je konkrétne otvorená kópia s rokom 2024/2025, nie tvrdenie o súčasnej práci."
+    }
+  ],
+  "sources": [
+    {
+      "id": "bytca-minarcik-city-cv",
+      "url": "https://old2.bytca.sk/materials/files/primator/primator_zivotopis.pdf",
+      "reviewedEvidence": "Prečítaná indexovaná kópia cez web; dátum overenia nie je dátum aktualizácie stránky. HTTP stav a hash samostatne nemerané."
+    },
+    {
+      "id": "bytca-uradnik-kosice-theatre-2022",
+      "url": "https://www.sdke.sk/sk/cinohra/vsetko-najlepsie-jozkovi-uradnikovi",
+      "reviewedEvidence": "Prečítaná indexovaná kópia cez web; dátum overenia nie je dátum aktualizácie stránky. HTTP stav a hash samostatne nemerané."
+    },
+    {
+      "id": "bytca-micuchova-school-dance-2024",
+      "url": "https://www.szus-dearte.sk/o-nas/",
+      "reviewedEvidence": "Prečítaná indexovaná kópia cez web; dátum overenia nie je dátum aktualizácie stránky. HTTP stav a hash samostatne nemerané."
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-bytca-miroslav-minarcik-city-career-2003-2010",
+      "candidateId": "draft-bytca-miroslav-minarcik",
+      "category": "employment_business",
+      "sourceIds": [
+        "bytca-minarcik-city-cv"
+      ]
+    },
+    {
+      "id": "draft-bytca-city-council-1-35-theatre-career-1976-2013",
+      "candidateId": "draft-bytca-city-council-1-35",
+      "category": "employment_business",
+      "sourceIds": [
+        "bytca-uradnik-kosice-theatre-2022"
+      ]
+    },
+    {
+      "id": "draft-bytca-city-council-1-23-dance-school-2024-2025",
+      "candidateId": "draft-bytca-city-council-1-23",
+      "category": "employment_business",
+      "sourceIds": [
+        "bytca-micuchova-school-dance-2024"
+      ]
+    }
+  ],
+  "withheld": [],
+  "independentReview": {
+    "reviewer": "Nezávislý paralelný overovateľ",
+    "checkedAt": "2026-12-20",
+    "scope": "Overenie obsahu všetkých troch historických profesijných tvrdení a totožnosti kandidátov.",
+    "result": "Historické údaje a identifikačné prepojenia sú podporené zdrojmi. Pri tanečnom odbore ide o indexovanú verziu pre rok 2024/2025, nie o nezávislé potvrdenie aktuálneho zamestnania.",
+    "sources": [
+      {
+        "url": "https://old2.bytca.sk/materials/files/primator/primator_zivotopis.pdf",
+        "evidence": "Životopis potvrdzuje prácu Minárčika na mestskom stavebnom úrade v rokoch 2003–2010."
+      },
+      {
+        "url": "https://www.sdke.sk/sk/cinohra/vsetko-najlepsie-jozkovi-uradnikovi",
+        "evidence": "Národné divadlo Košice uvádza Úradníkovo pôsobenie v Štátnom divadle Košice v rokoch 1976–2013."
+      },
+      {
+        "url": "https://bytcan.sk/2025/07/07/jozef-uradnik-z-kosic-do-bytce-z-javiska-do-verejneho-zivota/",
+        "evidence": "Rozhovor prepája herca s poslancom mestského zastupiteľstva v Bytči."
+      },
+      {
+        "url": "https://www.szus-dearte.sk/o-nas/",
+        "evidence": "Indexovaná verzia pre školský rok 2024/2025 uvádza Mgr. Ivanu Mičúchovú Petrusovú v tanečnom odbore."
+      },
+      {
+        "url": "https://sptzsmieru5.webnode.sk/",
+        "evidence": "Stránka školského podporného tímu spája celé meno a titul s pedagogickým prostredím v Bytči."
+      }
+    ]
+  }
+}

@@ -3126,6 +3126,57 @@
         "bytca-chronicle-2024"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-bytca-miroslav-minarcik-city-career-2003-2010",
+      "candidateId": "draft-bytca-miroslav-minarcik",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Práca na mestskom úrade"
+      },
+      "text": {
+        "sk": "Podľa životopisu na stránke mesta pracoval Miroslav Minárčik v rokoch 2003 – 2010 na mestskom úrade v Bytči, v oddelení VaŽP – stavebnom úrade."
+      },
+      "period": "2003–2010",
+      "sourceIds": [
+        "bytca-minarcik-city-cv"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-bytca-city-council-1-35-theatre-career-1976-2013",
+      "candidateId": "draft-bytca-city-council-1-35",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Divadelná kariéra"
+      },
+      "text": {
+        "sk": "Národné divadlo Košice uviedlo, že Jozef Úradník nastúpil do Štátneho divadla Košice v roku 1976 a pôsobil tam do odchodu do dôchodku v roku 2013."
+      },
+      "period": "1976–2013",
+      "sourceIds": [
+        "bytca-uradnik-kosice-theatre-2022"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-bytca-city-council-1-23-dance-school-2024-2025",
+      "candidateId": "draft-bytca-city-council-1-23",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Pôsobenie v tanečnom odbore"
+      },
+      "text": {
+        "sk": "V indexovanej kópii zoznamu pedagógov na školský rok 2024/2025 Súkromná základná umelecká škola DeArte v Hlbokom nad Váhom uvádza Ivanu Mičúchovú Petrusovú v tanečnom odbore."
+      },
+      "period": "2024/2025",
+      "sourceIds": [
+        "bytca-micuchova-school-dance-2024"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -4152,6 +4203,36 @@
         "bytca-chronicle-2024"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-bytca-miroslav-minarcik-employment_business",
+      "candidateId": "draft-bytca-miroslav-minarcik",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "bytca-minarcik-city-cv"
+      ]
+    },
+    {
+      "id": "coverage-draft-bytca-city-council-1-35-employment_business",
+      "candidateId": "draft-bytca-city-council-1-35",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "bytca-uradnik-kosice-theatre-2022"
+      ]
+    },
+    {
+      "id": "coverage-draft-bytca-city-council-1-23-employment_business",
+      "candidateId": "draft-bytca-city-council-1-23",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "bytca-micuchova-school-dance-2024"
+      ]
     }
   ]
 }
