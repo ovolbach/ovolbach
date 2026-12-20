@@ -1489,6 +1489,91 @@
         "medzilaborce-inaugural-resolutions-2014"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-city-council-1-19-education-commission-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-city-council-1-19",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Komisia pre školstvo"
+      },
+      "text": {
+        "sk": "Mestské zastupiteľstvo ho 28. novembra 2022 zvolilo za predsedu komisie pre školstvo."
+      },
+      "period": "2022-11-28",
+      "sourceIds": [
+        "medzilaborce-council-resolutions-november-2022"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-city-council-2-1-public-interest-commission-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-city-council-2-1",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Komisia na ochranu verejného záujmu"
+      },
+      "text": {
+        "sk": "Mestské zastupiteľstvo ho 28. novembra 2022 zvolilo za predsedu komisie na ochranu verejného záujmu."
+      },
+      "period": "2022-11-28",
+      "sourceIds": [
+        "medzilaborce-council-resolutions-november-2022"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-city-council-2-1-city-board-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-city-council-2-1",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Mestská rada"
+      },
+      "text": {
+        "sk": "Mestské zastupiteľstvo ho 28. novembra 2022 zvolilo za člena mestskej rady."
+      },
+      "period": "2022-11-28",
+      "sourceIds": [
+        "medzilaborce-council-resolutions-november-2022"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-city-council-1-19-cvc-school-board-report-2024",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-city-council-1-19",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Rada školského zariadenia"
+      },
+      "text": {
+        "sk": "Správa Centra voľného času v Medzilaborciach za školský rok 2023/2024 ho uvádza ako člena rady školského zariadenia delegovaného zriaďovateľom."
+      },
+      "period": "2023/2024",
+      "sourceIds": [
+        "medzilaborce-cvc-annual-report-2023-2024"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-city-council-2-1-cvc-school-board-report-2024",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-city-council-2-1",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Rada školského zariadenia"
+      },
+      "text": {
+        "sk": "Správa Centra voľného času v Medzilaborciach za školský rok 2023/2024 ho uvádza ako člena rady školského zariadenia delegovaného zriaďovateľom."
+      },
+      "period": "2023/2024",
+      "sourceIds": [
+        "medzilaborce-cvc-annual-report-2023-2024"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1736,6 +1821,28 @@
       "status": "found",
       "sourceIds": [
         "medzilaborce-inaugural-resolutions-2014"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-medzilaborce-city-council-1-19-public_office",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-city-council-1-19",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "medzilaborce-council-resolutions-november-2022",
+        "medzilaborce-cvc-annual-report-2023-2024"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-medzilaborce-city-council-2-1-public_office",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-city-council-2-1",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "medzilaborce-council-resolutions-november-2022",
+        "medzilaborce-cvc-annual-report-2023-2024"
       ],
       "checkedAt": "2026-12-20"
     }

@@ -1,0 +1,87 @@
+{
+  "citySlug": "medzilaborce",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Samostatná kontrola výhradne pôvodne otvorených sekcií, uznesení, správy školského zariadenia, totožnosti a všetkých alternatívnych ID i starších žurnálov. Predtým overené volebné výsledky sa nespracúvali.",
+  "baselineCoverage": {
+    "presovsky-kraj/draft-national-presovsky-kraj-medzilaborce-city-council-1-19/public_office": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-medzilaborce-city-council-2-1/public_office": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-city-council-1-19-education-commission-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-city-council-1-19",
+      "category": "public_office",
+      "sourceIds": [
+        "medzilaborce-council-resolutions-november-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-city-council-2-1-public-interest-commission-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-city-council-2-1",
+      "category": "public_office",
+      "sourceIds": [
+        "medzilaborce-council-resolutions-november-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-city-council-2-1-city-board-election-2022",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-city-council-2-1",
+      "category": "public_office",
+      "sourceIds": [
+        "medzilaborce-council-resolutions-november-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-city-council-1-19-cvc-school-board-report-2024",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-city-council-1-19",
+      "category": "public_office",
+      "sourceIds": [
+        "medzilaborce-cvc-annual-report-2023-2024"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-city-council-2-1-cvc-school-board-report-2024",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-city-council-2-1",
+      "category": "public_office",
+      "sourceIds": [
+        "medzilaborce-cvc-annual-report-2023-2024"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "medzilaborce-council-resolutions-november-2022",
+      "evidence": "Uznesenie č. 5/2022 volí Jozefa Antala za člena mestskej rady. Uznesenie č. 6/2022 volí Vladimíra Tarču za predsedu komisie pre školstvo. Uznesenie č. 7/2022 volí Jozefa Antala za predsedu komisie na ochranu verejného záujmu. Všetky sú z 28. 11. 2022."
+    },
+    {
+      "id": "medzilaborce-cvc-annual-report-2023-2024",
+      "evidence": "Správa CVČ za školský rok 2023/2024 z 4. 9. 2024 uvádza PhDr. Vladimíra Tarču a Ing. Jozefa Antala ako členov rady školského zariadenia delegovaných zriaďovateľom."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.medzilaborce-urad.sk/download_file_f.php?id=1741107#page=1",
+      "evidence": "Mestský registračný zoznam 2022 uvádza PhDr. Vladimíra Tarču, 52 rokov, učiteľa a Ing. Jozefa Antala, 63 rokov, samostatného radcu. Karty 2026 v tom istom meste uvádzajú zhodné mená a tituly, veky 56 a 67 rokov, učiteľské povolanie Tarču a dôchodcu Antala."
+    },
+    {
+      "url": "https://www.medzilaborce-urad.sk/zapisnice-msz-2022-clanok/mid/499311/.html",
+      "evidence": "Mestská stránka spája mená a tituly s predsedom komisie pre školstvo a predsedom komisie na ochranu verejného záujmu."
+    }
+  ],
+  "limitations": [
+    "Zvolenia do mestskej rady a komisií sú doložené k 28. novembru 2022; trvanie funkcií ani účasť na konkrétnych zasadnutiach sa netvrdia.",
+    "Správa školského zariadenia uvádza zloženie rady a začiatok jej funkčného obdobia 14. marca 2024; samostatný dátum delegovania jednotlivcov ani neskoršie trvanie sa netvrdia.",
+    "Podklady PDF boli čítané v indexovanom texte; nástroj nepovolil zobrazenie snímok.",
+    "Povolanie Antala sa mení zo samostatného radcu na dôchodcu; totožnosť podporuje úplné meno, titul, vekový posun o štyri roky a mesto."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/medzilaborce/2026/kandidat/vladimir-tarca/",
+    "/medzilaborce/2026/kandidat/jozef-antal/"
+  ]
+}
