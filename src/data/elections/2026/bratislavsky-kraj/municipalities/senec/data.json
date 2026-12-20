@@ -2058,6 +2058,57 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-bsk-region-council-21-6-priorities-2023",
+      "candidateId": "draft-bsk-region-council-21-6",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Priority funkčného obdobia 2022 – 2026"
+      },
+      "text": {
+        "sk": "V novembri 2023 Pavol Kvál uviedol medzi prioritami na funkčné obdobie 2022 – 2026 novú základnú školu, novú polikliniku a úpravu priestorov a budov mestského úradu. Hovoril aj o potrebe zaviesť parkovaciu politiku."
+      },
+      "period": "november 2023",
+      "sourceIds": [
+        "senec-city-interviews-kval-gubani-2023"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-bsk-region-council-21-3-priorities-2023",
+      "candidateId": "draft-bsk-region-council-21-3",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Priority funkčného obdobia 2022 – 2026"
+      },
+      "text": {
+        "sk": "V novembri 2023 Juraj Gubáni uviedol medzi prioritami na funkčné obdobie 2022 – 2026 polikliniku a novú základnú školu s telocvičňou. Vyjadril tiež záujem o bezpečné cyklistické prepojenie satelitov s centrom mesta."
+      },
+      "period": "november 2023",
+      "sourceIds": [
+        "senec-city-interviews-kval-gubani-2023"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-bsk-region-council-21-6-career-self-report-2023",
+      "candidateId": "draft-bsk-region-council-21-6",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Skúsenosti zo súkromnej sféry"
+      },
+      "text": {
+        "sk": "V rozhovore z novembra 2023 Pavol Kvál uviedol, že roky viedol stavebnú spoločnosť."
+      },
+      "period": "november 2023",
+      "sourceIds": [
+        "senec-city-interviews-kval-gubani-2023"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2407,6 +2458,36 @@
         "senec-history-2022-newspaper"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-bsk-region-council-21-6-programme_statements",
+      "candidateId": "draft-bsk-region-council-21-6",
+      "category": "programme_statements",
+      "status": "found",
+      "sourceIds": [
+        "senec-city-interviews-kval-gubani-2023"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-bsk-region-council-21-3-programme_statements",
+      "candidateId": "draft-bsk-region-council-21-3",
+      "category": "programme_statements",
+      "status": "found",
+      "sourceIds": [
+        "senec-city-interviews-kval-gubani-2023"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-bsk-region-council-21-6-employment_business",
+      "candidateId": "draft-bsk-region-council-21-6",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "senec-city-interviews-kval-gubani-2023"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

@@ -1,0 +1,63 @@
+{
+  "citySlug": "senec",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "programme_statements",
+    "employment_business"
+  ],
+  "method": "Samostatná kontrola dosiaľ otvorených sekcií podľa základnej evidencie coverage a mestských výskumných záznamov. Rozhovor mestského periodika je zdrojom výrokov osôb; časovo vymedzujeme priority a netvrdíme, že ide o program na obdobie 2026 – 2030.",
+  "identityChecks": [
+    {
+      "candidateId": "draft-bsk-region-council-21-6",
+      "evidence": "Zoznam mesta 2026 uvádza Ing. Pavla Kvála ako primátora Senca. Mestský profil uvádza Ing. Pavla Kvála ako primátora v období 2022 – 2026. Číslo Senčana 2023 predstavuje vedenie mesta a uvádza jeho odpovede pod názvom Ing. Pavol Kváľ; odlišná diakritika v časopise je zaznamenaná.",
+      "sourceIds": [
+        "senec-mayor-candidates-2026",
+        "senec-mayor-profile-2022-2026",
+        "senec-city-interviews-kval-gubani-2023"
+      ]
+    },
+    {
+      "candidateId": "draft-bsk-region-council-21-3",
+      "evidence": "Mestský zoznam kandidátov 2026 uvádza Ing. Juraja Gubániho ako zástupcu primátora v Senci. Číslo Senčana z roku 2023 uvádza Juraja Gubániho ako viceprimátora, predstavuje ho spolu s primátorom a prináša jeho vlastné odpovede.",
+      "sourceIds": [
+        "senec-city-candidates-2026",
+        "senec-city-interviews-kval-gubani-2023"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-bsk-region-council-21-6-priorities-2023",
+      "candidateId": "draft-bsk-region-council-21-6",
+      "category": "programme_statements",
+      "sourceIds": [
+        "senec-city-interviews-kval-gubani-2023"
+      ]
+    },
+    {
+      "id": "draft-bsk-region-council-21-3-priorities-2023",
+      "candidateId": "draft-bsk-region-council-21-3",
+      "category": "programme_statements",
+      "sourceIds": [
+        "senec-city-interviews-kval-gubani-2023"
+      ]
+    },
+    {
+      "id": "draft-bsk-region-council-21-6-career-self-report-2023",
+      "candidateId": "draft-bsk-region-council-21-6",
+      "category": "employment_business",
+      "sourceIds": [
+        "senec-city-interviews-kval-gubani-2023"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "senec-city-interviews-kval-gubani-2023",
+      "reviewedEvidence": "Mestské periodikum, november 2023, strana 2; vlastné odpovede Pavla Kvála a Juraja Gubániho. Text bol prečítaný 20. 12. 2026 cez webový nástroj. Pokus o screenshot webovým nástrojom zlyhal; HTTP stav a hash neboli merané. Tvrdenie o vedení stavebnej spoločnosti je výslovne pripísané samotnému Kválovi."
+    }
+  ],
+  "withheld": []
+}
