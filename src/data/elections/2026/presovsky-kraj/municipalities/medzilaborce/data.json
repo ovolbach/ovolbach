@@ -1574,6 +1574,74 @@
         "medzilaborce-cvc-annual-report-2023-2024"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-maria-gajdosova-registered-occupation-2017",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-maria-gajdosova",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v kandidátnej listine"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do krajského zastupiteľstva z roku 2017 je jej povolanie uvedené ako vedúca kancelárie CPP."
+      },
+      "period": "2017",
+      "sourceIds": [
+        "statistics-regional-candidates-2017"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-adrian-kalinak-registered-occupation-2017",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-adrian-kalinak",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v kandidátnej listine"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do krajského zastupiteľstva z roku 2017 je jeho povolanie uvedené ako projektový manažér."
+      },
+      "period": "2017",
+      "sourceIds": [
+        "statistics-regional-candidates-2017"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-city-council-1-10-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-city-council-1-10",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v kandidátnej listine"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do mestského zastupiteľstva z roku 2022 je jeho povolanie uvedené ako projektový manažér."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "medzilaborce-municipal-council-roster-2022-print"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-city-council-2-1-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-city-council-2-1",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v kandidátnej listine"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do mestského zastupiteľstva z roku 2022 je jeho povolanie uvedené ako samostatný radca."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "medzilaborce-municipal-council-roster-2022-print"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1843,6 +1911,46 @@
       "sourceIds": [
         "medzilaborce-council-resolutions-november-2022",
         "medzilaborce-cvc-annual-report-2023-2024"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-medzilaborce-maria-gajdosova-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-maria-gajdosova",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "statistics-regional-candidates-2017"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-medzilaborce-adrian-kalinak-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-adrian-kalinak",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "statistics-regional-candidates-2017"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-medzilaborce-city-council-1-10-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-city-council-1-10",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "medzilaborce-municipal-council-roster-2022-print"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-medzilaborce-city-council-2-1-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-city-council-2-1",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "medzilaborce-municipal-council-roster-2022-print"
       ],
       "checkedAt": "2026-12-20"
     }

@@ -1,0 +1,91 @@
+{
+  "citySlug": "medzilaborce",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Samostatná kontrola výhradne pôvodne otvorených sekcií, oficiálnych kandidátnych údajov, totožnosti a všetkých alternatívnych ID a starších výskumných žurnálov. Predtým overené volebné výsledky sa nespracúvali.",
+  "baselineCoverage": {
+    "presovsky-kraj/draft-national-presovsky-kraj-medzilaborce-maria-gajdosova/employment_business": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-medzilaborce-adrian-kalinak/employment_business": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-medzilaborce-city-council-1-10/employment_business": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-medzilaborce-city-council-2-1/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-maria-gajdosova-registered-occupation-2017",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-maria-gajdosova",
+      "category": "employment_business",
+      "sourceIds": [
+        "statistics-regional-candidates-2017"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-adrian-kalinak-registered-occupation-2017",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-adrian-kalinak",
+      "category": "employment_business",
+      "sourceIds": [
+        "statistics-regional-candidates-2017"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-city-council-1-10-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-city-council-1-10",
+      "category": "employment_business",
+      "sourceIds": [
+        "medzilaborce-municipal-council-roster-2022-print"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-city-council-2-1-registered-occupation-2022",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-city-council-2-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "medzilaborce-municipal-council-roster-2022-print"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "statistics-regional-candidates-2017",
+      "evidence": "Štatistický úrad SR, zoznam kandidátov 2017, s. 106: JUDr. Mária Gajdošová, 55 rokov, vedúca kancelárie CPP, a Ing. Adrián Kaliňák, 46 rokov, projektový manažér, obaja Medzilaborce."
+    },
+    {
+      "id": "medzilaborce-municipal-council-roster-2022-print",
+      "evidence": "Mestský zoznam 2022: Štefan Kostilník, 35 rokov, projektový manažér, a Ing. Jozef Antal, 63 rokov, samostatný radca."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.medzilaborce-urad.sk/download_file_f.php?id=1740769#page=1",
+      "evidence": "Mestská registrácia 2022 samostatne uvádza Štefana Kostilníka, 35 rokov, projektového manažéra. Profil 2026 uvádza rovnaké meno a mesto, vek 39 rokov."
+    },
+    {
+      "url": "https://psk.sk/files/sk/samosprava/udaje/volby/volby-2022/kandidati-poslanci/final/5_zoznam-zaregistrovanych-kandidatov-volby-do-zastupitelstva_2022-09-22_.pdf#page=1",
+      "evidence": "Krajský zoznam 2022 uvádza JUDr. Máriu Gajdošovú, 60 rokov, právničku, a Ing. Adriana Kaliňaka, 51 rokov, oboch z Medzilaboriec. Profily 2026 majú vek 64 a 55 rokov a zodpovedajúce tituly."
+    },
+    {
+      "url": "https://volby.statistics.sk/nrsr/nrsr2012/info/regkand.jsp%40lang%3Dsk.htm",
+      "evidence": "Už overený primárny zdroj z roku 2012 uvádza JUDr. Máriu Gajdošovú, 49 rokov, právničku z Medzilaboriec; podporuje priradenie kandidátky 2017 a 2026."
+    },
+    {
+      "url": "https://www.medzilaborce-urad.sk/download_file_f.php?id=1741107#page=1",
+      "evidence": "Zoznam 2022 uvádza Ing. Jozefa Antala, 63 rokov, v obvode 2 za SMER; profil 2026 má rovnaké meno, titul, obec, obvod aj nomináciu a vek 67 rokov."
+    }
+  ],
+  "limitations": [
+    "Povolania sú doslovne pripísané kandidátnym zoznamom z príslušného roku; netvrdí sa aktuálne ani nepretržité trvanie. Skratka CPP zo zdroja sa nerozvádza.",
+    "V roku 2017 zoznam uvádza meno Adrián Kaliňák, v roku 2022 Adrian Kaliňák a v profile 2026 Adrian Kaliňak; titul, obec, povolanie 2017 a posun veku z 46 na 51 a 55 rokov podporujú totožnosť.",
+    "Vladislav Kvaska, manažér podľa zoznamu 2022, bol z tohto výberu vylúčený: tento konkrétny údaj už overil starší žurnál.",
+    "Štatistické aj mestské PDF boli čítané v indexovanom texte; nástroj nepovolil zobrazenie snímok."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/medzilaborce/2026/kandidat/maria-gajdosova/",
+    "/medzilaborce/2026/kandidat/adrian-kalinak/",
+    "/medzilaborce/2026/kandidat/stefan-kostilnik/",
+    "/medzilaborce/2026/kandidat/jozef-antal/"
+  ]
+}
