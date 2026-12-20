@@ -1,0 +1,105 @@
+{
+  "citySlug": "galanta",
+  "regionSlug": "trnavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business",
+    "programme_statements"
+  ],
+  "method": "Samostatné overenie nových tvrdení podľa úradných dokumentov mesta a vlastného kandidátskeho programu. Historické profesijné údaje sú časovo obmedzené na príslušné dokumenty; program je kandidátov návrh.",
+  "baselineCoverage": {
+    "source": "/tmp/ovolbach-baseline-coverage.json",
+    "checked": [
+      {
+        "key": "trnavsky-kraj/draft-national-trnavsky-kraj-galanta-peter-kolek/programme_statements",
+        "status": "pending"
+      },
+      {
+        "key": "trnavsky-kraj/draft-national-trnavsky-kraj-galanta-peter-kolek/employment_business",
+        "status": "pending"
+      },
+      {
+        "key": "trnavsky-kraj/draft-national-trnavsky-kraj-galanta-zuzana-morovicova/employment_business",
+        "status": "pending"
+      }
+    ]
+  },
+  "identityChecks": [
+    {
+      "candidateId": "draft-national-trnavsky-kraj-galanta-peter-kolek",
+      "evidence": "Úradný zoznam kandidátov na primátora mesta Galanta z roku 2022 uvádza Mgr. Petra Koleka, 49 rokov, riaditeľa kultúrneho domu. Schválená kandidatúra z roku 2026 uvádza Mgr. Petra Koleka, 53 rokov, primátora mesta. Mestský dokument z roku 2021 uvádza Mgr. Petra Koleka ako riaditeľa Mestského kultúrneho strediska Galanta. Vlastný web uvádza Mgr. Petra Koleka ako opätovného kandidáta na primátora a jeho predchádzajúce pôsobenie vo vedení tohto strediska.",
+      "sourceIds": [
+        "galanta-mayor-roster-2026",
+        "galanta-kolek-mayor-candidates-2022",
+        "galanta-kolek-cultural-centre-statute-2021",
+        "galanta-kolek-candidate-programme"
+      ]
+    },
+    {
+      "candidateId": "draft-national-trnavsky-kraj-galanta-zuzana-morovicova",
+      "evidence": "Úradný zoznam kandidátov z roku 2026 uvádza Mgr. Zuzanu Morovičovú, 48 rokov, vedúcu zamestnankyňu v samospráve. Mestské noviny v roku 2023 prinášajú rozhovor s Mgr. Zuzanou Morovičovou ako vedúcou oddelenia mestskej správy Galanty; mestská organizačná štruktúra pre rok 2024 uvádza rovnaké meno, titul a funkciu. Identifikáciu podporujú meno, titul, profesijný kontext a mesto.",
+      "sourceIds": [
+        "galanta-mayor-roster-2026",
+        "galanta-morovicova-city-interview-2023",
+        "galanta-2024-city-office-structure"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-peter-kolek-transport-proposals",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-peter-kolek",
+      "category": "programme_statements",
+      "sourceIds": [
+        "galanta-kolek-candidate-programme"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-peter-kolek-cultural-centre-2021",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-peter-kolek",
+      "category": "employment_business",
+      "sourceIds": [
+        "galanta-kolek-cultural-centre-statute-2021"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-zuzana-morovicova-municipal-administration-2024",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-zuzana-morovicova",
+      "category": "employment_business",
+      "sourceIds": [
+        "galanta-2024-city-office-structure",
+        "galanta-morovicova-city-interview-2023"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "galanta-kolek-candidate-programme",
+      "reviewedEvidence": "Kandidátska stránka programu prečítaná v indexovanej textovej verzii webového nástroja 20. 12. 2026; priame otvorenie zlyhalo."
+    },
+    {
+      "id": "galanta-kolek-cultural-centre-statute-2021",
+      "reviewedEvidence": "Mestský dokument, strana 6: podpis Mgr. Petra Koleka ako riaditeľa, dátum 2. septembra 2021; text prečítaný 20. 12. 2026."
+    },
+    {
+      "id": "galanta-2024-city-office-structure",
+      "reviewedEvidence": "Záverečný účet za 2024, strana 7: organizačná štruktúra platná do 31.12.2024; text prečítaný 20. 12. 2026."
+    },
+    {
+      "id": "galanta-morovicova-city-interview-2023",
+      "reviewedEvidence": "Mestské noviny, strana 7, rozhovor s vedúcou Zuzanou Morovičovou; text prečítaný 20. 12. 2026."
+    },
+    {
+      "id": "galanta-kolek-mayor-candidates-2022",
+      "reviewedEvidence": "Mestská registrácia 2022, meno, titul, vek a povolanie; indexovaná textová verzia 20. 12. 2026."
+    }
+  ],
+  "limitations": [
+    "Údaje o minulých funkciách nepreukazujú celý rozsah funkčného obdobia ani aktuálne zamestnanie.",
+    "Priame otvorenie kandidátskeho programu zlyhalo; bol prečítaný indexovaný obsah. Stanovenie dátumu zverejnenia nie je možné.",
+    "V starších mestských denníkoch sú u týchto kandidátov zaznamenané voľby a odovzdanie úradu, nie uvedené profesijné fakty ani tento návrh.",
+    "Pokusy o screenshot mestských PDF webovým nástrojom zlyhali; kontrola vychádza z textových výpisov."
+  ],
+  "withheld": []
+}

@@ -1998,6 +1998,58 @@
         "galanta-newspaper-wolf-oath-2022"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-peter-kolek-transport-proposals",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-peter-kolek",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Návrhy pre dopravu"
+      },
+      "text": {
+        "sk": "V kandidátskom programe Peter Kolek navrhol rekonštrukciu autobusovej stanice a výstavbu parkovacieho domu pri železničnej stanici."
+      },
+      "period": "Volebný program",
+      "sourceIds": [
+        "galanta-kolek-candidate-programme"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-peter-kolek-cultural-centre-2021",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-peter-kolek",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Práca v kultúrnom stredisku"
+      },
+      "text": {
+        "sk": "Mestské kultúrne stredisko Galanta uviedlo Petra Koleka ako svojho riaditeľa v dokumente z 2. septembra 2021."
+      },
+      "period": "2021-09-02",
+      "sourceIds": [
+        "galanta-kolek-cultural-centre-statute-2021"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-zuzana-morovicova-municipal-administration-2024",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-zuzana-morovicova",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Práca na mestskom úrade"
+      },
+      "text": {
+        "sk": "Organizačná štruktúra Mestského úradu v Galante platná do 31. decembra 2024 uvádza Zuzanu Morovičovú ako vedúcu oddelenia všeobecnej a vnútornej správy."
+      },
+      "period": "2024-12-31",
+      "sourceIds": [
+        "galanta-2024-city-office-structure",
+        "galanta-morovicova-city-interview-2023"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2458,6 +2510,37 @@
         "galanta-newspaper-wolf-oath-2022"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-galanta-peter-kolek-programme_statements",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-peter-kolek",
+      "category": "programme_statements",
+      "status": "found",
+      "sourceIds": [
+        "galanta-kolek-candidate-programme"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-galanta-peter-kolek-employment_business",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-peter-kolek",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "galanta-kolek-cultural-centre-statute-2021"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-galanta-zuzana-morovicova-employment_business",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-zuzana-morovicova",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "galanta-2024-city-office-structure",
+        "galanta-morovicova-city-interview-2023"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
