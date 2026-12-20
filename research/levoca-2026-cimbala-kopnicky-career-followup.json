@@ -1,0 +1,57 @@
+{
+  "citySlug": "levoca",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Primárne profesijné údaje PSK a zamestnávateľa – Katolíckej univerzity. Kandidáta Cimbalu spája meno, tituly PaedDr., PhD. a súčasná funkcia v kancelárii predsedu PSK s registrovanou kandidatúrou 2026. U Kopnického sa zhoduje meno, titul docent a PhD., pedagogické povolanie a Levoča; podľa profilu univerzity je ročník 1977, ktorý je zlučiteľný s vekom 48 v čase volieb. Levočská umelecká škola ho uvádza vo svojom pedagogickom zbore.",
+  "baselineCoverage": [
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-levoca-city-council-1-4/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-levoca-city-council-1-12/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-4-katechetical-centre-director-2015-2017",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "levoca-cimbala-regional-career"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-12-university-levoca-2009-2018",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-12",
+      "category": "employment_business",
+      "sourceIds": [
+        "levoca-kopnicky-university-career"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "levoca-cimbala-regional-career",
+      "evidence": "Profesijná prax: 2015–2017 riaditeľ Katolíckeho pedagogického a katechetického centra, n. o., v Levoči."
+    },
+    {
+      "id": "levoca-kopnicky-university-career",
+      "evidence": "Súčasné a predchádzajúce zamestnania: 2009–2018 vysokoškolský učiteľ, odborný asistent Pedagogickej fakulty KU, pracovisko Levoča."
+    }
+  ],
+  "identitySources": [
+    "https://www.levoca.sk/wp-content/uploads/2026/09/LIMKA1026.pdf#page=9",
+    "https://zus.levoca.sk/zamestnanci.html"
+  ],
+  "limitations": [
+    "Zdroje uvádzajú obdobia v rokoch, nie konkrétne dni nástupu a skončenia.",
+    "Rok narodenia Kopnického je zlučiteľný s vekom 48 pri voľbách, ak narodeniny v roku 2026 pripadajú po ich termíne; presný dátum narodenia nebol overovaný."
+  ],
+  "withheld": []
+}

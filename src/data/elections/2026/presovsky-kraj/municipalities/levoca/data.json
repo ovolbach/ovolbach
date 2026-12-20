@@ -2040,6 +2040,40 @@
         "levoca-inaugural-resolutions",
         "levoca-council-roster-2026"
       ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-4-katechetical-centre-director-2015-2017",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-4",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Pôsobenie v pedagogickom centre"
+      },
+      "text": {
+        "sk": "Podľa údajov Prešovského samosprávneho kraja bol v rokoch 2015 až 2017 riaditeľom Katolíckeho pedagogického a katechetického centra v Levoči."
+      },
+      "period": "2015–2017",
+      "sourceIds": [
+        "levoca-cimbala-regional-career"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-levoca-city-council-1-12-university-levoca-2009-2018",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-12",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Pôsobenie na vysokej škole"
+      },
+      "text": {
+        "sk": "Podľa profesijného profilu univerzity v rokoch 2009 až 2018 pôsobil ako vysokoškolský učiteľ a odborný asistent Pedagogickej fakulty Katolíckej univerzity v Ružomberku na pracovisku v Levoči."
+      },
+      "period": "2009–2018",
+      "sourceIds": [
+        "levoca-kopnicky-university-career"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2453,6 +2487,26 @@
         "levoca-council-roster-2026"
       ],
       "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-1-4-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-4",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "levoca-cimbala-regional-career"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-levoca-city-council-1-12-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-levoca-city-council-1-12",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "levoca-kopnicky-university-career"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
