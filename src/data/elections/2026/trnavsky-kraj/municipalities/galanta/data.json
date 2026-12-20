@@ -2186,6 +2186,40 @@
       "sourceIds": [
         "galanta-bysprav-register-2025"
       ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-city-council-1-8-occupation-ballot-2022",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-1-8",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Podnikateľ"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do Mestského zastupiteľstva v Galante pre voľby v roku 2022 je Martin Lupták uvedený s povolaním podnikateľ."
+      },
+      "period": "2022",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "galanta-council-candidates-2022-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-zsolt-takac-occupation-ballot-2022",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-zsolt-takac",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Konateľ"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do Mestského zastupiteľstva v Galante pre voľby v roku 2022 je Zsolt Takáč uvedený s povolaním konateľ."
+      },
+      "period": "2022",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "galanta-council-candidates-2022-occupations"
+      ]
     }
   ],
   "researchCoverage": [
@@ -2755,6 +2789,26 @@
       "status": "found",
       "sourceIds": [
         "galanta-bysprav-register-2025"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-galanta-city-council-1-8-employment_business",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-1-8",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "galanta-council-candidates-2022-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-galanta-zsolt-takac-employment_business",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-zsolt-takac",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "galanta-council-candidates-2022-occupations"
       ],
       "checkedAt": "2026-12-20"
     }

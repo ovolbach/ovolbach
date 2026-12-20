@@ -1,0 +1,71 @@
+{
+  "citySlug": "galanta",
+  "regionSlug": "trnavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové historické skutočnosti. Porovnané pôvodné baseline coverage a /tmp/ovolbach-current-coverage.json aj aktuálna báza seventh-after-future-cycle; neprítomnosť v aktuálnom prehľade znamená otvorenú sekciu. Osobné mená, povolania a dokument vyhľadané v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu; predchádzajúce zistenia sa neopakovali. Pri Lucii Galambosovej a Eleonóre Zuzákovej predchádzajúci žurnál national-2026-strict-2022-election-reconciliation obsahuje povolania 2022 ako identifikačné znaky, preto ich zistenia neopakujeme.",
+  "baselineCoverage": {
+    "trnavsky-kraj/draft-national-trnavsky-kraj-galanta-city-council-1-8/employment_business": "pending",
+    "trnavsky-kraj/draft-national-trnavsky-kraj-galanta-zsolt-takac/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-city-council-1-8-occupation-ballot-2022",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-1-8",
+      "category": "employment_business",
+      "sourceIds": [
+        "galanta-council-candidates-2022-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-zsolt-takac-occupation-ballot-2022",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-zsolt-takac",
+      "category": "employment_business",
+      "sourceIds": [
+        "galanta-council-candidates-2022-occupations"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "galanta-council-candidates-2022-occupations",
+      "evidence": "Úradný mestský zoznam kandidátov 2022 zo dňa 08.09.2022: strana 1 Martin Lupták, 40 rokov, podnikateľ; strana 4 Zsolt Takáč, 49 rokov, konateľ."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "galanta-council-roster-2026",
+        "finance-national-councillors-2026",
+        "finance-national-regional-councillors-2026",
+        "draft-ttsk-region-2-roster-2026",
+        "galanta-council-candidates-2022-occupations"
+      ],
+      "evidence": "Zoznamy 2022 a 2026 sa zhodujú menom a mestom; pri Luptákovi aj obvodom 1 a vekom 40/44, pri Takáčovi obvodom 2, vekom 49/53 a stranou. Zsolt Takáč má spoločné ID galanta-zsolt-takac pre mestskú aj krajskú kandidatúru, ich skoršia identita je uvedená v galanta-2026-verified-identities.json; ID sa nezlučujú ani neduplikujú.",
+      "matches": [
+        {
+          "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-1-8",
+          "name": "Martin Lupták",
+          "ageAtElection2022": 40,
+          "ageAtElection2026": 44
+        },
+        {
+          "candidateId": "draft-national-trnavsky-kraj-galanta-zsolt-takac",
+          "name": "Zsolt Takáč",
+          "ageAtElection2022": 49,
+          "ageAtElection2026": 53
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Povolania sú uvedené na kandidátnej listine 2022; zdroj nedokazuje presný začiatok, ukončenie ani súčasné vykonávanie. Pri Takáčovi neuvádza názov spoločnosti.",
+    "PDF bol dostupný vo webovom textovom zobrazení; snímka strany 4 sa nepodarila sprístupniť a strana 1 nebola vizuálne kontrolovaná."
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}
