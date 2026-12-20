@@ -1007,6 +1007,23 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-turcianske-teplice-mayor-0-2-police-director-2011-2012",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-mayor-0-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Profesijná prax v polícii"
+      },
+      "text": {
+        "sk": "Mesto Turčianske Teplice v profesijnom profile uvádza, že Igor Hus bol v rokoch 2011 – 2012 riaditeľom Okresného riaditeľstva Policajného zboru v Martine."
+      },
+      "period": "2011–2012",
+      "sourceIds": [
+        "turcianske-hus-city-bio-profession"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1127,6 +1144,16 @@
       "sourceIds": [
         "turcianske-teplice-inaugural-resolution-2026",
         "turcianske-teplice-inaugural-minutes-2026"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-turcianske-teplice-mayor-0-2-employment_business",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-mayor-0-2",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "turcianske-hus-city-bio-profession"
       ]
     }
   ]

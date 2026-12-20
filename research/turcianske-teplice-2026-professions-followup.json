@@ -1,0 +1,54 @@
+{
+  "citySlug": "turcianske-teplice",
+  "regionSlug": "zilinsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "baselineCoverage": "Obe pôvodne skúmané sekcie employment_business mali pred výskumom stav pending. Zverejnené je len tvrdenie o Husovi; Hechelmann je vo withheld pre nedostatočné potvrdenie totožnosti.",
+  "identityChecks": [
+    {
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-mayor-0-2",
+      "evidence": "Úradná kandidátna listina 2026 uvádza Mgr. Igora Husa ako primátora mesta; mestský životopis nesie jeho meno, titul a primátorskú funkciu. Historickú prax policajného riaditeľa uvádza v životopise samotné mesto.",
+      "sources": [
+        "turcianske-teplice-local-rosters-2026",
+        "turcianske-hus-city-bio-profession"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "turcianske-hus-city-bio-profession",
+      "url": "https://www.turciansketeplice.sk/ludia/mgr-igor-hus-.html",
+      "reviewedEvidence": "Prečítaná indexovaná kópia webovým nástrojom; HTTP stav a hash samostatne nemerané."
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-zilinsky-kraj-turcianske-teplice-mayor-0-2-police-director-2011-2012",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-mayor-0-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "turcianske-hus-city-bio-profession"
+      ]
+    }
+  ],
+  "withheld": [
+    {
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-8",
+      "reason": "Školská správa z rokov 2021/2022 uvádza riaditeľku rovnakého mena a titulu. Identita s kandidátkou 2026 sa napriek zhode mesta a profesie nepodarila jednoznačne prepojiť nezávislým údajom o veku ani priamym zdrojom o kandidatúre a tejto funkcii.",
+      "source": "https://sstuteplice.edupage.org/files/05_MS_Skolska_Sprava_o_VVC__21-22.pdf"
+    }
+  ],
+  "independentReview": {
+    "reviewer": "Nezávislý paralelný overovateľ",
+    "checkedAt": "2026-12-20",
+    "scope": "Dve navrhované profesijné tvrdenia a prepojenie s kandidátmi.",
+    "result": "Historická funkcia Husa v polícii a totožnosť sú potvrdené mestským profilom a úradnou kandidatúrou. Hechelmann sa vzhľadom na nedostatočné prepojenie nezverejňuje. Dodatočný prieskum nenašiel primárny zdroj, ktorý by výslovne spojil kandidatúru 2026 s riadením školy.",
+    "sources": [
+      "https://www.turciansketeplice.sk/ludia/mgr-igor-hus-.html",
+      "https://www.turciansketeplice.sk/zoznamy-kandidatov-vo-volbach-do-organov-samospravy-2026-oznam/mid/152556/.html"
+    ]
+  }
+}
