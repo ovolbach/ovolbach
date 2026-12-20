@@ -1,0 +1,56 @@
+{
+  "citySlug": "rimavska-sobota",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestský zoznam kandidátov zo 6. septembra 2022 uvádza mená, tituly, vek, povolania a volebné obvody. Pri porovnaní s mestským zoznamom 2026 sa zhodujú mená, mesto, politický subjekt Smer-SD a vekový posun o štyri roky: Séleš 48/52 a Šimon 48/52. Pri Šimonovi sa zhoduje aj titul Ing. Pri Sélešovi nie je v zozname 2022 akademický titul uvedený, v roku 2026 je Mgr.; obvod je v oboch rokoch 3. Šimon má obvody 3 a 4. Kontrolované boli žurnály, alternatívne ID a pôvodné pokrytie. Predtým overené volebné výsledky sa nedopĺňajú. PDF 2022 bolo prečítané v extrahovanom texte webového nástroja a PDF 2026 cez Apify web-fetch (HTTP 200); originálne obrazy strán neboli pri tejto kontrole vizuálne overené.",
+  "baselineCoverage": [
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-rimavska-sobota-city-council-3-15/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-rimavska-sobota-city-council-4-15/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-3-15-seles-manager-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-3-15",
+      "category": "employment_business",
+      "sourceIds": [
+        "rimavska-sobota-council-district3-2022-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-4-15-simon-branch-manager-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-4-15",
+      "category": "employment_business",
+      "sourceIds": [
+        "rimavska-sobota-council-district3-2022-occupations"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "rimavska-sobota-council-district3-2022-occupations",
+      "evidence": "Mestský zoznam kandidátov 2022, obvod 3: Séleš – vedúci pracovník; Šimon – vedúci pobočky."
+    }
+  ],
+  "identitySources": [
+    "https://www.rimavskasobota.sk/download_file_f.php?id=2465132"
+  ],
+  "limitations": [
+    "Povolania sú prevzaté z kandidátneho zoznamu z roku 2022; zdroj nepreukazuje presný začiatok, ukončenie ani ich nepretržité alebo súčasné vykonávanie.",
+    "Zoznam neuvádza zamestnávateľov, názov pobočky ani rozsah práce; tieto údaje sa netvrdia.",
+    "Pri Sélešovi 2022 nie je uvedený titul Mgr.; v obchodnom vestníku existuje aj starší menovec v tom istom meste, ktorého údaje sa neprepájajú. Identitu kandidáta podporujú názov mesta, meno, vek, volebný obvod a politický subjekt.",
+    "Obe PDF boli čítané v automaticky extrahovanom texte; vizuálna kontrola sa neuskutočnila."
+  ],
+  "withheld": [
+    "Ján Michalík sa v tejto dávke nepridáva; napriek zhodnému menu, obvodu a veku sa medzi rokmi líšia politický subjekt a povolanie."
+  ]
+}

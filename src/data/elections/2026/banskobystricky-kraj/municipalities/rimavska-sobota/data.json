@@ -2539,6 +2539,40 @@
         "rimavska-sobota-council-candidates-2018-occupations"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-3-15-seles-manager-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-3-15",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vedúci pracovník"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Ján Séleš uvedený ako vedúci pracovník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "rimavska-sobota-council-district3-2022-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-4-15-simon-branch-manager-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-4-15",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vedúci pobočky"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Ján Šimon uvedený ako vedúci pobočky."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "rimavska-sobota-council-district3-2022-occupations"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -3018,6 +3052,26 @@
       "checkedAt": "2026-12-20",
       "sourceIds": [
         "rimavska-sobota-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-rimavska-sobota-city-council-3-15-employment-2022-list",
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-3-15",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "rimavska-sobota-council-district3-2022-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-rimavska-sobota-city-council-4-15-employment-2022-list",
+      "candidateId": "draft-national-banskobystricky-kraj-rimavska-sobota-city-council-4-15",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "rimavska-sobota-council-district3-2022-occupations"
       ]
     }
   ]
