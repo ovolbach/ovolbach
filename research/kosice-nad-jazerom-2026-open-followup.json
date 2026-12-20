@@ -1,0 +1,65 @@
+{
+  "citySlug": "kosice-nad-jazerom",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business",
+    "programme_statements"
+  ],
+  "method": "Samostatné overenie otvorených sekcií v príspevku podpísanom kandidátkou v miestnom časopise a v priamych predvolebných odpovediach. Hermelyovú spája meno, mestská časť a veľmi konkrétna profesia riaditeľky občianskeho združenia pre zdravotne znevýhodnených; miestny časopis z 2019 uvádza rovnaké meno pri dennom stacionári Tvoja šanca. Jenčovú spája celé meno, vek 61 rokov, profesia právničky a kandidatúra na starostku Nad jazerom.",
+  "baselineCoverage": [
+    {
+      "key": "kosicky-kraj/draft-ksk-kosice-nad-jazerom-katarina-hermelyova/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "kosicky-kraj/draft-ksk-kosice-nad-jazerom-anna-jencova/programme_statements",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-ksk-kosice-nad-jazerom-katarina-hermelyova-tvoja-sanca-director-2015",
+      "candidateId": "draft-ksk-kosice-nad-jazerom-katarina-hermelyova",
+      "category": "employment_business",
+      "sourceIds": [
+        "nad-jazerom-hermelyova-municipal-magazine-2015"
+      ]
+    },
+    {
+      "id": "draft-ksk-kosice-nad-jazerom-anna-jencova-patrol-lighting-2026",
+      "candidateId": "draft-ksk-kosice-nad-jazerom-anna-jencova",
+      "category": "programme_statements",
+      "sourceIds": [
+        "nad-jazerom-candidate-interviews-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nad-jazerom-hermelyova-municipal-magazine-2015",
+      "evidence": "Jazerčan 04/2015 na PDF str. 14 (tlačená str. 27) prináša príspevok o OZ Tvoja šanca podpísaný Katarínou Hermelyovou ako riaditeľkou združenia."
+    },
+    {
+      "id": "nad-jazerom-candidate-interviews-2026",
+      "evidence": "Anna Jenčová v odpovedi na otázku o prioritách uviedla návrat hliadok mestskej polície do terénu a dobudovanie verejného osvetlenia na kritických miestach."
+    }
+  ],
+  "identitySources": [
+    "https://www.jazerokosice.sk/cms/wp-content/uploads/2019/06/JAZER%C4%8CAN-na-listovanie-na-webke.pdf#page=21",
+    "https://www.vysneopatske.sk/download_file_f.php?id=1741210#page=1",
+    "https://www.hnonline.sk/volby2026/komunalne-volby-2026/96308793-komunalne-volby-2026-kosice-nad-jazerom-kompletny-zoznam-kandidatov-na-primatora-a-poslancov"
+  ],
+  "limitations": [
+    "Miestny časopis bol čítaný v textovej vrstve PDF; vizuálna snímka nebola dostupná. Rozhovor bol overený v indexovanom texte vyhľadávača, jeho priame otvorenie webovým nástrojom zlyhalo.",
+    "Príspevok z roku 2015 neuvádza vek Hermelyovej; totožnosť podporuje zhoda mena, mestskej časti a špecifického pôsobenia v združení pre zdravotne znevýhodnených. Začiatok ani aktuálne trvanie funkcie netvrdíme.",
+    "Vyjadrenie Jenčovej je pripísané kandidátke a neznamená uskutočnenie zámeru.",
+    "Obe pôvodné vybrané sekcie sú pending; vyhľadávanie v predchádzajúcich žurnáloch nenašlo tieto kandidátne identifikátory."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/kosice-nad-jazerom/2026/kandidat/katarina-hermelyova/",
+    "/kosice-nad-jazerom/2026/kandidat/anna-jencova/"
+  ]
+}

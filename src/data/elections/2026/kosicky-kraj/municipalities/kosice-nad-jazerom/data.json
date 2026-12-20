@@ -1678,6 +1678,40 @@
         "office": "municipal_council",
         "outcome": "substitute"
       }
+    },
+    {
+      "id": "draft-ksk-kosice-nad-jazerom-katarina-hermelyova-tvoja-sanca-director-2015",
+      "candidateId": "draft-ksk-kosice-nad-jazerom-katarina-hermelyova",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vedenie občianskeho združenia"
+      },
+      "text": {
+        "sk": "V miestnom časopise z roku 2015 podpísala príspevok ako riaditeľka občianskeho združenia Tvoja šanca."
+      },
+      "period": "2015",
+      "sourceIds": [
+        "nad-jazerom-hermelyova-municipal-magazine-2015"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-ksk-kosice-nad-jazerom-anna-jencova-patrol-lighting-2026",
+      "candidateId": "draft-ksk-kosice-nad-jazerom-anna-jencova",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Bezpečnosť a osvetlenie"
+      },
+      "text": {
+        "sk": "V predvolebnom rozhovore v roku 2026 podporila návrat hliadok mestskej polície do terénu a doplnenie verejného osvetlenia na kritických miestach."
+      },
+      "period": "2026",
+      "sourceIds": [
+        "nad-jazerom-candidate-interviews-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2078,6 +2112,26 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-ksk-kosice-nad-jazerom-katarina-hermelyova-employment-business",
+      "candidateId": "draft-ksk-kosice-nad-jazerom-katarina-hermelyova",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "nad-jazerom-hermelyova-municipal-magazine-2015"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-ksk-kosice-nad-jazerom-anna-jencova-programme-statements",
+      "candidateId": "draft-ksk-kosice-nad-jazerom-anna-jencova",
+      "category": "programme_statements",
+      "status": "found",
+      "sourceIds": [
+        "nad-jazerom-candidate-interviews-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
