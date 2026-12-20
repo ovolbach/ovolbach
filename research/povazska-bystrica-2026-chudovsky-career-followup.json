@@ -1,0 +1,49 @@
+{
+  "citySlug": "povazska-bystrica",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Nové konkrétne obdobia overené vo vlastnom životopise kandidáta. Východiskové coverage employment_business bolo pending. Žurnál revuca-povazska-verified-campaign-accounts-2026.json už použil ten istý web ako doklad identity ku kampani a overil všeobecné diplomatické skúsenosti, nie konkrétne uvedené funkcie a časové obdobia.",
+  "identityChecks": [
+    {
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-mayor-0-1",
+      "evidence": "Schválený mestský zoznam 2026 uvádza Maroša Chudovského, Mgr., PhD., kandidáta na primátora Považskej Bystrice, poradcu v oblasti zahraničnej politiky a samospráv. Jeho kandidátsky web uvádza rovnaké meno, mesto, kandidatúru, diplomatické pôsobenie a spoluprácu so samosprávami. Identitu webu s kandidátom predtým overil žurnál kampane.",
+      "sourceIds": [
+        "finance-povazska-bystrica-chudovsky-bio-2026",
+        "povazska-bystrica-mayor-candidates-2026"
+      ],
+      "limits": "Vek nie je na životopisnej stránke uvedený."
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-mayor-0-1-tennis-coach-2013-2015",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-mayor-0-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "finance-povazska-bystrica-chudovsky-bio-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-mayor-0-1-foreign-ministry-2016-2017",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-mayor-0-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "finance-povazska-bystrica-chudovsky-bio-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "finance-povazska-bystrica-chudovsky-bio-2026",
+      "reviewedEvidence": "Životopisná stránka načítaná webovým nástrojom 20. 12. 2026; HTTP stav a hash neboli merané. Existujúci zdroj bol použitý aj pri skoršej kontrole identity kampane."
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/povazska-bystrica/2026/kandidat/maros-chudovsky/"
+  ]
+}

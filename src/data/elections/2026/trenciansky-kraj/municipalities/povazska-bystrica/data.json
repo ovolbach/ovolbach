@@ -3458,6 +3458,40 @@
         "povazska-history-2022-municipal-oaths"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-mayor-0-1-tennis-coach-2013-2015",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-mayor-0-1",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Tenisový tréner"
+      },
+      "text": {
+        "sk": "Maroš Chudovský na svojom webe uvádza, že v rokoch 2013 až 2015 pôsobil ako tenisový tréner mládeže a dospelých v Považskej Bystrici a Púchove; uvádza STC Tennis Academy."
+      },
+      "period": "2013–2015",
+      "sourceIds": [
+        "finance-povazska-bystrica-chudovsky-bio-2026"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-povazska-bystrica-mayor-0-1-foreign-ministry-2016-2017",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-mayor-0-1",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Ministerstvo zahraničných vecí"
+      },
+      "text": {
+        "sk": "Maroš Chudovský na svojom webe uvádza, že v rokoch 2016 až 2017 pôsobil na odbore európskych politík Ministerstva zahraničných vecí a európskych záležitostí SR v Bratislave."
+      },
+      "period": "2016–2017",
+      "sourceIds": [
+        "finance-povazska-bystrica-chudovsky-bio-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -4152,6 +4186,16 @@
         "povazska-history-2022-municipal-oaths"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-povazska-bystrica-mayor-0-1-employment_business",
+      "candidateId": "draft-national-trenciansky-kraj-povazska-bystrica-mayor-0-1",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "finance-povazska-bystrica-chudovsky-bio-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
