@@ -1,0 +1,58 @@
+{
+  "citySlug": "kosice-krasna",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Kontrola výhradne pôvodne otvorených sekcií, dobového článku miestneho úradu a identity kandidátov. Už overené výsledky ostatných kandidátov sa neopakovali.",
+  "baselineCoverage": {
+    "kosicky-kraj/draft-ksk-krasna-city-council-1-11/previous_elections": "pending",
+    "kosicky-kraj/draft-ksk-krasna-city-council-1-7/previous_elections": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-ksk-krasna-city-council-1-11-local-council-2018-elected",
+      "candidateId": "draft-ksk-krasna-city-council-1-11",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-krasna-krasnancan-election-2018"
+      ]
+    },
+    {
+      "id": "draft-ksk-krasna-city-council-1-7-local-council-2018-substitute",
+      "candidateId": "draft-ksk-krasna-city-council-1-7",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-krasna-krasnancan-election-2018"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "kosice-krasna-krasnancan-election-2018",
+      "evidence": "Krásňančan 4/2018 vydávaný miestnym úradom, s. 2, článok Ako sme volili v Krásnej: Ján Kubička Ing. zvolený do miestneho zastupiteľstva so 667 hlasmi a Milan Hegedüš náhradník s 339 hlasmi. Ide o zhrnutie výsledkov v komunálnych novinách, nie o samotnú volebnú zápisnicu."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.kosiceonline.sk/zoznam-ke",
+      "evidence": "Indexovaný kandidátsky zoznam 2018 pre Krásnu: Ján Kubička Ing., 37 rokov, manažér; Milan Hegedüš, 49 rokov, živnostník. V predtým overenej kandidátnej listine 2026 sú títo kandidáti rovnakých mien, u Kubičku titul Ing., vo veku 45 a 57 rokov; časový posun osem rokov, miestna časť a manažérska či podnikateľská činnosť sú zhodné alebo blízke."
+    },
+    {
+      "url": "https://www.kosicekrasna.sk/files/2021-03-03-130126-Krasnancan_4-2018.pdf#page=2",
+      "evidence": "Komunálne noviny uvádzajú Jána Kubičku aj s titulom Ing. v Krásnej, kde kandidoval aj roku 2026; v roku 2018 bol na zozname aj iný kandidát Peter Kubička, ktorého nezamieňame."
+    }
+  ],
+  "limitations": [
+    "Komunálne noviny sú prístupné ako textová vrstva PDF, snímku strany 2 sa nepodarilo zobraziť. Zdroj výsledky sumarizuje, nejde o primárnu zápisnicu volebnej komisie.",
+    "Priame otvorenie registračného zoznamu 2018 v prehliadacom nástroji zlyhalo; dostupný bol indexovaný text. Vek a povolanie 2026 pochádzajú z predtým overených kariet.",
+    "Výsledok náhradníka popisuje len stav volieb 2018 a netvrdí nič o neskoršom nástupe do funkcie."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/kosice-krasna/2026/kandidat/jan-kubicka/",
+    "/kosice-krasna/2026/kandidat/milan-hegedus/"
+  ]
+}

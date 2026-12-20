@@ -1180,6 +1180,50 @@
       ],
       "checkedAt": "2026-12-20",
       "period": "2026-10"
+    },
+    {
+      "id": "draft-ksk-krasna-city-council-1-11-local-council-2018-elected",
+      "candidateId": "draft-ksk-krasna-city-council-1-11",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2018"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2018, Košice - Krásna: 667 hlasov; výsledok: zvolenie."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "kosice-krasna-krasnancan-election-2018"
+      ],
+      "checkedAt": "2026-12-20",
+      "election": {
+        "contestId": "2018-kosice-krasna-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-ksk-krasna-city-council-1-7-local-council-2018-substitute",
+      "candidateId": "draft-ksk-krasna-city-council-1-7",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2018"
+      },
+      "text": {
+        "sk": "Voľby miestneho zastupiteľstva 2018, Košice - Krásna: 339 hlasov; výsledok: náhradník."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "kosice-krasna-krasnancan-election-2018"
+      ],
+      "checkedAt": "2026-12-20",
+      "election": {
+        "contestId": "2018-kosice-krasna-city-council",
+        "office": "municipal_council",
+        "outcome": "substitute"
+      }
     }
   ],
   "researchCoverage": [
@@ -1599,6 +1643,26 @@
       "status": "found",
       "sourceIds": [
         "krasna-candidate-interviews-2026"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-ksk-krasna-city-council-1-11-previous_elections",
+      "candidateId": "draft-ksk-krasna-city-council-1-11",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "kosice-krasna-krasnancan-election-2018"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-ksk-krasna-city-council-1-7-previous_elections",
+      "candidateId": "draft-ksk-krasna-city-council-1-7",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "kosice-krasna-krasnancan-election-2018"
       ],
       "checkedAt": "2026-12-20"
     }
