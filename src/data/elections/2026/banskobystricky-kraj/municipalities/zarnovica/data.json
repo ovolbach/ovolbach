@@ -1252,6 +1252,57 @@
         "zarnovica-candidate-occupations-2018"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-1-1-antalova-teacher-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-1-1",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Učiteľka"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Adriana Antalová uvedená ako učiteľka."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "zarnovica-council-registration-2022-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-1-bakos-state-employee-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-1",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Štátny zamestnanec"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Peter Bakoš uvedený ako štátny zamestnanec."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "zarnovica-council-registration-2022-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-2-buciova-administrative-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Administratívna práca"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Ivana Búciová uvedená ako administratívny pracovník."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "zarnovica-council-registration-2022-occupations"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1538,6 +1589,36 @@
       "checkedAt": "2026-12-20",
       "sourceIds": [
         "zarnovica-candidate-occupations-2018"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zarnovica-city-council-1-1-employment-2022-list",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-1-1",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "zarnovica-council-registration-2022-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zarnovica-city-council-3-1-employment-2022-list",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-1",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "zarnovica-council-registration-2022-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-zarnovica-city-council-3-2-employment-2022-list",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-2",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "zarnovica-council-registration-2022-occupations"
       ]
     }
   ]

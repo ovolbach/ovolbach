@@ -1,0 +1,67 @@
+{
+  "citySlug": "zarnovica",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestský zoznam kandidátov z 5. septembra 2022 uvádza mená, tituly, vek, povolania a volebné obvody. Pri porovnaní s mestským zoznamom 2026 sa zhodujú mená, mesto, titul Mgr. a vekový posun o štyri roky: Antalová 35/39, Bakoš 47/51 a Búciová 53/57. Volebné obvody 2022/2026 sú 1/1, 4/3 a 3/3. Kontrolované boli žurnály, alternatívne ID a pôvodné pokrytie. Výsledky volieb sa nedopĺňajú. PDF 2022 bolo prečítané v extrahovanom texte webového nástroja a PDF 2026 cez Apify web-fetch (HTTP 200); originálne obrazy strán neboli pri tejto kontrole vizuálne overené.",
+  "baselineCoverage": [
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-zarnovica-city-council-1-1/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-zarnovica-city-council-3-1/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-zarnovica-city-council-3-2/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-1-1-antalova-teacher-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-1-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "zarnovica-council-registration-2022-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-1-bakos-state-employee-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "zarnovica-council-registration-2022-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-2-buciova-administrative-2022",
+      "candidateId": "draft-national-banskobystricky-kraj-zarnovica-city-council-3-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "zarnovica-council-registration-2022-occupations"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "zarnovica-council-registration-2022-occupations",
+      "evidence": "Mestský zoznam kandidátov 2022: Antalová – učiteľka; Bakoš – štátny zamestnanec; Búciová – administratívny pracovník (zdroj používa mužský tvar)."
+    }
+  ],
+  "identitySources": [
+    "https://www.zarnovica.sk/download_file_f.php?id=2463723"
+  ],
+  "limitations": [
+    "Povolania sú prevzaté z kandidátneho zoznamu z roku 2022; zdroj nepreukazuje presný začiatok, ukončenie ani ich nepretržité alebo súčasné vykonávanie.",
+    "Zoznam neuvádza zamestnávateľov ani pracoviská; tieto údaje sa netvrdia. Starší žurnál neposkytol priame prepojenie Antalovej s konkrétnou školou a toto spojenie sa tu netvrdí.",
+    "Bakoš kandidoval v roku 2022 v obvode 4 a v roku 2026 v obvode 3; totožnosť podporujú meno, titul, mesto a vek. PDF boli čítané v extrahovanom texte; vizuálna kontrola sa neuskutočnila."
+  ],
+  "withheld": [
+    "Považanova profesia policajta 2022 sa nepridáva: bola už uvedená pri kontrole historickej kandidatúry v žurnáli zarnovica-2026-vallo-povazan-followup.json."
+  ]
+}
