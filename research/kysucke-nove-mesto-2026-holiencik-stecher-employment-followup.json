@@ -1,0 +1,74 @@
+{
+  "citySlug": "kysucke-nove-mesto",
+  "regionSlug": "zilinsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Overený pôvodný baseline coverage aj staršie lokálne a celoštátne research žurnály; obe vybrané sekcie employment_business boli pending. Predchádzajúce záznamy o Holienčíkovi sa týkali volieb a sľubu, nie konkrétneho pracoviska.",
+  "baselineCoverage": [
+    {
+      "key": "zilinsky-kraj/draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-3-3/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "zilinsky-kraj/draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-16/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-3-3-school-director-2024-2025",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-3-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "knm-holiencik-school-report-2024-2025"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-16-boarding-school-director-2026",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-16",
+      "category": "employment_business",
+      "sourceIds": [
+        "knm-stecher-school-inspection-february-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "knm-holiencik-school-report-2024-2025",
+      "evidence": "Správa Strednej odbornej školy strojníckej Kysucké Nové Mesto za školský rok 2024/2025 uvádza Mgr. Ing. Ondreja Holienčíka ako riaditeľa a predkladateľa. Je datovaná 24. októbra 2025."
+    },
+    {
+      "id": "knm-stecher-school-inspection-february-2026",
+      "evidence": "Štátna školská inšpekcia v správe z inšpekcie vykonanej vo februári 2026 uvádza PaedDr. Romana Stechera, MBA ako riaditeľa Spojenej školy internátnej v Kysuckom Novom Meste."
+    }
+  ],
+  "identitySources": [
+    {
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-3-3",
+      "url": "https://www.kysuckenovemesto.sk/oznamy/co-ponukli-stredne-skoly-ziakom.html",
+      "basis": "Kandidátna listina 2026 uvádza Mgr. Ing. Ondreja Holienčíka, 54 rokov, riaditeľa strednej školy v Kysuckom Novom Meste. Správa školy uvádza zhodné celé meno, oba tituly, funkciu a mesto; mestský článok tiež spája jeho meno s riadením tejto školy."
+    },
+    {
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-16",
+      "url": "https://ouknm.edupage.org/news/?gtnid=702",
+      "basis": "Kandidátna listina 2026 uvádza PaedDr. Romana Stechera, MBA, 53 rokov, riaditeľa strednej školy v Kysuckom Novom Meste. Inšpekčná správa uvádza zhodné celé meno, oba tituly, funkciu a mesto. Index webu školy takisto uvádza rovnakého riaditeľa; priame otvorenie stránky školského webu skončilo chybou."
+    }
+  ],
+  "limitations": [
+    "Údaj o Holienčíkovi je viazaný na správu za školský rok 2024/2025; nepotvrdzuje aktuálnu funkciu ani jej nepretržité trvanie.",
+    "Údaj o Stecherovi sa vzťahuje na inšpekciu vo februári 2026; nepotvrdzuje funkciu po tomto období.",
+    "PDF oboch správ boli čítané ako extrahovaný text; nástroj web pri pokuse o screenshot oznámil chybu, a preto vizuálna kontrola snímok nebola vykonaná.",
+    "Veky kandidátov samotné správy neuvádzajú. Totožnosť vychádza zo zhody celého mena, všetkých titulov, riadiacej funkcie a mesta."
+  ],
+  "independentReview": {
+    "status": "pending",
+    "note": "Čaká na nezávislé overenie nových zdrojov a totožnosti."
+  },
+  "profiles": [
+    "/kysucke-nove-mesto/2026/kandidat/ondrej-holiencik-1/",
+    "/kysucke-nove-mesto/2026/kandidat/roman-stecher/"
+  ]
+}

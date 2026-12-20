@@ -2185,6 +2185,40 @@
         "knm-chromjakova-campaign-pr-2026"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-3-3-school-director-2024-2025",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-3-3",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Riaditeľ školy"
+      },
+      "text": {
+        "sk": "Správa za školský rok 2024/2025 ho uvádza ako riaditeľa Strednej odbornej školy strojníckej v Kysuckom Novom Meste."
+      },
+      "period": "2024/2025",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "knm-holiencik-school-report-2024-2025"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-16-boarding-school-director-2026",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-16",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Riaditeľ školy"
+      },
+      "text": {
+        "sk": "Správa školskej inšpekcie ho pri kontrole vo februári 2026 uvádza ako riaditeľa Spojenej školy internátnej v Kysuckom Novom Meste."
+      },
+      "period": "2026-02",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "knm-stecher-school-inspection-february-2026"
+      ]
     }
   ],
   "researchCoverage": [
@@ -2622,6 +2656,26 @@
       "checkedAt": "2026-12-20",
       "sourceIds": [
         "knm-chromjakova-campaign-pr-2026"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-3-3-employment_business",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-3-3",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "knm-holiencik-school-report-2024-2025"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-16-employment_business",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-city-council-1-16",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "knm-stecher-school-inspection-february-2026"
       ]
     }
   ]
