@@ -1399,6 +1399,54 @@
         "gelnica-leskova-supervision-register-2013"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-ksk-gelnica-slavomir-soltis-gelnica-commission-city-list",
+      "candidateId": "draft-ksk-gelnica-slavomir-soltis",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Finančná a sociálna komisia"
+      },
+      "text": {
+        "sk": "Mesto Gelnica ho vo svojom zozname komisií uvádza medzi členmi finančnej a sociálnej komisie mestského zastupiteľstva."
+      },
+      "sourceIds": [
+        "gelnica-commission-members-city-list"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-city-council-5-3-gelnica-commission-city-list",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-5-3",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Komisie mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Mesto Gelnica ho vo svojom zozname komisií uvádza medzi členmi majetkovej a výberovej, podnikateľskej a obchodnej komisie mestského zastupiteľstva."
+      },
+      "sourceIds": [
+        "gelnica-commission-members-city-list"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-city-council-5-4-gelnica-commission-city-list",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-5-4",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Výberová, podnikateľská a obchodná komisia"
+      },
+      "text": {
+        "sk": "Mesto Gelnica ho vo svojom zozname komisií uvádza medzi členmi výberovej, podnikateľskej a obchodnej komisie mestského zastupiteľstva."
+      },
+      "sourceIds": [
+        "gelnica-commission-members-city-list"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1655,6 +1703,36 @@
       "status": "found",
       "sourceIds": [
         "gelnica-leskova-supervision-register-2013"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-ksk-gelnica-slavomir-soltis-public_office",
+      "candidateId": "draft-ksk-gelnica-slavomir-soltis",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "gelnica-commission-members-city-list"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-gelnica-city-council-5-3-public_office",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-5-3",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "gelnica-commission-members-city-list"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-gelnica-city-council-5-4-public_office",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-5-4",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "gelnica-commission-members-city-list"
       ],
       "checkedAt": "2026-12-20"
     }

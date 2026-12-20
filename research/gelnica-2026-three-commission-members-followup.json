@@ -1,0 +1,76 @@
+{
+  "citySlug": "gelnica",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Kontrola výhradne pôvodne otvorených sekcií, mestského zoznamu komisií, identity a starších výskumných záznamov. Predchádzajúce výsledky volieb sa neopakovali.",
+  "baselineCoverage": {
+    "kosicky-kraj/draft-ksk-gelnica-slavomir-soltis/public_office": "pending",
+    "kosicky-kraj/draft-national-kosicky-kraj-gelnica-city-council-5-3/public_office": "pending",
+    "kosicky-kraj/draft-national-kosicky-kraj-gelnica-city-council-5-4/public_office": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-ksk-gelnica-slavomir-soltis-gelnica-commission-city-list",
+      "candidateId": "draft-ksk-gelnica-slavomir-soltis",
+      "category": "public_office",
+      "sourceIds": [
+        "gelnica-commission-members-city-list"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-city-council-5-3-gelnica-commission-city-list",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-5-3",
+      "category": "public_office",
+      "sourceIds": [
+        "gelnica-commission-members-city-list"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-city-council-5-4-gelnica-commission-city-list",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-5-4",
+      "category": "public_office",
+      "sourceIds": [
+        "gelnica-commission-members-city-list"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gelnica-commission-members-city-list",
+      "evidence": "Oficiálna stránka mesta uvádza JUDr. Slavomíra Šoltísa vo finančnej a sociálnej komisii, Mgr. Ing. Ondreja Kleina MBA v majetkovej a vo výberovej, podnikateľskej a obchodnej komisii a Aladára Krupicera vo výberovej, podnikateľskej a obchodnej komisii. Uvedené sú iba mená v mestskom zozname; dátumy vzniku a ukončenia členstva nie sú na stránke určené."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.gelnica.sk/download_file_f.php?id=1734939#page=2",
+      "evidence": "Oficiálny zoznam 2022 uvádza Mgr. Ing. Ondreja Kleina, 46 rokov, konzultanta informačných systémov, a Aladára Krupicera, 66 rokov, podnikateľa, oboch v Gelnici. V predtým overených kartách 2026 sú 50-ročný manažér informačných technológií s rovnakými titulmi a 70-ročný Aladár Krupicer v tom istom meste."
+    },
+    {
+      "url": "https://www.gelnica.sk/download_file_f.php?id=2480588#page=1",
+      "evidence": "Oficiálny krajský zoznam 2026 uvádza JUDr. Slavomíra Šoltísa, 57 rokov, Gelnica; mesto v zozname komisií uvádza rovnaké meno a titul."
+    },
+    {
+      "url": "https://slavomirsoltis.sk/predstavennie/",
+      "evidence": "Indexovaný kandidátsky profil Slavomíra Šoltísa na primátora Gelnice uvádza členstvo vo finančnej a sociálnej komisii. Priame otvorenie stránky nástrojom zlyhalo."
+    },
+    {
+      "url": "https://www.gelnica.sk/download_file_f.php?id=2511614#page=3",
+      "evidence": "Návrh uznesení na rokovanie 15. 12. 2026 tiež uvádza mená Klein a Krupicer pri komisiách. Ide výslovne o návrh, preto sa nepoužíva na záver o schválení alebo o začiatku nových členstiev."
+    }
+  ],
+  "limitations": [
+    "Mestský zoznam komisií neuvádza dátumy začiatku či konca členstva a môže sa meniť. Tvrdenia sú výslovne obmedzené na údaj zverejnený mestom, netvrdia nepretržité alebo súčasné členstvo.",
+    "Mestský dokument k zasadnutiu 15. 12. 2026 je označený ako návrh uznesení; jeho schválenie sa nepredpokladá.",
+    "Registračné PDF bolo čítané z textovej vrstvy; údaje o kandidátoch 2026 pochádzajú z predtým overených kariet."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/kosicky-kraj/2026/kandidat/slavomir-soltis/",
+    "/gelnica/2026/kandidat/ondrej-klein/",
+    "/gelnica/2026/kandidat/aladar-krupicer/"
+  ]
+}
