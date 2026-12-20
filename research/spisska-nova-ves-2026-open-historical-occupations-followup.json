@@ -1,0 +1,84 @@
+{
+  "citySlug": "spisska-nova-ves",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Samostatná kontrola výhradne pôvodne otvorených sekcií, totožnosti a všetkých alternatívnych ID a starších výskumných žurnálov. Predtým overené volebné výsledky sa nespracúvali.",
+  "baselineCoverage": {
+    "kosicky-kraj/draft-national-kosicky-kraj-spisska-nova-ves-city-council-1-11/employment_business": "pending",
+    "kosicky-kraj/draft-national-kosicky-kraj-spisska-nova-ves-city-council-1-27/employment_business": "pending",
+    "kosicky-kraj/draft-national-kosicky-kraj-spisska-nova-ves-city-council-2-21/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-kosicky-kraj-spisska-nova-ves-city-council-1-11-occupation-2018",
+      "candidateId": "draft-national-kosicky-kraj-spisska-nova-ves-city-council-1-11",
+      "category": "employment_business",
+      "sourceIds": [
+        "spisska-vianocne-rozhovory-2018"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-spisska-nova-ves-city-council-1-27-occupation-2018",
+      "candidateId": "draft-national-kosicky-kraj-spisska-nova-ves-city-council-1-27",
+      "category": "employment_business",
+      "sourceIds": [
+        "spisska-vianocne-rozhovory-2018"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-spisska-nova-ves-city-council-2-21-occupation-2018",
+      "candidateId": "draft-national-kosicky-kraj-spisska-nova-ves-city-council-2-21",
+      "category": "employment_business",
+      "sourceIds": [
+        "spisska-2018-council-registration-occupations"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "spisska-vianocne-rozhovory-2018",
+      "evidence": "Mestský mesačník 1čko 12/2018, s. 12: Jozef Gonda uvádza v prvej osobe prácu stavebného inžiniera v súkromnej spoločnosti; Ľubomír Pastiran uvádza v prvej osobe riadenie závodu dopravnej spoločnosti eurobus v Spišskej Novej Vsi."
+    },
+    {
+      "id": "spisska-2018-council-registration-occupations",
+      "evidence": "Mestský zoznam z 20. septembra 2018, s. 2, uvádza Mgr. Petra Potengu, 36 rokov, ako riaditeľa hokejového klubu. Ten istý dokument uvádza aj Ing. Jozefa Gondu, 57 rokov, stavebného inžiniera a Ing. Ľubomíra Pastirana, 53 rokov, riaditeľa."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.spisskanovaves.eu/storage/app/media/Vo%C4%BEby/2026/Komun%C3%A1lne%20vo%C4%BEby%202026/zoznam-zaregistrovanych-kandidatov-zastupitelstvo.pdf",
+      "evidence": "Mestská registrácia 2026: Ing. Jozef Gonda, 65 rokov; Ing. Ľubomír Pastiran, 61 rokov, riaditeľ dopravného závodu; Mgr. Peter Potenga, 44 rokov. Súhlasí meno, titul, osemročný vekový posun a mesto."
+    },
+    {
+      "url": "https://www.spisiakoviny.sk/2026/10/01/politicka-reklama-na-autobusoch-mhd-konflikt-zaujmov-alebo-financny-prinos-pre-mesto/",
+      "evidence": "Článok z roku 2026 identifikuje kandidáta Ľubomíra Pastirana ako riaditeľa závodu eurobus v Spišskej Novej Vsi, rovnako ako jeho vyjadrenie v mestskom periodiku 2018."
+    },
+    {
+      "url": "https://www.spisskypatriot.sk/jozef-gonda-kandidat-na-poslanca-do-mestskeho-zastupitelstva/",
+      "evidence": "Rozhovor z roku 2014 uvádza Jozefa Gondu, 53 rokov, stavebného inžiniera v Spišskej Novej Vsi; 2018 mal 57 a 2026 má 65 rokov. Nezamieňa sa s Oskárom Gondom."
+    },
+    {
+      "url": "https://sportnet.sme.sk/spravy/potenga-viziou-klubu-je-vratit-extraligu-na-spis-do-3-4-rokov/",
+      "evidence": "Rozhovor z augusta 2018 uvádza Petra Potengu ako riaditeľa hokejového klubu Spišská Nová Ves."
+    },
+    {
+      "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/100_nr_sr/nr20_3kandidati/NR23_13.pdf#page=2",
+      "evidence": "Kandidátna listina 2023 uvádza Mgr. Petra Potengu, podnikateľa zo Spišskej Novej Vsi, vek 41 rokov; zhoduje sa s menom, titulom, profesiou a vekom v karte 2026."
+    }
+  ],
+  "limitations": [
+    "Povolania v roku 2018 sú opísané ako vtedajšie údaje alebo vlastné vyjadrenia; netvrdí sa ich nepretržité trvanie.",
+    "Mestské periodikum 1čko 12/2018 sa predtým použilo pre iných kandidátov na stranách 10–11; výroky Gondu a Pastirana na strane 12 podľa žurnálov predtým overené neboli.",
+    "Obe mestské PDF boli čítané v indexovanom texte; nástroj nepovolil zobrazenie snímok."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/spisska-nova-ves/2026/kandidat/jozef-gonda/",
+    "/spisska-nova-ves/2026/kandidat/lubomir-pastiran/",
+    "/spisska-nova-ves/2026/kandidat/peter-potenga/"
+  ]
+}
