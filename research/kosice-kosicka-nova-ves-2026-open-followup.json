@@ -1,0 +1,69 @@
+{
+  "citySlug": "kosice-kosicka-nova-ves",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Samostatné overenie otvorených sekcií vo výročnej správe a obchodnom vestníku, a na stránke úradu práce. Krcha spája meno a titul Ing., obec Košická Nová Ves a rok narodenia zodpovedajúci veku 44 rokov. Briškára spája celé meno a titul Ing. a špecifická funkcia riaditeľa úradu práce, sociálnych vecí a rodiny uvedená na kandidátke.",
+  "baselineCoverage": [
+    {
+      "key": "kosicky-kraj/draft-ksk-region-council-3-7/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "kosicky-kraj/draft-ksk-region-council-3-3/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-ksk-region-council-3-7-dpmk-supervisory-board-2023",
+      "candidateId": "draft-ksk-region-council-3-7",
+      "category": "employment_business",
+      "sourceIds": [
+        "peres-karabin-dpmk-annual-report-2024",
+        "peres-karabin-dpmk-commercial-bulletin-2025"
+      ]
+    },
+    {
+      "id": "draft-ksk-region-council-3-3-upsvr-kosice-director",
+      "candidateId": "draft-ksk-region-council-3-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "kosicka-nova-ves-briskar-upsvr-kosice-director"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "peres-karabin-dpmk-annual-report-2024",
+      "evidence": "Výročná správa DPMK na str. 5 PDF uvádza Ing. Michala Krcha v dozornej rade od 01.01.2023. Existujúci zdroj bol použitý predtým pri inom kandidátovi, nie pri tejto osobe."
+    },
+    {
+      "id": "peres-karabin-dpmk-commercial-bulletin-2025",
+      "evidence": "Obchodný vestník 19/2025 na str. 2 PDF uvádza Ing. Michala Krcha z Košickej Novej Vsi v dozornej rade a vznik funkcie 01.01.2023; vek podporuje rok narodenia."
+    },
+    {
+      "id": "kosicka-nova-ves-briskar-upsvr-kosice-director",
+      "evidence": "Oficiálna stránka košického Úradu práce, sociálnych vecí a rodiny uvádza Ing. Juraja Briškára ako riaditeľa úradu."
+    }
+  ],
+  "identitySources": [
+    "https://www.kosiceonline.sk/volby-2026-post-starostu-kosickej-novej-vsi-chcu-ziskat-traja-kandidati",
+    "https://www.hnonline.sk/volby2026/komunalne-volby-2026/96308787-komunalne-volby-2026-kosice-kosicka-nova-ves-kompletny-zoznam-kandidatov-na-primatora-a-poslancov",
+    "https://www.upsvr.gov.sk/ke/kontakty.html?lang=sk&page_id=530780"
+  ],
+  "limitations": [
+    "Výročná správa a vestník boli prečítané v textovej vrstve PDF; vizuálna snímka vestníka nebola dostupná. Členstvo je pripísané správe a nevypovedá o aktuálnom stave po dátume dokumentu.",
+    "Stránka úradu má pri Briškárovi dátum aktualizácie 13.12.2023; tvrdenie je pripísané stránke a neuvádza začiatok ani nepretržité trvanie funkcie.",
+    "Briškárovu totožnosť podporuje zhoda mena, titulu a špecifickej funkcie; stránka úradu neuvádza vek.",
+    "Obe pôvodné sekcie employment_business sú pending. Predchádzajúce žurnály pri Krchovi obsahujú verejnú funkciu, nie toto členstvo v spoločnosti."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/kosicky-kraj/2026/kandidat/michal-krcho/",
+    "/kosicky-kraj/2026/kandidat/juraj-briskar/"
+  ]
+}

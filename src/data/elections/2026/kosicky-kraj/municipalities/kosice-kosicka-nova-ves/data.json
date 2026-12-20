@@ -351,6 +351,40 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-ksk-region-council-3-7-dpmk-supervisory-board-2023",
+      "candidateId": "draft-ksk-region-council-3-7",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Dozorná rada dopravného podniku"
+      },
+      "text": {
+        "sk": "Výročná správa Dopravného podniku mesta Košice uvádza, že 1. januára 2023 sa stal členom jeho dozornej rady."
+      },
+      "sourceIds": [
+        "peres-karabin-dpmk-annual-report-2024",
+        "peres-karabin-dpmk-commercial-bulletin-2025"
+      ],
+      "checkedAt": "2026-12-20",
+      "period": "2023-01-01"
+    },
+    {
+      "id": "draft-ksk-region-council-3-3-upsvr-kosice-director",
+      "candidateId": "draft-ksk-region-council-3-3",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vedenie úradu práce"
+      },
+      "text": {
+        "sk": "Na stránke Úradu práce, sociálnych vecí a rodiny Košice je uvedený ako riaditeľ tohto úradu."
+      },
+      "sourceIds": [
+        "kosicka-nova-ves-briskar-upsvr-kosice-director"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -429,6 +463,27 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-ksk-region-council-3-7-employment-business",
+      "candidateId": "draft-ksk-region-council-3-7",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "peres-karabin-dpmk-annual-report-2024",
+        "peres-karabin-dpmk-commercial-bulletin-2025"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-ksk-region-council-3-3-employment-business",
+      "candidateId": "draft-ksk-region-council-3-3",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "kosicka-nova-ves-briskar-upsvr-kosice-director"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
