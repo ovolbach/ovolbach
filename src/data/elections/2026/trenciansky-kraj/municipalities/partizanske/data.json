@@ -2035,6 +2035,57 @@
       ],
       "checkedAt": "2026-12-20",
       "period": "2026-11-24"
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-5-3-cable-register-2023",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-5-3",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Člen dozornej rady"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 8. februára 2023 je Ľubomír Fiksel uvedený ako člen dozornej rady spoločnosti SPRÁVA KÁBLOVÝCH ROZVODOV s.r.o."
+      },
+      "period": "2023-02-08",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "partizanske-cable-register-2023"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-erich-dvonc-cable-register-2023",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-erich-dvonc",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Člen dozornej rady"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 8. februára 2023 je Erich Dvonč uvedený ako člen dozornej rady spoločnosti SPRÁVA KÁBLOVÝCH ROZVODOV s.r.o."
+      },
+      "period": "2023-02-08",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "partizanske-cable-register-2023"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-6-4-cable-register-2023",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-6-4",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Člen dozornej rady"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 8. februára 2023 je Anton Horváth uvedený ako člen dozornej rady spoločnosti SPRÁVA KÁBLOVÝCH ROZVODOV s.r.o."
+      },
+      "period": "2023-02-08",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "partizanske-cable-register-2023"
+      ]
     }
   ],
   "researchCoverage": [
@@ -2600,6 +2651,36 @@
         "partizanske-council-resolutions-november-2026",
         "partizanske-2026-city-organisations-proposal"
       ]
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-partizanske-city-council-5-3-employment_business",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-5-3",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "partizanske-cable-register-2023"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-partizanske-erich-dvonc-employment_business",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-erich-dvonc",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "partizanske-cable-register-2023"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-partizanske-city-council-6-4-employment_business",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-6-4",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "partizanske-cable-register-2023"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

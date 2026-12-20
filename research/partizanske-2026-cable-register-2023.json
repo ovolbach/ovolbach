@@ -1,0 +1,87 @@
+{
+  "citySlug": "partizanske",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové historické skutočnosti. Porovnané pôvodné baseline coverage a /tmp/ovolbach-current-coverage.json aj aktuálna báza seventh-after-future-cycle; neprítomnosť v aktuálnom prehľade znamená otvorenú sekciu. Mená, spoločnosť a dokument vyhľadané v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu; predchádzajúce zistenia sa neopakovali.",
+  "baselineCoverage": {
+    "trenciansky-kraj/draft-national-trenciansky-kraj-partizanske-city-council-5-3/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-partizanske-erich-dvonc/employment_business": "pending",
+    "trenciansky-kraj/draft-national-trenciansky-kraj-partizanske-city-council-6-4/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-5-3-cable-register-2023",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-5-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "partizanske-cable-register-2023"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-erich-dvonc-cable-register-2023",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-erich-dvonc",
+      "category": "employment_business",
+      "sourceIds": [
+        "partizanske-cable-register-2023"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-partizanske-city-council-6-4-cable-register-2023",
+      "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-6-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "partizanske-cable-register-2023"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "partizanske-cable-register-2023",
+      "evidence": "Úradný Obchodný vestník 27/2023, deň vydania 08.02.2023: Ing. Ľubomír Fiksel, Erich Dvonč a Anton Horváth sú uvedení ako členovia dozornej rady spoločnosti SPRÁVA KÁBLOVÝCH ROZVODOV s.r.o. Údaje z registra umožňujú porovnať veky ku dňu volieb 2026 a obec."
+    },
+    {
+      "id": "partizanske-cable-annual-report-2023",
+      "evidence": "Výročná správa spoločnosti za rok 2023, strana 2, uvádza všetky tri osoby ako poslancov MsZ a členov dozornej rady; Fiksela označuje za predsedu. Tvrdenie o predsedníctve nepridávame."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "partizanske-council-roster-2026",
+        "finance-national-councillors-2026",
+        "finance-national-regional-councillors-2026",
+        "partizanske-cable-register-2023",
+        "partizanske-cable-annual-report-2023"
+      ],
+      "evidence": "Mestská listina a register sa zhodujú menom, mestom a vekom ku dňu volieb 2026 (Fiksel 45, Dvonč 53, Horváth 59), pri Fikselovi aj titulom Ing. Mestská správa navyše všetkých označuje za poslancov. Dvonč má spoločné ID pre mestskú aj krajskú kandidatúru, ich skoršia identita je uvedená v partizanske-2026-verified-identities.json; ID sa nezlučujú ani neduplikujú. Presné dátumy narodenia a adresy z registra sa nezverejňujú.",
+      "matches": [
+        {
+          "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-5-3",
+          "name": "Ľubomír Fiksel",
+          "ageAtElection2026": 45
+        },
+        {
+          "candidateId": "draft-national-trenciansky-kraj-partizanske-erich-dvonc",
+          "name": "Erich Dvonč",
+          "ageAtElection2026": 53
+        },
+        {
+          "candidateId": "draft-national-trenciansky-kraj-partizanske-city-council-6-4",
+          "name": "Anton Horváth",
+          "ageAtElection2026": 59
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Zápis registra dokladá stav uvedený k dátumu vydania 08.02.2023, nepreukazuje aktuálne funkcie ani trvanie po tomto dátume. Výročná správa sa vzťahuje na rok 2023; presný dátum jej zostavenia sa netvrdí.",
+    "Obidva dokumenty boli čítané vo webovom textovom zobrazení; snímky strán pri kontrole neboli dostupné."
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}
