@@ -1,0 +1,87 @@
+{
+  "citySlug": "senica",
+  "regionSlug": "trnavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "programme_statements"
+  ],
+  "method": "Samostatné overenie nových vyjadrení troch kandidátov v rovnakých rozhovoroch v mestských novinách z októbra 2026. Ide o zámery, nie dôkaz ich uskutočnenia.",
+  "baselineCoverage": [
+    {
+      "key": "trnavsky-kraj/draft-national-trnavsky-kraj-senica-ladislav-dordovic/programme_statements",
+      "status": "pending"
+    },
+    {
+      "key": "trnavsky-kraj/draft-national-trnavsky-kraj-senica-martin-dzacovsky/programme_statements",
+      "status": "pending"
+    },
+    {
+      "key": "trnavsky-kraj/draft-national-trnavsky-kraj-senica-roman-kristofik/programme_statements",
+      "status": "pending"
+    }
+  ],
+  "identityChecks": [
+    {
+      "candidateId": "draft-national-trnavsky-kraj-senica-ladislav-dordovic",
+      "evidence": "Mestské noviny označujú Ladislava Ďorďoviča ako 29-ročného osobného bankára a nezávislého kandidáta; zhoduje sa so schválenou kandidatúrou.",
+      "sourceIds": [
+        "senica-mayor-roster-2026",
+        "senica-candidates-city-news-2026"
+      ]
+    },
+    {
+      "candidateId": "draft-national-trnavsky-kraj-senica-martin-dzacovsky",
+      "evidence": "Mestské noviny uvádzajú 43-ročného primátora Ing. Mgr. Martina Džačovského a jeho odpovede; zodpovedá schválenej kandidatúre a ďalším mestským správam. Textový prepis rozhovoru obsahuje v nadpise variant Džacovský, bez vizuálnej kontroly stránky.",
+      "sourceIds": [
+        "senica-mayor-roster-2026",
+        "senica-candidates-city-news-2026"
+      ]
+    },
+    {
+      "candidateId": "draft-national-trnavsky-kraj-senica-roman-kristofik",
+      "evidence": "Mestské noviny uvádzajú Ing. Romana Krištofíka, 44 rokov, výkonného riaditeľa a nezávislého kandidáta; zodpovedá schválenej kandidatúre.",
+      "sourceIds": [
+        "senica-mayor-roster-2026",
+        "senica-candidates-city-news-2026"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-trnavsky-kraj-senica-ladislav-dordovic-free-transport-seniors",
+      "candidateId": "draft-national-trnavsky-kraj-senica-ladislav-dordovic",
+      "category": "programme_statements",
+      "sourceIds": [
+        "senica-candidates-city-news-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-martin-dzacovsky-school-renovation",
+      "candidateId": "draft-national-trnavsky-kraj-senica-martin-dzacovsky",
+      "category": "programme_statements",
+      "sourceIds": [
+        "senica-candidates-city-news-2026"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-senica-roman-kristofik-monthly-meetings",
+      "candidateId": "draft-national-trnavsky-kraj-senica-roman-kristofik",
+      "category": "programme_statements",
+      "sourceIds": [
+        "senica-candidates-city-news-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "senica-candidates-city-news-2026",
+      "evidence": "Októbrové mestské noviny: str. 8 Ďorďovič o bezplatnej MHD pre seniorov; str. 9 Džačovský o obnove a zateplení ZŠ s MŠ J. Mudrocha v prvom roku; str. 10 Krištofík o mesačných stretnutiach v rôznych častiach mesta."
+    }
+  ],
+  "limitations": [
+    "Údaje pochádzajú z textového výpisu PDF; vizuálna kontrola strany s Džačovského menom sa nepodarila. Jeho identitu potvrdzuje meno, vek, titul, funkcia a kontext.",
+    "Vyjadrenia sú časovo viazané na rozhovory pred voľbami 2026, neuvádzajú sa ako vykonané opatrenia."
+  ],
+  "withheld": []
+}
