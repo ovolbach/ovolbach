@@ -2208,6 +2208,40 @@
         "nove-zamky-history-2022-postoj",
         "statistics-2022-council-registration-wayback-20241201"
       ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-nove-zamky-peter-podbehly-police-office-2002-2006",
+      "candidateId": "draft-national-nitriansky-kraj-nove-zamky-peter-podbehly",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Práca v policajnom zbore"
+      },
+      "text": {
+        "sk": "Podľa vlastného životopisu pôsobil v rokoch 2002 až 2006 ako referent na odbore ochrany diplomatických misií Úradu pre ochranu ústavných činiteľov a diplomatických misií."
+      },
+      "period": "2002–2006",
+      "sourceIds": [
+        "nove-zamky-podbehly-candidate-cv-2022"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-nove-zamky-mayor-0-4-school-director-2016",
+      "candidateId": "draft-national-nitriansky-kraj-nove-zamky-mayor-0-4",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Riaditeľka základnej školy"
+      },
+      "text": {
+        "sk": "Mestský materiál z novembra 2016 ju uvádza ako riaditeľku Základnej školy na ulici G. Bethlena 41 v Nových Zámkoch."
+      },
+      "period": "2016",
+      "sourceIds": [
+        "nove-zamky-rajcaniova-school-report-2016"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2615,6 +2649,26 @@
         "nove-zamky-history-2022-postoj",
         "statistics-2022-council-registration-wayback-20241201"
       ]
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-nove-zamky-peter-podbehly-employment_business",
+      "candidateId": "draft-national-nitriansky-kraj-nove-zamky-peter-podbehly",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "nove-zamky-podbehly-candidate-cv-2022"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-nove-zamky-mayor-0-4-employment_business",
+      "candidateId": "draft-national-nitriansky-kraj-nove-zamky-mayor-0-4",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "nove-zamky-rajcaniova-school-report-2016"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

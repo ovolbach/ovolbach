@@ -1,0 +1,79 @@
+{
+  "citySlug": "nove-zamky",
+  "regionSlug": "nitriansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Samostatné overenie dosiaľ neskúmaných historických profesijných faktov v osobnom životopise z 2022 a v mestskom školskom materiáli z 2016.",
+  "baselineCoverage": [
+    {
+      "key": "nitriansky-kraj/draft-national-nitriansky-kraj-nove-zamky-peter-podbehly/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "nitriansky-kraj/draft-national-nitriansky-kraj-nove-zamky-mayor-0-4/employment_business",
+      "status": "pending"
+    }
+  ],
+  "identityChecks": [
+    {
+      "candidateId": "draft-national-nitriansky-kraj-nove-zamky-peter-podbehly",
+      "evidence": "Úradná kandidatúra z roku 2026 uvádza Ing. Petra Podbehlého, 45 rokov, policajta a predsedu združenia. Jeho volebný životopis 2022 uvádza rovnaké meno, titul, 41 rokov, mesto a policajné povolanie; kandidátska stránka kontaktov spája funkciu predsedu združenia s jeho kandidatúrou v rokoch 2022 a 2026.",
+      "sources": [
+        "https://www.peterpodbehly.sk/kontakt/"
+      ],
+      "sourceIds": [
+        "statistics-2026-nove-zamky-mayoral-candidates",
+        "nove-zamky-podbehly-candidate-cv-2022"
+      ]
+    },
+    {
+      "candidateId": "draft-national-nitriansky-kraj-nove-zamky-mayor-0-4",
+      "evidence": "Úradná kandidatúra z roku 2026 uvádza Mgr. Ivetu Rajčániovú, 60 rokov, generálnu tajomníčku. Úradný zoznam kandidátov 2022 uvádza Mgr. Ivetu Rajčániovú, 56 rokov, riaditeľku základnej školy z Nových Zámkov. Mestský materiál 2016 uvádza zhodné meno a titul pri škole G. Bethlena. Verejné spravodajstvo spája generálnu tajomníčku s predchádzajúcim riadením tejto školy.",
+      "sources": [
+        "https://www.obecmana.sk/e_download.php?file=data%2Feditor%2F185sk_6.pdf&original=Zoznam_zareg._kandidatov_zastupitelstvo_-V%C3%9AC.pdf#page=5",
+        "https://www.bratislavak.sk/clanky/9720/blanar-estok-aj-kalinak-reaguju-na-ucast-ceskeho-ministra-vita-rakusana-na-opozicnom-proteste-v-bratislave",
+        "https://www.skgeodesy.sk/sk/ugkk/organizacne-clenenie/vedenie/"
+      ],
+      "sourceIds": [
+        "statistics-2026-nove-zamky-mayoral-candidates",
+        "nove-zamky-rajcaniova-school-report-2016"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-nitriansky-kraj-nove-zamky-peter-podbehly-police-office-2002-2006",
+      "candidateId": "draft-national-nitriansky-kraj-nove-zamky-peter-podbehly",
+      "category": "employment_business",
+      "sourceIds": [
+        "nove-zamky-podbehly-candidate-cv-2022"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-nove-zamky-mayor-0-4-school-director-2016",
+      "candidateId": "draft-national-nitriansky-kraj-nove-zamky-mayor-0-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "nove-zamky-rajcaniova-school-report-2016"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nove-zamky-podbehly-candidate-cv-2022",
+      "evidence": "Volebný životopis na strane 10 uvádza 2002–2006, referent odboru ochrany diplomatických misií."
+    },
+    {
+      "id": "nove-zamky-rajcaniova-school-report-2016",
+      "evidence": "Návrh mestského materiálu z novembra 2016 pre školský rok 2016/2017 uvádza na strane 3 Mgr. Ivetu Rajčániovú ako riaditeľku ZŠ G. Bethlena 41."
+    }
+  ],
+  "limitations": [
+    "Údaje Petra Podbehlého sú pripísané vlastnému životopisu; obdobie nepreukazuje presné dátumy nástupu alebo skončenia.",
+    "Dokument o Rajčániovej dokladá uvedenie funkcie v mestskom materiáli z novembra 2016, nie celé trvanie zamestnania."
+  ],
+  "withheld": []
+}
