@@ -1,0 +1,67 @@
+{
+  "citySlug": "skalica",
+  "regionSlug": "trnavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestský zoznam kandidátov z 21. septembra 2018 uvádza mená, tituly, vek, povolania a obvody. Porovnanie s mestskými zoznamami 2022 a 2026 podporuje totožnosť zhodou mien a mesta a vekovým posunom: Kolínek 39/43/47, Mikuš 38/42/46 a Lipovský 41/45/49; zhodujú sa tituly Dr. a Mgr. pri príslušných osobách. Volebné obvody 2018/2022/2026 sú 2/1/1, 1/2/1 a 5/2/2; mesto medzi rokmi zmenilo usporiadanie obvodov. Kontrolované boli žurnály, alternatívne ID v dátach a pôvodné pokrytie. Výsledky volieb sa nedopĺňajú. PDF 2018 a 2022 poskytol webový nástroj v extrahovanom texte; PDF 2026 boli načítané cez Apify web-fetch (HTTP 200) a overené v extrahovanom texte bez vizuálnej kontroly strán.",
+  "baselineCoverage": [
+    {
+      "key": "trnavsky-kraj/draft-national-trnavsky-kraj-skalica-city-council-1-9/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "trnavsky-kraj/draft-national-trnavsky-kraj-skalica-city-council-1-12/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "trnavsky-kraj/draft-national-trnavsky-kraj-skalica-city-council-2-16/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-trnavsky-kraj-skalica-city-council-1-9-kolinek-sanitar-2018",
+      "candidateId": "draft-national-trnavsky-kraj-skalica-city-council-1-9",
+      "category": "employment_business",
+      "sourceIds": [
+        "skalica-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-skalica-city-council-1-12-mikus-production-director-2018",
+      "candidateId": "draft-national-trnavsky-kraj-skalica-city-council-1-12",
+      "category": "employment_business",
+      "sourceIds": [
+        "skalica-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-skalica-city-council-2-16-lipovsky-hockey-club-manager-2018",
+      "candidateId": "draft-national-trnavsky-kraj-skalica-city-council-2-16",
+      "category": "employment_business",
+      "sourceIds": [
+        "skalica-council-candidates-2018-occupations"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "skalica-council-candidates-2018-occupations",
+      "evidence": "Mestský zoznam kandidátov 2018: Kolínek – sanitár; Mikuš – výrobný riaditeľ; Lipovský – manažér hokejového klubu."
+    }
+  ],
+  "identitySources": [
+    "https://www.skalica.sk/e_download.php?file=data%2Feditor%2F404sk_2.pdf&original=poslanci+kandidati.pdf",
+    "https://www.skalica.sk/e_download.php?file=/data/multipage/editor/editor-103-1485-sk_5.pdf&original=list.pdf",
+    "https://www.skalica.sk/e_download.php?file=/data/multipage/editor/editor-103-1485-sk_6.pdf&original=list.pdf"
+  ],
+  "limitations": [
+    "Povolania sú prevzaté z kandidátneho zoznamu z roku 2018; zdroj nepreukazuje presný začiatok, ukončenie ani ich nepretržité alebo súčasné vykonávanie.",
+    "Zoznam neuvádza názvy zamestnávateľov, pracovísk ani hokejového klubu; tieto údaje sa netvrdia.",
+    "PDF boli čítané v automaticky extrahovanom texte; vizuálna kontrola sa neuskutočnila."
+  ],
+  "withheld": []
+}

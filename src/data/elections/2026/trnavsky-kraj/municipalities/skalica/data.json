@@ -2049,6 +2049,57 @@
       "sourceIds": [
         "skalica-smm-commercial-register-2023"
       ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-skalica-city-council-1-9-kolinek-sanitar-2018",
+      "candidateId": "draft-national-trnavsky-kraj-skalica-city-council-1-9",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Sanitár"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Michal Kolínek uvedený ako sanitár."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "skalica-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-skalica-city-council-1-12-mikus-production-director-2018",
+      "candidateId": "draft-national-trnavsky-kraj-skalica-city-council-1-12",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Výrobný riaditeľ"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Ondrej Mikuš uvedený ako výrobný riaditeľ."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "skalica-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-skalica-city-council-2-16-lipovsky-hockey-club-manager-2018",
+      "candidateId": "draft-national-trnavsky-kraj-skalica-city-council-2-16",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Manažér hokejového klubu"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Miroslav Lipovský uvedený ako manažér hokejového klubu."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "skalica-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2392,6 +2443,36 @@
         "skalica-smm-commercial-register-2023"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-skalica-city-council-1-9-employment-2018-list",
+      "candidateId": "draft-national-trnavsky-kraj-skalica-city-council-1-9",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "skalica-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-skalica-city-council-1-12-employment-2018-list",
+      "candidateId": "draft-national-trnavsky-kraj-skalica-city-council-1-12",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "skalica-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-skalica-city-council-2-16-employment-2018-list",
+      "candidateId": "draft-national-trnavsky-kraj-skalica-city-council-2-16",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "skalica-council-candidates-2018-occupations"
+      ]
     }
   ]
 }
