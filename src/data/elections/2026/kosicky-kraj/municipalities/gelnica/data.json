@@ -1447,6 +1447,57 @@
         "gelnica-commission-members-city-list"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-city-council-1-1-city-office-minutes-2018",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-1-1",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Mestské zastupiteľstvo a komisie"
+      },
+      "text": {
+        "sk": "Mestské zastupiteľstvo ho 13. decembra 2018 zvolilo za člena sociálnej komisie."
+      },
+      "period": "2018-12-13",
+      "sourceIds": [
+        "gelnica-council-minutes-2018-december"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-city-council-4-6-city-office-minutes-2018",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-4-6",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Mestské zastupiteľstvo a komisie"
+      },
+      "text": {
+        "sk": "V zápisnici mestského zastupiteľstva z 13. decembra 2018 je uvedený ako predseda komisie školstva."
+      },
+      "period": "2018-12-13",
+      "sourceIds": [
+        "gelnica-council-minutes-2018-december"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-city-council-4-1-city-office-minutes-2018",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-4-1",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Mestské zastupiteľstvo a komisie"
+      },
+      "text": {
+        "sk": "Mestské zastupiteľstvo ho 13. decembra 2018 odvolalo z rady školy pri základnej umeleckej škole v Gelnici."
+      },
+      "period": "2018-12-13",
+      "sourceIds": [
+        "gelnica-council-minutes-2018-december"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1733,6 +1784,36 @@
       "status": "found",
       "sourceIds": [
         "gelnica-commission-members-city-list"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-gelnica-city-council-1-1-public_office",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-1-1",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "gelnica-council-minutes-2018-december"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-gelnica-city-council-4-6-public_office",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-4-6",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "gelnica-council-minutes-2018-december"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-gelnica-city-council-4-1-public_office",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-4-1",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "gelnica-council-minutes-2018-december"
       ],
       "checkedAt": "2026-12-20"
     }

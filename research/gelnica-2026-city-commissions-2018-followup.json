@@ -1,0 +1,68 @@
+{
+  "citySlug": "gelnica",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Kontrola výhradne pôvodne otvorených sekcií, spoločnej mestskej zápisnice, identity, starších žurnálov a alternatívnych ID v krajskej i mestskej časti. Predtým overené volebné výsledky sa nespracúvali.",
+  "baselineCoverage": {
+    "kosicky-kraj/draft-national-kosicky-kraj-gelnica-city-council-1-1/public_office": "pending",
+    "kosicky-kraj/draft-national-kosicky-kraj-gelnica-city-council-4-6/public_office": "pending",
+    "kosicky-kraj/draft-national-kosicky-kraj-gelnica-city-council-4-1/public_office": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-city-council-1-1-city-office-minutes-2018",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-1-1",
+      "category": "public_office",
+      "sourceIds": [
+        "gelnica-council-minutes-2018-december"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-city-council-4-6-city-office-minutes-2018",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-4-6",
+      "category": "public_office",
+      "sourceIds": [
+        "gelnica-council-minutes-2018-december"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-city-council-4-1-city-office-minutes-2018",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-4-1",
+      "category": "public_office",
+      "sourceIds": [
+        "gelnica-council-minutes-2018-december"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gelnica-council-minutes-2018-december",
+      "evidence": "Zápisnica 13. 12. 2018, uznesenie č. 39: Marián Bálint zvolený do sociálnej komisie, Michal Rothmajer uvedený ako predseda komisie školstva; uznesenie č. 40 odvoláva Mgr. Róberta Ďuricu z rady školy pri Základnej umeleckej škole v Gelnici."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.gelnica.sk/download_file_f.php?id=1071184#page=2",
+      "evidence": "Mestský zoznam 2018 uvádza Mariána Bálinta 65 rokov, dôchodcu; Mgr. Michala Rothmajera 30 rokov, učiteľa; Mgr. Róberta Ďuricu 34 rokov, učiteľa. Už overené karty 2026 uvádzajú 73, 38 a 42 rokov; súhlasia mená, mesto, profesie a tituly pri druhom a treťom."
+    },
+    {
+      "url": "https://zusgelnica.edupage.org/teachers/?eqa=d2lkPXRlYWNoZXJzX1BhZ2luYXRvcl8xJm9mZnNldF90ZWFjaGVyc19QYWdpbmF0b3JfMT0w",
+      "evidence": "Stránka základnej umeleckej školy uvádza Mgr. Róberta Ďuricu ako učiteľa, v zhode s profesiou a titulom na kandidátnej karte."
+    }
+  ],
+  "limitations": [
+    "Zápisnica potvrdzuje zvolenie a odvolanie 13. 12. 2018 a uvedenie Rothmajera ako predsedu; ďalšie trvanie, dátum vzniku funkcie Ďuricu ani súčasné členstvo sa netvrdia.",
+    "Dokumenty PDF boli čítané v indexovanom texte; nástroj nepovolil zobrazenie snímok.",
+    "Predchádzajúce výsledky volieb niektorých kandidátov sú už overené; táto kontrola spracúva len nové komisiové a školské funkcie."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/gelnica/2026/kandidat/marian-balint/",
+    "/gelnica/2026/kandidat/michal-rothmajer/",
+    "/gelnica/2026/kandidat/robert-durica/"
+  ]
+}
