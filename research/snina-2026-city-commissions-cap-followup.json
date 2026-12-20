@@ -1,0 +1,80 @@
+{
+  "citySlug": "snina",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "public_office",
+    "employment_business"
+  ],
+  "method": "Kontrola výhradne pôvodne otvorených sekcií, mestských a krajských dokumentov, identity a starších výskumných záznamov vrátane alternatívnych ID. Predtým overené volebné výsledky sa nespracúvali.",
+  "baselineCoverage": {
+    "presovsky-kraj/draft-national-presovsky-kraj-snina-city-council-1-6/public_office": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-snina-city-council-2-2/public_office": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-snina-city-council-2-2/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-1-6-commissions-2019",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-6",
+      "category": "public_office",
+      "sourceIds": [
+        "snina-council-voting-2019-162"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-2-2-councillor-2015",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-2-2",
+      "category": "public_office",
+      "sourceIds": [
+        "snina-council-minutes-2015-12-15"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-2-2-wrestling-coach-2021",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-2-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "presovsky-kraj-2021-sport-awards"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "snina-council-voting-2019-162",
+      "evidence": "Hlasovanie č. 22, uznesenie č. 162/2019, 12. 12. 2019: Ing. Ján Dubják, PhD. bol zvolený do hodnotiacej komisie ako zástupca komisie školstva, mládeže, kultúry a športu."
+    },
+    {
+      "id": "snina-council-minutes-2015-12-15",
+      "evidence": "Zápisnica 15. 12. 2015 uvádza Mgr. Erika Capa medzi prítomnými a medzi hlasujúcimi poslancami."
+    },
+    {
+      "id": "presovsky-kraj-2021-sport-awards",
+      "evidence": "Prehľad ocenení kraja za rok 2021 uvádza Erika Capa pri najúspešnejšom trénerovi dospelých, ZK Vihorlat Snina a trénerovi mužskej reprezentácie SR v zápasení."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.snina.sk/otvorena-samosprava/mestsky-urad/prednosta-msu/",
+      "evidence": "Mesto uvádza prednostu Ing. Jána Dubjáka, PhD.; súhlasí meno, oba tituly, mesto a zamestnanie s predtým overenou kandidatúrou."
+    },
+    {
+      "url": "https://volby.statistics.sk/osk/osk2013/staticcontent/kandidati/PO_poslanec.pdf#page=26",
+      "evidence": "Oficiálna kandidátka 2013: Mgr. Erik Cap, 36 rokov, učiteľ, Snina. Vek nadväzuje na 49 rokov v kandidátke 2026; titul a mesto súhlasia s mestskou zápisnicou."
+    },
+    {
+      "url": "https://psk.sk/files/sk/samosprava/media/po-kraj-noviny/po-kraji_noviny-psk_1_2022.pdf#page=8",
+      "evidence": "Meno, športová profesia a klub v Snine spájajú krajský prehľad s kandidátom, ktorého predtým overená karta uvádza ako športového odborníka."
+    }
+  ],
+  "limitations": [
+    "V dokumentoch sa potvrdzuje len stav k uvedeným dátumom; netvrdí sa neprerušené trvanie mandátu, členstiev ani trénerskej funkcie.",
+    "Text PDF prečítaný v indexovanom textovom zobrazení; nástroj neumožnil zobraziť snímku PDF hlasovania.",
+    "Zhoda Jána Dubjáka vychádza z mena, titulov a mesta; dokument z roku 2019 neuvádza vek."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/snina/2026/kandidat/jan-dubjak/",
+    "/snina/2026/kandidat/erik-cap/"
+  ]
+}

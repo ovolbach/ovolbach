@@ -1605,6 +1605,57 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-1-6-commissions-2019",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-6",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Mestské komisie"
+      },
+      "text": {
+        "sk": "Mestské zastupiteľstvo v Snine ho 12. decembra 2019 zvolilo do hodnotiacej komisie žiadostí o dotácie ako zástupcu komisie školstva, mládeže, kultúry a športu."
+      },
+      "period": "2019",
+      "sourceIds": [
+        "snina-council-voting-2019-162"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-2-2-councillor-2015",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-2-2",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Mestské zastupiteľstvo"
+      },
+      "text": {
+        "sk": "V decembri 2015 bol poslancom mestského zastupiteľstva v Snine."
+      },
+      "period": "2015",
+      "sourceIds": [
+        "snina-council-minutes-2015-12-15"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-snina-city-council-2-2-wrestling-coach-2021",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-2-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Tréner zápasenia"
+      },
+      "text": {
+        "sk": "Prešovský samosprávny kraj ho v prehľade za rok 2021 uviedol ako trénera mužskej reprezentácie SR v zápasení z klubu ZK Vihorlat Snina."
+      },
+      "period": "2021",
+      "sourceIds": [
+        "presovsky-kraj-2021-sport-awards"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1975,6 +2026,36 @@
         "snina-mayor-results-2022-sita",
         "snina-results-2022-postoj",
         "snina-results-2022-pravda"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-snina-city-council-1-6-public_office",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-1-6",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "snina-council-voting-2019-162"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-snina-city-council-2-2-public_office",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-2-2",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "snina-council-minutes-2015-12-15"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-snina-city-council-2-2-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-snina-city-council-2-2",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "presovsky-kraj-2021-sport-awards"
       ],
       "checkedAt": "2026-12-20"
     }
