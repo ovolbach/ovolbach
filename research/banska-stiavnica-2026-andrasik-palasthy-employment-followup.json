@@ -1,0 +1,74 @@
+{
+  "citySlug": "banska-stiavnica",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Overený pôvodný baseline coverage a staršie lokálne a celoštátne research žurnály; obe vybrané sekcie employment_business boli pending a tieto konkrétne pracoviská neboli predtým uzatvorené. Celoštátne predbežné záznamy sa týkali histórie volieb a finančného vyhľadávania, nie týchto pracovísk.",
+  "baselineCoverage": [
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-1/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-41/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-1-labour-office-director-2025",
+      "candidateId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "banska-stiavnica-andrasik-city-news-january-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-41-school-director-2020-2021",
+      "candidateId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-41",
+      "category": "employment_business",
+      "sourceIds": [
+        "banska-stiavnica-palasthy-school-report-2020-2021"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "banska-stiavnica-andrasik-city-news-january-2026",
+      "evidence": "Štiavnické noviny z 15. januára 2026 na strane 7 oznamujú nástup PhDr. Martina Andrášika do funkcie riaditeľa ÚPSVaR Banská Štiavnica k 1. decembru 2025. V osobnom texte na tej istej strane vysvetľuje oba tituly Mgr. a PhDr."
+    },
+    {
+      "id": "banska-stiavnica-palasthy-school-report-2020-2021",
+      "evidence": "Správa Katolíckej spojenej školy sv. Františka Assiského v Banskej Štiavnici za školský rok 2020/2021 uvádza Mgr. Karola Palášthyho ako predkladateľa a riaditeľa školy."
+    }
+  ],
+  "identitySources": [
+    {
+      "candidateId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-1",
+      "url": "https://www.upsvr.gov.sk/zverejnovanie-faktur-aobjednavok/faktury-aobjednavky/upsvr-banska-stiavnica/objednavky-2026-upsvr-banska-stiavnica.html?lang=sk&page_id=1488915",
+      "basis": "Kandidátna listina 2026: Martin Andrášik, Mgr. PhDr., 43 rokov, riaditeľ úradu, Banská Štiavnica. Noviny: rovnaké meno, oba tituly, úrad a mesto. Úrad práce na stránke objednávok uvádza Martina Andrášika ako riaditeľa úradu."
+    },
+    {
+      "candidateId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-41",
+      "url": "https://www.banskastiavnica.sk/wp-content/uploads/2022/04/10-2010.pdf#page=2",
+      "basis": "Kandidátna listina 2026: Mgr. Karol Palášthy, 52 rokov, riaditeľ školy v Banskej Štiavnici. Školská správa uvádza rovnaké meno, titul, mesto a profesiu. Mestské noviny z roku 2010 uvádzajú Mgr. Karola Palášthyho ako riaditeľa tej istej školy. Správa vek neuvádza; identifikácia spočíva na zhode mena, titulu, mesta a profesie."
+    }
+  ],
+  "limitations": [
+    "Údaj o Andrášikovi sa týka nástupu 1. decembra 2025; nepotvrdzuje trvanie ani súčasné zastávanie funkcie.",
+    "Údaj o Palášthym sa viaže k školskej správe za školský rok 2020/2021; nepotvrdzuje súčasnú funkciu ani súvislé obdobie pôsobenia.",
+    "PDF novín a školskej správy boli prečítané ako extrahovaný text; nástroj web pri pokuse o screenshot oznámil chybu, a preto vizuálna kontrola snímok nebola vykonaná.",
+    "Vek v školskej správe nie je uvedený. Súvislosť kandidáta a riaditeľa je založená na zhode celého mena, titulu, mesta a profesie; časová platnosť sa nezovšeobecňuje."
+  ],
+  "independentReview": {
+    "status": "pending",
+    "note": "Čaká na nezávislé overenie zdrojov a totožnosti."
+  },
+  "profiles": [
+    "/banska-stiavnica/2026/kandidat/martin-andrasik/",
+    "/banska-stiavnica/2026/kandidat/karol-palasthy/"
+  ]
+}

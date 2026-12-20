@@ -1498,6 +1498,40 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-1-labour-office-director-2025",
+      "candidateId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-1",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Riaditeľ úradu práce"
+      },
+      "text": {
+        "sk": "Podľa Štiavnických novín sa 1. decembra 2025 stal riaditeľom Úradu práce, sociálnych vecí a rodiny v Banskej Štiavnici."
+      },
+      "period": "2025-12-01",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "banska-stiavnica-andrasik-city-news-january-2026"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-41-school-director-2020-2021",
+      "candidateId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-41",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Riaditeľ školy"
+      },
+      "text": {
+        "sk": "Správa za školský rok 2020/2021 ho uvádza ako riaditeľa Katolíckej spojenej školy sv. Františka Assiského v Banskej Štiavnici."
+      },
+      "period": "2020/2021",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "banska-stiavnica-palasthy-school-report-2020-2021"
+      ]
     }
   ],
   "researchCoverage": [
@@ -1655,6 +1689,26 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-1-employment_business",
+      "candidateId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-1",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "banska-stiavnica-andrasik-city-news-january-2026"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-41-employment_business",
+      "candidateId": "draft-national-banskobystricky-kraj-banska-stiavnica-city-council-1-41",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "banska-stiavnica-palasthy-school-report-2020-2021"
+      ]
     }
   ]
 }
