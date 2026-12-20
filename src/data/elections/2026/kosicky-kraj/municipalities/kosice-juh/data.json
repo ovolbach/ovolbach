@@ -1394,6 +1394,40 @@
         "kosice-juh-blanar-priorities"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-ksk-juh-city-council-3-7-declaration-employment-2022",
+      "candidateId": "draft-ksk-juh-city-council-3-7",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Údaj v oznámení verejného funkcionára"
+      },
+      "text": {
+        "sk": "V oznámení za rok 2021, ktoré bolo prijaté 16. apríla 2022, uviedol medzi svojimi zamestnaniami spoločnosť Price Water House Coopers Advisory, s.r.o.."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "kosice-juh-2021-declarations-employment"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-ksk-juh-city-council-3-8-declaration-employment-2022",
+      "candidateId": "draft-ksk-juh-city-council-3-8",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Údaj v oznámení verejného funkcionára"
+      },
+      "text": {
+        "sk": "V oznámení za rok 2021, ktoré bolo prijaté 23. apríla 2022, uviedla medzi svojimi podnikateľskými činnosťami živnosť v oblasti prekladov."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "kosice-juh-2021-declarations-employment"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1690,6 +1724,26 @@
       "status": "found",
       "sourceIds": [
         "kosice-juh-blanar-priorities"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-ksk-juh-city-council-3-7-employment_business",
+      "candidateId": "draft-ksk-juh-city-council-3-7",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "kosice-juh-2021-declarations-employment"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-ksk-juh-city-council-3-8-employment_business",
+      "candidateId": "draft-ksk-juh-city-council-3-8",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "kosice-juh-2021-declarations-employment"
       ],
       "checkedAt": "2026-12-20"
     }

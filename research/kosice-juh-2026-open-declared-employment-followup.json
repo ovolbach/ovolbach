@@ -1,0 +1,128 @@
+{
+  "citySlug": "kosice-juh",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Samostatná kontrola výhradne pôvodne otvorených sekcií, spoločných oznámení poslancov a totožnosti podľa miestneho zoznamu a profilov. Staršie výskumné žurnály a všetky alternatívne ID sú prehľadané; predtým overené volebné výsledky sa nespracúvali.",
+  "baselineCoverage": {
+    "kosicky-kraj/draft-ksk-city-council-11-2/employment_business": "pending",
+    "kosicky-kraj/draft-ksk-region-council-4-4/employment_business": "pending",
+    "kosicky-kraj/draft-ksk-city-council-11-6/employment_business": "pending",
+    "kosicky-kraj/draft-ksk-juh-city-council-3-7/employment_business": "pending",
+    "kosicky-kraj/draft-ksk-juh-city-council-3-8/employment_business": "pending",
+    "kosicky-kraj/draft-ksk-city-council-11-21/employment_business": "pending",
+    "kosicky-kraj/draft-ksk-city-council-11-22/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-ksk-city-council-11-2-declaration-employment-2022",
+      "candidateId": "draft-ksk-city-council-11-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "kosice-juh-2021-declarations-employment"
+      ]
+    },
+    {
+      "id": "draft-ksk-region-council-4-4-declaration-employment-2022",
+      "candidateId": "draft-ksk-region-council-4-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "kosice-juh-2021-declarations-employment"
+      ]
+    },
+    {
+      "id": "draft-ksk-city-council-11-6-declaration-employment-2022",
+      "candidateId": "draft-ksk-city-council-11-6",
+      "category": "employment_business",
+      "sourceIds": [
+        "kosice-juh-2021-declarations-employment"
+      ]
+    },
+    {
+      "id": "draft-ksk-juh-city-council-3-7-declaration-employment-2022",
+      "candidateId": "draft-ksk-juh-city-council-3-7",
+      "category": "employment_business",
+      "sourceIds": [
+        "kosice-juh-2021-declarations-employment"
+      ]
+    },
+    {
+      "id": "draft-ksk-juh-city-council-3-8-declaration-employment-2022",
+      "candidateId": "draft-ksk-juh-city-council-3-8",
+      "category": "employment_business",
+      "sourceIds": [
+        "kosice-juh-2021-declarations-employment"
+      ]
+    },
+    {
+      "id": "draft-ksk-city-council-11-21-declaration-employment-2022",
+      "candidateId": "draft-ksk-city-council-11-21",
+      "category": "employment_business",
+      "sourceIds": [
+        "kosice-juh-2021-declarations-employment"
+      ]
+    },
+    {
+      "id": "draft-ksk-city-council-11-22-declaration-employment-2022",
+      "candidateId": "draft-ksk-city-council-11-22",
+      "category": "employment_business",
+      "sourceIds": [
+        "kosice-juh-2021-declarations-employment"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "kosice-juh-2021-declarations-employment",
+      "evidence": "Oznámenia za rok 2021: Ing. Jozef Bernát uvádza zamestnanie MČ Košice-Západ (prijaté 21.4.2022, s. 7); Ing. Erich Blanár uvádza Ferroenergy, s.r.o. Košice (20.4.2022, s. 11); Ing. Ladislav Breicha uvádza Správcovské bytové družstvo IV, Košice (27.4.2022, s. 13); Ing. Pavol Hlinka uvádza Price Water House Coopers Advisory, s.r.o. (16.4.2022); JUDr. Soňa Ivančová, PhD. uvádza živnosť-preklady (23.4.2022, s. 17); Mgr. Peter Múdry uvádza LUX, n.o. (29.3.2022, s. 23); Ing. Roman Nagy uvádza Raven, a.s. (23.4.2022)."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.kosicejuh.sk/poslanci/",
+      "evidence": "Mestská časť identifikuje všetkých siedmich rovnakými menami a titulmi v zozname poslancov obdobia 2022–2026. Profilové záznamy 2026 ich umiestňujú do Košíc-Juhu; Blanár má jeden spoločný profil pre viac kandidatúr."
+    },
+    {
+      "url": "https://archiv.kosicezapad.sk/resources/File/sprava-o-prieskume-trhu-oprava-chodnikov-2022.pdf#page=4",
+      "evidence": "MČ Košice-Západ v roku 2022 uvádza Ing. Jozefa Bernáta ako referenta majetkového oddelenia; jeho oznámenie uvádza toho istého zamestnávateľa."
+    },
+    {
+      "url": "https://www.barca.sk/modules/file_storage/download.php?file=8238d09b%7C153&inline=1#page=4",
+      "evidence": "Úradný zoznam kandidátov kraja 2022 uvádza Ing. Ericha Blanára, 52 rokov, energetika a manažéra, a Ing. Ladislava Breichu, 38 rokov, manažéra, oboch z Juhu; profily 2026 uvádzajú vek 56 a 42."
+    },
+    {
+      "url": "https://www.usske.sk/sk/o-nas/informacie-o-spolocnosti/dcerske-spolocnosti/domace/ferroenergy",
+      "evidence": "Stránka spoločnosti spája meno Erich Blanár s Ferroenergy; oznamuje začlenenie spoločnosti do U. S. Steel Košice od 1.1.2023."
+    }
+  ],
+  "limitations": [
+    "Oznámenia za rok 2021 boli prijaté v marci a apríli 2022; uvádzajú v čase podania zamestnanie alebo podnikateľskú činnosť. Texty sú presne pripísané oznámeniu a netvrdia začiatok, ukončenie ani súčasné trvanie zamestnania.",
+    "Ferroenergy podľa stránky spoločnosti bola od 1.1.2023 opätovne začlenená do U. S. Steel Košice; aktuálne pokračovanie sa netvrdí.",
+    "Text PDF je indexovaný, snímky neboli dostupné. Zobrazené citlivé údaje o majetku a príjmoch sa nezapisujú."
+  ],
+  "withheld": [
+    {
+      "candidateId": "draft-ksk-juh-city-council-3-12",
+      "category": "employment_business",
+      "reason": "Nezverejnené: oznámenie prijaté 30.4.2022 uvádza aj funkciu konateľa ABCreative s.r.o., prepis obchodného registra uvádza záznam od 2.2.2023; historický rozsah pôsobenia vyžaduje samostatné objasnenie. Podnikanie fyzickej osoby sa preto nevyhodnotilo."
+    }
+  ],
+  "identitySourcesSupplement": [
+    {
+      "url": "https://dlznik.zoznam.sk/socialna-siet/radovan-susila-3",
+      "evidence": "Prepis registra pri ABCreative s.r.o. uvádza konateľa od 2.2.2023; nemusí opisovať úplnú históriu funkcie."
+    }
+  ],
+  "profiles": [
+    "/kosicky-kraj/2026/kandidat/jozef-bernat/",
+    "/kosicky-kraj/2026/kandidat/erich-blanar/",
+    "/kosicky-kraj/2026/kandidat/ladislav-breicha/",
+    "/kosice-juh/2026/kandidat/pavol-hlinka/",
+    "/kosice-juh/2026/kandidat/sona-ivancova/",
+    "/kosicky-kraj/2026/kandidat/peter-mudry/",
+    "/kosicky-kraj/2026/kandidat/roman-nagy/"
+  ]
+}
