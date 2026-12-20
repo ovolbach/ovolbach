@@ -1,0 +1,91 @@
+{
+  "citySlug": "turcianske-teplice",
+  "regionSlug": "zilinsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové zistenia o mestskej rade a komisii vo výročnej správe 2023. Porovnané pôvodné baseline coverage a /tmp/ovolbach-current-coverage.json aj aktuálna báza eighth-after-future-cycle; neprítomnosť v aktuálnom prehľade znamená otvorenú sekciu. Osobné mená, alternatívne ID a dokument vyhľadané v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu; skôr overené zistenia a výsledky volieb sa neopakovali. Úradný zdroj volby.html je už evidovaný, jeho titul sa upravuje na všeobecný, keďže obsahuje viac ročníkov volieb.",
+  "baselineCoverage": {
+    "zilinsky-kraj/draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-16/public_office": "pending",
+    "zilinsky-kraj/draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-21/public_office": "pending",
+    "zilinsky-kraj/draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-30/public_office": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-16-city-body-report-2023",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-16",
+      "category": "public_office",
+      "sourceIds": [
+        "turcianske-teplice-annual-report-2023",
+        "turcianske-teplice-city-district-2026"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-21-city-body-report-2023",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-21",
+      "category": "public_office",
+      "sourceIds": [
+        "turcianske-teplice-annual-report-2023",
+        "turcianske-teplice-city-district-2026"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-30-city-body-report-2023",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-30",
+      "category": "public_office",
+      "sourceIds": [
+        "turcianske-teplice-annual-report-2023",
+        "turcianske-teplice-city-district-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "turcianske-teplice-annual-report-2023",
+      "evidence": "Konsolidovaná výročná správa mesta za rok 2023, strany PDF 4 a 6: mestská rada uvádza MVDr. Martu Málikovú a Miroslava Tribulíka; predsedom komisie pre rozvoj mestskej časti Vieska je Milan Kováč."
+    },
+    {
+      "id": "turcianske-teplice-city-district-2026",
+      "evidence": "Mestský zoznam kandidátov 2022 uvádza Milana Kováča, 42 rokov, predajcu; MVDr. Martu Málikovú, 62 rokov, dôchodkyňu; a Miroslava Tribulíka, 57 rokov, prokuristu. Všetci ako nezávislí kandidáti."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "turcianske-teplice-local-rosters-2026",
+        "turcianske-teplice-city-district-2026",
+        "turcianske-teplice-annual-report-2023"
+      ],
+      "evidence": "Mestské listiny 2022 a 2026 sa zhodujú menami, mestom, nezávislou kandidatúrou a vekmi 42/46, 62/66 a 57/61. Kováč má v oboch rokoch príbuzné povolanie predajcu; Máliková zhodný titul MVDr. a dôchodkový status. Pri Tribulíkovi väzbu na prokuristu mestských technických služieb obsahuje už overený žurnál turcianske-teplice-2026-tribulik-kovalcik-employment-followup.json. Predošlé overenie deklarácií rozlišovalo menovcov Kováča; výsledky volieb a skoršie zistenia o Málikovej poslaneckom mandáte neboli opätovne skúmané. Regionálne alternatívne ID pre tieto osoby sa nenašli.",
+      "matches": [
+        {
+          "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-16",
+          "name": "Milan Kováč",
+          "ageAtElection2022": 42,
+          "ageAtElection2026": 46
+        },
+        {
+          "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-21",
+          "name": "Marta Máliková",
+          "ageAtElection2022": 62,
+          "ageAtElection2026": 66
+        },
+        {
+          "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-30",
+          "name": "Miroslav Tribulík",
+          "ageAtElection2022": 57,
+          "ageAtElection2026": 61
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Údaje sú pripísané výročnej správe za rok 2023; nedokazujú začiatok a koniec funkcií ani ich súčasné vykonávanie.",
+    "Dokument PDF bol dostupný vo webovom textovom zobrazení; snímky strán pri kontrole neboli dostupné."
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}

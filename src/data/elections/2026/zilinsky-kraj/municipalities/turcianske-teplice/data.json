@@ -1058,6 +1058,60 @@
       "sourceIds": [
         "turcianske-teplice-kovalcik-district-office-2014"
       ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-16-city-body-report-2023",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-16",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Vedenie komisie mestskej časti"
+      },
+      "text": {
+        "sk": "Vo výročnej správe za rok 2023 mesto uvádza Milana Kováča ako predsedu komisie pre rozvoj mestskej časti Vieska."
+      },
+      "period": "2023",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "turcianske-teplice-annual-report-2023",
+        "turcianske-teplice-city-district-2026"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-21-city-body-report-2023",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-21",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Členka mestskej rady"
+      },
+      "text": {
+        "sk": "Vo výročnej správe za rok 2023 mesto uvádza Martu Málikovú medzi poslancami mestskej rady."
+      },
+      "period": "2023",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "turcianske-teplice-annual-report-2023",
+        "turcianske-teplice-city-district-2026"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-30-city-body-report-2023",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-30",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Člen mestskej rady"
+      },
+      "text": {
+        "sk": "Vo výročnej správe za rok 2023 mesto uvádza Miroslava Tribulíka medzi poslancami mestskej rady."
+      },
+      "period": "2023",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "turcianske-teplice-annual-report-2023",
+        "turcianske-teplice-city-district-2026"
+      ]
     }
   ],
   "researchCoverage": [
@@ -1209,6 +1263,39 @@
       "sourceIds": [
         "turcianske-teplice-kovalcik-district-office-2014"
       ]
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-16-public_office",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-16",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "turcianske-teplice-annual-report-2023",
+        "turcianske-teplice-city-district-2026"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-21-public_office",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-21",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "turcianske-teplice-annual-report-2023",
+        "turcianske-teplice-city-district-2026"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-30-public_office",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-30",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "turcianske-teplice-annual-report-2023",
+        "turcianske-teplice-city-district-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
