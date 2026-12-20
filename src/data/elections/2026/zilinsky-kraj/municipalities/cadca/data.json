@@ -2175,6 +2175,56 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-cadca-mayor-0-2-turisticka-organizacia-2021-2022",
+      "candidateId": "draft-national-zilinsky-kraj-cadca-mayor-0-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Riaditeľ organizácie cestovného ruchu"
+      },
+      "text": {
+        "sk": "Podľa pracovného prehľadu zverejneného mestom pôsobil v rokoch 2021 – 2022 ako riaditeľ Organizácie cestovného ruchu Kysuce."
+      },
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "cadca-simasek-city-career"
+      ],
+      "period": "2021 – 2022"
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-cadca-mayor-0-2-pravna-prax-2017-2018",
+      "candidateId": "draft-national-zilinsky-kraj-cadca-mayor-0-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Advokátsky koncipient"
+      },
+      "text": {
+        "sk": "Podľa pracovného prehľadu zverejneného mestom pôsobil v rokoch 2017 – 2018 ako advokátsky koncipient v Advokátskej kancelárii Stehura & Parteners."
+      },
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "cadca-simasek-city-career"
+      ],
+      "period": "2017 – 2018"
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-cadca-city-council-3-2-nemocnica-neurologia-index",
+      "candidateId": "draft-national-zilinsky-kraj-cadca-city-council-3-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Neurologické oddelenie"
+      },
+      "text": {
+        "sk": "Indexovaná stránka Kysuckej nemocnice s poliklinikou Čadca ho uvádza ako primára neurologického oddelenia a jednotky intenzívnej starostlivosti; dátum vzniku stránky nie je uvedený."
+      },
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "cadca-bobek-neurology-hospital-index"
+      ]
     }
   ],
   "researchCoverage": [
@@ -2645,6 +2695,26 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-cadca-mayor-0-2-employment_business",
+      "candidateId": "draft-national-zilinsky-kraj-cadca-mayor-0-2",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "cadca-simasek-city-career"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-cadca-city-council-3-2-employment_business",
+      "candidateId": "draft-national-zilinsky-kraj-cadca-city-council-3-2",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "cadca-bobek-neurology-hospital-index"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

@@ -1,0 +1,93 @@
+{
+  "citySlug": "cadca",
+  "regionSlug": "zilinsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Porovnanie aktuálnej obmedzenej publikácie, pôvodného coverage a starších regionálnych a celoštátnych žurnálov. Overené len nové profesijné skutočnosti; nepokladáme pôvodne preverené fakty za predmet opakovania.",
+  "baselineCoverage": [
+    {
+      "key": "zilinsky-kraj/draft-national-zilinsky-kraj-cadca-mayor-0-2/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "zilinsky-kraj/draft-national-zilinsky-kraj-cadca-city-council-3-2/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-zilinsky-kraj-cadca-mayor-0-2-turisticka-organizacia-2021-2022",
+      "candidateId": "draft-national-zilinsky-kraj-cadca-mayor-0-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "cadca-simasek-city-career"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-cadca-mayor-0-2-pravna-prax-2017-2018",
+      "candidateId": "draft-national-zilinsky-kraj-cadca-mayor-0-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "cadca-simasek-city-career"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-cadca-city-council-3-2-nemocnica-neurologia-index",
+      "candidateId": "draft-national-zilinsky-kraj-cadca-city-council-3-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "cadca-bobek-neurology-hospital-index"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "cadca-simasek-city-career",
+      "evidence": "Mestský prehľad pracovných skúseností uvádza riaditeľa Organizácie cestovného ruchu Kysuce v rokoch 2021–2022 a advokátskeho koncipienta v kancelárii Stehura & Parteners v rokoch 2017–2018. Prístupná je kópia v nástroji web, ktorý uvádza približne štyri mesiace staré indexovanie."
+    },
+    {
+      "id": "cadca-bobek-neurology-hospital-index",
+      "evidence": "Index vyhľadávania primárnej stránky nemocnice uvádza meno, tituly a primára neurologického oddelenia a JIS. Priame otvorenie stránky nástrojom web skončilo chybou; obsah sme overili len v indexovanom výňatku. Samotná stránka neuvádza dátum vzniku."
+    }
+  ],
+  "identitySources": [
+    {
+      "candidateId": "draft-national-zilinsky-kraj-cadca-mayor-0-2",
+      "url": "https://www.mestocadca.sk/novinky/2026/zoznam-zaregistrovanych-kandidatov-do-volieb-do-organov-samospravy-obci-a-volieb-do-organov-samospravnych-krajov-2026.html",
+      "basis": "Meno, všetky tituly a funkcia primátora Čadce na mestskej kandidátke a mestskom prehľade; vek 40 je zlučiteľný s dátumom narodenia uvedeným mestom."
+    },
+    {
+      "candidateId": "draft-national-zilinsky-kraj-cadca-city-council-3-2",
+      "url": "https://www.mestocadca.sk/novinky/2026/zoznam-zaregistrovanych-kandidatov-do-volieb-do-organov-samospravy-obci-a-volieb-do-organov-samospravnych-krajov-2026.html",
+      "basis": "Meno, tituly MUDr., MPH a MHA, povolanie lekára a Čadca sú spoločné pre kandidátku a index stránky nemocnice. Vek zdroj nemocnice neuvádza; pre potvrdenie nie je použitý."
+    }
+  ],
+  "limitations": [
+    "Mestský profesijný prehľad neuvádza presné dni nástupu a skončenia; historické roky neznamenajú súčasné pracovné postavenie.",
+    "Nemocničná stránka je dostupná iba cez indexový výňatok; dátum 2026-12-20 je dátum kontroly indexu, nie preukázaný dátum platnosti postavenia primára.",
+    "Nepripisujeme stránky podobným menovcom bez zodpovedajúcich identifikačných údajov."
+  ],
+  "withheld": [
+    {
+      "candidateId": "draft-national-zilinsky-kraj-cadca-city-council-4-18",
+      "reason": "Miriam Petríková a projektová manažérka združenia KERIC majú zhodné meno a profesijný kontext; priame prepojenie s kandidatúrou zatiaľ nenájdené. Nezverejnené.",
+      "leads": [
+        {
+          "url": "https://www.startlab.sk/projekty/3336-lavicka-si-hlada-kamosku-2-etapa/",
+          "evidence": "Projektová stránka KERIC uvádza Miriam Petrikovú ako koordinátorku projektu a projektovú manažérku združenia; kandidatúru však nespomína."
+        },
+        {
+          "url": "https://sport.zilina.sk/vianocny-beh-2019-prihlaseni-ucastnici/",
+          "evidence": "Mestský zoznam registrácií v roku 2019 uvádza meno Miriam Petrikova, KERIC Čadca a rok narodenia zlučiteľný s vekom na kandidátke. Nejde o priamy dôkaz prepojenia športovej registrácie a kandidatúry."
+        }
+      ]
+    }
+  ],
+  "independentReview": {
+    "status": "pending",
+    "note": "Nezávislé redakčné posúdenie totožnosti a zdrojov je ešte potrebné."
+  }
+}
