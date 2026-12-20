@@ -1183,6 +1183,40 @@
         "office": "municipal_council",
         "outcome": "substitute"
       }
+    },
+    {
+      "id": "draft-ksk-kosice-sidlisko-tahanovce-juraj-mazak-school-report-2024-2025",
+      "candidateId": "draft-ksk-kosice-sidlisko-tahanovce-juraj-mazak",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vedenie základnej školy"
+      },
+      "text": {
+        "sk": "Správa školy za školský rok 2024/2025 ho uvádza ako riaditeľa Súkromnej základnej školy slobodného demokratického vzdelávania v Košiciach."
+      },
+      "period": "2024–2025",
+      "sourceIds": [
+        "sidlisko-tahanovce-mazak-school-report-2024-2025"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-ksk-kosice-sidlisko-tahanovce-jan-ivanecky-one-way-programme-2026",
+      "candidateId": "draft-ksk-kosice-sidlisko-tahanovce-jan-ivanecky",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Návrh parkovania"
+      },
+      "text": {
+        "sk": "V predvolebnom programe navrhol plošné zjednosmernenie ulíc na sídlisku s cieľom vytvoriť parkovacie miesta bez stavebných zásahov do zelene."
+      },
+      "period": "2026",
+      "sourceIds": [
+        "sidlisko-tahanovce-ivanecky-programme-tasr-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1488,6 +1522,26 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-ksk-kosice-sidlisko-tahanovce-juraj-mazak-employment-business",
+      "candidateId": "draft-ksk-kosice-sidlisko-tahanovce-juraj-mazak",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "sidlisko-tahanovce-mazak-school-report-2024-2025"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-ksk-kosice-sidlisko-tahanovce-jan-ivanecky-programme-statements",
+      "candidateId": "draft-ksk-kosice-sidlisko-tahanovce-jan-ivanecky",
+      "category": "programme_statements",
+      "status": "found",
+      "sourceIds": [
+        "sidlisko-tahanovce-ivanecky-programme-tasr-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

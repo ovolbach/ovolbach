@@ -1,0 +1,66 @@
+{
+  "citySlug": "kosice-sidlisko-tahanovce",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business",
+    "programme_statements"
+  ],
+  "method": "Samostatné overenie otvorených sekcií v správe školy a kandidátovom citovanom programovom vyjadrení. Mazáka spája celé meno, tituly Ing. a Ing. Paed. IGIP, funkcia riaditeľa školy, Ťahanovce a rok narodenia uvedený v organizačnom poriadku školy, ktorý zodpovedá veku 39 rokov na kandidátke 2026. Ivaneckého spája meno a kandidatúra na starostu Sídliska Ťahanovce; titul, vek a profesiu potvrdzuje kandidátna listina.",
+  "baselineCoverage": [
+    {
+      "key": "kosicky-kraj/draft-ksk-kosice-sidlisko-tahanovce-juraj-mazak/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "kosicky-kraj/draft-ksk-kosice-sidlisko-tahanovce-jan-ivanecky/programme_statements",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-ksk-kosice-sidlisko-tahanovce-juraj-mazak-school-report-2024-2025",
+      "candidateId": "draft-ksk-kosice-sidlisko-tahanovce-juraj-mazak",
+      "category": "employment_business",
+      "sourceIds": [
+        "sidlisko-tahanovce-mazak-school-report-2024-2025"
+      ]
+    },
+    {
+      "id": "draft-ksk-kosice-sidlisko-tahanovce-jan-ivanecky-one-way-programme-2026",
+      "candidateId": "draft-ksk-kosice-sidlisko-tahanovce-jan-ivanecky",
+      "category": "programme_statements",
+      "sourceIds": [
+        "sidlisko-tahanovce-ivanecky-programme-tasr-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sidlisko-tahanovce-mazak-school-report-2024-2025",
+      "evidence": "Správa školy za 2024/2025, vypracovaná 28.08.2025, na str. 3 uvádza Ing. Juraja Mazáka, Ing. Paed. IGIP ako riaditeľa Súkromnej základnej školy slobodného demokratického vzdelávania v Košiciach."
+    },
+    {
+      "id": "sidlisko-tahanovce-ivanecky-programme-tasr-2026",
+      "evidence": "TASR z 08.09.2026 cituje Ivaneckého o plošnom zjednosmernení ulíc a vytvorení parkovacích miest bez stavebných zásahov do zelene."
+    }
+  ],
+  "identitySources": [
+    "https://slobodnaskola.sk/wp-content/uploads/2025/03/Organizacny-poriadok-SDS.pdf#page=1",
+    "https://volby.kosicednes.sk/mestske-casti/kandidat/juraj-mazak-paed-igip",
+    "https://hnonline.sk/volby2026/komunalne-volby-2026/96308799-komunalne-volby-2026-kosice-sidlisko-tahanovce-kompletny-zoznam-kandidatov-na-primatora-a-poslancov",
+    "https://www.kosiceonline.sk/volby-2026-kandidati-na-sidlisku-tahanovce-sa-zhoduju-v-temach-kampane"
+  ],
+  "limitations": [
+    "Školská správa bola prečítaná v textovej vrstve PDF; vizuálna snímka nebola dostupná. Priame otvorenie článku TASR webovým nástrojom zlyhalo, jeho citované vyjadrenie bolo overené v indexovanom texte.",
+    "Správa uvádza funkciu za školský rok 2024/2025; nepreukazuje začiatok ani súčasné trvanie funkcie.",
+    "Programové vyjadrenie je pripísané kandidátovi a nezaručuje realizáciu ani účinnosť opatrenia.",
+    "Baseline zaznamenáva oba vybrané oddiely pending; žurnál zjednotenia Mazákových kandidatúr obsahuje registračné údaje a identitu, nie overenie názvu školy."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/kosicky-kraj/2026/kandidat/juraj-mazak/",
+    "/kosice-sidlisko-tahanovce/2026/kandidat/jan-ivanecky/"
+  ]
+}
