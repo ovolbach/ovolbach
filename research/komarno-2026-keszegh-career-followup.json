@@ -1,0 +1,57 @@
+{
+  "citySlug": "komarno",
+  "regionSlug": "nitriansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Samostatne overené dosiaľ neskúmané historické profesijné údaje v životopise zverejnenom mestom. Predchádzajúce denníky sa týkajú volebnej histórie a mandátov, nie týchto zamestnaní.",
+  "baselineCoverage": [
+    {
+      "key": "nitriansky-kraj/draft-national-nitriansky-kraj-komarno-mayor-0-3/employment_business",
+      "status": "pending"
+    }
+  ],
+  "identityChecks": [
+    {
+      "candidateId": "draft-national-nitriansky-kraj-komarno-mayor-0-3",
+      "evidence": "Úradná kandidatúra z roku 2026 uvádza Mgr. Bélu Keszegha, 50 rokov, primátora mesta Komárno. Mestská stránka označuje Mgr. Bélu Keszegha za primátora a priamo odkazuje na tento životopis.",
+      "sources": [
+        "https://komarno.sk/samosprava-2/primator-mesta/"
+      ],
+      "sourceIds": [
+        "komarno-mayor-candidates-2026",
+        "komarno-keszegh-city-biography"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-nitriansky-kraj-komarno-mayor-0-3-english-teacher-1998-2001",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-mayor-0-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "komarno-keszegh-city-biography"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-komarno-mayor-0-3-patria-news-2009-2011",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-mayor-0-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "komarno-keszegh-city-biography"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "komarno-keszegh-city-biography",
+      "evidence": "Strana 1 životopisu: Gymnázium Jánosa Selyeho 1998–2001, učiteľ angličtiny; Rozhlas Pátria 2009–2011, vedúci spravodajstva."
+    }
+  ],
+  "limitations": [
+    "Uvedené roky a pozície sú pripísané životopisu zverejnenému mestom; neuvádza sa presný deň nástupu ani odchodu."
+  ],
+  "withheld": []
+}

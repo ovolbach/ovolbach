@@ -2463,6 +2463,40 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-komarno-mayor-0-3-english-teacher-1998-2001",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-mayor-0-3",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Učiteľ anglického jazyka"
+      },
+      "text": {
+        "sk": "Podľa životopisu zverejneného mestom pôsobil v rokoch 1998 až 2001 ako učiteľ anglického jazyka na Gymnáziu Jánosa Selyeho v Komárne."
+      },
+      "period": "1998–2001",
+      "sourceIds": [
+        "komarno-keszegh-city-biography"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-komarno-mayor-0-3-patria-news-2009-2011",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-mayor-0-3",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vedúci spravodajstva"
+      },
+      "text": {
+        "sk": "Podľa životopisu zverejneného mestom pôsobil v rokoch 2009 až 2011 ako vedúci spravodajstva v maďarskom vysielaní verejnoprávneho Rozhlasu Pátria."
+      },
+      "period": "2009–2011",
+      "sourceIds": [
+        "komarno-keszegh-city-biography"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2993,6 +3027,16 @@
         "komarno-history-2018-sita"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-komarno-mayor-0-3-employment_business",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-mayor-0-3",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "komarno-keszegh-city-biography"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
