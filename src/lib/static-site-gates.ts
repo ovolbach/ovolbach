@@ -145,12 +145,19 @@ function workerScanText(path: string, value: string, context: EditorialContext):
   if (new Set(sources.map((source) => new URL(source.url).href)).size !== sources.length) return value;
   return value.replace(/<!--[^]*?-->|<(?:script|style)\b[^>]*>[^]*?<\/(?:script|style)>|<a\b[^>]*>/giu, (tag) => {
     if (!/^<a\b/iu.test(tag)) return tag;
-    const ids = [...tag.matchAll(/\sdata-source-id\s*=\s*"([^"]*)"/giu)];
-    const hrefs = [...tag.matchAll(/\shref\s*=\s*"([^"]*)"/giu)];
+    // Consume entire quoted attribute values so text inside one attribute
+    // cannot impersonate another source attribute.
+    const attributes = [...tag.matchAll(/\s+([^\s"'<>/=]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'`=<>]+)))?/gu)];
+    const ids = attributes.filter((attribute) => attribute[1]!.toLowerCase() === 'data-source-id');
+    const hrefs = attributes.filter((attribute) => attribute[1]!.toLowerCase() === 'href');
     if (ids.length !== 1 || hrefs.length !== 1) return tag;
-    const source = sources.find((item) => item.id === decodeHtmlEntities(ids[0]![1]!));
-    if (!source || decodeHtmlEntities(hrefs[0]![1]!) !== source.url) return tag;
-    return tag.replace(hrefs[0]![0], ' href=""');
+    const id = ids[0]![2];
+    const href = hrefs[0]![2];
+    if (id === undefined || href === undefined) return tag;
+    const source = sources.find((item) => item.id === decodeHtmlEntities(id));
+    if (!source || decodeHtmlEntities(href) !== source.url) return tag;
+    const start = hrefs[0]!.index!;
+    return tag.slice(0, start) + ' href=""' + tag.slice(start + hrefs[0]![0].length);
   });
 }
 
