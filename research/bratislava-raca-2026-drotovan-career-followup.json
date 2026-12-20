@@ -41,8 +41,18 @@
       "reviewedEvidence": "Oficiálna stránka mestskej časti prečítaná webovým nástrojom 20. 12. 2026; HTTP stav a hash neboli merané."
     }
   ],
-  "withheld": [],
+  "withheld": [
+    {
+      "reason": "Oficiálna stránka uvádza zamestnanie v P&Bert do apríla 2010, ale zverejnené majetkové priznanie uvádza jún 2009; dátum skončenia preto v tvrdení neuvádzame.",
+      "url": "https://files.racan.sk/downloads/Majetkove_priznanie.pdf#page=3"
+    }
+  ],
   "profiles": [
     "/bratislava-raca/2026/kandidat/michal-drotovan/"
-  ]
+  ],
+  "independentReview": {
+    "status": "passed",
+    "checkedAt": "2026-12-20",
+    "note": "Nezávisle overená oficiálna stránka mestskej časti; rok a mesiac ukončenia práce P&Bert sú vynechané pre rozpor s vlastným zverejneným priznaním. Pri Tempo sa obdobia zhodujú."
+  }
 }
