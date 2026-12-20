@@ -1,0 +1,93 @@
+{
+  "citySlug": "stropkov",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Kontrola výhradne pôvodne otvorených sekcií, uznesenia mestského zastupiteľstva, identity a starších výskumných záznamov. Už overené výsledky volieb sa neopakovali.",
+  "baselineCoverage": {
+    "presovsky-kraj/draft-national-presovsky-kraj-stropkov-city-council-1-5/public_office": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-stropkov-city-council-1-19/public_office": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-stropkov-city-council-1-22/public_office": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-stropkov-city-council-1-37/public_office": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-stropkov-city-council-1-48/public_office": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-stropkov-city-council-1-5-city-commission-elected-2018",
+      "candidateId": "draft-national-presovsky-kraj-stropkov-city-council-1-5",
+      "category": "public_office",
+      "sourceIds": [
+        "stropkov-commission-resolution-8-2018"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stropkov-city-council-1-19-city-commission-elected-2018",
+      "candidateId": "draft-national-presovsky-kraj-stropkov-city-council-1-19",
+      "category": "public_office",
+      "sourceIds": [
+        "stropkov-commission-resolution-8-2018"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stropkov-city-council-1-22-city-commission-elected-2018",
+      "candidateId": "draft-national-presovsky-kraj-stropkov-city-council-1-22",
+      "category": "public_office",
+      "sourceIds": [
+        "stropkov-commission-resolution-8-2018"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stropkov-city-council-1-37-city-commission-elected-2018",
+      "candidateId": "draft-national-presovsky-kraj-stropkov-city-council-1-37",
+      "category": "public_office",
+      "sourceIds": [
+        "stropkov-commission-resolution-8-2018"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stropkov-city-council-1-48-city-commission-elected-2018",
+      "candidateId": "draft-national-presovsky-kraj-stropkov-city-council-1-48",
+      "category": "public_office",
+      "sourceIds": [
+        "stropkov-commission-resolution-8-2018"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "stropkov-commission-resolution-8-2018",
+      "evidence": "Uznesenie mestského zastupiteľstva č. 8 z 12. 12. 2018, s. 1: voľba Radka Kmiťa a Dušana Večurkovského do komisie pre financovanie a majetok mesta; Milana Pavúka a Ing. Martiny Demjanovej do komisie pre sociálne veci, zdravotníctvo a bývanie; Ing. Stanislava Kolcuna do komisie pre výstavbu a územný rozvoj. Uznesenie menuje aj ďalšie osoby; v tejto dávke sa nepreberajú."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://sita.sk/komunalne-volby-stropkov-2018-kandidati-na-primatora-a-poslancov-mestskeho-zastupitelstva/",
+      "evidence": "Zoznam kandidátov 2018: Martina Demjanová Ing., 34 rokov, štátny zamestnanec; Radko Kmiť 44, pracovný asistent; Stanislav Kolcun Ing., 52, ekonóm; Milan Pavúk 48, technik; Dušan Večurkovský 57, riaditeľ logistiky. V predtým overených kartách Stropkova 2026 sú títo kandidáti rovnakých mien a zhodných titulov vo veku 42, 52, 60, 56 a 65 rokov; osemročný posun zodpovedá. V prípade Kolcuna, Demjanovej, Pavúka a Večurkovského sú zhodné alebo bližšie uvedené profesie."
+    },
+    {
+      "url": "https://www.stropkov.sk/download_file_f.php?id=2462396",
+      "evidence": "Oficiálna kandidátka 2026 uvádza mená, tituly, vek a povolanie v Stropkove. Použité sú predtým overené údaje kariet."
+    }
+  ],
+  "limitations": [
+    "Uznesenie bolo čítané z textovej vrstvy PDF; snímku strany 1 sa nepodarilo zobraziť.",
+    "Údaje o kandidátoch 2026 pochádzajú z predtým overených kariet. Výrok popisuje voľbu v roku 2018, nie neskoršie trvanie členstva alebo účasť na zasadnutiach.",
+    "U Róberta Fatľu, ktorého dokument uvádza tiež, bol v kandidátskom zozname 2018 vek 44 rokov a v karte 2026 51 rokov; kvôli nesúladu nie je zaradený."
+  ],
+  "withheld": [
+    {
+      "name": "Róbert Fatľa",
+      "reason": "Nesúlad veku medzi kandidátskymi zoznamami 2018 a 2026; identita nie je dostatočne potvrdená."
+    }
+  ],
+  "profiles": [
+    "/stropkov/2026/kandidat/martina-demjanova/",
+    "/stropkov/2026/kandidat/radko-kmit/",
+    "/stropkov/2026/kandidat/stanislav-kolcun/",
+    "/stropkov/2026/kandidat/milan-pavuk/",
+    "/stropkov/2026/kandidat/dusan-vecurkovsky/"
+  ]
+}

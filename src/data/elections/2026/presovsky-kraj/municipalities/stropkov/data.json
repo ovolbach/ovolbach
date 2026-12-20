@@ -1547,6 +1547,91 @@
         "office": "municipal_council",
         "outcome": "not_elected"
       }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stropkov-city-council-1-5-city-commission-elected-2018",
+      "candidateId": "draft-national-presovsky-kraj-stropkov-city-council-1-5",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Komisia mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Mestské zastupiteľstvo v Stropkove ju 12. decembra 2018 zvolilo za členku komisie pre sociálne veci, zdravotníctvo a bývanie."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "stropkov-commission-resolution-8-2018"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stropkov-city-council-1-19-city-commission-elected-2018",
+      "candidateId": "draft-national-presovsky-kraj-stropkov-city-council-1-19",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Komisia mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Mestské zastupiteľstvo v Stropkove ho 12. decembra 2018 zvolilo za člena komisie pre financovanie a majetok mesta."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "stropkov-commission-resolution-8-2018"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stropkov-city-council-1-22-city-commission-elected-2018",
+      "candidateId": "draft-national-presovsky-kraj-stropkov-city-council-1-22",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Komisia mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Mestské zastupiteľstvo v Stropkove ho 12. decembra 2018 zvolilo za člena komisie pre výstavbu a územný rozvoj."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "stropkov-commission-resolution-8-2018"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stropkov-city-council-1-37-city-commission-elected-2018",
+      "candidateId": "draft-national-presovsky-kraj-stropkov-city-council-1-37",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Komisia mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Mestské zastupiteľstvo v Stropkove ho 12. decembra 2018 zvolilo za člena komisie pre sociálne veci, zdravotníctvo a bývanie."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "stropkov-commission-resolution-8-2018"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-stropkov-city-council-1-48-city-commission-elected-2018",
+      "candidateId": "draft-national-presovsky-kraj-stropkov-city-council-1-48",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Komisia mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "Mestské zastupiteľstvo v Stropkove ho 12. decembra 2018 zvolilo za člena komisie pre financovanie a majetok mesta."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "stropkov-commission-resolution-8-2018"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1770,6 +1855,56 @@
       "sourceIds": [
         "stropkov-council-registration-2022",
         "stropkov-election-protocol-2022"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-stropkov-city-council-1-5-public_office",
+      "candidateId": "draft-national-presovsky-kraj-stropkov-city-council-1-5",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "stropkov-commission-resolution-8-2018"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-stropkov-city-council-1-19-public_office",
+      "candidateId": "draft-national-presovsky-kraj-stropkov-city-council-1-19",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "stropkov-commission-resolution-8-2018"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-stropkov-city-council-1-22-public_office",
+      "candidateId": "draft-national-presovsky-kraj-stropkov-city-council-1-22",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "stropkov-commission-resolution-8-2018"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-stropkov-city-council-1-37-public_office",
+      "candidateId": "draft-national-presovsky-kraj-stropkov-city-council-1-37",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "stropkov-commission-resolution-8-2018"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-stropkov-city-council-1-48-public_office",
+      "candidateId": "draft-national-presovsky-kraj-stropkov-city-council-1-48",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "stropkov-commission-resolution-8-2018"
       ],
       "checkedAt": "2026-12-20"
     }
