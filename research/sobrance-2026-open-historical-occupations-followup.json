@@ -1,0 +1,104 @@
+{
+  "citySlug": "sobrance",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Samostatná kontrola výhradne pôvodne otvorených sekcií, spoločnej mestskej registrácie 2018, totožnosti a všetkých alternatívnych ID a starších výskumných žurnálov. Predtým overené volebné výsledky sa nespracúvali.",
+  "baselineCoverage": {
+    "kosicky-kraj/draft-national-kosicky-kraj-sobrance-city-council-1-3/employment_business": "pending",
+    "kosicky-kraj/draft-national-kosicky-kraj-sobrance-city-council-1-6/employment_business": "pending",
+    "kosicky-kraj/draft-national-kosicky-kraj-sobrance-mayor-0-5/employment_business": "pending",
+    "kosicky-kraj/draft-ksk-region-council-9-12/employment_business": "pending",
+    "kosicky-kraj/draft-national-kosicky-kraj-sobrance-city-council-4-2/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-city-council-1-3-registered-occupation-2018",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-city-council-1-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "sobrance-2018-council-registration-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-city-council-1-6-registered-occupation-2018",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-city-council-1-6",
+      "category": "employment_business",
+      "sourceIds": [
+        "sobrance-2018-council-registration-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-mayor-0-5-registered-occupation-2018",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-mayor-0-5",
+      "category": "employment_business",
+      "sourceIds": [
+        "sobrance-2018-council-registration-occupations"
+      ]
+    },
+    {
+      "id": "draft-ksk-region-council-9-12-registered-occupation-2018",
+      "candidateId": "draft-ksk-region-council-9-12",
+      "category": "employment_business",
+      "sourceIds": [
+        "sobrance-2018-council-registration-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-sobrance-city-council-4-2-registered-occupation-2018",
+      "candidateId": "draft-national-kosicky-kraj-sobrance-city-council-4-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "sobrance-2018-council-registration-occupations"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sobrance-2018-council-registration-occupations",
+      "evidence": "Mestský zoznam z 25. septembra 2018 uvádza Ing. Maroša Kováča, 32 rokov, ako vedúceho predajne, Ing. Janu Rokytovú, 47 rokov, ako podnikateľku, Ing. Daniela Tižu, 38 rokov, ako projektového manažéra KSK (str. 1), a Mgr. Juraja Beľana, 46 rokov, ako policajta (str. 3)."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.sobrance.sk/download_file_f.php?id=2467611",
+      "evidence": "Mestská registrácia 2026 a príslušné profily 2026 majú zhodné mená, tituly a vekový posun o osem rokov; Rokytová má navyše titul MBA."
+    },
+    {
+      "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/100_nr_sr/nr20_3kandidati/NR23_13.pdf#page=1",
+      "evidence": "Ministerská kandidátka 2023: Ing. Maroš Kováč, 37 rokov, stredoškolský pedagóg a inštruktor, Sobrance. Povolanie zodpovedá profilu 2026; titul, obec, vek a názov Sme rodina spájajú záznam s mestskou registráciou 2018."
+    },
+    {
+      "url": "https://www.sobrance.sk/download_file_f.php?id=1593397#page=1",
+      "evidence": "Mestské oznámenie za rok 2019 uvádza Mgr. Juraja Beľana a zamestnanie policajta MV SR; profesia, titul, obec a meno zodpovedajú zoznamu 2018."
+    },
+    {
+      "url": "https://dlznik.zoznam.sk/socialna-siet/ing-jana-rokytova",
+      "evidence": "Prepis obchodného registra spája Ing. Janu Rokytovú zo Sobraniec s podnikateľskou spoločnosťou, čím podporuje údaj o podnikaní v zozname 2018. Samotné pôsobenie vo firme netvrdíme."
+    },
+    {
+      "url": "https://www.sobrance.sk/download_file_f.php?id=1024696#page=1",
+      "evidence": "Mestská registrácia kandidátov na primátora 2018 nezávisle uvádza Ing. Daniela Tižu, 38 rokov, projektového manažéra KSK."
+    },
+    {
+      "url": "https://www.inovce.sk/files/2022-10-12-151026-vo_09_zoznam_kandidatov_poslancov_zastupitelstva_ksk_volebny_obvod_c_09.pdf#page=1",
+      "evidence": "Krajský zoznam 2022 uvádza Ing. MBA Daniela Tižu, 42 rokov, zo Sobraniec; oba profily 2026 majú rovnaké meno, tituly, vek 46 rokov a profesiu špecialistu riadenia projektov."
+    }
+  ],
+  "limitations": [
+    "Povolania sú doslovne pripísané mestskej registrácii 2018; netvrdí sa ich aktuálne ani nepretržité trvanie.",
+    "Pri Danielovi Tižovi je v registrácii 2018 titul Ing., v profiloch 2026 Ing. MBA; krajský zoznam 2022 uvádza oba tituly. V roku 2018 kandidoval za OĽaNO, v roku 2026 ako nezávislý na primátora a za Bratia Slovenska do kraja.",
+    "Mestské PDF bolo čítané v indexovanom texte; nástroj nepovolil zobrazenie snímok."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/sobrance/2026/kandidat/maros-kovac/",
+    "/sobrance/2026/kandidat/jana-rokytova/",
+    "/sobrance/2026/kandidat/daniel-tiza/",
+    "/kosicky-kraj/2026/kandidat/daniel-tiza/",
+    "/sobrance/2026/kandidat/juraj-belan/"
+  ]
+}
