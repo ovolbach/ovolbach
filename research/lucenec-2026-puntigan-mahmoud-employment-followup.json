@@ -1,0 +1,85 @@
+{
+  "citySlug": "lucenec",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Overený pôvodný baseline coverage aj staršie lokálne a celoštátne research žurnály; obe vybrané sekcie employment_business boli pending a tieto konkrétne pracoviská neboli predtým uzatvorené. Staršie volebné výsledky sa neopakujú.",
+  "baselineCoverage": [
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-lucenec-city-council-1-22/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-lucenec-city-council-1-16/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-lucenec-city-council-1-22-novohradska-library-2023",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-1-22",
+      "category": "employment_business",
+      "sourceIds": [
+        "lucenec-puntigan-regional-calendar-2023"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-lucenec-city-council-1-16-hospital-surgery-archive",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-1-16",
+      "category": "employment_business",
+      "sourceIds": [
+        "lucenec-mahmoud-hospital-surgery-archive"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "lucenec-puntigan-regional-calendar-2023",
+      "evidence": "Kalendár Novohradského osvetového strediska z roku 2023 na strane 55 uvádza RNDr. Jozefa Puntigána ako pracovníka Novohradskej knižnice v Lučenci. Uvedený rok narodenia zodpovedá veku 67 rokov pri voľbách 2026."
+    },
+    {
+      "id": "lucenec-mahmoud-hospital-surgery-archive",
+      "evidence": "Nedatovaná archívna stránka nemocnice obsahuje MUDr. Zahera Mahmouda v zozname ošetrujúcich lekárov chirurgickej ambulancie II. Priama stránka bola dostupná ako staršia kópia; dátum publikácie a ukončenia nie je uvedený."
+    }
+  ],
+  "identitySources": [
+    {
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-1-22",
+      "url": "https://www.nklc.sk/kontakty.html",
+      "basis": "Mestská kandidátka 2026: Jozef Puntigán, RNDr., 67 rokov, dôchodca. Kalendár: rovnaké meno a titul, Lučenec a zodpovedajúci rok narodenia. Kontaktná stránka knižnice tiež uvádza rovnaké meno a titul; kópia je nedatovaná."
+    },
+    {
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-1-16",
+      "url": "https://www.lucenec.sk/download_file_f.php?id=96895#page=2",
+      "basis": "Mestská kandidátka 2026 uvádza Zahera Mahmouda, MUDr., lekára chirurga v Lučenci; archív nemocnice uvádza rovnaké meno, titul, odbor a mesto. Mestské noviny z roku 2010 spájajú lekára Zahera Mahmouda s nemocnicou a mestom. Zhoda identifikačných údajov je silná, zdroj nemocnice vek neuvádza."
+    }
+  ],
+  "limitations": [
+    "Údaj o knižnici sa vzťahuje na rok vydania kalendára 2023 a nepotvrdzuje súčasnú zamestnanosť. PDF bol čítaný cez extrahovaný text; pokus o screenshot stránky nástrojom web zlyhal, vizuálna kontrola snímky preto neprebehla.",
+    "Stránka nemocnice je archívna, nedatovaná a dostupná ako staršia kópia; dátum kontroly nepredstavuje dátum jej obsahu. Neuvádza sa súčasná funkcia ani trvanie zamestnania.",
+    "Register e-VÚC uvádza rovnakého lekára v chirurgickej ambulancii AGEL Lučenec, ale priamy pokus o otvorenie registra zlyhal; údaj bol viditeľný iba v indexe webu. Platnosť ordinačných hodín od 2. decembra 2026 nemožno pripísať ako dátum jeho pracovného pomeru.",
+    "Predbežne nájdené pomenovanie primára operačných sál sa nezverejňuje: extrahované rozloženie stránky spája nadpisy a mená nejednoznačne."
+  ],
+  "independentReview": {
+    "status": "passed",
+    "checkedAt": "2026-12-20",
+    "note": "Nezávislý recenzent overil zdroje k obom pracoviskám; historické a archívne obmedzenia zostávajú zachované."
+  },
+  "profiles": [
+    "/lucenec/2026/kandidat/jozef-puntigan/",
+    "/lucenec/2026/kandidat/zaher-mahmoud/"
+  ],
+  "relatedIndexedSources": [
+    {
+      "url": "https://www.e-vuc.sk/bbsk/zdravotnictvo/ambulantne-zdravotnicke-zariadenia/lucenec/chirurgicka-ambulancia-mudr.-juraj-pelc-lucenec-nemocnica-agel-lucenec-n.o..html?page_id=156149",
+      "note": "Indexovaná evidencia lekárov; priame otvorenie zlyhalo."
+    },
+    {
+      "url": "https://www.lcnsp.sk/old/web/oddelenie-centralnych-operacnych-sal-a-centralnej-sterilizacie",
+      "note": "Rozloženie textu pri funkcii primára je nejednoznačné; toto tvrdenie sa nezverejňuje."
+    }
+  ]
+}

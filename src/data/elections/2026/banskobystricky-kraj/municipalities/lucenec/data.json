@@ -2428,6 +2428,39 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-lucenec-city-council-1-22-novohradska-library-2023",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-1-22",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Pôsobenie v knižnici"
+      },
+      "text": {
+        "sk": "Podľa kalendára Novohradského osvetového strediska z roku 2023 pôsobil v Novohradskej knižnici v Lučenci."
+      },
+      "period": "2023",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "lucenec-puntigan-regional-calendar-2023"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-lucenec-city-council-1-16-hospital-surgery-archive",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-1-16",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Pôsobenie v chirurgickej ambulancii"
+      },
+      "text": {
+        "sk": "Archívna stránka nemocnice v Lučenci ho uvádza medzi lekármi chirurgickej ambulancie II."
+      },
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "lucenec-mahmoud-hospital-surgery-archive"
+      ]
     }
   ],
   "researchCoverage": [
@@ -2784,6 +2817,26 @@
         "lucenec-history-2022-official-registration"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-lucenec-city-council-1-22-employment_business",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-1-22",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "lucenec-puntigan-regional-calendar-2023"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-lucenec-city-council-1-16-employment_business",
+      "candidateId": "draft-national-banskobystricky-kraj-lucenec-city-council-1-16",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "lucenec-mahmoud-hospital-surgery-archive"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
