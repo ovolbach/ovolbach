@@ -2456,6 +2456,108 @@
         "piestany-vajas-truni-selection-2025"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-region-council-4-17-krupa-pharmacist-2018",
+      "candidateId": "draft-national-trnavsky-kraj-region-council-4-17",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Farmaceut"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Ján Krupa uvedený ako farmaceut."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "piestany-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-city-council-1-19-madlo-tradesman-2018",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-city-council-1-19",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Živnostník"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Martin Madlo uvedený ako živnostník."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "piestany-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-jan-stachura-stachura-state-employee-football-coach-2018",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-jan-stachura",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Štátny zamestnanec a futbalový tréner"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Ján Stachura uvedený ako štátny zamestnanec a futbalový tréner."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "piestany-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-city-council-2-9-fiala-self-employed-2018",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-city-council-2-9",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Samostatne zárobkovo činná osoba"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Michal Fiala uvedený ako samostatne zárobkovo činná osoba."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "piestany-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-city-council-2-20-kopacik-designer-2018",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-city-council-2-20",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Konštruktér"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Igor Kopáčik uvedený ako konštruktér."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "piestany-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-city-council-2-33-stredansky-family-business-2018",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-city-council-2-33",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Práca v rodinnej firme"
+      },
+      "text": {
+        "sk": "Mestský zoznam kandidátov z roku 2018 uvádza, že Lukáš Stredanský pracuje v rodinnej firme."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "piestany-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2895,6 +2997,66 @@
         "piestany-vajas-truni-selection-2025"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-region-council-4-17-employment-2018-list",
+      "candidateId": "draft-national-trnavsky-kraj-region-council-4-17",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "piestany-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-piestany-city-council-1-19-employment-2018-list",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-city-council-1-19",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "piestany-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-piestany-jan-stachura-employment-2018-list",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-jan-stachura",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "piestany-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-piestany-city-council-2-9-employment-2018-list",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-city-council-2-9",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "piestany-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-piestany-city-council-2-20-employment-2018-list",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-city-council-2-20",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "piestany-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-piestany-city-council-2-33-employment-2018-list",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-city-council-2-33",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "piestany-council-candidates-2018-occupations"
+      ]
     }
   ]
 }

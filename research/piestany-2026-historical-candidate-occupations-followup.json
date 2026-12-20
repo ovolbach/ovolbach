@@ -1,0 +1,102 @@
+{
+  "citySlug": "piestany",
+  "regionSlug": "trnavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestský zoznam kandidátov z 19. septembra 2018 uvádza mená, tituly, vek, povolania a obvody. Porovnanie s už schválenou kandidátkou 2026 a prepisom PNky podporuje totožnosť zhodou mena, mesta, volebného obvodu a vekovým posunom o 8 rokov: Krupa 47/55, Madlo 38/46, Stachura 28/36, Fiala 32/40, Kopáčik 53/61 a Stredanský 32/40. V oboch rokoch sa zhodujú obvody 1, 1, 1, 2, 2, 2; u príslušných osôb sa zhodujú tituly Mgr. a Ing., Fiala má v 2026 titul Bc. Krupa má spoločné ID komunálnej a krajskej kandidatúry. Kontrolované boli žurnály, alternatívne ID v dátach a pôvodné pokrytie. Výsledky volieb sa nedopĺňajú. PDF 2018 bolo načítané cez Apify web-fetch (HTTP 200) a overené v extrahovanom texte bez vizuálnej kontroly. PDF 2026 sa cez Apify načítalo (HTTP 200), ale text sa nevyťažil a obraz strán nebol vizuálne kontrolovaný; údaje o 2026 vychádzajú zo schválených profilov a prepisu PNky, ktorý nepovažujeme za nezávislý primárny zdroj.",
+  "baselineCoverage": [
+    {
+      "key": "trnavsky-kraj/draft-national-trnavsky-kraj-region-council-4-17/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "trnavsky-kraj/draft-national-trnavsky-kraj-piestany-city-council-1-19/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "trnavsky-kraj/draft-national-trnavsky-kraj-piestany-jan-stachura/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "trnavsky-kraj/draft-national-trnavsky-kraj-piestany-city-council-2-9/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "trnavsky-kraj/draft-national-trnavsky-kraj-piestany-city-council-2-20/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "trnavsky-kraj/draft-national-trnavsky-kraj-piestany-city-council-2-33/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-trnavsky-kraj-region-council-4-17-krupa-pharmacist-2018",
+      "candidateId": "draft-national-trnavsky-kraj-region-council-4-17",
+      "category": "employment_business",
+      "sourceIds": [
+        "piestany-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-city-council-1-19-madlo-tradesman-2018",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-city-council-1-19",
+      "category": "employment_business",
+      "sourceIds": [
+        "piestany-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-jan-stachura-stachura-state-employee-football-coach-2018",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-jan-stachura",
+      "category": "employment_business",
+      "sourceIds": [
+        "piestany-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-city-council-2-9-fiala-self-employed-2018",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-city-council-2-9",
+      "category": "employment_business",
+      "sourceIds": [
+        "piestany-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-city-council-2-20-kopacik-designer-2018",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-city-council-2-20",
+      "category": "employment_business",
+      "sourceIds": [
+        "piestany-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-piestany-city-council-2-33-stredansky-family-business-2018",
+      "candidateId": "draft-national-trnavsky-kraj-piestany-city-council-2-33",
+      "category": "employment_business",
+      "sourceIds": [
+        "piestany-council-candidates-2018-occupations"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "piestany-council-candidates-2018-occupations",
+      "evidence": "Mestský zoznam kandidátov 2018: Krupa – farmaceut; Madlo – živnostník; Stachura – štátny zamestnanec, futbalový tréner; Fiala – samostatne zárobkovo činná osoba; Kopáčik – konštruktér; Stredanský – pracuje v rodinnej firme."
+    }
+  ],
+  "identitySources": [
+    "https://www.piestany.sk/e_download.php?file=%2Fdata%2Feditor%2F929skabove_169.pdf&original=Zoznam_kand_poslanci_MsZ.pdf",
+    "https://www.pnky.sk/aktuality/volby-su-tu-o-necely-tyzden-prinasame-zoznamy-kandidatov/"
+  ],
+  "limitations": [
+    "Povolania sú prevzaté z kandidátneho zoznamu z roku 2018; zdroj nepreukazuje presný začiatok, ukončenie ani ich nepretržité alebo súčasné vykonávanie.",
+    "Zoznam neuvádza zamestnávateľov, predmet živnosti ani názov rodinnej firmy; tieto údaje sa netvrdia.",
+    "PDF 2018 bolo čítané v automaticky extrahovanom texte bez vizuálnej kontroly; 2026 PDF sa nepodarilo textovo vyťažiť, preto bolo porovnané so schválenými údajmi a prepisom médií."
+  ],
+  "withheld": []
+}
