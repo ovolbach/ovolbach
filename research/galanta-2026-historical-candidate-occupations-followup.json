@@ -1,0 +1,77 @@
+{
+  "citySlug": "galanta",
+  "regionSlug": "trnavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestský zoznam zaregistrovaných kandidátov z roku 2018 uvádza mená, tituly, vek, povolania a obvody. Porovnanie s mestským zoznamom 2026 podporuje totožnosť zhodou mena, mesta, volebného obvodu a vekovým posunom o 8 rokov: Zelinka 31/39, Bottka 36/44, Marczibányi 41/49, Tomič 51/59; pri príslušných osobách aj tituly JUDr., Mgr. a Ing. Obvody sú 1/1, 2/2, 2/2 a 2/2. Bottka má spoločné ID komunálnej a krajskej kandidatúry. Kontrolované boli žurnály, alternatívne ID v dátach a pôvodné pokrytie. Výsledky volieb sa nedopĺňajú. Mestská stránka 2018 aj mestský PDF 2026 boli načítané cez Apify web-fetch (HTTP 200); PDF bol overený v extrahovanom texte bez vizuálnej kontroly strán.",
+  "baselineCoverage": [
+    {
+      "key": "trnavsky-kraj/draft-national-trnavsky-kraj-galanta-city-council-1-10/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "trnavsky-kraj/draft-national-trnavsky-kraj-galanta-juraj-bottka/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "trnavsky-kraj/draft-national-trnavsky-kraj-galanta-city-council-2-15/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "trnavsky-kraj/draft-national-trnavsky-kraj-galanta-city-council-2-27/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-city-council-1-10-zelinka-police-investigator-2018",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-1-10",
+      "category": "employment_business",
+      "sourceIds": [
+        "galanta-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-juraj-bottka-bottka-education-methodologist-2018",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-juraj-bottka",
+      "category": "employment_business",
+      "sourceIds": [
+        "galanta-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-city-council-2-15-marczibanyi-finance-director-2018",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-2-15",
+      "category": "employment_business",
+      "sourceIds": [
+        "galanta-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-city-council-2-27-tomic-senior-care-administrator-2018",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-2-27",
+      "category": "employment_business",
+      "sourceIds": [
+        "galanta-council-candidates-2018-occupations"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "galanta-council-candidates-2018-occupations",
+      "evidence": "Mestský zoznam kandidátov 2018: Zelinka – vyšetrovateľ PZ; Bottka – metodik školstva; Marczibányi – finančný riaditeľ; Tomič – správca Senior Care."
+    }
+  ],
+  "identitySources": [
+    "https://www.galanta.sk/evt_file.php?file=12046"
+  ],
+  "limitations": [
+    "Povolania sú prevzaté z kandidátneho zoznamu z roku 2018; zdroj nepreukazuje presný začiatok, ukončenie ani ich nepretržité alebo súčasné vykonávanie.",
+    "Zoznam neuvádza zamestnávateľov Bottku a Marczibányiho ani presnú náplň funkcií; tieto údaje sa netvrdia. Senior Care sa uvádza presne tak, ako v zdroji.",
+    "Mestský PDF zoznam 2026 bol čítaný v automaticky extrahovanom texte; vizuálna kontrola sa neuskutočnila."
+  ],
+  "withheld": []
+}

@@ -2050,6 +2050,74 @@
         "galanta-morovicova-city-interview-2023"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-city-council-1-10-zelinka-police-investigator-2018",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-1-10",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vyšetrovateľ Policajného zboru"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Peter Zelinka uvedený ako vyšetrovateľ PZ."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "galanta-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-juraj-bottka-bottka-education-methodologist-2018",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-juraj-bottka",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Metodik školstva"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Juraj Bottka uvedený ako metodik školstva."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "galanta-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-city-council-2-15-marczibanyi-finance-director-2018",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-2-15",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Finančný riaditeľ"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Štefan Marczibányi uvedený ako finančný riaditeľ."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "galanta-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-galanta-city-council-2-27-tomic-senior-care-administrator-2018",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-2-27",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Správca Senior Care"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Peter Tomič uvedený ako správca Senior Care."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "galanta-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2541,6 +2609,46 @@
         "galanta-morovicova-city-interview-2023"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-galanta-city-council-1-10-employment-2018-list",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-1-10",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "galanta-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-galanta-juraj-bottka-employment-2018-list",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-juraj-bottka",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "galanta-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-galanta-city-council-2-15-employment-2018-list",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-2-15",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "galanta-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-galanta-city-council-2-27-employment-2018-list",
+      "candidateId": "draft-national-trnavsky-kraj-galanta-city-council-2-27",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "galanta-council-candidates-2018-occupations"
+      ]
     }
   ]
 }
