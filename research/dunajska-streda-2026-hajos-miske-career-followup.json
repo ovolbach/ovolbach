@@ -1,0 +1,72 @@
+{
+  "citySlug": "dunajska-streda",
+  "regionSlug": "trnavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Samostatne overené dosiaľ neskúmané historické profesijné údaje v mestskom životopise a úradnom zozname kandidátov z roku 2022. Pri Miškem sa povolanie presne pripisuje zoznamu; nenazýva sa riaditeľom konkrétnej poisťovne ani pobočky.",
+  "baselineCoverage": [
+    {
+      "key": "trnavsky-kraj/draft-national-trnavsky-kraj-dunajska-streda-zoltan-hajos/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "trnavsky-kraj/draft-national-trnavsky-kraj-dunajska-streda-tomas-miske/employment_business",
+      "status": "pending"
+    }
+  ],
+  "identityChecks": [
+    {
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-zoltan-hajos",
+      "evidence": "Úradná kandidatúra z roku 2026 uvádza JUDr. Zoltána Hájosa, 59 rokov, advokáta. Mestská biografia uvádza JUDr. Zoltána Hájosa ako primátora Dunajskej Stredy a kandidátsky web spája tento životopis s kandidátom Maďarskej aliancie; zhoduje sa aj kandidátov titul a mesto.",
+      "sources": [
+        "https://dunstreda.sk/hu/polgarmester",
+        "https://www.hajoszoltan.sk/node/11",
+        "https://dunaszerdahelyi.sk/files/download/dh/dh_2026-08_26-09-30_web.pdf#page=16"
+      ]
+    },
+    {
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-tomas-miske",
+      "evidence": "Zoznam 2022 uvádza Mgr., Bc. Tomáša Miškeho, 42 rokov, Dunajská Streda, Progresívne Slovensko; v registrácii 2026 zhodné meno, tituly a mesto, vek 46 a Progresívne Slovensko v koalícii.",
+      "sources": [
+        "https://www.dolnybar.sk/e_download.php?file=data%2Feditor%2F107sk_2.pdf&original=vo-1-dunajska-streda.pdf#page=2",
+        "https://dunaszerdahelyi.sk/files/download/dh/dh_2026-08_26-09-30_web.pdf#page=16"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-trnavsky-kraj-dunajska-streda-zoltan-hajos-district-judge-1993",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-zoltan-hajos",
+      "category": "employment_business",
+      "sourceIds": [
+        "dunajska-streda-hajos-city-biography"
+      ]
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-dunajska-streda-tomas-miske-insurance-director-roster-2022",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-tomas-miske",
+      "category": "employment_business",
+      "sourceIds": [
+        "dunajska-streda-miske-regional-roster-2022"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "dunajska-streda-hajos-city-biography",
+      "evidence": "Indexovaný slovenský kandidátsky životopis uvádza v roku 1993 sudcu Okresného súdu Dunajská Streda; rovnaký profesijný údaj je v indexovanej maďarskej verzii mestského životopisu."
+    },
+    {
+      "id": "dunajska-streda-miske-regional-roster-2022",
+      "evidence": "Strana 2 zoznamu 2022: Tomáš Miške, Mgr., Bc., 42 rokov, riaditeľ poisťovne, Dunajská Streda."
+    }
+  ],
+  "limitations": [
+    "Mestský aj kandidátsky životopis Hájosa sú dostupné len v indexovaných textoch; ich priame otvorenie zlyhalo.",
+    "Zoznam z roku 2022 preberá uvedené povolanie kandidáta; neuvádza názov zamestnávateľa, rozsah funkcie ani trvanie zamestnania."
+  ],
+  "withheld": []
+}

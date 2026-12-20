@@ -2039,6 +2039,40 @@
         "office": "regional_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-dunajska-streda-zoltan-hajos-district-judge-1993",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-zoltan-hajos",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Pôsobenie na okresnom súde"
+      },
+      "text": {
+        "sk": "Podľa vlastného životopisu pôsobil v roku 1993 ako sudca Okresného súdu Dunajská Streda."
+      },
+      "period": "1993",
+      "sourceIds": [
+        "dunajska-streda-hajos-city-biography"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trnavsky-kraj-dunajska-streda-tomas-miske-insurance-director-roster-2022",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-tomas-miske",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Povolanie v kandidatúre 2022"
+      },
+      "text": {
+        "sk": "V zozname kandidátov do krajského zastupiteľstva v roku 2022 bol uvedený ako riaditeľ poisťovne."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "dunajska-streda-miske-regional-roster-2022"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2453,6 +2487,26 @@
         "dunajska-streda-history-2022-regional-commission"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-dunajska-streda-zoltan-hajos-employment_business",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-zoltan-hajos",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "dunajska-streda-hajos-city-biography"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-trnavsky-kraj-dunajska-streda-tomas-miske-employment_business",
+      "candidateId": "draft-national-trnavsky-kraj-dunajska-streda-tomas-miske",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "dunajska-streda-miske-regional-roster-2022"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
