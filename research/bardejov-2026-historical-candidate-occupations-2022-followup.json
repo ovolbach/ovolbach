@@ -1,0 +1,89 @@
+{
+  "citySlug": "bardejov",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestský zoznam 2022 obsahuje meno, vek, titul, povolanie a volebný obvod. Pri porovnaní s tabuľkou kandidatúr 2026 sa zhodujú mená, tituly, volebné obvody a vekový posun o štyri roky: Petruš 59/63 (obvod 1), Hudáková 67/71 a Simko 52/56 (obvod 2), Hajtol 26/30 (obvod 5), Dvorský 49/53 (obvod 6). V zozname 2022 je aj Michal Hajtol, Mgr., 26 rokov; nezamieňať s Jakubom Hajtolom, Ing. Skontrolované sú lokálne a regionálne ID, pôvodný baseline a žurnály; predtým overené volebné výsledky sa nepridávajú. Mestské PDF 2022 bolo prečítané ako extrahovaný text webového nástroja. Mestské PDF 2026 je sken, Apify web-fetch (HTTP 200) neposkytol text; porovnanie kandidatúr 2026 vychádza z indexovanej tabuľky podnyradar.sk, ktorá uvádza ŠÚ SR ako zdroj. Samotné obrazy PDF neboli vizuálne kontrolované.",
+  "baselineCoverage": [
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-bardejov-city-council-1-10/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-bardejov-city-council-2-8/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-bardejov-city-council-2-17/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-bardejov-city-council-5-1/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-bardejov-city-council-6-3/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-city-council-1-10-petrus-health-manager-2022",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-1-10",
+      "category": "employment_business",
+      "sourceIds": [
+        "bardejov-history-2022-official-council-registration"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-city-council-2-8-hudakova-attorney-2022",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-2-8",
+      "category": "employment_business",
+      "sourceIds": [
+        "bardejov-history-2022-official-council-registration"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-city-council-2-17-simko-secondary-teacher-2022",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-2-17",
+      "category": "employment_business",
+      "sourceIds": [
+        "bardejov-history-2022-official-council-registration"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-city-council-5-1-hajtol-steel-manager-2022",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-5-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "bardejov-history-2022-official-council-registration"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-bardejov-city-council-6-3-dvorsky-logistics-manager-2022",
+      "candidateId": "draft-national-presovsky-kraj-bardejov-city-council-6-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "bardejov-history-2022-official-council-registration"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "bardejov-history-2022-official-council-registration",
+      "evidence": "Mestský zoznam registrovaných kandidátov 2022: Petruš – manažér zdravotníckeho zariadenia, Hudáková – advokát, Simko – stredoškolský učiteľ, Hajtol – manažér U.S.Steel Košice, Dvorský – manažér logistiky."
+    }
+  ],
+  "identitySources": [
+    "https://www.bardejov.sk/images/stories/samosprava/volby_a_referendum/2026/volby_samosprava_VUC_2026/Zoznam%20kandid%C3%A1tov%20MsZ.pdf",
+    "https://podnyradar.sk/volby-2026/bardejov.html"
+  ],
+  "limitations": [
+    "Povolania sú stavom uvádzaným pri registrácii 2022; zdroj nedokazuje začiatok, ukončenie ani súčasné vykonávanie.",
+    "PDF 2026 nebolo čitateľné automatickým extrahovaním; pre identitu bola použitá sekundárna indexovaná tabuľka, ktorá reprodukuje údaje ŠÚ SR. PDF 2022 bolo čítané iba ako extrahovaný text.",
+    "Zhoda mena, veku, titulu a obvodu predstavuje silnú, nie absolútnu identifikáciu."
+  ]
+}
