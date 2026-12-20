@@ -829,6 +829,40 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-bsk-bratislava-cunovo-marian-krist-survey-2030-solar",
+      "candidateId": "draft-bsk-bratislava-cunovo-marian-krist",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Energetika"
+      },
+      "text": {
+        "sk": "V predvolebnej ankete uviedol medzi želanými výsledkami do roku 2030 využitie vhodných striech obecných budov na fotovoltiku a opatrenia na zníženie spotreby energií."
+      },
+      "period": "2026–2030",
+      "sourceIds": [
+        "cunovo-krist-candidate-2030-survey"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-bsk-bratislava-cunovo-marian-krist-survey-2030-mobility",
+      "candidateId": "draft-bsk-bratislava-cunovo-marian-krist",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Chodníky a cesty"
+      },
+      "text": {
+        "sk": "V predvolebnej ankete označil za želaný výsledok do roku 2030 dokončenie prioritných chodníkov, opravu problémových úsekov miestnych komunikácií a lepšie podmienky pre chodcov a cyklistov."
+      },
+      "period": "2026–2030",
+      "sourceIds": [
+        "cunovo-krist-candidate-2030-survey"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1150,6 +1184,16 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-bsk-bratislava-cunovo-marian-krist-programme_statements",
+      "candidateId": "draft-bsk-bratislava-cunovo-marian-krist",
+      "category": "programme_statements",
+      "status": "found",
+      "sourceIds": [
+        "cunovo-krist-candidate-2030-survey"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

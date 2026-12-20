@@ -1,0 +1,49 @@
+{
+  "citySlug": "bratislava-cunovo",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "programme_statements"
+  ],
+  "method": "Konkrétne návrhy overené v plnej vlastnej odpovedi kandidáta na predvolebnú otázku redakcie Bratislavského kuriéra. Redakcia uvádza, že publikovala odpovede bez obsahových zásahov. Ide o želané budúce výsledky, nie o tvrdenia o ich dosiahnutí. Východiskové coverage programme_statements bolo pending; mestský žurnál predtým overil volebné výsledky, nie tieto návrhy.",
+  "identityChecks": [
+    {
+      "candidateId": "draft-bsk-bratislava-cunovo-marian-krist",
+      "evidence": "Predvolebná anketa zaraďuje Mariána Krista ako kandidáta na starostu Čunova. Schválený oficiálny zoznam 2026 uvádza Mariána Krista, 49 rokov, makléra a kandidáta na starostu Čunova. Zhoda mena, mestskej časti a kandidatúry.",
+      "sourceIds": [
+        "cunovo-krist-candidate-2030-survey",
+        "draft-bratislava-cunovo-mayor-2026"
+      ],
+      "limits": "Anketová odpoveď neuvádza vek ani povolanie kandidáta."
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-bsk-bratislava-cunovo-marian-krist-survey-2030-solar",
+      "candidateId": "draft-bsk-bratislava-cunovo-marian-krist",
+      "category": "programme_statements",
+      "sourceIds": [
+        "cunovo-krist-candidate-2030-survey"
+      ]
+    },
+    {
+      "id": "draft-bsk-bratislava-cunovo-marian-krist-survey-2030-mobility",
+      "candidateId": "draft-bsk-bratislava-cunovo-marian-krist",
+      "category": "programme_statements",
+      "sourceIds": [
+        "cunovo-krist-candidate-2030-survey"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "cunovo-krist-candidate-2030-survey",
+      "reviewedEvidence": "Článok priamo načítaný 20. 12. 2026 cez Apify web-fetch; cieľová stránka HTTP 200. Redakcia uvádza úplné odpovede kandidátov na otázku o troch želaných výsledkoch po štyroch rokoch v roku 2030. Obsahový hash nebol meraný."
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/bratislava-cunovo/2026/kandidat/marian-krist/"
+  ]
+}
