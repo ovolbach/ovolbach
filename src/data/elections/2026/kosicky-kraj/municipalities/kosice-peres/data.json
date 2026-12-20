@@ -457,6 +457,41 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-ksk-kosice-peres-jozef-karabin-dpmk-supervisory-board-2025",
+      "candidateId": "draft-ksk-kosice-peres-jozef-karabin",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Dozorná rada dopravného podniku"
+      },
+      "text": {
+        "sk": "Výročná správa Dopravného podniku mesta Košice uvádza, že 1. januára 2025 sa stal členom jeho dozornej rady."
+      },
+      "period": "2025-01-01",
+      "sourceIds": [
+        "peres-karabin-dpmk-annual-report-2024",
+        "peres-karabin-dpmk-commercial-bulletin-2025"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-ksk-kosice-peres-maria-smrcova-development-funding-2026",
+      "candidateId": "draft-ksk-kosice-peres-maria-smrcova",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Financovanie rozvoja Pereša"
+      },
+      "text": {
+        "sk": "V predvolebnom predstavení označila financovanie rozvoja Pereša za prioritu a podporila aktívne získavanie zdrojov z fondov EÚ, ministerských dotácií a grantov."
+      },
+      "period": "2026",
+      "sourceIds": [
+        "peres-smrcova-campaign-team-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -581,6 +616,27 @@
         "peres-hodermarsky-name-variants-register-2022"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-ksk-kosice-peres-jozef-karabin-employment-business",
+      "candidateId": "draft-ksk-kosice-peres-jozef-karabin",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "peres-karabin-dpmk-annual-report-2024",
+        "peres-karabin-dpmk-commercial-bulletin-2025"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-ksk-kosice-peres-maria-smrcova-programme-statements",
+      "candidateId": "draft-ksk-kosice-peres-maria-smrcova",
+      "category": "programme_statements",
+      "status": "found",
+      "sourceIds": [
+        "peres-smrcova-campaign-team-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

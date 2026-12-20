@@ -1,0 +1,70 @@
+{
+  "citySlug": "kosice-peres",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business",
+    "programme_statements"
+  ],
+  "method": "Samostatné overenie nových údajov vo výročnej správe podniku, Obchodnom vestníku a volebnom predstavení kandidátky. Karabina spája celé meno a tituly Ing. a MBA, mesto Pereš a vek 47 rokov v roku 2026 so záznamom v Obchodnom vestníku; ministerský register občianskeho združenia potvrdzuje rovnaký rok narodenia a miestne pôsobenie. Kandidátku Smrčovú stránka tímu uvádza celým menom, titulmi a kandidatúrou na starostku Pereša, zhodne s údajmi kandidátky 2026.",
+  "baselineCoverage": [
+    {
+      "key": "kosicky-kraj/draft-ksk-kosice-peres-jozef-karabin/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "kosicky-kraj/draft-ksk-kosice-peres-maria-smrcova/programme_statements",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-ksk-kosice-peres-jozef-karabin-dpmk-supervisory-board-2025",
+      "candidateId": "draft-ksk-kosice-peres-jozef-karabin",
+      "category": "employment_business",
+      "sourceIds": [
+        "peres-karabin-dpmk-annual-report-2024",
+        "peres-karabin-dpmk-commercial-bulletin-2025"
+      ]
+    },
+    {
+      "id": "draft-ksk-kosice-peres-maria-smrcova-development-funding-2026",
+      "candidateId": "draft-ksk-kosice-peres-maria-smrcova",
+      "category": "programme_statements",
+      "sourceIds": [
+        "peres-smrcova-campaign-team-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "peres-karabin-dpmk-annual-report-2024",
+      "evidence": "Výročná správa podniku na str. 5 PDF uvádza Ing. Jozefa Karabina, MBA v dozornej rade od 01.01.2025."
+    },
+    {
+      "id": "peres-karabin-dpmk-commercial-bulletin-2025",
+      "evidence": "Obchodný vestník č. 19/2025 na str. 2 PDF uvádza Ing. Jozefa Karabina, MBA v dozornej rade a deň vzniku funkcie 01.01.2025; identitu podopiera rok narodenia a obec Pereš."
+    },
+    {
+      "id": "peres-smrcova-campaign-team-2026",
+      "evidence": "Profil kandidátky na stránke Tím Pereš uvádza ako prioritu financovanie rozvoja Pereša a aktívne získavanie zdrojov z fondov EÚ, ministerských dotácií a grantov."
+    }
+  ],
+  "identitySources": [
+    "https://ives.minv.sk/rmno/detail/13542112480468225294",
+    "https://static.kosice.sk/files/manual/MZ/2014-2018/gov_2014-2018_poslanci_karabin_jozef.pdf#page=1",
+    "https://volby.kosicednes.sk/mestske-casti/kandidat/maria-smrcova",
+    "https://transparentnyperes.sk/"
+  ],
+  "limitations": [
+    "Stránka tímu bola overená z indexovaného textu vyhľadávača; priame otvorenie cez webový nástroj nebolo dostupné. Vyjadrenie je pripísané kandidátke a nepredstavuje overenie uskutočnenia zámeru.",
+    "Údaj o Karabinovej funkcii z roku 2025 je doložený výročnou správou a vestníkom; začiatok neznamená nepretržité alebo súčasné pôsobenie po dátume správy.",
+    "Pôvodný baseline uvádza obe kategórie ako pending; vyhľadávanie v doterajších žurnáloch neukázalo predchádzajúce overenie týchto konkrétnych faktov."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/kosice-peres/2026/kandidat/jozef-karabin/",
+    "/kosice-peres/2026/kandidat/maria-smrcova/"
+  ]
+}
