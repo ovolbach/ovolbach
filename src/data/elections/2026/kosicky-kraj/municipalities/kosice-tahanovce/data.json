@@ -459,6 +459,40 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-ksk-kosice-tahanovce-ladislav-strojny-advertising-company-disclosure-2019",
+      "candidateId": "draft-ksk-kosice-tahanovce-ladislav-strojny",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Funkcia v spoločnosti"
+      },
+      "text": {
+        "sk": "V oznámení za rok 2019 uviedol funkciu konateľa spoločnosti Reklama a médiá, s. r. o."
+      },
+      "period": "2019",
+      "sourceIds": [
+        "tahanovce-strojny-city-disclosure-2019"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-ksk-kosice-tahanovce-ladislav-strojny-community-centre-priority-2026",
+      "candidateId": "draft-ksk-kosice-tahanovce-ladislav-strojny",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Komunitné centrum"
+      },
+      "text": {
+        "sk": "V predvolebnom rozhovore v roku 2026 uviedol, že v Ťahanovciach chýba komunitné centrum pre mládež alebo seniorov."
+      },
+      "period": "2026",
+      "sourceIds": [
+        "tahanovce-strojny-election-interview-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -596,6 +630,26 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-ksk-kosice-tahanovce-ladislav-strojny-employment-business",
+      "candidateId": "draft-ksk-kosice-tahanovce-ladislav-strojny",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "tahanovce-strojny-city-disclosure-2019"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-ksk-kosice-tahanovce-ladislav-strojny-programme-statements",
+      "candidateId": "draft-ksk-kosice-tahanovce-ladislav-strojny",
+      "category": "programme_statements",
+      "status": "found",
+      "sourceIds": [
+        "tahanovce-strojny-election-interview-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

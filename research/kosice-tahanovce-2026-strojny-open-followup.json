@@ -1,0 +1,64 @@
+{
+  "citySlug": "kosice-tahanovce",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business",
+    "programme_statements"
+  ],
+  "method": "Samostatné overenie otvorených sekcií v mestom zverejnenom oznámení a predvolebnom rozhovore kandidáta. Celé meno a titul Mgr. z oznámenia zodpovedajú kandidátovi 2026; osobná stránka Strojného spája rovnaké meno s mandátom poslanca mesta do roku 2022, ktorý uvádza aj oznámenie za 2019. Rozhovor spája celé meno, kandidatúru na starostu Ťahanoviec, vek 39 a povolanie konateľa s oficiálnym zoznamom kandidátov 2026.",
+  "baselineCoverage": [
+    {
+      "key": "kosicky-kraj/draft-ksk-kosice-tahanovce-ladislav-strojny/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "kosicky-kraj/draft-ksk-kosice-tahanovce-ladislav-strojny/programme_statements",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-ksk-kosice-tahanovce-ladislav-strojny-advertising-company-disclosure-2019",
+      "candidateId": "draft-ksk-kosice-tahanovce-ladislav-strojny",
+      "category": "employment_business",
+      "sourceIds": [
+        "tahanovce-strojny-city-disclosure-2019"
+      ]
+    },
+    {
+      "id": "draft-ksk-kosice-tahanovce-ladislav-strojny-community-centre-priority-2026",
+      "candidateId": "draft-ksk-kosice-tahanovce-ladislav-strojny",
+      "category": "programme_statements",
+      "sourceIds": [
+        "tahanovce-strojny-election-interview-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "tahanovce-strojny-city-disclosure-2019",
+      "evidence": "Oznámenie zverejnené mestom uvádza Mgr. Ladislava Strojného, mestského poslanca, a vo výkone podnikateľskej činnosti funkciu konateľa Reklama a médiá, s. r. o."
+    },
+    {
+      "id": "tahanovce-strojny-election-interview-2026",
+      "evidence": "V odpovedi na otázku o prioritách kandidát uviedol, že obci chýba komunitné centrum pre mládež alebo seniorov."
+    }
+  ],
+  "identitySources": [
+    "https://www.tahanovce.eu/volby-2026.html",
+    "https://www.strojny.sk/",
+    "https://www.tahanovce.eu/volby-2022.html"
+  ],
+  "limitations": [
+    "Primárny PDF zdroj oznámenia a rozhovor boli overené v indexovanom texte vyhľadávača; priamy vizuálny náhľad PDF a priame otvorenie rozhovoru webový nástroj neposkytol.",
+    "Funkcia v spoločnosti je pripísaná oznámeniu za rok 2019; netvrdí sa aktuálny stav ani začiatok a koniec funkcie.",
+    "Vyjadrenie o komunitnom centre je názor kandidáta, nie nezávislé zistenie o existencii zariadenia ani sľub jeho výstavby.",
+    "Pôvodný baseline uvádza obe kategórie pending; predchádzajúci žurnál pri osobe obsahuje sľub, nie tieto profesijné alebo programové fakty."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/kosicky-kraj/2026/kandidat/ladislav-strojny/"
+  ]
+}
