@@ -1,0 +1,170 @@
+{
+  "checkedAt": "2026-12-12",
+  "state": "identity_and_account_reviewed",
+  "candidateId": "draft-national-bratislavsky-kraj-pezinok-mayor-0-3",
+  "identityReceipt": "pezinok-2026-verified-identities.json",
+  "candidateSiteMethod": "candidate_site",
+  "freshCandidateSources": [
+    {
+      "sourceId": "pezinok-solga-campaign-2026",
+      "url": "https://solga2026.sk/",
+      "httpStatus": 200,
+      "sha256": "2f993d653a25984d1516f183ec93aef6340991fc9c4e5d89de54345128579812"
+    },
+    {
+      "sourceId": "pezinok-solga-account-2026",
+      "url": "https://solga2026.sk/chcem-sa-zapojit",
+      "httpStatus": 200,
+      "sha256": "f95b563710abb9250a1fb02fa269bc7041147ebedb86af8c2b12b430a94cb73e"
+    }
+  ],
+  "officialRosterReceipt": "pezinok-2026-local-roster-reconciliation.json",
+  "officialRosterSources": [
+    {
+      "id": "pezinok-mayor-candidates-2026",
+      "url": "https://www.pezinok.sk/download.dat?id=19C44B390A224392BD7D23D745BAC8F1-53A63ECFC8EE1FE09D5E4424E8F841E0&embed=true",
+      "sha256": "520c1924721b490230d490ef40db1af24e4d2d7ea07558d5e69917885290b021"
+    },
+    {
+      "id": "pezinok-city-candidates-2026",
+      "url": "https://www.pezinok.sk/download.dat?id=407D59DAA4DE43F4BCD13B69AA43D507-C55AE676C1B2B7D7373C2A626D809E5A&embed=true",
+      "sha256": "ea4a53fe03853591f288ba20d99e494bac5a99741b4061bf6a7647a5340e621b"
+    }
+  ],
+  "officialCandidacies": [
+    {
+      "candidacyKey": "OSO2026_SK_tab0ad.csv:bratislavsky-kraj:508179::3",
+      "kind": "mayor",
+      "worksheetRow": 136,
+      "ballotNumber": 3
+    },
+    {
+      "candidacyKey": "OSO2026_SK_tab0bd.csv:bratislavsky-kraj:508179:1:12",
+      "kind": "municipalCouncil",
+      "district": 1,
+      "worksheetRow": 1519,
+      "ballotNumber": 12
+    }
+  ],
+  "matchedIdentityAttributes": [
+    "Pezinok",
+    "vysokoškolský pedagóg",
+    "2026 independent mayor candidacy",
+    "age 43 across official rosters"
+  ],
+  "accountIndex": {
+    "url": "https://www.minv.sk/?adresy-webovych-sidiel-osobitnych-platobnych-uctov-kandidati",
+    "sha256": "97bbe5b24889866f1419d086ed09de7ec5f5009150a54abddde14c2ea5667dcd",
+    "indexedEntries": 359,
+    "indexEntryName": "Adam Solga",
+    "indexAccountUrl": "https://ib.vub.sk/pch/transparentne-ucty?iban=SK8802000000007273213951&CN"
+  },
+  "registers": [
+    {
+      "kind": "mayor",
+      "sha256": "3720a89a1c188dc7eb9cf9556d585055c49a0c4264f724c32fe3351571e859b4",
+      "rowCount": 6560,
+      "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/150_oso/OSO26_ZZK-Starosta.xlsx"
+    },
+    {
+      "kind": "municipalCouncil",
+      "sha256": "b0ccb2832faa540af739a089ee719794beed8a1fbe449e89e5c09c216275b310",
+      "rowCount": 40184,
+      "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/150_oso/OSO26_ZZK-Poslanci.xlsx"
+    },
+    {
+      "kind": "regionalChair",
+      "sha256": "9f262d60f400ce22b637b33335964c473b3969d9030a2eed3dfce0cebf31cf3e",
+      "rowCount": 56,
+      "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/140_vuc/VUC26_ZZK-Predseda.xlsx"
+    },
+    {
+      "kind": "regionalCouncil",
+      "sha256": "9216341d47d6d1e55a7fdad6464f3fce0f8f8a3be29a27bb076726f71e800bed",
+      "rowCount": 2472,
+      "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/140_vuc/VUC26_ZZK-Poslanci.xlsx"
+    }
+  ],
+  "accountMatch": "The exact public IBAN in the candidate-owned site equals the IBAN parameter in the Ministry account index.",
+  "bankAccessLimitation": "The bank page did not open in the web tool; bank ownership or transaction history was not independently read.",
+  "limitations": [
+    "The candidate site attributes the IBAN to his 2026 campaign; it is not evidence of spending, operator, compliance or total expenses.",
+    "The population required to assess mayoral duties has not been verified here; duties remain conditional.",
+    "The four-register same-name check is not exhaustive of spelling variants or other possible candidacies."
+  ],
+  "financeAfter": {
+    "id": "finance-draft-national-bratislavsky-kraj-pezinok-mayor-0-3",
+    "candidateId": "draft-national-bratislavsky-kraj-pezinok-mayor-0-3",
+    "electionDate": "2026-10-24",
+    "checkedAt": "2026-12-12",
+    "sourceIds": [
+      "finance-national-mayors-2026",
+      "finance-national-councillors-2026",
+      "finance-national-chairs-2026",
+      "finance-national-regional-councillors-2026",
+      "pezinok-mayor-candidates-2026",
+      "pezinok-city-candidates-2026"
+    ],
+    "legalSourceIds": [
+      "campaign-law-181-2014",
+      "campaign-faq-candidates-2026",
+      "campaign-faq-candidate-reports-2026",
+      "campaign-faq-parties-2026"
+    ],
+    "ownExpenses": "unknown",
+    "expenseSourceIds": [],
+    "campaignOperator": "unknown",
+    "operatorSourceIds": [],
+    "otherCandidacies": "not_exhaustive",
+    "candidacySearchNote": "V štyroch zoznamoch Ministerstva vnútra SR sme pod overeným menom našli kandidatúru na primátora mesta Pezinok a do jeho mestského zastupiteľstva. Zhodu oboch kandidatúr potvrdzujú zhodné volebné údaje. Ďalšie kandidatúry mimo overeného rozsahu zostávajú nepotvrdené.",
+    "headCandidacies": [
+      {
+        "office": "mayor",
+        "locality": "Pezinok",
+        "populationUnknownReason": "Počet obyvateľov pre voľby nebol v tomto overení doložený.",
+        "independent": true,
+        "sourceIds": [
+          "finance-national-mayors-2026",
+          "pezinok-mayor-candidates-2026"
+        ]
+      }
+    ],
+    "partyIds": [],
+    "account": {
+      "status": "verified",
+      "iban": "SK8802000000007273213951",
+      "sourceIds": [
+        "pezinok-solga-account-2026",
+        "campaign-accounts-candidates-2026"
+      ],
+      "verificationMethod": "candidate_site",
+      "identity": [
+        {
+          "attribute": "municipality",
+          "value": "Pezinok",
+          "sourceIds": [
+            "pezinok-solga-campaign-2026",
+            "pezinok-mayor-candidates-2026"
+          ]
+        },
+        {
+          "attribute": "occupation",
+          "value": "vysokoškolský pedagóg",
+          "sourceIds": [
+            "pezinok-solga-campaign-2026",
+            "pezinok-mayor-candidates-2026",
+            "pezinok-city-candidates-2026"
+          ]
+        },
+        {
+          "attribute": "election",
+          "value": "Nezávislý kandidát na primátora mesta Pezinok v roku 2026",
+          "sourceIds": [
+            "pezinok-solga-campaign-2026",
+            "pezinok-mayor-candidates-2026"
+          ]
+        }
+      ]
+    }
+  }
+}

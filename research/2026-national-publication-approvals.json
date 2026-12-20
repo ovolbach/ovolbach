@@ -23016,7 +23016,8 @@
     "levice-2026-krtik-kuriackova-followup.json": "20feda2b0d29c5acb91ce29dff6eda5ea07180929eb6cba8abcb2d3c8f82d584",
     "bratislava-two-candidate-accounts-december-2026.json": "1e9aa69b11e315c066b2bcbe82cf686d407da77a4d6370d110aedc3043750134",
     "sabinov-2026-ernst-magyar-career-followup.json": "8637faff8444efefa776320f870390134197fbd76fa60f37ae8e0e37396ffe04",
-    "skalica-2026-mikus-program-followup.json": "c00ab0cc766195da6a7c7aecf1f1aa8416f44e3790cfe96977d13c64dd8f9b28"
+    "skalica-2026-mikus-program-followup.json": "c00ab0cc766195da6a7c7aecf1f1aa8416f44e3790cfe96977d13c64dd8f9b28",
+    "pezinok-solga-account-2026.json": "ef2717d70632d54c28169d19db9d01c136f546be6fd1a6ac7516e5dc5b788571"
   },
   "officialArchives": {
     "oso": "85f96834885989cf2baed6942618decbf51de80e90e4bb6bfd6883a5d11702e2",
@@ -25105,6 +25106,17 @@
       "financeId": "finance-draft-bsk-raca-mayor-0-2",
       "receipt": "bratislava-two-candidate-accounts-december-2026.json",
       "reviewState": "draft_verified"
+    },
+    {
+      "region": "bratislavsky-kraj",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-mayor-0-3",
+      "financeId": "finance-draft-national-bratislavsky-kraj-pezinok-mayor-0-3",
+      "receipt": "pezinok-solga-account-2026.json",
+      "reviewState": "identity_and_account_reviewed",
+      "sourceAlias": {
+        "originalId": "pezinok-solga-campaign-2026",
+        "canonicalId": "pezinok-solga-candidate-site-2026"
+      }
     }
   ]
 }

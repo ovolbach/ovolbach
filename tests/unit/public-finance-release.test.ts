@@ -26,7 +26,7 @@ describe('reviewed public finance records', () => {
         expect(records).toHaveLength(1);
         const record = records[0]!;
         expect(record.id).toBe(approval.financeId);
-        expect(isApprovedPublicFinance(region, record, approvals.additionalFinance, approvals.receiptDigests)).toBe(true);
+        expect(isApprovedPublicFinance(region, record, approvals.additionalFinance, approvals.receiptDigests, undefined, cycle.sources)).toBe(true);
         expect(record.ownExpenses).toBe('unknown');
         expect(record.campaignOperator).toBe('unknown');
         expect(record.otherCandidacies).toBe('not_exhaustive');

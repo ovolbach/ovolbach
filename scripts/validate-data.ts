@@ -49,14 +49,14 @@ function checkPublicSupplement(region: string, data: GuideData, base: GuideData)
   }
   for (const row of data.campaignFinance) {
     if (!fullResearch.has(row.candidateId) && !isApprovedPublicFinance(
-      region, row, approvals.additionalFinance, approvals.receiptDigests,
+      region, row, approvals.additionalFinance, approvals.receiptDigests, undefined, data.sources,
     )) report('unapproved_public_candidate_finance', row.id);
   }
   for (const approval of approvals.additionalFinance.filter((item) => item.region === region)) {
     const record = data.campaignFinance.find((item) => item.id === approval.financeId
       && item.candidateId === approval.candidateId);
     if (!record) report('missing_approved_public_candidate_finance', approval.financeId);
-    else if (!isApprovedPublicFinance(region, record, approvals.additionalFinance, approvals.receiptDigests)) {
+    else if (!isApprovedPublicFinance(region, record, approvals.additionalFinance, approvals.receiptDigests, undefined, data.sources)) {
       report('invalid_public_candidate_finance_approval', approval.financeId);
     }
   }

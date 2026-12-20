@@ -55,11 +55,41 @@ describe('public finance approval', () => {
     expect(isApprovedPublicFinance('region-a', alteredRecord, [{ ...approval, reviewState: state }], digests, root)).toBe(false);
   });
 
-  it.each(['pending_review', 'draft_only', 'identity_and_account_reviewed', 'candidate_site_account_verified_other_finance_pending_draft_only'] as const)('rejects non-release state %s even with explicit approval', (state) => {
+  it.each(['pending_review', 'draft_only', 'candidate_site_account_verified_other_finance_pending_draft_only'] as const)('rejects non-release state %s even with explicit approval', (state) => {
     const { root, record, approval } = fixture();
     const text = JSON.stringify({ state, finance: record });
     writeFileSync(join(root, approval.receipt), text);
     const digests = { [approval.receipt]: createHash('sha256').update(text).digest('hex') };
     expect(isApprovedPublicFinance('region-a', record, [{ ...approval, reviewState: state } as unknown as FinanceApproval], digests, root)).toBe(false);
+  });
+
+  it('accepts a source ID alias only when the hashed receipt and registered source have the identical URL', () => {
+    const { root, approval } = fixture();
+    const historical = { id: 'finance-1', candidateId: 'candidate-1', account: { status: 'verified', sourceIds: ['old-id'], identity: [{ sourceIds: ['old-id'] }] } };
+    const published = { ...historical, account: { ...historical.account, sourceIds: ['current-id'], identity: [{ sourceIds: ['current-id'] }] } };
+    const evidence = { state: 'identity_and_account_reviewed', freshCandidateSources: [{ sourceId: 'old-id', url: 'https://candidate.example/' }], financeAfter: historical };
+    const text = JSON.stringify(evidence);
+    writeFileSync(join(root, approval.receipt), text);
+    const digests = { [approval.receipt]: createHash('sha256').update(text).digest('hex') };
+    const permitted = { ...approval, reviewState: 'identity_and_account_reviewed', sourceAlias: { originalId: 'old-id', canonicalId: 'current-id' } };
+    const source = { id: 'current-id', url: 'https://candidate.example/' };
+    expect(isApprovedPublicFinance('region-a', published, [permitted], digests, root, [source])).toBe(true);
+    expect(isApprovedPublicFinance('region-a', published, [permitted], digests, root, [])).toBe(false);
+    expect(isApprovedPublicFinance('region-a', published, [permitted], digests, root, [{ ...source, url: 'https://other.example/' }])).toBe(false);
+    expect(isApprovedPublicFinance('region-a', published, [permitted], digests, root, [source, source])).toBe(false);
+    const edited = { ...published, account: { ...published.account, status: 'unverified' } };
+    expect(isApprovedPublicFinance('region-a', edited, [permitted], digests, root, [source])).toBe(false);
+    const wrongSource = { ...published, account: { ...published.account, sourceIds: ['other-id'] } };
+    expect(isApprovedPublicFinance('region-a', wrongSource, [permitted], digests, root, [source])).toBe(false);
+    const textWithMissingProof = JSON.stringify({ ...evidence, freshCandidateSources: [] });
+    writeFileSync(join(root, approval.receipt), textWithMissingProof);
+    const missingProofDigest = { [approval.receipt]: createHash('sha256').update(textWithMissingProof).digest('hex') };
+    expect(isApprovedPublicFinance('region-a', published, [permitted], missingProofDigest, root, [source])).toBe(false);
+    expect(isApprovedPublicFinance('region-a', published, [permitted], digests, root, [source])).toBe(false);
+    const unsafeEvidence = { ...evidence, freshCandidateSources: [{ sourceId: 'old-id', url: 'http://candidate.example/' }] };
+    const unsafeText = JSON.stringify(unsafeEvidence);
+    writeFileSync(join(root, approval.receipt), unsafeText);
+    const unsafeDigest = { [approval.receipt]: createHash('sha256').update(unsafeText).digest('hex') };
+    expect(isApprovedPublicFinance('region-a', published, [permitted], unsafeDigest, root, [{ ...source, url: 'http://candidate.example/' }])).toBe(false);
   });
 });
