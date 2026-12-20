@@ -1,0 +1,59 @@
+{
+  "citySlug": "spisska-nova-ves",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Kontrola výhradne pôvodne otvorených sekcií, spoločnej mestskej zápisnice, identity, starších žurnálov a alternatívnych ID v krajskej i mestskej časti. Predtým overené volebné výsledky sa nespracúvali.",
+  "baselineCoverage": {
+    "kosicky-kraj/draft-national-kosicky-kraj-spisska-nova-ves-city-council-1-10/public_office": "pending",
+    "kosicky-kraj/draft-national-kosicky-kraj-spisska-nova-ves-city-council-2-15/public_office": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-kosicky-kraj-spisska-nova-ves-city-council-1-10-city-commission-minutes-2025",
+      "candidateId": "draft-national-kosicky-kraj-spisska-nova-ves-city-council-1-10",
+      "category": "public_office",
+      "sourceIds": [
+        "spisska-building-commission-minutes-2025-april"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-spisska-nova-ves-city-council-2-15-city-commission-minutes-2025",
+      "candidateId": "draft-national-kosicky-kraj-spisska-nova-ves-city-council-2-15",
+      "category": "public_office",
+      "sourceIds": [
+        "spisska-building-commission-minutes-2025-april"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "spisska-building-commission-minutes-2025-april",
+      "evidence": "Mestská zápisnica zo zasadnutia komisie 23. 4. 2025: JUDr. Ing. Igor Geletka je uvedený medzi prítomnými ako podpredseda a Ing. Oskár Gonda medzi prítomnými členmi."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.spisskanovaves.eu/storage/app/media/Icko/2022/icko102022web2.pdf#page=4",
+      "evidence": "Mestský zoznam 2022 uvádza JUDr. Ing. Igora Geletku, 49 rokov, energetika a stavbyvedúceho, a Ing. Oskára Gondu, 57 rokov, súdneho znalca. Už overené karty 2026 uvádzajú 53 a 61 rokov, súhlasia mená, mesto, tituly a profesie."
+    },
+    {
+      "url": "https://www.spisskanovaves.eu/hladam-info/samosprava/komisie-pri-msz/zoznam-komisii",
+      "evidence": "Mestský zoznam komisií zhodne uvádza Geletku ako podpredsedu a Gondu ako člena komisie výstavby."
+    }
+  ],
+  "limitations": [
+    "Zápisnica potvrdzuje uvedenie vo funkcii k 23. 4. 2025; presný dátum začiatku a konca členstva ani jeho neprerušené trvanie sa netvrdia.",
+    "Dokumenty PDF boli čítané v indexovanom texte; nástroj nepovolil zobrazenie snímky zápisnice.",
+    "Predchádzajúce výsledky volieb týchto kandidátov sú už overené; táto kontrola spracúva len nové komisiové funkcie.",
+    "Ladislav Ruttkay je tiež uvedený v zápisnici, no jeho public_office je už uzavretý v základných regionálnych dátach, preto sa nespracúva."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/spisska-nova-ves/2026/kandidat/igor-geletka/",
+    "/spisska-nova-ves/2026/kandidat/oskar-gonda/"
+  ]
+}

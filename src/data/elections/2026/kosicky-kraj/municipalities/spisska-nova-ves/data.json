@@ -2035,6 +2035,40 @@
         "spisska-vianocne-rozhovory-2018"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-spisska-nova-ves-city-council-1-10-city-commission-minutes-2025",
+      "candidateId": "draft-national-kosicky-kraj-spisska-nova-ves-city-council-1-10",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Komisia mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "V zápisnici komisie výstavby, dopravy, územného plánovania a rozvoja mesta z 23. apríla 2025 je uvedený ako jej podpredseda."
+      },
+      "period": "2025-04-23",
+      "sourceIds": [
+        "spisska-building-commission-minutes-2025-april"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-spisska-nova-ves-city-council-2-15-city-commission-minutes-2025",
+      "candidateId": "draft-national-kosicky-kraj-spisska-nova-ves-city-council-2-15",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Komisia mestského zastupiteľstva"
+      },
+      "text": {
+        "sk": "V zápisnici komisie výstavby, dopravy, územného plánovania a rozvoja mesta z 23. apríla 2025 je uvedený medzi jej členmi."
+      },
+      "period": "2025-04-23",
+      "sourceIds": [
+        "spisska-building-commission-minutes-2025-april"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2348,6 +2382,26 @@
       "status": "found",
       "sourceIds": [
         "spisska-vianocne-rozhovory-2018"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-spisska-nova-ves-city-council-1-10-public_office",
+      "candidateId": "draft-national-kosicky-kraj-spisska-nova-ves-city-council-1-10",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "spisska-building-commission-minutes-2025-april"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-spisska-nova-ves-city-council-2-15-public_office",
+      "candidateId": "draft-national-kosicky-kraj-spisska-nova-ves-city-council-2-15",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "spisska-building-commission-minutes-2025-april"
       ],
       "checkedAt": "2026-12-20"
     }
