@@ -1,0 +1,131 @@
+{
+  "citySlug": "tvrdosin",
+  "regionSlug": "zilinsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "previous_elections"
+  ],
+  "method": "Samostatné overenie volieb 2014; mestská volebná komisia oznámila kandidátov s vekom, mesto zverejnilo zvolených podľa obvodov. Totožnosť spárovaná podľa mena, veku, volebného obvodu a tam, kde je dostupný, titulu a povolania. Dvojité kandidatúry sú zachované podľa aktuálnej dátovej schémy. Neodvodzujeme počet hlasov.",
+  "sources": [
+    {
+      "id": "tvrdosin-2014-candidate-list",
+      "url": "https://www.tvrdosin.sk/modules/file_storage/download.php?file=9c927f19%7C23&inline=1",
+      "evidence": "strana 11"
+    },
+    {
+      "id": "tvrdosin-2014-elected-council",
+      "url": "https://www.tvrdosin.sk/modules/file_storage/download.php?file=12c9c475%7C22&inline=1",
+      "evidence": "strana 3"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-city-council-1-3-elected-council-2014",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-1-3",
+      "identityEvidence": "Ján Gonda: vek 55 v roku 2014 a 67 v roku 2026; volebný obvod 1; titul a povolanie podľa možností",
+      "sourceIds": [
+        "tvrdosin-2014-candidate-list",
+        "tvrdosin-2014-elected-council"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-mayor-0-4-elected-council-2014",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-mayor-0-4",
+      "identityEvidence": "Dušan Šoltés: vek 46 v roku 2014 a 58 v roku 2026; volebný obvod 1; titul a povolanie podľa možností",
+      "sourceIds": [
+        "tvrdosin-2014-candidate-list",
+        "tvrdosin-2014-elected-council"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-city-council-1-11-elected-council-2014",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-1-11",
+      "identityEvidence": "Dušan Šoltés: vek 46 v roku 2014 a 58 v roku 2026; volebný obvod 1; titul a povolanie podľa možností",
+      "sourceIds": [
+        "tvrdosin-2014-candidate-list",
+        "tvrdosin-2014-elected-council"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-city-council-2-2-elected-council-2014",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-2-2",
+      "identityEvidence": "Ján Jelenčík: vek 50 v roku 2014 a 62 v roku 2026; volebný obvod 2; titul a povolanie podľa možností",
+      "sourceIds": [
+        "tvrdosin-2014-candidate-list",
+        "tvrdosin-2014-elected-council"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-city-council-2-5-elected-council-2014",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-2-5",
+      "identityEvidence": "Ivan Plevík: vek 43 v roku 2014 a 55 v roku 2026; volebný obvod 2; titul a povolanie podľa možností",
+      "sourceIds": [
+        "tvrdosin-2014-candidate-list",
+        "tvrdosin-2014-elected-council"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-city-council-3-2-elected-council-2014",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-3-2",
+      "identityEvidence": "Stanislav Fukas: vek 57 v roku 2014 a 69 v roku 2026; volebný obvod 3; titul a povolanie podľa možností",
+      "sourceIds": [
+        "tvrdosin-2014-candidate-list",
+        "tvrdosin-2014-elected-council"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-roman-mojs-elected-council-2014",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-roman-mojs",
+      "identityEvidence": "Roman Mojš: vek 50 v roku 2014 a 62 v roku 2026; volebný obvod 4; titul a povolanie podľa možností",
+      "sourceIds": [
+        "tvrdosin-2014-candidate-list",
+        "tvrdosin-2014-elected-council"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-mayor-0-1-elected-council-2014",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-mayor-0-1",
+      "identityEvidence": "Erik Gandi: vek 40 v roku 2014 a 52 v roku 2026; volebný obvod 5; titul a povolanie podľa možností",
+      "sourceIds": [
+        "tvrdosin-2014-candidate-list",
+        "tvrdosin-2014-elected-council"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-tvrdosin-city-council-5-1-elected-council-2014",
+      "candidateId": "draft-national-zilinsky-kraj-tvrdosin-city-council-5-1",
+      "identityEvidence": "Erik Gandi: vek 40 v roku 2014 a 52 v roku 2026; volebný obvod 5; titul a povolanie podľa možností",
+      "sourceIds": [
+        "tvrdosin-2014-candidate-list",
+        "tvrdosin-2014-elected-council"
+      ]
+    }
+  ],
+  "withheld": [
+    {
+      "candidate": "Ivan Šaško",
+      "reason": "Vek 67 v kandidátke 2014 a 80 v zozname 2026 sa líši o 13 rokov; bez vysvetlenia nepridávame výsledok."
+    }
+  ],
+  "independentReview": {
+    "reviewer": "Independent parallel reviewer (/root/review_city_east)",
+    "checkedAt": "2026-12-20",
+    "scope": "Všetkých deväť záznamov o voľbách 2014, vrátane veku, volebného obvodu a mena; sedem osôb, z toho dve s dvoma profilmi.",
+    "result": "Nezávislé overenie potvrdilo uvedené skutočnosti a prepojenie s kandidátmi 2026.",
+    "sources": [
+      {
+        "url": "https://www.tvrdosin.sk/modules/file_storage/download.php?file=9c927f19%7C23&inline=1#page=11",
+        "evidence": "Mestská volebná komisia: zoznam kandidátov a vek v roku 2014."
+      },
+      {
+        "url": "https://www.tvrdosin.sk/modules/file_storage/download.php?file=12c9c475%7C22&inline=1#page=3",
+        "evidence": "Mestské noviny: zvolení poslanci podľa volebných obvodov v roku 2014."
+      },
+      {
+        "url": "https://www.tvrdosin.sk/modules/file_storage/download.php?file=8d991ed6%7C1038&inline=1#page=7",
+        "evidence": "Mestská kronika 2016: zloženie zastupiteľstva 2014–2018 podľa volebných obvodov."
+      }
+    ]
+  }
+}
