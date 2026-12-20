@@ -1,0 +1,60 @@
+{
+  "citySlug": "myjava",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Samostatne overené dosiaľ neskúmané zápisy obchodného vestníka vydaného v auguste 2025. Funkcie sú obmedzené na stav uvedený v tejto listine; nespoliehame sa na starší záznam iného menovca.",
+  "baselineCoverage": [
+    {
+      "key": "trenciansky-kraj/draft-national-trenciansky-kraj-region-council-3-6/employment_business",
+      "status": "pending"
+    }
+  ],
+  "identityChecks": [
+    {
+      "candidateId": "draft-national-trenciansky-kraj-region-council-3-6",
+      "evidence": "Úradná kandidatúra z roku 2026 uvádza Ing. Ladislava Gálu, 41 rokov, podnikateľa z Myjavy. Profesijný profil na LinkedIn uvádza Galaxi a obsahuje jeho kandidátske oznámenie na primátora Myjavy s podporou rovnakých strán. Obchodný vestník uvádza Ing. Ladislava Gálu narodeného 17. októbra 1985, teda vo voľbách 24. októbra 2026 41 rokov, konateľa a spoločníka Galaxi. Zhoduje sa meno, titul, vek, mesto a uvedená firma; starší menovec rovnakej rodinnej firmy nemá automaticky tieto osobné údaje.",
+      "sources": [
+        "https://sk.linkedin.com/in/ladislav-g%C3%A1la-9569291b1",
+        "https://ladislavgala.sk/",
+        "https://www.myjava.sk/urad-pre-ludi/aktuality/myjavski-kandidati-v-komunalnych-volbach-2026-su-znami-4261sk.html"
+      ],
+      "sourceIds": [
+        "myjava-city-ballots-2026",
+        "myjava-gala-galaxi-register-2025"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-region-council-3-6-galaxi-director-2025",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-3-6",
+      "category": "employment_business",
+      "sourceIds": [
+        "myjava-gala-galaxi-register-2025"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-region-council-3-6-galaxi-partner-2025",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-3-6",
+      "category": "employment_business",
+      "sourceIds": [
+        "myjava-gala-galaxi-register-2025"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "myjava-gala-galaxi-register-2025",
+      "evidence": "Vestník vydaný 22. augusta 2025 uvádza Ing. Ladislava Gálu narodeného 17. októbra 1985 medzi konateľmi a spoločníkmi spoločnosti Galaxi, spol. s r.o. so sídlom v Myjave."
+    }
+  ],
+  "limitations": [
+    "Zápis z 2025 potvrdzuje stav zaznamenaný v listine, nie automaticky neskorší stav.",
+    "Profil kandidáta uvádza činnosť v rodinnej firme; profesijný profil spája kandidatúru s Galaxi. V rodinnej firme pôsobil aj menovec; záznamy sa nesmú stotožňovať len podľa mena."
+  ],
+  "withheld": []
+}

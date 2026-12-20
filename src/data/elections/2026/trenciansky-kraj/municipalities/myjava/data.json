@@ -1432,6 +1432,40 @@
         "office": "municipal_council",
         "outcome": "substitute"
       }
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-region-council-3-6-galaxi-director-2025",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-3-6",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Konateľ spoločnosti Galaxi"
+      },
+      "text": {
+        "sk": "Obchodný vestník vydaný v auguste 2025 ho uvádza ako konateľa spoločnosti Galaxi, spol. s r.o., so sídlom v Myjave."
+      },
+      "period": "2025",
+      "sourceIds": [
+        "myjava-gala-galaxi-register-2025"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-region-council-3-6-galaxi-partner-2025",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-3-6",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Spoločník spoločnosti Galaxi"
+      },
+      "text": {
+        "sk": "Obchodný vestník vydaný v auguste 2025 ho uvádza ako spoločníka spoločnosti Galaxi, spol. s r.o."
+      },
+      "period": "2025",
+      "sourceIds": [
+        "myjava-gala-galaxi-register-2025"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1756,6 +1790,16 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-region-council-3-6-employment_business",
+      "candidateId": "draft-national-trenciansky-kraj-region-council-3-6",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "myjava-gala-galaxi-register-2025"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
