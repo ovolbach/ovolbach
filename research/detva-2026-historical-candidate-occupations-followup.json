@@ -1,0 +1,91 @@
+{
+  "citySlug": "detva",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestský zoznam kandidátov 2010 uvádza pri piatich kandidátoch mená, vek a povolanie. Pri porovnaní s už schválenou kandidátkou 2026 sa zhodujú mená, obec a vekový posun o 16 rokov: Lakota 45/61, Sekereš 42/58, Murín 58/74, Výbošťok 50/66, Gaňa 32/48. Lakota má v oboch rokoch titul Ing. a povolanie v cestnej správe; Sekereš a Lakota majú rovnaký volebný obvod 1 v oboch rokoch, Murín obvod 2. Výbošťok mal obvod 5 v oboch rokoch, zatiaľ čo druhý kandidát s týmto menom mal v roku 2026 vek 39 rokov a obvod 4. Druhý Jozef Lakota má 47 rokov a iný obvod. Pri Gaňovi potvrdzuje mestský zoznam 2022 vek 44 rokov a rovnaké povolanie; v roku 2010 bol uvedený v obvode 4, v rokoch 2022 a 2026 v obvode 5.",
+  "baselineCoverage": [
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-detva-city-council-1-4/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-detva-city-council-1-8/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-detva-city-council-2-6/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-detva-mayor-0-7/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-detva-city-council-5-3/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-1-4-lakota-road-administration-2010",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-1-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "detva-2010-council-candidates-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-1-8-sekeres-trader-2010",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-1-8",
+      "category": "employment_business",
+      "sourceIds": [
+        "detva-2010-council-candidates-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-2-6-murin-sad-driver-2010",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-2-6",
+      "category": "employment_business",
+      "sourceIds": [
+        "detva-2010-council-candidates-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-mayor-0-7-vybostok-driver-2010",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-mayor-0-7",
+      "category": "employment_business",
+      "sourceIds": [
+        "detva-2010-council-candidates-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-5-3-gana-sales-representative-2010",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-5-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "detva-2010-council-candidates-occupations"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "detva-2010-council-candidates-occupations",
+      "evidence": "Komisiou zverejnený zoznam 2010: obvod 1 Lakota – riaditeľ správy ciest, Sekereš – živnostník; obvod 2 Murín – vodič SAD; obvod 4 Gaňa – obchodný zástupca; obvod 5 Výbošťok – vodič."
+    }
+  ],
+  "identitySources": [
+    "https://www.detva.sk/download_file_f.php?id=1737552#page=2",
+    "https://www.detva.sk/download_file_f.php?id=1737552#page=1",
+    "https://sadzv.sk/zaujimavosti-zo-sveta-autobusovej-dopravy/nas-imro/"
+  ],
+  "limitations": [
+    "Povolania sú prevzaté zo zoznamu kandidátov z roku 2010; nepreukazujú presný začiatok, ukončenie ani ich nepretržité alebo súčasné vykonávanie.",
+    "Zoznam pri vodičovi Výbošťokovi neuvádza zamestnávateľa; pri Sekerešovi neuvádza predmet živnosti.",
+    "Identifikácia vychádza z veku, mena, obce a ďalších uvedených údajov. U dvoch menovcov sú rozdielne ročníky a volebné obvody uvedené osobitne."
+  ],
+  "withheld": []
+}

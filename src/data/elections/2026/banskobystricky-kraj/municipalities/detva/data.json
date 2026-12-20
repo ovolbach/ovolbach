@@ -1830,6 +1830,91 @@
       "sourceIds": [
         "zvolen-school-2023-2024-annual-report-pavlov"
       ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-1-4-lakota-road-administration-2010",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-1-4",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Riaditeľ správy ciest"
+      },
+      "text": {
+        "sk": "Volebná komisia v zozname kandidátov v roku 2010 uviedla Jozefa Lakotu ako riaditeľa správy ciest."
+      },
+      "period": "2010",
+      "sourceIds": [
+        "detva-2010-council-candidates-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-1-8-sekeres-trader-2010",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-1-8",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Živnostník"
+      },
+      "text": {
+        "sk": "Volebná komisia v zozname kandidátov v roku 2010 uviedla Imricha Sekereša ako živnostníka."
+      },
+      "period": "2010",
+      "sourceIds": [
+        "detva-2010-council-candidates-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-2-6-murin-sad-driver-2010",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-2-6",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vodič SAD"
+      },
+      "text": {
+        "sk": "Volebná komisia v zozname kandidátov v roku 2010 uviedla Imricha Murína ako vodiča SAD."
+      },
+      "period": "2010",
+      "sourceIds": [
+        "detva-2010-council-candidates-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-mayor-0-7-vybostok-driver-2010",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-mayor-0-7",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vodič"
+      },
+      "text": {
+        "sk": "Volebná komisia v zozname kandidátov v roku 2010 uviedla Jozefa Výbošťoka ako vodiča."
+      },
+      "period": "2010",
+      "sourceIds": [
+        "detva-2010-council-candidates-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-detva-city-council-5-3-gana-sales-representative-2010",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-5-3",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Obchodný zástupca"
+      },
+      "text": {
+        "sk": "Volebná komisia v zozname kandidátov v roku 2010 uviedla Jaroslava Gaňu ako obchodného zástupcu."
+      },
+      "period": "2010",
+      "sourceIds": [
+        "detva-2010-council-candidates-occupations"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2112,6 +2197,56 @@
       "checkedAt": "2026-12-20",
       "sourceIds": [
         "zvolen-school-2023-2024-annual-report-pavlov"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-detva-city-council-1-4-employment-2010-list",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-1-4",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "detva-2010-council-candidates-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-detva-city-council-1-8-employment-2010-list",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-1-8",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "detva-2010-council-candidates-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-detva-city-council-2-6-employment-2010-list",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-2-6",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "detva-2010-council-candidates-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-detva-mayor-0-7-employment-2010-list",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-mayor-0-7",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "detva-2010-council-candidates-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-detva-city-council-5-3-employment-2010-list",
+      "candidateId": "draft-national-banskobystricky-kraj-detva-city-council-5-3",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "detva-2010-council-candidates-occupations"
       ]
     }
   ]
