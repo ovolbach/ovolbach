@@ -2497,6 +2497,57 @@
         "komarno-keszegh-city-biography"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-komarno-city-council-2-23-commedia-register-2024",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-city-council-2-23",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Člen dozornej rady"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 26. januára 2024 je Patrik Ruman uvedený ako člen dozornej rady spoločnosti COM-MÉDIA, spol. s r.o."
+      },
+      "period": "2024-01-26",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "komarno-commedia-register-2024"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-komarno-ors-orosz-commedia-register-2024",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-ors-orosz",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Člen dozornej rady"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 26. januára 2024 je Örs Orosz uvedený ako člen dozornej rady spoločnosti COM-MÉDIA, spol. s r.o."
+      },
+      "period": "2024-01-26",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "komarno-commedia-register-2024"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-komarno-city-council-3-31-commedia-register-2024",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-city-council-3-31",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Členka dozornej rady"
+      },
+      "text": {
+        "sk": "V Obchodnom vestníku z 26. januára 2024 je Tímea Szénássy uvedená ako členka dozornej rady spoločnosti COM-MÉDIA, spol. s r.o."
+      },
+      "period": "2024-01-26",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "komarno-commedia-register-2024"
+      ]
     }
   ],
   "researchCoverage": [
@@ -3035,6 +3086,36 @@
       "status": "found",
       "sourceIds": [
         "komarno-keszegh-city-biography"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-komarno-city-council-2-23-employment_business",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-city-council-2-23",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "komarno-commedia-register-2024"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-komarno-ors-orosz-employment_business",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-ors-orosz",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "komarno-commedia-register-2024"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-komarno-city-council-3-31-employment_business",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-city-council-3-31",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "komarno-commedia-register-2024"
       ],
       "checkedAt": "2026-12-20"
     }

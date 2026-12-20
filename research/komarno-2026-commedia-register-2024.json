@@ -1,0 +1,83 @@
+{
+  "citySlug": "komarno",
+  "regionSlug": "nitriansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Skontrolované iba predtým otvorené sekcie a nové historické skutočnosti. Porovnané pôvodné baseline coverage a /tmp/ovolbach-current-coverage.json aj aktuálna báza fifth-after-future-cycle; ak pre danú sekciu v aktuálnom prehľade nie je záznam, zostáva otvorená. Predchádzajúce zistenia sa neopakovali; osobné mená, spoločnosť a dokument vyhľadané v mestských, regionálnych a celoštátnych research záznamoch vrátane pôvodného pracovného archívu.",
+  "baselineCoverage": {
+    "nitriansky-kraj/draft-national-nitriansky-kraj-komarno-city-council-2-23/employment_business": "pending",
+    "nitriansky-kraj/draft-national-nitriansky-kraj-komarno-ors-orosz/employment_business": "pending",
+    "nitriansky-kraj/draft-national-nitriansky-kraj-komarno-city-council-3-31/employment_business": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-nitriansky-kraj-komarno-city-council-2-23-commedia-register-2024",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-city-council-2-23",
+      "category": "employment_business",
+      "sourceIds": [
+        "komarno-commedia-register-2024"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-komarno-ors-orosz-commedia-register-2024",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-ors-orosz",
+      "category": "employment_business",
+      "sourceIds": [
+        "komarno-commedia-register-2024"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-komarno-city-council-3-31-commedia-register-2024",
+      "candidateId": "draft-national-nitriansky-kraj-komarno-city-council-3-31",
+      "category": "employment_business",
+      "sourceIds": [
+        "komarno-commedia-register-2024"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "komarno-commedia-register-2024",
+      "evidence": "Úradný Obchodný vestník 19/2024, deň vydania 26.01.2024: dozorná rada spoločnosti COM-MÉDIA, spol. s r.o. uvádza Tímeu Szénássy, Patrika Rumana a Örsa Orosza; spoločníkom je Mesto Komárno. Výpis uvádza dátumy narodenia umožňujúce porovnať veky ku dňu volieb 2026 a obec; pri Szénássy a Rumanovi aj titul."
+    }
+  ],
+  "identitySources": [
+    {
+      "sourceIds": [
+        "finance-national-councillors-2026",
+        "finance-national-regional-councillors-2026",
+        "draft-nsk-region-1-roster-2026",
+        "komarno-commedia-register-2024"
+      ],
+      "evidence": "Úradné kandidátne listiny a obchodný register zodpovedajú menom, mestom a vekom ku dňu volieb 2026 (Szénássy 43, Ruman 48, Orosz 41); pri Szénássy a Rumanovi zhodný aj titul Mgr. Pri Oroszovi register titul neuvádza, kandidátna listina áno; ostatné identifikačné znaky zodpovedajú. Mestská a krajská kandidatúra Orosza sú v predchádzajúcich komarno-2026-crossballot-basic-reconciliation.json a komarno-2026-verified-regional-identities.json vedené pod spoločným ID; nemenia sa. Presné dátumy narodenia ani adresy z registra sa nezverejňujú.",
+      "matches": [
+        {
+          "candidateId": "draft-national-nitriansky-kraj-komarno-city-council-2-23",
+          "name": "Patrik Ruman",
+          "ageAtElection2026": 48
+        },
+        {
+          "candidateId": "draft-national-nitriansky-kraj-komarno-ors-orosz",
+          "name": "Örs Orosz",
+          "ageAtElection2026": 41
+        },
+        {
+          "candidateId": "draft-national-nitriansky-kraj-komarno-city-council-3-31",
+          "name": "Tímea Szénássy",
+          "ageAtElection2026": 43
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Zápis registra dokladá stav uvedený k dátumu vydania 26.01.2024, nepreukazuje aktuálne funkcie ani trvanie po tomto dátume.",
+    "Obchodný vestník bol prečítaný vo webovom textovom zobrazení; vizuálna snímka strany pri kontrole nebola dostupná.",
+    "Záznam neuvádza titul Orosza; jeho identita sa opiera o meno, vek a mesto, nie o titul."
+  ],
+  "independentReview": {
+    "status": "pending"
+  }
+}
