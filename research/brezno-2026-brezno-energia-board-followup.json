@@ -1,0 +1,77 @@
+{
+  "citySlug": "brezno",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Jediný výpis Obchodného vestníka uvádza meno, akademický titul, mesto a dátum narodenia všetkých štyroch kandidátov a rovnaký dátum vzniku funkcie. V schválenej kandidátke 2026 sa zhoduje meno, titul, Brezno a vek ku dňu volieb: Donovalová 41, Králik 66, Juhaniak 42, Fašang 40. Zápisnica MsZ z 5. apríla 2023 dokumentuje schválenie rovnakých štyroch osôb za členov dozornej rady. Skontrolované žurnály, alternatívne ID a základné pokrytie; konkrétne fakty predtým overené neboli. Piaty člen Martin Ridzoň má už v základnom cykle uzavretú kategóriu a nie je predmetom tejto zmeny.",
+  "baselineCoverage": [
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-brezno-city-council-1-5/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-brezno-city-council-1-10/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-brezno-martin-juhaniak/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-brezno-miroslav-fasang/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-brezno-city-council-1-5-donovalova-energia-board",
+      "candidateId": "draft-national-banskobystricky-kraj-brezno-city-council-1-5",
+      "category": "employment_business",
+      "sourceIds": [
+        "brezno-energia-commercial-journal-2023"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-brezno-city-council-1-10-kralik-energia-board",
+      "candidateId": "draft-national-banskobystricky-kraj-brezno-city-council-1-10",
+      "category": "employment_business",
+      "sourceIds": [
+        "brezno-energia-commercial-journal-2023"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-brezno-martin-juhaniak-juhaniak-energia-board",
+      "candidateId": "draft-national-banskobystricky-kraj-brezno-martin-juhaniak",
+      "category": "employment_business",
+      "sourceIds": [
+        "brezno-energia-commercial-journal-2023"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-brezno-miroslav-fasang-fasang-energia-board",
+      "candidateId": "draft-national-banskobystricky-kraj-brezno-miroslav-fasang",
+      "category": "employment_business",
+      "sourceIds": [
+        "brezno-energia-commercial-journal-2023"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "brezno-energia-commercial-journal-2023",
+      "evidence": "Vestník 25.4.2023, strana 1, časť Dozorná rada: Ing. Miroslav Fašang, Ing. arch. Ján Králik, Mgr. Martin Juhaniak, Mgr. Ivana Donovalová; vznik funkcie u všetkých 21.4.2023."
+    }
+  ],
+  "identitySources": [
+    "https://mesto.brezno.sk/data-files/mesto/download/20230405-zapisnica-msz.pdf#page=21"
+  ],
+  "limitations": [
+    "Vestník z apríla 2023 uvádza začiatok funkcií. Bez ďalšieho overenia nepreukazuje ich skončenie, nepretržité alebo súčasné pôsobenie.",
+    "Uznesenie zastupiteľstva z 5.4.2023 je predchádzajúcim schválením osôb; dátum vzniku funkcie 21.4.2023 pochádza z Obchodného vestníka.",
+    "Zdroje nepreukazujú, či boli členovia dozornej rady odmeňovaní."
+  ],
+  "withheld": []
+}

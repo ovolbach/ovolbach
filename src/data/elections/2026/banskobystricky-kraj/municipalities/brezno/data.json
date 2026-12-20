@@ -1341,6 +1341,74 @@
       "sourceIds": [
         "brezno-gymnasium-inspection-struhar-2025"
       ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-brezno-city-council-1-5-donovalova-energia-board",
+      "candidateId": "draft-national-banskobystricky-kraj-brezno-city-council-1-5",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Dozorná rada BREZNO ENERGIA"
+      },
+      "text": {
+        "sk": "Podľa Obchodného vestníka vznikla Ivane Donovalovej 21. apríla 2023 funkcia členky dozornej rady spoločnosti BREZNO ENERGIA, s. r. o."
+      },
+      "period": "2023",
+      "sourceIds": [
+        "brezno-energia-commercial-journal-2023"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-brezno-city-council-1-10-kralik-energia-board",
+      "candidateId": "draft-national-banskobystricky-kraj-brezno-city-council-1-10",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Dozorná rada BREZNO ENERGIA"
+      },
+      "text": {
+        "sk": "Podľa Obchodného vestníka vznikla Jánovi Králikovi 21. apríla 2023 funkcia člena dozornej rady spoločnosti BREZNO ENERGIA, s. r. o."
+      },
+      "period": "2023",
+      "sourceIds": [
+        "brezno-energia-commercial-journal-2023"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-brezno-martin-juhaniak-juhaniak-energia-board",
+      "candidateId": "draft-national-banskobystricky-kraj-brezno-martin-juhaniak",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Dozorná rada BREZNO ENERGIA"
+      },
+      "text": {
+        "sk": "Podľa Obchodného vestníka vznikla Martinovi Juhaniakovi 21. apríla 2023 funkcia člena dozornej rady spoločnosti BREZNO ENERGIA, s. r. o."
+      },
+      "period": "2023",
+      "sourceIds": [
+        "brezno-energia-commercial-journal-2023"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-brezno-miroslav-fasang-fasang-energia-board",
+      "candidateId": "draft-national-banskobystricky-kraj-brezno-miroslav-fasang",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Dozorná rada BREZNO ENERGIA"
+      },
+      "text": {
+        "sk": "Podľa Obchodného vestníka vznikla Miroslavovi Fašangovi 21. apríla 2023 funkcia člena dozornej rady spoločnosti BREZNO ENERGIA, s. r. o."
+      },
+      "period": "2023",
+      "sourceIds": [
+        "brezno-energia-commercial-journal-2023"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1663,6 +1731,46 @@
       "checkedAt": "2026-12-20",
       "sourceIds": [
         "brezno-gymnasium-inspection-struhar-2025"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-brezno-city-council-1-5-employment-brezno-energia",
+      "candidateId": "draft-national-banskobystricky-kraj-brezno-city-council-1-5",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "brezno-energia-commercial-journal-2023"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-brezno-city-council-1-10-employment-brezno-energia",
+      "candidateId": "draft-national-banskobystricky-kraj-brezno-city-council-1-10",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "brezno-energia-commercial-journal-2023"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-brezno-martin-juhaniak-employment-brezno-energia",
+      "candidateId": "draft-national-banskobystricky-kraj-brezno-martin-juhaniak",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "brezno-energia-commercial-journal-2023"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-brezno-miroslav-fasang-employment-brezno-energia",
+      "candidateId": "draft-national-banskobystricky-kraj-brezno-miroslav-fasang",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "brezno-energia-commercial-journal-2023"
       ]
     }
   ]
