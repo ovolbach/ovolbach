@@ -2353,6 +2353,91 @@
         "pezinok-solga-uniba-profile"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-bsk-region-council-17-4-kramar-company-manager-2018",
+      "candidateId": "draft-bsk-region-council-17-4",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Konateľ spoločnosti"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Peter Kramár uvedený ako konateľ spoločnosti."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "pezinok-council-candidates-city-news-2018"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-pezinok-city-council-3-23-wagingerova-teacher-2018",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-3-23",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Učiteľka"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Mária Wagingerová uvedená ako učiteľka."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "pezinok-council-candidates-city-news-2018"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-pezinok-city-council-4-13-janecek-logistician-2018",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-4-13",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Logistik"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Peter Janeček uvedený ako logistik."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "pezinok-council-candidates-city-news-2018"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-pezinok-city-council-4-16-pitonak-company-manager-2018",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-4-16",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Konateľ spoločnosti"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Tomáš Pitoňák uvedený ako konateľ spoločnosti."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "pezinok-council-candidates-city-news-2018"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-pezinok-city-council-4-17-sedlak-state-employee-2018",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-4-17",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Štátny zamestnanec"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Justín Sedlák uvedený ako štátny zamestnanec."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "pezinok-council-candidates-city-news-2018"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2765,6 +2850,56 @@
         "pezinok-solga-uniba-profile"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-bsk-region-council-17-4-employment-2018-list",
+      "candidateId": "draft-bsk-region-council-17-4",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "pezinok-council-candidates-city-news-2018"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-bratislavsky-kraj-pezinok-city-council-3-23-employment-2018-list",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-3-23",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "pezinok-council-candidates-city-news-2018"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-bratislavsky-kraj-pezinok-city-council-4-13-employment-2018-list",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-4-13",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "pezinok-council-candidates-city-news-2018"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-bratislavsky-kraj-pezinok-city-council-4-16-employment-2018-list",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-4-16",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "pezinok-council-candidates-city-news-2018"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-bratislavsky-kraj-pezinok-city-council-4-17-employment-2018-list",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-4-17",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "pezinok-council-candidates-city-news-2018"
+      ]
     }
   ]
 }

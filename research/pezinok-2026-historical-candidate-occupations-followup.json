@@ -1,0 +1,89 @@
+{
+  "citySlug": "pezinok",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestský mesačník Pezinčan z októbra 2018 obsahuje mestský zoznam zaregistrovaných kandidátov s menami, titulmi, vekom, povolaniami a obvodmi. Porovnanie s mestským zoznamom 2026 podporuje totožnosť zhodou mena, mesta, volebného obvodu a vekovým posunom o 8 rokov: Kramár 43/51, Wagingerová 43/51, Janeček 32/40, Pitoňák 47/55 a Sedlák 63/71. Tituly Mgr. pri Wagingerovej a Pitoňákovi a JUDr. pri Sedlákovi sa zhodujú; Kramár má titul PhDr. až v zozname 2026. Obvody sú 1/1, 3/3, 4/4, 4/4 a 4/4. Kramár má spoločné ID komunálnej a krajskej kandidatúry. Kontrolované boli žurnály, alternatívne ID v dátach a pôvodné pokrytie. Výsledky volieb sa nedopĺňajú. PDF 2018 poskytol webový nástroj v extrahovanom texte; PDF 2026 bol načítaný cez Apify web-fetch (HTTP 200) a overený v extrahovanom texte bez vizuálnej kontroly strán.",
+  "baselineCoverage": [
+    {
+      "key": "bratislavsky-kraj/draft-bsk-region-council-17-4/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "bratislavsky-kraj/draft-national-bratislavsky-kraj-pezinok-city-council-3-23/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "bratislavsky-kraj/draft-national-bratislavsky-kraj-pezinok-city-council-4-13/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "bratislavsky-kraj/draft-national-bratislavsky-kraj-pezinok-city-council-4-16/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "bratislavsky-kraj/draft-national-bratislavsky-kraj-pezinok-city-council-4-17/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-bsk-region-council-17-4-kramar-company-manager-2018",
+      "candidateId": "draft-bsk-region-council-17-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "pezinok-council-candidates-city-news-2018"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-pezinok-city-council-3-23-wagingerova-teacher-2018",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-3-23",
+      "category": "employment_business",
+      "sourceIds": [
+        "pezinok-council-candidates-city-news-2018"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-pezinok-city-council-4-13-janecek-logistician-2018",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-4-13",
+      "category": "employment_business",
+      "sourceIds": [
+        "pezinok-council-candidates-city-news-2018"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-pezinok-city-council-4-16-pitonak-company-manager-2018",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-4-16",
+      "category": "employment_business",
+      "sourceIds": [
+        "pezinok-council-candidates-city-news-2018"
+      ]
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-pezinok-city-council-4-17-sedlak-state-employee-2018",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-city-council-4-17",
+      "category": "employment_business",
+      "sourceIds": [
+        "pezinok-council-candidates-city-news-2018"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "pezinok-council-candidates-city-news-2018",
+      "evidence": "Pezinčan, október 2018, strana 6: Kramár – konateľ spoločnosti; Wagingerová – učiteľka; Janeček – logistik; Pitoňák – konateľ spoločnosti; Sedlák – štátny zamestnanec."
+    }
+  ],
+  "identitySources": [
+    "https://www.pezinok.sk/download.dat?id=407D59DAA4DE43F4BCD13B69AA43D507-C55AE676C1B2B7D7373C2A626D809E5A&embed=true"
+  ],
+  "limitations": [
+    "Povolania sú prevzaté z kandidátneho zoznamu z roku 2018; zdroj nepreukazuje presný začiatok, ukončenie ani ich nepretržité alebo súčasné vykonávanie.",
+    "Zoznam neuvádza názvy spoločností Kramára a Pitoňáka, školu Wagingerovej ani zamestnávateľov Janečeka a Sedláka; tieto údaje sa netvrdia.",
+    "PDF boli čítané v automaticky extrahovanom texte; vizuálna kontrola sa neuskutočnila."
+  ],
+  "withheld": []
+}
