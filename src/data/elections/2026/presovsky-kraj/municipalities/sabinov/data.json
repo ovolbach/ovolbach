@@ -1423,6 +1423,91 @@
         "sabinov-magyar-festival-bulletin-2015"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-sabinov-city-council-1-7-matija-manager-2022",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-city-council-1-7",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Manažér"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Marek Matija uvedený ako manažér."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "sabinov-council-registration-2022-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-sabinov-city-council-1-11-soltisova-secondary-teacher-2022",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-city-council-1-11",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Stredoškolská učiteľka"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Alžbeta Šoltisová uvedená ako stredoškolská učiteľka."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "sabinov-council-registration-2022-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-sabinov-city-council-2-8-tupta-sales-representative-2022",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-city-council-2-8",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Obchodný zástupca"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Branislav Tupta uvedený ako obchodný zástupca."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "sabinov-council-registration-2022-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-sabinov-city-council-3-2-huraj-education-project-manager-2022",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-city-council-3-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Manažér vzdelávacích projektov"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Gabriel Huraj uvedený ako manažér medzinárodných vzdelávacích projektov, SZČO, remeselný umelec."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "sabinov-council-registration-2022-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-sabinov-jaroslav-soltys-soltys-bank-branch-director-2022",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-jaroslav-soltys",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Riaditeľ pobočky banky"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2022 je Jaroslav Šoltys uvedený ako riaditeľ pobočky banky."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "sabinov-council-registration-2022-occupations"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1629,6 +1714,56 @@
         "sabinov-magyar-festival-bulletin-2015"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-sabinov-city-council-1-7-employment-2022-list",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-city-council-1-7",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "sabinov-council-registration-2022-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-sabinov-city-council-1-11-employment-2022-list",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-city-council-1-11",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "sabinov-council-registration-2022-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-sabinov-city-council-2-8-employment-2022-list",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-city-council-2-8",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "sabinov-council-registration-2022-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-sabinov-city-council-3-2-employment-2022-list",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-city-council-3-2",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "sabinov-council-registration-2022-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-sabinov-jaroslav-soltys-employment-2022-list",
+      "candidateId": "draft-national-presovsky-kraj-sabinov-jaroslav-soltys",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "sabinov-council-registration-2022-occupations"
+      ]
     }
   ]
 }
