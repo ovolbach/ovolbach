@@ -1,0 +1,73 @@
+{
+  "citySlug": "kysucke-nove-mesto",
+  "regionSlug": "zilinsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business",
+    "programme_statements"
+  ],
+  "baselineCoverage": "Obe sekcie boli pending v /tmp/ovolbach-baseline-coverage.json; existujúce mestské denníky pokrývajú voľby a verejnú funkciu.",
+  "identityChecks": [
+    {
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-felicita-chromjakova",
+      "evidence": "Úradné výsledky mesta 2026 uvádzajú Felicitu Chromjakovú, prof. Ing., PhD., 58 rokov a profesiu univerzitná profesorka. Mestský profil pri ocenení v roku 2013 uvádza rovnaké meno, tituly a rok narodenia 1968. Univerzitná stránka uvádza totožné meno a tituly. Kandidátkina stránka vo webovom indexe uvádza profesúru v Zlíne a mestské ocenenie v roku 2013; objednaný volebný materiál výslovne identifikuje tú istú kandidátku.",
+      "sources": [
+        "https://www.kysuckenovemesto.sk/vysledky-volieb-do-organov-miestnej-samospravy-v-kysuckom-novom-meste-oznam/mid/519278/ma0/all/.html",
+        "https://www.kysuckenovemesto.sk/download_file_f.php?id=1015916#page=2",
+        "https://fame.utb.cz/o-fakulte/zakladni-informace/struktura/ustavy/ustav-prumysloveho-inzenyrstvi-a-informacnich-systemu/kontakty/",
+        "https://felicitachromjakova.sk/",
+        "https://www.zilinskyvecernik.sk/clanok/felicita-chromjakova-kysucke-nove-mesto-moze-fungovat-lepsie/18326/"
+      ],
+      "limits": "Kandidátkina stránka bola dostupná v indexe webového vyhľadávania, pri opätovnom priamom otvorení webový nástroj hlásil chybu. Nie je použitá na samostatné tvrdenie o programe."
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-felicita-chromjakova-university-employment-2026",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-felicita-chromjakova",
+      "category": "employment_business",
+      "sourceIds": [
+        "knm-chromjakova-utb-faculty-staff"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-felicita-chromjakova-campaign-housing-parking-2026",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-felicita-chromjakova",
+      "category": "programme_statements",
+      "sourceIds": [
+        "knm-chromjakova-campaign-pr-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "knm-chromjakova-utb-faculty-staff",
+      "url": "https://fame.utb.cz/o-fakulte/zakladni-informace/struktura/ustavy/ustav-prumysloveho-inzenyrstvi-a-informacnich-systemu/kontakty/",
+      "reviewedEvidence": "Univerzitný zoznam bol dostupný ako kópia v indexe webu; 20. 12. 2026 je dátum kontroly kópie, nie dátum aktualizácie univerzitnej stránky ani dôkaz aktuálneho zamestnania k tomuto dňu."
+    },
+    {
+      "id": "knm-chromjakova-campaign-pr-2026",
+      "url": "https://www.zilinskyvecernik.sk/clanok/felicita-chromjakova-kysucke-nove-mesto-moze-fungovat-lepsie/18326/",
+      "reviewedEvidence": "Text PR materiálu z 12. 10. 2026 bol dostupný cez index webového vyhľadávania. Priame otvorenie URL u nezávislého overovateľa zlyhalo; úplné priame prečítanie stránky preto netvrdíme."
+    }
+  ],
+  "withheld": [],
+  "independentReview": {
+    "reviewer": "Independent parallel reviewer (/root/review_city_east)",
+    "checkedAt": "2026-12-20",
+    "scope": "Totožnosť kandidátky, oba obsahové záznamy a ich primárne zdroje.",
+    "result": "Totožnosť a obsah dostupných indexovaných kópií potvrdené; zaznamenané rozdielne formulácie bytového návrhu a obmedzená dostupnosť zdrojov.",
+    "housingSourceComparison": [
+      {
+        "url": "https://www.zilinskyvecernik.sk/clanok/felicita-chromjakova-kysucke-nove-mesto-moze-fungovat-lepsie/18326/",
+        "evidence": "PR článok objednaný kandidátkou 12. 10. 2026 popisuje prestavbu budovy bývalého gymnázia na Kamencoch na mestské nájomné bývanie. Text je z indexovanej kópie; priame otvorenie nezávislému overovateľovi zlyhalo."
+      },
+      {
+        "url": "https://felicitachromjakova.sk/bytova-politika",
+        "evidence": "Indexovaná kópia stránky kandidátky opisuje projekt nového bytového domu v lokalite budovy Gymnázia Kamence. Neuvádza rovnakú formuláciu ako PR článok; dátum publikácie stránky nie je známy a priame otvorenie zlyhalo."
+      }
+    ],
+    "limits": "Nemožno zistiť, či ide o dva alternatívne projekty, zmenu návrhu alebo rozličný opis toho istého projektu. Zdroje sa nezlučujú; verejný záznam výslovne pripisuje konkrétny návrh PR článku."
+  }
+}

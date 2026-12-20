@@ -2151,6 +2151,40 @@
         "knm-tasr-inaugural-oaths-2026"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-felicita-chromjakova-university-employment-2026",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-felicita-chromjakova",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Akademické pracovisko"
+      },
+      "text": {
+        "sk": "V indexovanej kópii zoznamu Univerzity Tomáše Bati vo Zlíne je Felicita Chromjaková uvedená medzi profesormi Ústavu priemyselného inžinierstva a informačných systémov na Fakulte managementu a ekonomiky."
+      },
+      "period": "Nedatovaný profil, kópia overená 20. 12. 2026",
+      "sourceIds": [
+        "knm-chromjakova-utb-faculty-staff"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-kysucke-nove-mesto-felicita-chromjakova-campaign-housing-parking-2026",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-felicita-chromjakova",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Návrhy v kampani"
+      },
+      "text": {
+        "sk": "V platenom predvolebnom materiáli z 12. októbra 2026 Felicita Chromjaková navrhla prestavať budovu bývalého gymnázia na Kamencoch na mestské nájomné bývanie a vyhodnotiť parkovací systém podľa skúseností obyvateľov jednotlivých lokalít."
+      },
+      "period": "2026-10-12",
+      "sourceIds": [
+        "knm-chromjakova-campaign-pr-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2569,6 +2603,26 @@
         "knm-tasr-inaugural-oaths-2026"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-kysucke-nove-mesto-felicita-chromjakova-employment_business",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-felicita-chromjakova",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "knm-chromjakova-utb-faculty-staff"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-kysucke-nove-mesto-felicita-chromjakova-programme_statements",
+      "candidateId": "draft-national-zilinsky-kraj-kysucke-nove-mesto-felicita-chromjakova",
+      "category": "programme_statements",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "knm-chromjakova-campaign-pr-2026"
+      ]
     }
   ]
 }
