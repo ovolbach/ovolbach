@@ -263,6 +263,67 @@
         "office": "mayor",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-ksk-sebastovce-city-council-1-3-local-candidacy-2014",
+      "candidateId": "draft-ksk-sebastovce-city-council-1-3",
+      "category": "previous_elections",
+      "kind": "fact",
+      "label": {
+        "sk": "Kandidatúra 2014"
+      },
+      "text": {
+        "sk": "V roku 2014 bola uvedená medzi nezávislými kandidátmi do miestneho zastupiteľstva mestskej časti Košice – Šebastovce."
+      },
+      "period": "2014",
+      "sourceIds": [
+        "kosice-sebastovce-official-candidate-roster-2014",
+        "draft-kosice-sebastovce-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-ksk-sebastovce-city-council-1-3-local-council-election-2022",
+      "candidateId": "draft-ksk-sebastovce-city-council-1-3",
+      "category": "previous_elections",
+      "kind": "election_result",
+      "label": {
+        "sk": "Voľby miestneho zastupiteľstva 2022"
+      },
+      "text": {
+        "sk": "Vo voľbách do miestneho zastupiteľstva Košice – Šebastovce v roku 2022 získala 166 platných hlasov a bola zvolená."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "kosice-sebastovce-official-results-news-2022",
+        "kosice-sebastovce-makajiova-council-roster-2018",
+        "draft-kosice-sebastovce-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-20",
+      "election": {
+        "contestId": "2022-kosice-sebastovce-city-council",
+        "office": "municipal_council",
+        "outcome": "elected"
+      }
+    },
+    {
+      "id": "draft-ksk-sebastovce-city-council-1-3-local-office-2023",
+      "candidateId": "draft-ksk-sebastovce-city-council-1-3",
+      "category": "public_office",
+      "kind": "fact",
+      "label": {
+        "sk": "Miestne zastupiteľstvo"
+      },
+      "text": {
+        "sk": "Na zasadnutí miestneho zastupiteľstva Košice – Šebastovce 27. februára 2023 je uvedená medzi poslancami a ako predsedníčka komisie kultúry, mládeže a športu."
+      },
+      "period": "2023-02-27",
+      "sourceIds": [
+        "kosice-sebastovce-official-council-2023",
+        "kosice-sebastovce-makajiova-council-roster-2018",
+        "draft-kosice-sebastovce-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -352,6 +413,31 @@
         "draft-kosice-sebastovce-mayor-roster-2026"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-ksk-sebastovce-city-council-1-3-elections-2014-2022",
+      "candidateId": "draft-ksk-sebastovce-city-council-1-3",
+      "category": "previous_elections",
+      "status": "found",
+      "sourceIds": [
+        "kosice-sebastovce-official-candidate-roster-2014",
+        "draft-kosice-sebastovce-council-roster-2026",
+        "kosice-sebastovce-official-results-news-2022",
+        "kosice-sebastovce-makajiova-council-roster-2018"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-ksk-sebastovce-city-council-1-3-local-office-2023",
+      "candidateId": "draft-ksk-sebastovce-city-council-1-3",
+      "category": "public_office",
+      "status": "found",
+      "sourceIds": [
+        "kosice-sebastovce-official-council-2023",
+        "kosice-sebastovce-makajiova-council-roster-2018",
+        "draft-kosice-sebastovce-council-roster-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

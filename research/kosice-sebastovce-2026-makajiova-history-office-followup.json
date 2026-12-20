@@ -1,0 +1,85 @@
+{
+  "citySlug": "kosice-sebastovce",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "previous_elections",
+    "public_office"
+  ],
+  "method": "Historické volebné a úradné fakty boli overené v občasníku vydávanom mestskou časťou. Totožnosť podporuje zhoda mena a malej mestskej časti, veku 21 v roku 2014 a 33 v roku 2026 a registrácia 2018: 25 rokov a učiteľka, čo zodpovedá povolaniu a veku v údajoch 2026. Údaje 2026 sú už schválené a neboli opätovne preverované. Doklady 2022 a 2023 používajú titul Mgr.; údaj 2026 PaedDr. nie je s tým v rozpore.",
+  "claims": [
+    {
+      "id": "draft-ksk-sebastovce-city-council-1-3-local-candidacy-2014",
+      "candidateId": "draft-ksk-sebastovce-city-council-1-3",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-sebastovce-official-candidate-roster-2014",
+        "draft-kosice-sebastovce-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-ksk-sebastovce-city-council-1-3-local-council-election-2022",
+      "candidateId": "draft-ksk-sebastovce-city-council-1-3",
+      "category": "previous_elections",
+      "sourceIds": [
+        "kosice-sebastovce-official-results-news-2022",
+        "kosice-sebastovce-makajiova-council-roster-2018",
+        "draft-kosice-sebastovce-council-roster-2026"
+      ]
+    },
+    {
+      "id": "draft-ksk-sebastovce-city-council-1-3-local-office-2023",
+      "candidateId": "draft-ksk-sebastovce-city-council-1-3",
+      "category": "public_office",
+      "sourceIds": [
+        "kosice-sebastovce-official-council-2023",
+        "kosice-sebastovce-makajiova-council-roster-2018",
+        "draft-kosice-sebastovce-council-roster-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "kosice-sebastovce-official-candidate-roster-2014",
+      "status": 200,
+      "observation": "Strana 5: 21-ročná študentka, nezávislá kandidátka."
+    },
+    {
+      "id": "kosice-sebastovce-official-results-news-2022",
+      "status": 200,
+      "observation": "Strana 2: volebná komisia oznámila zvolenie a 166 platných hlasov."
+    },
+    {
+      "id": "kosice-sebastovce-official-council-2023",
+      "status": 200,
+      "observation": "Strany 1–2: rokovanie 27. februára 2023, poslankyňa a predsedníčka komisie."
+    },
+    {
+      "id": "kosice-sebastovce-makajiova-council-roster-2018",
+      "status": 200,
+      "observation": "Registrácia 2018: Mgr., 25 rokov, učiteľka."
+    }
+  ],
+  "limitations": [
+    "Zoznam podaných kandidatúr z roku 2014 nepotvrdzuje finálnu registráciu ani výsledok volieb. Funkcia v komisii je doložená k zasadnutiu 27. februára 2023; netvrdí sa jej nepretržité zastávanie.",
+    "Výsledok z roku 2022 používa miestny občasník a nezávislý prehľad údajov ŠÚ SR https://www.chcemvolit.sk/vysledky/2022/obec/kosice-sebastovce-599786."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/kosice-sebastovce/2026/kandidat/miroslava-makajiova/"
+  ],
+  "independentReview": {
+    "checkedAt": "2026-12-20",
+    "reviewer": "review_city_west",
+    "finding": "Nezávisle overené tri tvrdenia, zhoda mena, veku, povolania a lokality. Zdroj z roku 2014 uvádza podané kandidatúry, nie výslovne konečný zoznam registrovaných kandidátov. Zoznam z roku 2018 neuvádza stranícku príslušnosť. Snímky PDF neboli dostupné, použitý bol sprístupnený text dokumentov. V predchádzajúcich záznamoch neboli nájdené ďalšie kontroly public_office a previous_elections tejto osoby.",
+    "sources": [
+      "https://www.impoinfo.com/upload_news/477.pdf#page=5",
+      "https://www.impoinfo.com/upload_news/772.pdf#page=2",
+      "https://www.impoinfo.com/upload_news/803.pdf#page=2",
+      "https://www.kosiceonline.sk/zoznam-ke",
+      "https://stacilo.sk/obec/kosice-sebastovce",
+      "https://statvcislach.sk/volby/hladaj/?m=Miroslava+Makajiov%C3%A1"
+    ]
+  }
+}
