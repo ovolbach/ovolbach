@@ -1,0 +1,76 @@
+{
+  "citySlug": "brezno",
+  "regionSlug": "banskobystricky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Pôvodné coverage aj staršie lokálne a celoštátne research žurnály preverené. Vybrané profesijné skutočnosti o týchto kandidátoch neboli predtým uzatvorené. Nové sú len konkrétne pracoviská a historické časy, nie opätovné overovanie starých funkcií.",
+  "baselineCoverage": [
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-brezno-martin-ridzon/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "banskobystricky-kraj/draft-national-banskobystricky-kraj-brezno-daniel-struhar/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-banskobystricky-kraj-brezno-martin-ridzon-brezno-employment-office-2025",
+      "candidateId": "draft-national-banskobystricky-kraj-brezno-martin-ridzon",
+      "category": "employment_business",
+      "sourceIds": [
+        "brezno-employment-fair-ridzon-2025",
+        "brezno-labour-office-director-ridzon"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-brezno-daniel-struhar-gymnazium-chalupku-inspection-2025",
+      "candidateId": "draft-national-banskobystricky-kraj-brezno-daniel-struhar",
+      "category": "employment_business",
+      "sourceIds": [
+        "brezno-gymnasium-inspection-struhar-2025"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "brezno-employment-fair-ridzon-2025",
+      "evidence": "Mestský článok o burze práce 3. decembra 2025 uvádza Martina Ridzoňa ako riaditeľa Úradu práce, sociálnych vecí a rodiny v Brezne."
+    },
+    {
+      "id": "brezno-labour-office-director-ridzon",
+      "evidence": "Kontaktná stránka samotného úradu uvádza riaditeľa doc. Ing. Martina Ridzoňa, PhD. Nástroj web zobrazil kópiu indexovanú približne pred štyrmi mesiacmi; dátum vzniku stránky nie je uvedený."
+    },
+    {
+      "id": "brezno-gymnasium-inspection-struhar-2025",
+      "evidence": "Správa Štátnej školskej inšpekcie o kontrole z 26. mája 2025 na prvej strane uvádza Gymnázium Jána Chalupku v Brezne a Mgr. Daniela Struhára ako riaditeľa. Údaj pochádza z extrahovaného textu PDF; pokus o screenshot skončil chybou."
+    }
+  ],
+  "identitySources": [
+    {
+      "candidateId": "draft-national-banskobystricky-kraj-brezno-martin-ridzon",
+      "url": "https://www.upsvr.gov.sk/br/kontakty/kancelaria-riaditela.html?page_id=586811",
+      "basis": "Mestská kandidátka 2026 uvádza doc. Ing. Martina Ridzoňa, PhD., riaditeľa. Kontaktná stránka úradu má rovnaké meno a tituly, Brezno a riaditeľskú funkciu. Vek úrad neuvádza."
+    },
+    {
+      "candidateId": "draft-national-banskobystricky-kraj-brezno-daniel-struhar",
+      "url": "https://tomasabel.sk/volebn%C3%A9-obvody/volebn%C3%BD-obvod-%C4%8D-3",
+      "basis": "Vyhľadávací index kandidátskej stránky uvádza Mgr. Daniela Struhára, 41 rokov, ako kandidáta a riaditeľa Gymnázia Jána Chalupku; rovnaké meno, titul a školu uvádza inšpekčná správa a kandidátka 2026. Priame otvorenie kandidátskej stránky skončilo chybou; obsah je len z indexu."
+    }
+  ],
+  "limitations": [
+    "Údaje sú historicky pripísané konkrétnym udalostiam v roku 2025; nepreukazujú súčasné pracovné postavenie.",
+    "PDF inšpekcie bol čítaný ako extrahovaný text; nástroj web pri pokuse o screenshot oznámil chybu, a preto vizuálna kontrola snímky nebola vykonaná.",
+    "Stránka úradu má nedatovanú kópiu; dátum kontroly 20. decembra 2026 nie je dátumom vzniku stránky ani dôkazom aktuálnej funkcie.",
+    "Prístup ku kandidátskej stránke pri Struhárovi je len prostredníctvom vyhľadávacieho indexu; neuvádza sa ako priamo otvorená."
+  ],
+  "withheld": [],
+  "independentReview": {
+    "status": "pending",
+    "note": "Nezávislé redakčné posúdenie totožnosti a zdrojov je ešte potrebné."
+  }
+}

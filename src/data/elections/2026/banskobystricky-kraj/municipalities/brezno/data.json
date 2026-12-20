@@ -1306,6 +1306,41 @@
         "office": "municipal_council",
         "outcome": "substitute"
       }
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-brezno-martin-ridzon-brezno-employment-office-2025",
+      "candidateId": "draft-national-banskobystricky-kraj-brezno-martin-ridzon",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Riaditeľ úradu práce"
+      },
+      "text": {
+        "sk": "Mesto Brezno ho pri podujatí 3. decembra 2025 uviedlo ako riaditeľa Úradu práce, sociálnych vecí a rodiny Brezno."
+      },
+      "period": "2025-12-03",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "brezno-employment-fair-ridzon-2025",
+        "brezno-labour-office-director-ridzon"
+      ]
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-brezno-daniel-struhar-gymnazium-chalupku-inspection-2025",
+      "candidateId": "draft-national-banskobystricky-kraj-brezno-daniel-struhar",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Riaditeľ gymnázia"
+      },
+      "text": {
+        "sk": "Štátna školská inšpekcia ho v správe o kontrole z 26. mája 2025 uviedla ako riaditeľa Gymnázia Jána Chalupku v Brezne."
+      },
+      "period": "2025-05-26",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "brezno-gymnasium-inspection-struhar-2025"
+      ]
     }
   ],
   "researchCoverage": [
@@ -1608,6 +1643,27 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-brezno-martin-ridzon-employment_business",
+      "candidateId": "draft-national-banskobystricky-kraj-brezno-martin-ridzon",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "brezno-employment-fair-ridzon-2025",
+        "brezno-labour-office-director-ridzon"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-brezno-daniel-struhar-employment_business",
+      "candidateId": "draft-national-banskobystricky-kraj-brezno-daniel-struhar",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "brezno-gymnasium-inspection-struhar-2025"
+      ]
     }
   ]
 }
