@@ -1370,6 +1370,57 @@
         "office": "regional_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-mayor-0-2-education-ministry-2014",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-mayor-0-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Práca na ministerstve školstva"
+      },
+      "text": {
+        "sk": "Vo februári 2014 ho ministerstvo školstva uviedlo ako riaditeľa tlačového a informačného odboru."
+      },
+      "period": "2014",
+      "sourceIds": [
+        "medzilaborce-kalinak-minedu-2014"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-mayor-0-2-zmos-office-2022",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-mayor-0-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Práca v ZMOS"
+      },
+      "text": {
+        "sk": "V programe konferencie v auguste 2022 je uvedený ako ústredný riaditeľ Kancelárie Združenia miest a obcí Slovenska."
+      },
+      "period": "2022",
+      "sourceIds": [
+        "medzilaborce-kalinak-conference-2022"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-mayor-0-2-investment-ministry-appointment-2023",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-mayor-0-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Pôsobenie na ministerstve investícií"
+      },
+      "text": {
+        "sk": "Dňa 25. októbra 2023 bol vymenovaný za štátneho tajomníka Ministerstva investícií, regionálneho rozvoja a informatizácie SR."
+      },
+      "period": "2023",
+      "sourceIds": [
+        "medzilaborce-kalinak-government-appointment-2023"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1587,6 +1638,18 @@
         "medzilaborce-history-2022-regional-commission"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-medzilaborce-mayor-0-2-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-mayor-0-2",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "medzilaborce-kalinak-minedu-2014",
+        "medzilaborce-kalinak-conference-2022",
+        "medzilaborce-kalinak-government-appointment-2023"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

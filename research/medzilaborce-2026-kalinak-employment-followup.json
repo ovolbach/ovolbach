@@ -1,0 +1,78 @@
+{
+  "citySlug": "medzilaborce",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Primárne dokumenty ministerstva školstva z 14. 2. 2014, programu konferencie úradu splnomocnenca vlády z augusta 2022 a vládneho materiálu. Kandidáta 2026 spája s dnešným štátnym tajomníkom MV meno, titul a povolanie; TASR 9. 7. 2026 výslovne spája funkciu štátneho tajomníka MV s kandidatúrou v Medzilaborciach. Indexovaný životopis MV uvádza rovnaké meno, tituly aj všetky tri pracovné pozície, čo podporuje totožnosť.",
+  "baselineCoverage": [
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-medzilaborce-mayor-0-2/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-mayor-0-2-education-ministry-2014",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-mayor-0-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "medzilaborce-kalinak-minedu-2014"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-mayor-0-2-zmos-office-2022",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-mayor-0-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "medzilaborce-kalinak-conference-2022"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-medzilaborce-mayor-0-2-investment-ministry-appointment-2023",
+      "candidateId": "draft-national-presovsky-kraj-medzilaborce-mayor-0-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "medzilaborce-kalinak-government-appointment-2023"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "medzilaborce-kalinak-minedu-2014",
+      "evidence": "Tlačová správa z 14. 2. 2014 je podpísaná Michal Kaliňák, riaditeľ tlačového a informačného odboru."
+    },
+    {
+      "id": "medzilaborce-kalinak-conference-2022",
+      "evidence": "Strana 4 programu konferencie 11. – 12. 8. 2022 uvádza Michala Kaliňáka ako ústredného riaditeľa Kancelárie ZMOS."
+    },
+    {
+      "id": "medzilaborce-kalinak-government-appointment-2023",
+      "evidence": "Strana 4 uvádza vymenovanie za štátneho tajomníka ministerstva investícií 25. 10. 2023 uznesením vlády č. 560."
+    }
+  ],
+  "identitySources": [
+    "https://www.teraz.sk/komunalne-volby-2026/michal-kalinak-sa-bude-uchadzat-o-po/976699-clanok.html",
+    "https://www.minv.sk/?michal-kalinak="
+  ],
+  "limitations": [
+    "Životopis MV je dostupný v indexovanom texte vyhľadávača; pri priamom otvorení URL sa zobrazila domovská stránka ministerstva. V profile preto uvádzame len dátumy doložené priamo dostupnými dokumentmi, nie obdobia pracovných pomerov.",
+    "Dokumenty preukazujú funkciu v uvedený čas, nie celú dĺžku pôsobenia."
+  ],
+  "withheld": [],
+  "independentReview": {
+    "reviewer": "review_city_west",
+    "result": "Nezávisle potvrdené tri tvrdenia, priradenie kandidáta a baseline pending.",
+    "sources": [
+      "https://www.minedu.sk/nove-trendy-v-odbornom-vzdelavani/",
+      "https://www.minv.sk/swift_data/source/rozvoj_obcianskej_spolocnosti/participacia/2022/parti2_konferencia_august/PROGRAM_KONFERENCIA%202.0_11.-12.8.2022_finalna.pdf#page=4",
+      "https://rokovania.gov.sk/download.dat?id=B1DFDC7D0B4C43AE932793BC0BE21874-9676748192AD2F1EE0472B71E18271B0#page=4",
+      "https://www.teraz.sk/komunalne-volby-2026/michal-kalinak-sa-bude-uchadzat-o-po/976699-clanok.html"
+    ],
+    "limitations": [
+      "Program konferencie 2022 potvrdzuje uvedenie funkcie, nie skutočnú účasť na podujatí. Vládny materiál z roku 2023 informuje o uznesení vlády č. 560, nie je samotným uznesením."
+    ]
+  }
+}
