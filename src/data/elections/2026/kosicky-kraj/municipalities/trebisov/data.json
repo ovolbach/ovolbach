@@ -2431,6 +2431,57 @@
         "trebisov-minutes-2022-12-12"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-mayor-0-2-grammar-school-teacher-1998-2008",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-mayor-0-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Pôsobenie v školstve"
+      },
+      "text": {
+        "sk": "Podľa mestského profesijného profilu pôsobil v rokoch 1998 až 2008 ako učiteľ na Cirkevnom gymnáziu sv. Jána Krstiteľa v Trebišove."
+      },
+      "period": "1998–2008",
+      "sourceIds": [
+        "trebisov-cizmar-city-career"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-mayor-0-2-grammar-school-director-2013-2015",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-mayor-0-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vedenie školy"
+      },
+      "text": {
+        "sk": "Podľa mestského profesijného profilu bol v rokoch 2013 až 2015 riaditeľom Cirkevného gymnázia sv. Jána Krstiteľa v Trebišove."
+      },
+      "period": "2013–2015",
+      "sourceIds": [
+        "trebisov-cizmar-city-career"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-1-21-museum-director-2014",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-1-21",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Pôsobenie v kultúre"
+      },
+      "text": {
+        "sk": "Výročná správa múzea za rok 2014 ju uvádza ako riaditeľku Múzea a Kultúrneho centra južného Zemplína v Trebišove."
+      },
+      "period": "2014",
+      "sourceIds": [
+        "trebisov-kerestanova-museum-report-2014"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2824,6 +2875,26 @@
         "trebisov-minutes-2022-12-12"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-trebisov-mayor-0-2-employment_business",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-mayor-0-2",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "trebisov-cizmar-city-career"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-trebisov-city-council-1-21-employment_business",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-1-21",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "trebisov-kerestanova-museum-report-2014"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

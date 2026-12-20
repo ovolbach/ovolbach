@@ -1,0 +1,65 @@
+{
+  "citySlug": "trebisov",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Primárny profesijný dokument mesta a výročná správa múzea zo súboru Slovenského národného múzea. Čižmára spája meno, titul PhDr., funkcia primátora a rok narodenia 1975, zodpovedajúci veku 51 rokov v kandidatúre 2026. Kereštanovú spája meno, mesto a riadenie konkrétneho múzea a kultúrneho centra; dnešná stránka múzea ju uvádza s titulom PhDr., ktorý je uvedený aj v kandidatúre 2026.",
+  "baselineCoverage": [
+    {
+      "key": "kosicky-kraj/draft-national-kosicky-kraj-trebisov-mayor-0-2/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "kosicky-kraj/draft-national-kosicky-kraj-trebisov-city-council-1-21/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-mayor-0-2-grammar-school-teacher-1998-2008",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-mayor-0-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "trebisov-cizmar-city-career"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-mayor-0-2-grammar-school-director-2013-2015",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-mayor-0-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "trebisov-cizmar-city-career"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-1-21-museum-director-2014",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-1-21",
+      "category": "employment_business",
+      "sourceIds": [
+        "trebisov-kerestanova-museum-report-2014"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "trebisov-cizmar-city-career",
+      "evidence": "Strana 1: Cirkevné gymnázium sv. Jána Krstiteľa v Trebišove, učiteľ 1998–2008 a riaditeľ 2013–2015."
+    },
+    {
+      "id": "trebisov-kerestanova-museum-report-2014",
+      "evidence": "Strana 152: výročný údaj za rok 2014, riaditeľka Mgr. Beáta Kereštanová, Múzeum a Kultúrne centrum južného Zemplína v Trebišove."
+    }
+  ],
+  "identitySources": [
+    "https://www.muzeumtrebisov.sk/zamestnanci-muzea/",
+    "https://www.teraz.sk/kosicky-kraj/v-trebisove-m-cizmar-tesne-vyhral/106472-clanok.html"
+  ],
+  "limitations": [
+    "Pracovné obdobia Čižmára sú uvedené v mestskom dokumente len v rokoch; presné dni neodvodzujeme.",
+    "Výročná správa múzea používa titul Mgr. a uvádza funkciu v roku 2014; nepotvrdzuje celé časové obdobie jej pôsobenia ani presný dátum získania neskoršieho titulu."
+  ],
+  "withheld": []
+}
