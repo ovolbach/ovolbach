@@ -490,6 +490,40 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-ksk-dzungla-mayor-0-1-greentec-managing-director-bulletin-2023",
+      "candidateId": "draft-ksk-dzungla-mayor-0-1",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Funkcia v spoločnosti"
+      },
+      "text": {
+        "sk": "Obchodný vestník z januára 2023 ho uvádza ako konateľa GreenTec s.r.o. s dátumom vzniku funkcie 7. októbra 2016."
+      },
+      "period": "2023",
+      "sourceIds": [
+        "dzungla-kopcik-greentec-bulletin-2023"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-ksk-dzungla-city-council-1-2-greentec-managing-director-bulletin-2023",
+      "candidateId": "draft-ksk-dzungla-city-council-1-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Funkcia v spoločnosti"
+      },
+      "text": {
+        "sk": "Obchodný vestník z januára 2023 ho uvádza ako konateľa GreenTec s.r.o. s dátumom vzniku funkcie 7. októbra 2016."
+      },
+      "period": "2023",
+      "sourceIds": [
+        "dzungla-kopcik-greentec-bulletin-2023"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -656,6 +690,26 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-ksk-dzungla-mayor-0-1-employment-business",
+      "candidateId": "draft-ksk-dzungla-mayor-0-1",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "dzungla-kopcik-greentec-bulletin-2023"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-ksk-dzungla-city-council-1-2-employment-business",
+      "candidateId": "draft-ksk-dzungla-city-council-1-2",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "dzungla-kopcik-greentec-bulletin-2023"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

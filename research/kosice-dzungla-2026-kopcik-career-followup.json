@@ -1,0 +1,60 @@
+{
+  "citySlug": "kosice-dzungla",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Samostatné overenie otvorených sekcií oboch kandidátnych profilov v Obchodnom vestníku. Ing. Ivana Kopčíka z Džungle spája celé meno, titul, obec a rok narodenia zodpovedajúci veku 53 v roku 2026. Voličský prehľad výslovne spája kandidatúru na starostu aj poslanca; obidva existujúce kandidátne identifikátory preto dostávajú to isté časovo ohraničené tvrdenie, bez zmeny identity či kandidátok.",
+  "baselineCoverage": [
+    {
+      "key": "kosicky-kraj/draft-ksk-dzungla-mayor-0-1/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "kosicky-kraj/draft-ksk-dzungla-city-council-1-2/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-ksk-dzungla-mayor-0-1-greentec-managing-director-bulletin-2023",
+      "candidateId": "draft-ksk-dzungla-mayor-0-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "dzungla-kopcik-greentec-bulletin-2023"
+      ]
+    },
+    {
+      "id": "draft-ksk-dzungla-city-council-1-2-greentec-managing-director-bulletin-2023",
+      "candidateId": "draft-ksk-dzungla-city-council-1-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "dzungla-kopcik-greentec-bulletin-2023"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "dzungla-kopcik-greentec-bulletin-2023",
+      "evidence": "Vestník č. 15/2023 z 23. januára 2023 uvádza pri GreenTec s.r.o. Ing. Ivana Kopčíka z Džungle ako konateľa so vznikom funkcie 07.10.2016; rok narodenia súhlasí s kandidátnym vekom 53 rokov."
+    }
+  ],
+  "identitySources": [
+    "https://podnyradar.sk/volby-2026/kosice-dzungla.html",
+    "https://komunalne-volby.sk/kosicky-kraj/mestska-cast-kosice-dzungla-zoznam-kandidatov-pre-volby-starostov-a-primatorov-2026/",
+    "https://komunalne-volby.sk/kosicky-kraj/okres-kosice-i/kosice-dzungla/kandidati-do-zastupitelstva-mesta-obce-kosice-dzungla-vo-volebnom-obvode-1/2-ivan-kopcik-kandiduje-do-zastupitelstva-obce-mesta-kosice-dzungla-vo-volebnom-obvode-c-1/"
+  ],
+  "limitations": [
+    "Vestník bol čítaný v textovej vrstve PDF webového nástroja; vizuálna snímka nebola dostupná.",
+    "Záznam sa vzťahuje k zverejneniu v roku 2023; aktuálnosť funkcie po tomto dátume sa netvrdí.",
+    "V iných obciach sa vyskytujú rovnomenné osoby; agregátory ich môžu zamieňať. Identifikácia preto využíva iba obec, titul a zhodu veku v kandidátke s rokom narodenia v primárnom vestníku.",
+    "Obe pôvodné sekcie employment_business sú pending, predchádzajúce žurnály neobsahujú tieto kandidátne identifikátory. Existujúce oddelené profily totožného kandidáta sa nemenia."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/kosice-dzungla/2026/kandidat/ivan-kopcik-draft-ksk-dzungla-mayor-0-1/",
+    "/kosice-dzungla/2026/kandidat/ivan-kopcik-draft-ksk-dzungla-city-council-1-2/"
+  ]
+}
