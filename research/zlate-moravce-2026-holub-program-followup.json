@@ -1,0 +1,64 @@
+{
+  "citySlug": "zlate-moravce",
+  "regionSlug": "nitriansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "programme_statements"
+  ],
+  "method": "Samostatne overené dosiaľ neskúmané návrhy v kandidátskom programe a jeho vyhlásení pri oznámení kandidatúry. Návrhy sa neuvádzajú ako realizované opatrenia.",
+  "baselineCoverage": [
+    {
+      "key": "nitriansky-kraj/draft-national-nitriansky-kraj-zlate-moravce-marek-holub/programme_statements",
+      "status": "pending"
+    }
+  ],
+  "identityChecks": [
+    {
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-marek-holub",
+      "evidence": "Úradná kandidatúra z roku 2026 uvádza Ing. Mareka Holuba, 45 rokov, zmenového inžiniera. Vyhlásenie pri ohlásení kandidatúry uvádza zhodné meno, titul, vek aj povolanie, viceprimátora mesta a vlastný web marekholub.sk. Mestský plán z roku 2024 potvrdzuje meno, titul a funkciu viceprimátora.",
+      "sources": [
+        "https://www.zlatemoravce.info/2026/04/marek-holub-chce-bezpecne-a-prosperujuce-zlate-moravce/",
+        "https://www.zlatemoravce.eu/download_file_f.php?id=2226858#page=3"
+      ],
+      "sourceIds": [
+        "zlate-moravce-mayor-roster-2026"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-nitriansky-kraj-zlate-moravce-marek-holub-police-patrols",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-marek-holub",
+      "category": "programme_statements",
+      "sourceIds": [
+        "zlate-moravce-holub-campaign-program",
+        "zlate-moravce-holub-announcement-2026"
+      ]
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-zlate-moravce-marek-holub-road-repairs",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-marek-holub",
+      "category": "programme_statements",
+      "sourceIds": [
+        "zlate-moravce-holub-campaign-program",
+        "zlate-moravce-holub-announcement-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "zlate-moravce-holub-campaign-program",
+      "evidence": "Indexovaný kandidátsky program bez www: posilniť hliadky a spoluprácu so štátnou políciou; postupne zahrnúť opravy ciest a chodníkov do rozpočtu."
+    },
+    {
+      "id": "zlate-moravce-holub-announcement-2026",
+      "evidence": "Pri oznámení kandidatúry 10. apríla 2026 uviedol posilnenie hliadok, spoluprácu so štátnou políciou a systematické opravy ciest a chodníkov."
+    }
+  ],
+  "limitations": [
+    "Kandidátska stránka sa priamo neotvorila, bola prečítaná indexovaná verzia; dátum publikovania programu sa nepodarilo určiť.",
+    "Indexované verzie marekholub.sk a www.marekholub.sk majú rozdielne usporiadanie a rozsah programu; zvolené návrhy sú potvrdené aj publikovaným vyhlásením z 10. apríla 2026."
+  ],
+  "withheld": []
+}

@@ -1587,6 +1587,40 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-zlate-moravce-marek-holub-police-patrols",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-marek-holub",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Bezpečnosť v meste"
+      },
+      "text": {
+        "sk": "V kandidátskom programe navrhol posilnenie hliadok mestskej polície v teréne a spoluprácu so štátnou políciou."
+      },
+      "sourceIds": [
+        "zlate-moravce-holub-campaign-program",
+        "zlate-moravce-holub-announcement-2026"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-nitriansky-kraj-zlate-moravce-marek-holub-road-repairs",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-marek-holub",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Opravy ciest a chodníkov"
+      },
+      "text": {
+        "sk": "V kandidátskom programe navrhol pokračovať v rekonštrukcii ciest a chodníkov a postupne zahŕňať opravy do mestského rozpočtu."
+      },
+      "sourceIds": [
+        "zlate-moravce-holub-campaign-program",
+        "zlate-moravce-holub-announcement-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1677,6 +1711,17 @@
         "zlate-moravce-council-registration-2022"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-nitriansky-kraj-zlate-moravce-marek-holub-programme_statements",
+      "candidateId": "draft-national-nitriansky-kraj-zlate-moravce-marek-holub",
+      "category": "programme_statements",
+      "status": "found",
+      "sourceIds": [
+        "zlate-moravce-holub-campaign-program",
+        "zlate-moravce-holub-announcement-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
