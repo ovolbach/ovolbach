@@ -460,6 +460,40 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-ksk-myslava-mayor-0-1-dominican-organist-2002-2013",
+      "candidateId": "draft-ksk-myslava-mayor-0-1",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Organista v Košiciach"
+      },
+      "text": {
+        "sk": "V rokoch 2002 až 2013 pôsobil ako organista dominikánskeho kostola v Košiciach."
+      },
+      "period": "2002–2013",
+      "sourceIds": [
+        "myslava-beer-municipal-news-2018"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-ksk-myslava-mayor-0-1-business-support-manager-2021",
+      "candidateId": "draft-ksk-myslava-mayor-0-1",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Práca v oblasti IT"
+      },
+      "text": {
+        "sk": "Časopis Hudobný život ho v roku 2021 uviedol ako Business Support Manager v spoločnosti Deutsche Telekom IT Solutions Slovakia."
+      },
+      "period": "2021",
+      "sourceIds": [
+        "myslava-beer-music-centre-interview-2021"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -626,6 +660,17 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-ksk-myslava-mayor-0-1-employment-business",
+      "candidateId": "draft-ksk-myslava-mayor-0-1",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "myslava-beer-municipal-news-2018",
+        "myslava-beer-music-centre-interview-2021"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

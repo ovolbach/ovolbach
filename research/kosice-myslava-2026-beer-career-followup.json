@@ -1,0 +1,63 @@
+{
+  "citySlug": "kosice-myslava",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Samostatné overenie nových profesijných faktov v obecných novinách a rozhovore pre odborný časopis. Identitu kandidáta spája celé meno, mesto, profesia organistu a rok narodenia 1989 z novín s vekom 37 rokov v kandidátke 2026; identitu organistu a starostu výslovne spája program Hanusových dní a cirkevný časopis z roku 2024.",
+  "baselineCoverage": [
+    {
+      "key": "kosicky-kraj/draft-ksk-myslava-mayor-0-1/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-ksk-myslava-mayor-0-1-dominican-organist-2002-2013",
+      "candidateId": "draft-ksk-myslava-mayor-0-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "myslava-beer-municipal-news-2018"
+      ]
+    },
+    {
+      "id": "draft-ksk-myslava-mayor-0-1-business-support-manager-2021",
+      "candidateId": "draft-ksk-myslava-mayor-0-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "myslava-beer-music-centre-interview-2021"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "myslava-beer-municipal-news-2018",
+      "evidence": "Myslavčan 1/2018 na str. 11 uvádza, že František Beer (*1989), rodák z Myslavy, pôsobil v rokoch 2002–2013 ako organista dominikánskeho kostola v Košiciach."
+    },
+    {
+      "id": "myslava-beer-music-centre-interview-2021",
+      "evidence": "Hudobný život 1–2/2021 na str. 26 uvádza v sprievodnom profile k rozhovoru jeho prácu Business Support Manager v Deutsche Telekom IT Solutions Slovakia; daný časopis taktiež uvádza 2002–2013 pri dominikánskom kostole."
+    }
+  ],
+  "identitySources": [
+    "https://hanusovedni.sk/sk/khd/speakers/696/frantisek-beer/",
+    "https://www.pv-zpko.sk/wp-content/uploads/Svedectvo-6-2024.pdf#page=5",
+    "https://www.myslava.eu/download_file_f.php?id=946837#page=11"
+  ],
+  "limitations": [
+    "Primárny PDF zdroj Myslavčan bol čítaný v textovej vrstve webového nástroja; screenshot nebol dostupný.",
+    "Profil z roku 2018 datuje začiatok asistencie organistu v Lübecku do 2013, profil v časopise z roku 2021 do 2012; tento rozporný údaj nie je publikovaný.",
+    "Pracovná pozícia v IT je pripísaná sprievodnému profilu pri rozhovore v roku 2021, nie je potvrdená jej aktuálnosť."
+  ],
+  "withheld": [
+    {
+      "candidateId": "draft-ksk-myslava-mayor-0-1",
+      "fact": "Obdobie asistencie v Lübecku má v zdrojoch rozdielny začiatok 2012/2013."
+    }
+  ],
+  "profiles": [
+    "/kosice-myslava/2026/kandidat/frantisek-beer/"
+  ]
+}
