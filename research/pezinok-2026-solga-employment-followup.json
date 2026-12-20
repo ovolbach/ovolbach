@@ -1,0 +1,43 @@
+{
+  "citySlug": "pezinok",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Overenie novej profesijnej sekcie v univerzitnom registri, s priradením osoby ku kandidátovi podľa veku, povolania a vlastnej kandidatúry.",
+  "identityChecks": [
+    {
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-mayor-0-3",
+      "evidence": "Mestský zoznam kandidatúr 2026 uvádza Adama Solgu, Mgr. et Mgr., PhD., 43 rokov, vysokoškolského pedagóga. Univerzitná charakteristika uvádza Adama Solgu, rok narodenia 1983, vysokoškolského pedagóga na Filozofickej fakulte UK. Kandidátov web sám uvádza pôsobenie na Filozofickej fakulte UK a štúdium na Filozofickej aj Právnickej fakulte UK. Zhoduje sa vek, meno, povolanie, pracovisko a vzdelanie.",
+      "sourceIds": [
+        "pezinok-mayor-candidates-2026",
+        "pezinok-solga-uniba-profile",
+        "pezinok-solga-candidate-site-2026"
+      ],
+      "limits": "Mestský zoznam 2026 je existujúci úradný podklad v dátach; pri tomto overení sa odkaz vo webovom nástroji nepodarilo znovu otvoriť."
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-bratislavsky-kraj-pezinok-mayor-0-3-uniba-education-career",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-mayor-0-3",
+      "category": "employment_business",
+      "sourceIds": [
+        "pezinok-solga-uniba-profile"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "pezinok-solga-uniba-profile",
+      "reviewedEvidence": "Univerzitný profil prečítaný cez webový nástroj 2026-12-20; stav HTTP a hash neboli merané."
+    },
+    {
+      "id": "pezinok-solga-candidate-site-2026",
+      "reviewedEvidence": "Kandidátov web prečítaný cez webový nástroj 2026-12-20; stav HTTP a hash neboli merané."
+    }
+  ],
+  "withheld": []
+}

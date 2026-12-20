@@ -2336,6 +2336,23 @@
         "pezinok-council-inaugural-minutes-2022"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-bratislavsky-kraj-pezinok-mayor-0-3-uniba-education-career",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-mayor-0-3",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vzdelanie a profesijné pôsobenie"
+      },
+      "text": {
+        "sk": "Univerzita Komenského uvádza, že Adam Solga absolvoval druhý stupeň štúdia žurnalistiky v roku 2006 a práva v roku 2013. Ako vysokoškolský pedagóg pôsobí na jej Filozofickej fakulte od roku 2018."
+      },
+      "period": "2006–2013; od 2018, stav overený 20. 12. 2026",
+      "sourceIds": [
+        "pezinok-solga-uniba-profile"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2738,6 +2755,16 @@
         "pezinok-council-inaugural-minutes-2022"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-bratislavsky-kraj-pezinok-mayor-0-3-employment_business",
+      "candidateId": "draft-national-bratislavsky-kraj-pezinok-mayor-0-3",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "pezinok-solga-uniba-profile"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
