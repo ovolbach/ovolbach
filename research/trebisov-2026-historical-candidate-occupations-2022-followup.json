@@ -1,0 +1,113 @@
+{
+  "citySlug": "trebisov",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Mestský zoznam kandidátov z 12. septembra 2022 uvádza mená, tituly, vek, povolania a volebné obvody. Pri porovnaní s mestským zoznamom 2026 sa zhodujú mená, mesto a vekový posun o štyri roky: Čičatko 55/59, Hreháčová 54/58, Petro 53/57, Rusnák 26/30, Homindová 55/59, Jílek 45/49 a Partila 49/53. Zhodujú sa tituly Ing. pri Petrovi, Rusnákovi a Homindovej, Mgr. pri Jílekovi a RNDr. pri Partilovi. Obvody 2022/2026 sú 2/1, 2/1, 1/1, 1/1, 2/2, 2/2 a 2/2. Kontrolované boli žurnály, alternatívne ID a pôvodné pokrytie; osem profilov s už overeným zamestnaním v zozname 2018 sa nemení. Predtým overené volebné výsledky sa nedopĺňajú. PDF 2022 bolo prečítané v extrahovanom texte webového nástroja a PDF 2026 cez Apify web-fetch (HTTP 200); originálne obrazy strán neboli pri tejto kontrole vizuálne overené.",
+  "baselineCoverage": [
+    {
+      "key": "kosicky-kraj/draft-national-kosicky-kraj-trebisov-city-council-1-2/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "kosicky-kraj/draft-national-kosicky-kraj-trebisov-city-council-1-14/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "kosicky-kraj/draft-national-kosicky-kraj-trebisov-city-council-1-30/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "kosicky-kraj/draft-national-kosicky-kraj-trebisov-city-council-1-32/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "kosicky-kraj/draft-national-kosicky-kraj-trebisov-city-council-2-10/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "kosicky-kraj/draft-national-kosicky-kraj-trebisov-city-council-2-17/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "kosicky-kraj/draft-national-kosicky-kraj-trebisov-city-council-2-31/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-1-2-cicatko-centre-head-2022",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-1-2",
+      "category": "employment_business",
+      "sourceIds": [
+        "trebisov-council-registration-2022"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-1-14-hrehacova-financial-adviser-2022",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-1-14",
+      "category": "employment_business",
+      "sourceIds": [
+        "trebisov-council-registration-2022"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-1-30-petro-economist-2022",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-1-30",
+      "category": "employment_business",
+      "sourceIds": [
+        "trebisov-council-registration-2022"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-1-32-rusnak-director-2022",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-1-32",
+      "category": "employment_business",
+      "sourceIds": [
+        "trebisov-council-registration-2022"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-2-10-homindova-department-head-2022",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-2-10",
+      "category": "employment_business",
+      "sourceIds": [
+        "trebisov-council-registration-2022"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-2-17-jilek-prime-minister-adviser-2022",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-2-17",
+      "category": "employment_business",
+      "sourceIds": [
+        "trebisov-council-registration-2022"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-trebisov-city-council-2-31-partila-secondary-school-director-2022",
+      "candidateId": "draft-national-kosicky-kraj-trebisov-city-council-2-31",
+      "category": "employment_business",
+      "sourceIds": [
+        "trebisov-council-registration-2022"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "trebisov-council-registration-2022",
+      "evidence": "Mestský zoznam kandidátov 2022: Čičatko – vedúci strediska; Hreháčová – finančná poradkyňa; Petro – ekonóm; Rusnák – konateľ spoločnosti; Homindová – vedúca odboru; Jílek – poradca predsedu vlády; Partila – riaditeľ strednej školy."
+    }
+  ],
+  "identitySources": [
+    "https://www.trebisov.sk/articles/file/30014"
+  ],
+  "limitations": [
+    "Povolania sú prevzaté z kandidátneho zoznamu z roku 2022; zdroj nepreukazuje presný začiatok, ukončenie ani ich nepretržité alebo súčasné vykonávanie.",
+    "Zoznam neuvádza zamestnávateľov, pracoviská, meno predsedu vlády ani názov strediska, spoločnosti, odboru či školy; tieto údaje sa netvrdia.",
+    "Pri Čičatkovi a Hreháčovej sa zmenilo číslo obvodu; identitu podporujú meno, mesto a vek. PDF boli čítané v automaticky extrahovanom texte; vizuálna kontrola sa neuskutočnila."
+  ],
+  "withheld": []
+}
