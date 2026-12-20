@@ -1365,6 +1365,40 @@
         "office": "municipal_council",
         "outcome": "substitute"
       }
+    },
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-city-council-1-9-primary-school-start-1988",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-1-9",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Práca v školstve"
+      },
+      "text": {
+        "sk": "V profesijných údajoch v zozname ministerstva uviedla, že v roku 1988 nastúpila pracovať na základnú školu v Spišskej Novej Vsi."
+      },
+      "period": "1988",
+      "sourceIds": [
+        "gelnica-leskova-supervision-register-2013"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-city-council-1-9-district-social-office-1994-2003",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-1-9",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Práca v sociálnej oblasti"
+      },
+      "text": {
+        "sk": "V profesijných údajoch v zozname ministerstva uviedla, že v rokoch 1994 až 2003 pracovala na obvodnom alebo okresnom úrade v Gelnici v oblasti sociálnych vecí."
+      },
+      "period": "1994–2003",
+      "sourceIds": [
+        "gelnica-leskova-supervision-register-2013"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -1613,6 +1647,16 @@
         "gelnica-history-2022-postoj"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-kosicky-kraj-gelnica-city-council-1-9-employment_business",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-1-9",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "gelnica-leskova-supervision-register-2013"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

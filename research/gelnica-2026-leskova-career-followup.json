@@ -1,0 +1,49 @@
+{
+  "citySlug": "gelnica",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Primárne profesijné vyjadrenie kandidátky v zozname ministerstva a mestské volebné materiály. Totožnosť spája meno Lýdia Lešková, tituly doc., PhDr., Ing., PhD., vysokoškolská pedagogika a Gelnica; mestské volebné materiály 2018 uvádzajú pri kandidátke vek 52 rokov, ktorý zodpovedá veku 60 v roku 2026.",
+  "baselineCoverage": [
+    {
+      "key": "kosicky-kraj/draft-national-kosicky-kraj-gelnica-city-council-1-9/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-city-council-1-9-primary-school-start-1988",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-1-9",
+      "category": "employment_business",
+      "sourceIds": [
+        "gelnica-leskova-supervision-register-2013"
+      ]
+    },
+    {
+      "id": "draft-national-kosicky-kraj-gelnica-city-council-1-9-district-social-office-1994-2003",
+      "candidateId": "draft-national-kosicky-kraj-gelnica-city-council-1-9",
+      "category": "employment_business",
+      "sourceIds": [
+        "gelnica-leskova-supervision-register-2013"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gelnica-leskova-supervision-register-2013",
+      "evidence": "Strana 14, záznam č. 15 s dátumom 24. 9. 2013: osobné profesijné vyjadrenie o nástupe na ZŠ v Spišskej Novej Vsi v roku 1988 a pôsobení na obvodnom/okresnom úrade v Gelnici v sociálnej oblasti 1994–2003."
+    }
+  ],
+  "identitySources": [
+    "https://www.gelnica.sk/download_file_f.php?id=1071184#page=2",
+    "https://www.gelnica.sk/download_file_f.php?id=1071184#page=5"
+  ],
+  "limitations": [
+    "Záznam neuvádza dátum ukončenia práce na škole ani presné dátumy v období 1994–2003; neodvodzujeme ich.",
+    "Ide o vlastné profesijné údaje osoby zachytené v zozname ministerstva, preto sú takto pripísané."
+  ],
+  "withheld": []
+}
