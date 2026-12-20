@@ -94,6 +94,13 @@
     "Pri kontrole mestského zoznamu bola čítaná lokálna kópia textovej vrstvy PDF s overeným SHA-256; originál web neotvoril a obrazy strán neboli vizuálne kontrolované. Oznámenie výsledkov sa zobrazilo vo webovom indexe test.bytca.sk."
   ],
   "independentReview": {
-    "status": "pending"
-  }
+    "status": "passed",
+    "checkedAt": "2026-12-20",
+    "note": "Nezávisle overené zvolenie podľa vyhlásenia mestskej volebnej komisie 2018 a totožnosť podľa veku, mesta a kandidátnych listín."
+  },
+  "profiles": [
+    "/bytca/2026/kandidat/miroslav-frolo/",
+    "/bytca/2026/kandidat/maria-lee-fujdiakova/",
+    "/bytca/2026/kandidat/julius-lovas/"
+  ]
 }
