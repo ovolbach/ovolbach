@@ -1,0 +1,72 @@
+{
+  "citySlug": "kezmarok",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Primárna správa štátnej školskej inšpekcie a uznesenie mestského zastupiteľstva. U Brutovskej sa zhoduje meno, titul, povolanie riaditeľky základnej školy a región; indexovaný text kandidátskeho profilu navyše konkrétne spája kandidatúru 2026 so ZŠ s MŠ Rakúsy. U Sabolovej sa zhoduje meno, titul, mesto a profesia riaditeľky školy; mestský text z roku 2021 ju zároveň opisuje ako poslankyňu a riaditeľku, v súlade s jej skôr overenou kandidatúrou v roku 2022.",
+  "baselineCoverage": [
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-kezmarok-city-council-1-4/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-kezmarok-city-council-2-18/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-1-4-rakusy-school-director-2023",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-1-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "kezmarok-brutovska-rakusy-inspection-2023"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-2-18-garbiarska-school-director-2018",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-2-18",
+      "category": "employment_business",
+      "sourceIds": [
+        "kezmarok-sabolova-award-resolution-2018"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "kezmarok-brutovska-rakusy-inspection-2023",
+      "evidence": "Strana 1 inšpekčnej správy: inšpekcia 9. – 13. a 16. októbra 2023, Základná škola s materskou školou Rakúsy 81, vedúca zamestnankyňa Mgr. Lucia Brutovská, riaditeľka školy."
+    },
+    {
+      "id": "kezmarok-sabolova-award-resolution-2018",
+      "evidence": "Strana 5 uznesenia č. 54/2018: PhDr. Marta Sabolová, dlhoročná pedagogička a riaditeľka SOŠ Garbiarska."
+    }
+  ],
+  "identitySources": [
+    "https://kezmarokvsrdci.sk/volby-2026/",
+    "https://www.kezmarok.sk/aktuality/2021/kezmarske-zeny-nam-mozu-zavidiet/",
+    "https://rakusy.esmao.sk/edu/school/school/629"
+  ],
+  "limitations": [
+    "Indexovaný kandidátsky profil Brutovskej a mestský článok o Sabolovej boli dostupné len vo výsledkoch vyhľadávania, pri priamom otvorení webový nástroj hlásil chybu. Samotné fakty podkladajú dostupné primárne dokumenty.",
+    "Uvedené funkcie sú časovo viazané na dokumenty, nepreukazujú nepretržité alebo súčasné pôsobenie."
+  ],
+  "withheld": [],
+  "independentReview": {
+    "reviewer": "review_city_west",
+    "result": "Nezávisle potvrdené obe tvrdenia, priradenie kandidátok a baseline pending.",
+    "sources": [
+      "https://www.ssi.sk/wp-content/uploads/2024/01/7008_21_PO_ZS_34.pdf#page=1",
+      "https://anaxios.blog.pravda.sk/2026/09/16/lucia-brutovska-nikdy-to-nevzdam/",
+      "https://www.kezmarok.sk/wp-content/uploads/2021/02/Zasadanie-zo-d%C5%88a-10.5.2018-Uznesenie.pdf#page=5",
+      "https://www.kezmarok.sk/wp-content/uploads/2021/05/2010_22.pdf#page=11",
+      "https://www.kezmarok.sk/wp-content/uploads/2021/05/2015_12.pdf#page=5"
+    ],
+    "limitations": [
+      "Blog o Brutovskej bol dostupný len v indexovanom texte; jeho priame otvorenie sa nepodarilo."
+    ]
+  }
+}

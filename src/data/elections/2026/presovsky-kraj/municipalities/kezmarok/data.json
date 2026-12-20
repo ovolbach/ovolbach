@@ -1772,6 +1772,40 @@
         "kezmarok-mayor-candidates-2026"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-1-4-rakusy-school-director-2023",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-1-4",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Pôsobenie v školstve"
+      },
+      "text": {
+        "sk": "Pri školskej inšpekcii v októbri 2023 bola uvedená ako riaditeľka Základnej školy s materskou školou v Rakúsoch."
+      },
+      "period": "2023",
+      "sourceIds": [
+        "kezmarok-brutovska-rakusy-inspection-2023"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-2-18-garbiarska-school-director-2018",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-2-18",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Pôsobenie v školstve"
+      },
+      "text": {
+        "sk": "V uznesení mestského zastupiteľstva z mája 2018 bola uvedená ako riaditeľka Strednej odbornej školy na Garbiarskej ulici v Kežmarku."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "kezmarok-sabolova-award-resolution-2018"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2062,6 +2096,26 @@
         "kezmarok-mayor-candidates-2026"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-kezmarok-city-council-1-4-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-1-4",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "kezmarok-brutovska-rakusy-inspection-2023"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-national-presovsky-kraj-kezmarok-city-council-2-18-employment_business",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-2-18",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "kezmarok-sabolova-award-resolution-2018"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
