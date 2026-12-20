@@ -124,6 +124,36 @@ function validatedSources(sources: Source[]): Source[] {
   return sources;
 }
 
+// Source URLs are inert data; keep every other field and every unverified URL
+// in the worker scan. Rendered links must match both the source ID and URL.
+function workerScanText(path: string, value: string, context: EditorialContext): string {
+  if (path === 'src/data/sources.json') {
+    try {
+      const records = sourceSchema.array().parse(JSON.parse(value));
+      if (new Set(records.map((source) => source.id)).size !== records.length
+        || new Set(records.map((source) => new URL(source.url).href)).size !== records.length) return value;
+      const urls = new Set(records.map((source) => source.url));
+      const fields = [...value.matchAll(/"url"\s*:\s*("(?:\\.|[^"\\])*")/gu)];
+      const found = fields.map((field) => JSON.parse(field[1]!) as unknown);
+      if (found.length !== records.length || new Set(found).size !== records.length
+        || found.some((url) => typeof url !== 'string' || !urls.has(url))) return value;
+      return value.replace(/("url"\s*:\s*)"(?:\\.|[^"\\])*"/gu, '$1""');
+    } catch { return value; }
+  }
+  if (!path.startsWith('dist/') || !path.endsWith('.html')) return value;
+  const sources = validatedSources(context.sources);
+  if (new Set(sources.map((source) => new URL(source.url).href)).size !== sources.length) return value;
+  return value.replace(/<!--[^]*?-->|<(?:script|style)\b[^>]*>[^]*?<\/(?:script|style)>|<a\b[^>]*>/giu, (tag) => {
+    if (!/^<a\b/iu.test(tag)) return tag;
+    const ids = [...tag.matchAll(/\bdata-source-id\s*=\s*"([^"]*)"/giu)];
+    const hrefs = [...tag.matchAll(/\bhref\s*=\s*"([^"]*)"/giu)];
+    if (ids.length !== 1 || hrefs.length !== 1) return tag;
+    const source = sources.find((item) => item.id === decodeHtmlEntities(ids[0]![1]!));
+    if (!source || decodeHtmlEntities(hrefs[0]![1]!) !== source.url) return tag;
+    return tag.replace(hrefs[0]![0], 'href=""');
+  });
+}
+
 function isAttributedText(value: unknown, sources: Source[]): boolean {
   const parsed = claimSchema.safeParse(value);
   if (!parsed.success) return false;
@@ -191,6 +221,7 @@ function attributedEditorialText(path: string, value: string, context: Editorial
 export function findStaticSiteIssues(path: string, value: string, allowedImageUrls: ReadonlySet<string> = new Set(), context: EditorialContext = { sources: [], claims: [] }): string[] {
   const normalizedPath = path.replaceAll('\\', '/');
   const normalized = normalizeStaticText(value);
+  const workerText = normalizeStaticText(workerScanText(normalizedPath, value, context));
   const issues = new Set<string>();
 
   if (/\bdocument\s*(?:\.\s*cookie\b|\[\s*['"]cookie['"]\s*\])/u.test(normalized)) issues.add('document.cookie');
@@ -198,16 +229,16 @@ export function findStaticSiteIssues(path: string, value: string, allowedImageUr
   if (/\bsessionstorage\b/u.test(normalized)) issues.add('sessionStorage');
   if (/\bindexeddb\s*(?:\.\s*(?:open|deletedatabase)\b|\[\s*['"](?:open|deletedatabase)['"]\s*\])/u.test(normalized)) issues.add('IndexedDB');
   if (/\b(?:caches|cachestorage)\b/u.test(normalized)) issues.add('Cache Storage');
-  if (/\bservice[-_]?worker\b/u.test(normalized)) issues.add('service worker');
-  if (/\b(?:new\s+(?:shared)?worker|(?:shared)?worker\b|worker[-_]?loader|\?worker\b)/u.test(normalized)) issues.add('worker');
-  for (const match of normalized.matchAll(/\b(?:const|let|var)\s+(\w+)\s*=\s*navigator\s*(?:\.\s*serviceworker\b|\[\s*\(?\s*['"]serviceworker['"][^\]]*\])/gu)) {
-    if (new RegExp(`\\b${match[1]}\\s*\\.\\s*register\\b`, 'u').test(normalized)) issues.add('service worker');
+  if (/\bservice[-_]?worker\b/u.test(workerText)) issues.add('service worker');
+  if (/\b(?:new\s+(?:shared)?worker|(?:shared)?worker\b|worker[-_]?loader|\?worker\b)/u.test(workerText)) issues.add('worker');
+  for (const match of workerText.matchAll(/\b(?:const|let|var)\s+(\w+)\s*=\s*navigator\s*(?:\.\s*serviceworker\b|\[\s*\(?\s*['"]serviceworker['"][^\]]*\])/gu)) {
+    if (new RegExp(`\\b${match[1]}\\s*\\.\\s*register\\b`, 'u').test(workerText)) issues.add('service worker');
   }
   if (/(?:google-analytics\.com|googletagmanager\.com|plausible\.io|matomo\.cloud|segment\.com|mixpanel\.com|hotjar\.com)/u.test(normalized)) issues.add('analytics host');
   if (/(?:gtag\(|fbq\(|_paq\.push|analytics\.track\()/u.test(normalized)) issues.add('tracking script');
   if (hasServiceWorkerArtifact(normalizedPath)) issues.add('service worker artifact');
-  if (/(?:addeventlistener\s*\(\s*['"]fetch['"]|skipwaiting\s*\(|clients\s*\.\s*claim\s*\(|importscripts\s*\(|\bworkbox\b)/u.test(normalized)) issues.add('service worker content');
-  if (/(?:addeventlistener\s*\(\s*['"](?:fetch|push|sync|periodicsync|notificationclick|message)['"]|\b(?:self|globalthis)\s*\.\s*on(?:fetch|push|sync|periodicsync|notificationclick|message)\s*=|\bclients\b|importscripts\s*\(|\bworkbox\b)/u.test(normalized)) issues.add('worker runtime');
+  if (/(?:addeventlistener\s*\(\s*['"]fetch['"]|skipwaiting\s*\(|clients\s*\.\s*claim\s*\(|importscripts\s*\(|\bworkbox\b)/u.test(workerText)) issues.add('service worker content');
+  if (/(?:addeventlistener\s*\(\s*['"](?:fetch|push|sync|periodicsync|notificationclick|message)['"]|\b(?:self|globalthis)\s*\.\s*on(?:fetch|push|sync|periodicsync|notificationclick|message)\s*=|\bclients\b|importscripts\s*\(|\bworkbox\b)/u.test(workerText)) issues.add('worker runtime');
   if (hasUnlicensedImageRendering(normalizedPath, normalized, allowedImageUrls)) issues.add('unlicensed image rendering');
 
   const attributedText = attributedEditorialText(normalizedPath, value, context, issues);

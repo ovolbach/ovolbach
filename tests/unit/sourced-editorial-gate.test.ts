@@ -7,6 +7,31 @@ const context = { sources: [source], claims: [] };
 const scan = (path: string, data: unknown, sources = [source]) => findStaticSiteIssues(path, JSON.stringify(data), new Set(), { sources, claims: [] });
 
 describe('precise sourced editorial gate', () => {
+  it('excludes only validated source URLs from the worker scan', () => {
+    const urlSource = { ...baseSource, url: 'https://example.com/clients/file.pdf' };
+    expect(scan('src/data/sources.json', [urlSource], [urlSource])).toEqual([]);
+    expect(scan('src/data/other.json', [urlSource], [urlSource])).toContain('worker runtime');
+    expect(scan('src/data/sources.json', [{ ...urlSource, extra: 'x' }], [urlSource])).toContain('worker runtime');
+    expect(scan('src/data/sources.json', [{ ...urlSource, url: 'http://example.com/clients/file.pdf' }], [urlSource])).toContain('worker runtime');
+    expect(scan('src/data/sources.json', [urlSource, urlSource], [urlSource])).toContain('worker runtime');
+    expect(scan('src/data/sources.json', [{ ...urlSource, title: 'clients' }], [urlSource])).toContain('worker runtime');
+    const hiddenDuplicate = JSON.stringify([urlSource]).replace('"title":', '"title":"clients.claim()","title":');
+    expect(findStaticSiteIssues('src/data/sources.json', hiddenDuplicate)).toContain('worker runtime');
+  });
+  it('excludes an exact validated rendered source href but still scans other content', () => {
+    const urlSource = { ...baseSource, url: 'https://example.com/clients/file.pdf' };
+    const context = { sources: [urlSource], claims: [] };
+    const path = 'dist/example/index.html';
+    const link = `<a data-source-id="${urlSource.id}" data-source-field="title" href="${urlSource.url}">${urlSource.title}</a>`;
+    expect(findStaticSiteIssues(path, link, new Set(), context)).toEqual([]);
+    expect(findStaticSiteIssues(path, `${link}<p>clients</p>`, new Set(), context)).toContain('worker runtime');
+    expect(findStaticSiteIssues(path, `${link}<script>clients.claim()</script>`, new Set(), context)).toContain('worker runtime');
+    expect(findStaticSiteIssues(path, link.replace(urlSource.id, 'missing'), new Set(), context)).toContain('worker runtime');
+    expect(findStaticSiteIssues(path, link.replace('file.pdf', 'other.pdf'), new Set(), context)).toContain('worker runtime');
+    expect(findStaticSiteIssues(path, link, new Set(), { sources: [], claims: [] })).toContain('worker runtime');
+    expect(findStaticSiteIssues(path, `<script>const s = '${link}'; clients.claim()</script>`, new Set(), context)).toContain('worker runtime');
+    expect(findStaticSiteIssues(path, link.replace(urlSource.title, 'best winner'), new Set(), context)).toContain('prohibited public label');
+  });
   it('ignores validated source IDs in source records', () => {
     const source = { ...baseSource, id: 'official-winners' };
     expect(scan('src/data/sources.json', [source], [source])).toEqual([]);
