@@ -1024,6 +1024,40 @@
         "turcianske-hus-city-bio-profession"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-30-municipal-services-procurator-2021",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-30",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Pôsobenie v technických službách"
+      },
+      "text": {
+        "sk": "Zápisnica mestskej rady z 9. decembra 2021 ho uvádza ako prokuristu spoločnosti Technické služby Turčianske Teplice, s. r. o."
+      },
+      "period": "2021-12-09",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "turcianske-teplice-tribulik-city-council-2021"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-17-turcianske-teplice-district-head-2014",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-17",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Prednosta okresného úradu"
+      },
+      "text": {
+        "sk": "V dokumente ministerstva vnútra z 10. októbra 2014 je uvedený ako prednosta Okresného úradu Turčianske Teplice."
+      },
+      "period": "2014-10-10",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "turcianske-teplice-kovalcik-district-office-2014"
+      ]
     }
   ],
   "researchCoverage": [
@@ -1154,6 +1188,26 @@
       "checkedAt": "2026-12-20",
       "sourceIds": [
         "turcianske-hus-city-bio-profession"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-30-employment_business",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-30",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "turcianske-teplice-tribulik-city-council-2021"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-17-employment_business",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-17",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "turcianske-teplice-kovalcik-district-office-2014"
       ]
     }
   ]

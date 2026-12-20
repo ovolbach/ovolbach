@@ -1,0 +1,73 @@
+{
+  "citySlug": "turcianske-teplice",
+  "regionSlug": "zilinsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Overený pôvodný baseline coverage a staršie lokálne a celoštátne research žurnály; obe vybrané sekcie employment_business boli pending. U Kovalčíka starší national-2026-status-legend-audit už nezávisle od tejto sekcie skontroloval funkciu na okresnom úrade Martin v roku 2026 pri regionálnej kandidátke; táto skôr overená skutočnosť sa znovu neskúma ani nepridáva. Nový údaj sa výslovne týka iného pracoviska a roku 2014.",
+  "baselineCoverage": [
+    {
+      "key": "zilinsky-kraj/draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-30/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "zilinsky-kraj/draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-17/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-30-municipal-services-procurator-2021",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-30",
+      "category": "employment_business",
+      "sourceIds": [
+        "turcianske-teplice-tribulik-city-council-2021"
+      ]
+    },
+    {
+      "id": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-17-turcianske-teplice-district-head-2014",
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-17",
+      "category": "employment_business",
+      "sourceIds": [
+        "turcianske-teplice-kovalcik-district-office-2014"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "turcianske-teplice-tribulik-city-council-2021",
+      "evidence": "Zápisnica zo zasadnutia mestskej rady 9. decembra 2021 na strane 6 uvádza Miroslava Tribulíka ako prokuristu spoločnosti Technické služby Turčianske Teplice."
+    },
+    {
+      "id": "turcianske-teplice-kovalcik-district-office-2014",
+      "evidence": "Dokument Ministerstva vnútra z 10. októbra 2014 na strane 3 uvádza Ing. Miroslava Kovalčíka ako prednostu Okresného úradu Turčianske Teplice."
+    }
+  ],
+  "identitySources": [
+    {
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-30",
+      "url": "https://www.turciansketeplice.sk/volby.html",
+      "basis": "Mestská kandidátka 2022 uvádza Miroslava Tribulíka, 57 rokov, prokuristu v Turčianskych Tepliciach. Kandidátna listina 2026 má rovnaké meno, mesto, vek 61 a vedúceho technických služieb. Mestská zápisnica z 2021 uvádza rovnaké meno, mesto a funkciu prokuristu konkrétnych technických služieb."
+    },
+    {
+      "candidateId": "draft-national-zilinsky-kraj-turcianske-teplice-city-council-1-17",
+      "url": "https://www.martinskenoviny.sk/wp-content/uploads/2024/01/web_1_2024_martinske.pdf#page=12",
+      "basis": "Starší národný audit spároval regionálnu kandidátku s mestskou kandidátkou na základe mena, titulu, veku, mesta a súčasnej profesie. V rozhovore pre Martinské noviny z januára 2024 Miroslav Kovalčík, vtedajší prednosta okresného úradu Martin, sám uvádza predchádzajúce pôsobenie vo funkcii prednostu v Turčianskych Tepliciach. Dokument ministerstva z 2014 uvádza rovnaké meno, titul a predchádzajúci úrad."
+    }
+  ],
+  "limitations": [
+    "Údaj o Tribulíkovi sa vzťahuje na zápisnicu z 9. decembra 2021 a nedokazuje trvanie tejto konkrétnej funkcie po uvedenom dátume. Mestská kontaktná stránka uvádza meno aj bez dátumu, zatiaľ čo firemné registre uvádzajú zánik prokúry v roku 2024; súčasné zastávanie prokúry sa preto netvrdí.",
+    "Údaj o Kovalčíkovi sa týka Okresného úradu Turčianske Teplice v roku 2014; údaje o úrade Martin v roku 2026 boli už skôr overené v národnom audite a nie sú tu opakovane skúmané.",
+    "Dokumenty a rozhovor v PDF boli čítané ako extrahovaný text; nástroj web pri pokuse o screenshot oznámil chybu, a preto vizuálna kontrola snímok nebola vykonaná."
+  ],
+  "independentReview": {
+    "status": "pending",
+    "note": "Čaká na nezávislé overenie nových historických zdrojov a totožnosti."
+  },
+  "profiles": [
+    "/turcianske-teplice/2026/kandidat/miroslav-tribulik/",
+    "/turcianske-teplice/2026/kandidat/miroslav-kovalcik/"
+  ]
+}
