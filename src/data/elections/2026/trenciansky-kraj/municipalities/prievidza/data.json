@@ -2493,6 +2493,40 @@
         "office": "municipal_council",
         "outcome": "substitute"
       }
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-prievidza-mayor-0-5-slsp-1994-1996",
+      "candidateId": "draft-national-trenciansky-kraj-prievidza-mayor-0-5",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Slovenská sporiteľňa"
+      },
+      "text": {
+        "sk": "Podľa životopisu zverejneného mestom pracovala Katarína Macháčková od februára 1994 do marca 1996 ako právnička v Slovenskej sporiteľni v Prievidzi."
+      },
+      "period": "02/1994–03/1996",
+      "sourceIds": [
+        "prievidza-machackova-city-cv"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-prievidza-mayor-0-5-prima-zdroj-1996-1999",
+      "candidateId": "draft-national-trenciansky-kraj-prievidza-mayor-0-5",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "PRIMA ZDROJ"
+      },
+      "text": {
+        "sk": "Podľa životopisu zverejneného mestom pracovala Katarína Macháčková od júna 1996 do júna 1999 ako právnička v spoločnosti PRIMA ZDROJ s.r.o. v Prievidzi."
+      },
+      "period": "06/1996–06/1999",
+      "sourceIds": [
+        "prievidza-machackova-city-cv"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2864,6 +2898,16 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-national-trenciansky-kraj-prievidza-mayor-0-5-employment_business",
+      "candidateId": "draft-national-trenciansky-kraj-prievidza-mayor-0-5",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "prievidza-machackova-city-cv"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

@@ -1,0 +1,57 @@
+{
+  "citySlug": "prievidza",
+  "regionSlug": "trenciansky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Nové profesijné údaje overené v životopise zverejnenom mestom. Východiskové coverage employment_business bolo pending; výskyty mena a pracovísk v žurnáloch boli vyhľadané a tieto konkrétne fakty sa v nich nenašli.",
+  "identityChecks": [
+    {
+      "candidateId": "draft-national-trenciansky-kraj-prievidza-mayor-0-5",
+      "evidence": "Mestský životopis uvádza JUDr. Katarínu Macháčkovú, narodenú 1970, ako primátorku Prievidze; školský životopis uvádza rovnakú osobu, rok narodenia, titul aj funkciu primátorky. Schválený mestský zoznam kandidátov 2026 uvádza JUDr. Katarínu Macháčkovú, 56 rokov, primátorku mesta.",
+      "sourceIds": [
+        "prievidza-machackova-city-cv",
+        "bojnice-school-machackova-biography",
+        "prievidza-municipal-candidates-2026"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-trenciansky-kraj-prievidza-mayor-0-5-slsp-1994-1996",
+      "candidateId": "draft-national-trenciansky-kraj-prievidza-mayor-0-5",
+      "category": "employment_business",
+      "sourceIds": [
+        "prievidza-machackova-city-cv"
+      ]
+    },
+    {
+      "id": "draft-national-trenciansky-kraj-prievidza-mayor-0-5-prima-zdroj-1996-1999",
+      "candidateId": "draft-national-trenciansky-kraj-prievidza-mayor-0-5",
+      "category": "employment_business",
+      "sourceIds": [
+        "prievidza-machackova-city-cv"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "prievidza-machackova-city-cv",
+      "reviewedEvidence": "PDF prečítaný webovým nástrojom 20. 12. 2026; HTTP stav a hash neboli merané."
+    },
+    {
+      "id": "bojnice-school-machackova-biography",
+      "reviewedEvidence": "PDF prečítaný webovým nástrojom 20. 12. 2026; HTTP stav a hash neboli merané."
+    }
+  ],
+  "withheld": [
+    {
+      "reason": "Životopis pri niektorých iných pracovných obdobiach uvádza prekrývajúce sa termíny, ako aj nedatovaný údaj „súčasnosť“; tieto informácie sa v tomto doplnení netvrdia."
+    }
+  ],
+  "profiles": [
+    "/prievidza/2026/kandidat/katarina-machackova/"
+  ]
+}
