@@ -1,0 +1,50 @@
+{
+  "citySlug": "bratislava-karlova-ves",
+  "regionSlug": "bratislavsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "programme_statements"
+  ],
+  "method": "Konkrétne návrhy overené na kandidátovej programovej stránke. Uvedené sú ako návrhy a plánovaný začiatok, bez tvrdenia o realizácii. Východiskové coverage programme_statements bolo pending. Vyhľadanie mena a ID v žurnáloch nenašlo tieto predtým overené návrhy.",
+  "identityChecks": [
+    {
+      "candidateId": "draft-bsk-city-council-9-8",
+      "evidence": "Stránka sa hlási k Martinovi Vicianovi, kandidatúre na starostu Karlovej Vsi a koalícii Team Bratislava, Progresívne Slovensko, Sloboda a Solidarita, Demokrati. Schválený oficiálny zoznam 2026 uvádza Ing. Martina Viciana, 46 rokov, kandidáta na starostu Karlovej Vsi za rovnakú koalíciu.",
+      "sourceIds": [
+        "karlova-ves-vician-candidate-program-2026",
+        "bratislava-karlova-ves-mayor-registration-2026"
+      ],
+      "limits": "Programová stránka neuvádza vek ani titul kandidáta."
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-bsk-city-council-9-8-program-jurigovo",
+      "candidateId": "draft-bsk-city-council-9-8",
+      "category": "programme_statements",
+      "sourceIds": [
+        "karlova-ves-vician-candidate-program-2026"
+      ]
+    },
+    {
+      "id": "draft-bsk-city-council-9-8-program-park-snp",
+      "candidateId": "draft-bsk-city-council-9-8",
+      "category": "programme_statements",
+      "sourceIds": [
+        "karlova-ves-vician-candidate-program-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "karlova-ves-vician-candidate-program-2026",
+      "reviewedEvidence": "Kandidátska stránka načítaná priamo 20. 12. 2026 cez Apify web-fetch, cieľový HTTP 200. Dátum publikovania stránky nebol zistený. Na nezávislé prečítanie uložený textový výstup s metadátami v /tmp/ovolbach-karlova-vician-source.md, SHA-256 3ca104a4ead9ebeb00ea2291881ffaf4f87174fb8a4a2af086b82cd308dee2f5; hash sa vzťahuje na uložený text, nie pôvodné HTML."
+    }
+  ],
+  "withheld": [],
+  "profiles": [
+    "/bratislava-karlova-ves/2026/kandidat/martin-vician/",
+    "/bratislavsky-kraj/2026/kandidat/martin-vician/"
+  ]
+}

@@ -2168,6 +2168,38 @@
         "office": "municipal_council",
         "outcome": "substitute"
       }
+    },
+    {
+      "id": "draft-bsk-city-council-9-8-program-jurigovo",
+      "candidateId": "draft-bsk-city-council-9-8",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Jurigovo námestie"
+      },
+      "text": {
+        "sk": "V programe navrhuje v spolupráci s magistrátom začať v roku 2027 prvú etapu rekonštrukcie Jurigovho námestia a garáží pod ním."
+      },
+      "sourceIds": [
+        "karlova-ves-vician-candidate-program-2026"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-bsk-city-council-9-8-program-park-snp",
+      "candidateId": "draft-bsk-city-council-9-8",
+      "category": "programme_statements",
+      "kind": "fact",
+      "label": {
+        "sk": "Park SNP"
+      },
+      "text": {
+        "sk": "V programe navrhuje pripraviť komplexný projekt obnovy Parku SNP spolu s magistrátom, Mestskými lesmi a Metropolitným inštitútom Bratislavy."
+      },
+      "sourceIds": [
+        "karlova-ves-vician-candidate-program-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2845,6 +2877,16 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-bsk-city-council-9-8-programme_statements",
+      "candidateId": "draft-bsk-city-council-9-8",
+      "category": "programme_statements",
+      "status": "found",
+      "sourceIds": [
+        "karlova-ves-vician-candidate-program-2026"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
