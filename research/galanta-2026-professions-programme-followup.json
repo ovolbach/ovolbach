@@ -101,5 +101,18 @@
     "V starších mestských denníkoch sú u týchto kandidátov zaznamenané voľby a odovzdanie úradu, nie uvedené profesijné fakty ani tento návrh.",
     "Pokusy o screenshot mestských PDF webovým nástrojom zlyhali; kontrola vychádza z textových výpisov."
   ],
-  "withheld": []
+  "withheld": [],
+  "independentReview": {
+    "reviewer": "independent editorial reviewer",
+    "checkedAt": "2026-12-20",
+    "result": "Potvrdené všetky tri tvrdenia a totožnosť kandidátov. Program kandidáta bol nezávisle načítaný cez Apify s HTTP 200; mestský profil primátora spája Petra Koleka s vedením kultúrneho strediska. Mestský výsledok volieb potvrdzuje kandidatúru Zuzany Morovičovej.",
+    "sources": [
+      "https://peterkolek.sk/program",
+      "https://www.galanta.sk/samosprava/volene-organy-mesta/primator-1/",
+      "https://www.galanta.sk/modules/file_storage/download.php?file=49b63ca2%7C1146#page=6",
+      "https://www.galanta.sk/evt_file.php?file=10207#page=7",
+      "https://www.galanta.sk/evt_file.php?file=8530#page=7",
+      "https://www.galanta.sk/zivot-v-meste/spravy-a-oznamy-msu/vysledky-komunalnych-volieb-2026-v-galante-6864sk.html"
+    ]
+  }
 }
