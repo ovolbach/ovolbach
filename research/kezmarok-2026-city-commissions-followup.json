@@ -1,0 +1,113 @@
+{
+  "citySlug": "kezmarok",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "public_office"
+  ],
+  "method": "Kontrola výhradne pôvodne otvorených sekcií, mestského prehľadu komisií, identity, starších žurnálov a alternatívnych ID v krajskej i mestskej časti. Predtým overené volebné výsledky ani zamestnanie sa nespracúvali.",
+  "baselineCoverage": {
+    "presovsky-kraj/draft-national-presovsky-kraj-kezmarok-mayor-0-2/public_office": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-kezmarok-city-council-1-8/public_office": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-kezmarok-city-council-2-18/public_office": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-kezmarok-city-council-3-8/public_office": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-kezmarok-jozef-matia/public_office": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-kezmarok-city-council-3-18/public_office": "pending",
+    "presovsky-kraj/draft-national-presovsky-kraj-kezmarok-city-council-3-20/public_office": "pending"
+  },
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-mayor-0-2-city-commission-listed-2023",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-mayor-0-2",
+      "category": "public_office",
+      "sourceIds": [
+        "kezmarok-municipal-commissions-2023"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-1-8-city-commission-listed-2023",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-1-8",
+      "category": "public_office",
+      "sourceIds": [
+        "kezmarok-municipal-commissions-2023"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-2-18-city-commission-listed-2023",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-2-18",
+      "category": "public_office",
+      "sourceIds": [
+        "kezmarok-municipal-commissions-2023"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-3-8-city-commission-listed-2023",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-3-8",
+      "category": "public_office",
+      "sourceIds": [
+        "kezmarok-municipal-commissions-2023"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-jozef-matia-city-commission-listed-2023",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-jozef-matia",
+      "category": "public_office",
+      "sourceIds": [
+        "kezmarok-municipal-commissions-2023"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-3-18-city-commission-listed-2023",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-3-18",
+      "category": "public_office",
+      "sourceIds": [
+        "kezmarok-municipal-commissions-2023"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-kezmarok-city-council-3-20-city-commission-listed-2023",
+      "candidateId": "draft-national-presovsky-kraj-kezmarok-city-council-3-20",
+      "category": "public_office",
+      "sourceIds": [
+        "kezmarok-municipal-commissions-2023"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "kezmarok-municipal-commissions-2023",
+      "evidence": "Mestský článok publikovaný 6. 1. a aktualizovaný 17. 11. 2023 uvádza zloženie komisií: Gáborčík a Juhász členovia a Sabolová predsedníčka komisie školstva; Jurgovianová a Pavlíková členky kultúrnej komisie; Matia predseda a Zakucia člen finančnej komisie. Zdroj neuvádza dátum vzniku alebo zániku funkcií."
+    }
+  ],
+  "identitySources": [
+    {
+      "url": "https://www.kezmarok.sk/samosprava/volby-2022/volby-do-organov-samospravy-obci/zverejnenie-zoznamov-zaregistrovanych-kandidatov-na-primatora-mesta-kezmarok-a-na-poslancov-mestskeho-zastupitelstva-v-kezmarku/",
+      "evidence": "Mestský zoznam 2022 uvádza Michala Gaborčíka 50 rokov, Jozefa Juhásza 49, Martu Sabolovú 66, Jozefa Matiu 39, Ivetu Pavlíkovú 52 a Jána Zakuciu 34; predtým overené mestské karty 2026 uvádzajú zodpovedajúce veky 54, 53, 70, 43, 56 a 38. Zhoduje sa miesto a pri piatich uvedených aj príslušné tituly; mesto v zozname 2022 zapisuje Gaborčík bez dĺžňa."
+    },
+    {
+      "url": "https://www.sssbielavoda.sk/nasa-riaditelka-skoly-bola-ocenena-krajom/",
+      "evidence": "Škola v Kežmarku uvádza Mgr. Annu Jurgovianovú ako riaditeľku špeciálnej školy. Zhoda celého mena, mesta a profesie s už overenou kandidatúrou; regionálne aj mestské alternatívne ID majú public_office pôvodne pending."
+    },
+    {
+      "url": "https://www.kezmarok.sk/wp-content/uploads/2026/05/Prezencna-listina-zasadnutia-komisie-pre-ochranu-verejneho-zaujmu-pri-vykone-funkcii-funkcionarov-16_04_2026.pdf#page=1",
+      "evidence": "Mestská prezenčná listina komisie z apríla 2026 uvádza Mgr. Bc. Jozefa Matiu a PhDr. Martu Sabolovú; zhodujú sa tituly a miesto."
+    }
+  ],
+  "limitations": [
+    "Článok z januára bol aktualizovaný v novembri 2023, preto sa uvádza všeobecne prehľad z roku 2023 bez presného dňa zvolenia či tvrdenia o nepretržitom alebo súčasnom členstve.",
+    "Komisijný prehľad neuvádza vek ani tituly; totožnosť podporujú mená, mesto, profesia a pri šiestich osobách samostatná mestská kandidatúra z roku 2022 so zodpovedajúcim vekom.",
+    "Predchádzajúci žurnál Marty Sabolovej skúmal jej zamestnanie, nie tieto komisie; zamestnanie sa znovu nespracúva.",
+    "Krajské a mestské ID Anny Jurgovianovej sú samostatné, obe sekcie public_office boli pôvodne pending; dopĺňa sa jediný mestský profil."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/kezmarok/2026/kandidat/michal-gaborcik/",
+    "/kezmarok/2026/kandidat/anna-jurgovianova/",
+    "/kezmarok/2026/kandidat/marta-sabolova/",
+    "/kezmarok/2026/kandidat/jozef-juhasz/",
+    "/kezmarok/2026/kandidat/jozef-matia/",
+    "/kezmarok/2026/kandidat/iveta-pavlikova/",
+    "/kezmarok/2026/kandidat/jan-zakucia/"
+  ]
+}
