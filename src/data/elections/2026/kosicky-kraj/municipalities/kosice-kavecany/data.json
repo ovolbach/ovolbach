@@ -409,6 +409,39 @@
         "office": "municipal_council",
         "outcome": "elected"
       }
+    },
+    {
+      "id": "draft-ksk-kavecany-city-council-1-4-kindergarten-budanova",
+      "candidateId": "draft-ksk-kavecany-city-council-1-4",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Vedenie materskej školy"
+      },
+      "text": {
+        "sk": "Materská škola Budanova 6 v Kavečanoch ju na svojej stránke uvádza ako riaditeľku."
+      },
+      "sourceIds": [
+        "kavecany-semrakova-kindergarten"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-ksk-kavecany-mayor-0-1-business-disclosure-2019",
+      "candidateId": "draft-ksk-kavecany-mayor-0-1",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Údaje z oznámenia za rok 2019"
+      },
+      "text": {
+        "sk": "V oznámení za rok 2019 uviedol členstvo vo valnom zhromaždení spoločností GC – Trans s. r. o. a Truckcentrum east s. r. o."
+      },
+      "sourceIds": [
+        "kavecany-balcik-city-disclosure-2019"
+      ],
+      "checkedAt": "2026-12-20",
+      "period": "2019"
     }
   ],
   "researchCoverage": [
@@ -571,6 +604,26 @@
         "statistics-2022-council-results-wayback-20230314"
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "coverage-draft-ksk-kavecany-city-council-1-4-employment-business",
+      "candidateId": "draft-ksk-kavecany-city-council-1-4",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "kavecany-semrakova-kindergarten"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "coverage-draft-ksk-kavecany-mayor-0-1-employment-business",
+      "candidateId": "draft-ksk-kavecany-mayor-0-1",
+      "category": "employment_business",
+      "status": "found",
+      "sourceIds": [
+        "kavecany-balcik-city-disclosure-2019"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }

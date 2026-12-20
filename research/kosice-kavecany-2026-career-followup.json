@@ -1,0 +1,62 @@
+{
+  "citySlug": "kosice-kavecany",
+  "regionSlug": "kosicky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Samostatné overenie nových profesijných faktov v správe školy a oznámení zverejnenom mestom. Šemrákovú spája meno, titul Mgr., riadenie materskej školy a Kavečany s kandidátkou 2026; Balčíka spája meno, titul JUDr. a funkcia starostu Kavečian uvedená v oznámení s kandidátom 2026.",
+  "baselineCoverage": [
+    {
+      "key": "kosicky-kraj/draft-ksk-kavecany-city-council-1-4/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "kosicky-kraj/draft-ksk-kavecany-mayor-0-1/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-ksk-kavecany-city-council-1-4-kindergarten-budanova",
+      "candidateId": "draft-ksk-kavecany-city-council-1-4",
+      "category": "employment_business",
+      "sourceIds": [
+        "kavecany-semrakova-kindergarten"
+      ]
+    },
+    {
+      "id": "draft-ksk-kavecany-mayor-0-1-business-disclosure-2019",
+      "candidateId": "draft-ksk-kavecany-mayor-0-1",
+      "category": "employment_business",
+      "sourceIds": [
+        "kavecany-balcik-city-disclosure-2019"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "kavecany-semrakova-kindergarten",
+      "evidence": "Na stránke Materskej školy Budanova 6 sú oznámenia podpísané Mgr. Agáta Šemráková – riaditeľka školy."
+    },
+    {
+      "id": "kavecany-balcik-city-disclosure-2019",
+      "evidence": "V oznámení JUDr. Martina Balčíka za rok 2019 sú pri funkciách v právnických osobách zapísané GC – Trans s. r. o. a Truckcentrum east s. r. o. s označením člen valného zhromaždenia."
+    }
+  ],
+  "identitySources": [
+    "https://nasekosice.sk/clanky/49803-starosta-kavecian-nema-protikandidata-o-styri-poslanecke-miesta-sa-uchadza-pat-ludi",
+    "https://komunalne-volby.sk/kosicky-kraj/okres-kosice-i/kosice-kavecany/kandidati-do-zastupitelstva-mesta-obce-kosice-kavecany-vo-volebnom-obvode-1/4-agata-semrakova-kandiduje-do-zastupitelstva-obce-mesta-kosice-kavecany-vo-volebnom-obvode-c-1/"
+  ],
+  "limitations": [
+    "Oznámenie za rok 2019 bolo čítané v indexovanom texte PDF; priamy vizuálny náhľad webový nástroj neposkytol. Členstvo je pripísané oznámeniu a nevypovedá o aktuálnej funkcii alebo vlastníctve.",
+    "Školská stránka nemá pri podpise riaditeľky jasný dátum; tvrdenie je preto pripísané stránke a bez určenia začiatku funkcie.",
+    "Pôvodný baseline uvádza employment_business pri oboch kandidátoch pending; doterajšie záznamy sa venujú voľbám a sľubom."
+  ],
+  "withheld": [],
+  "profiles": [
+    "/kosice-kavecany/2026/kandidat/agata-semrakova/",
+    "/kosice-kavecany/2026/kandidat/martin-balcik/"
+  ]
+}
