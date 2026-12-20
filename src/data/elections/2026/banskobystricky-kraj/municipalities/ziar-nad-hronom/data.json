@@ -1825,6 +1825,74 @@
         "ziar-council-candidates-2018-occupations"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-1-2-fabry-economist-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-1-2",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Ekonóm"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Tomáš Fábry uvedený ako ekonóm."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "ziar-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-1-7-tatarova-referent-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-1-7",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Samostatný referent VO"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Adriana Tatárová uvedená ako samostatný referent VO."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "ziar-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-3-1-biesova-forest-engineer-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-3-1",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Lesná inžinierka"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Mária Biesová uvedená ako lesná inžinierka."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "ziar-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-3-4-hajdoniova-hygienist-2018",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-3-4",
+      "category": "employment_business",
+      "kind": "fact",
+      "label": {
+        "sk": "Hygienička"
+      },
+      "text": {
+        "sk": "V mestskom zozname kandidátov z roku 2018 je Gabriela Hajdoniová uvedená ako hygienička."
+      },
+      "period": "2018",
+      "sourceIds": [
+        "ziar-council-candidates-2018-occupations"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchCoverage": [
@@ -2279,6 +2347,46 @@
     {
       "id": "coverage-draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-3-9-employment-2018-list",
       "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-3-9",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "ziar-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-1-2-employment-2018-list",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-1-2",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "ziar-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-1-7-employment-2018-list",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-1-7",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "ziar-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-3-1-employment-2018-list",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-3-1",
+      "category": "employment_business",
+      "status": "found",
+      "checkedAt": "2026-12-20",
+      "sourceIds": [
+        "ziar-council-candidates-2018-occupations"
+      ]
+    },
+    {
+      "id": "coverage-draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-3-4-employment-2018-list",
+      "candidateId": "draft-national-banskobystricky-kraj-ziar-nad-hronom-city-council-3-4",
       "category": "employment_business",
       "status": "found",
       "checkedAt": "2026-12-20",
