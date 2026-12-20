@@ -1,0 +1,92 @@
+{
+  "citySlug": "vranov-nad-toplou",
+  "regionSlug": "presovsky-kraj",
+  "year": 2026,
+  "checkedAt": "2026-12-20",
+  "scope": [
+    "employment_business"
+  ],
+  "method": "Úradný zoznam kandidátov do PSK 2022 uvádza meno, vek, titul, obec a povolanie. Pri porovnaní s mestským zoznamom kandidátov 2026 sa zhodujú mená, mesto, pri Kočišovej titul Mgr., Jenčkovi PaedDr. a Pribulovi MVDr., a vekový posun o štyri roky: Kolesár 59/63, Kočišová 39/43, Jenčko 46/50, Lazúr 44/48 a Pribula 60/64. Kočišová má v 2026 navyše PhDr. a MBA. Jej mestská a krajská kandidatúra zdieľa jedno ID. Kolesár, Jenčko, Lazúr a Pribula figurujú v rovnakom mestskom obvode aj v kópii mestského zoznamu 2022; Kočišová je v roku 2022 aj 2026 navrhnutá Republikou. Pôvodný baseline, aktuálne mestské aj krajské profily a žurnály boli skontrolované; volebný výsledok sa nepridáva. Krajské PDF 2022 prečítané v indexovanom texte webu; mestské PDF 2026 cez Apify web-fetch (HTTP 200), extrahovaný text.",
+  "baselineCoverage": [
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-vranov-nad-toplou-city-council-2-5/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-vranov-nad-toplou-jana-kocisova/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-vranov-nad-toplou-city-council-5-7/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-vranov-nad-toplou-city-council-5-13/employment_business",
+      "status": "pending"
+    },
+    {
+      "key": "presovsky-kraj/draft-national-presovsky-kraj-vranov-nad-toplou-city-council-5-18/employment_business",
+      "status": "pending"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-national-presovsky-kraj-vranov-nad-toplou-city-council-2-5-kolesar-fuel-station-2022",
+      "candidateId": "draft-national-presovsky-kraj-vranov-nad-toplou-city-council-2-5",
+      "category": "employment_business",
+      "sourceIds": [
+        "psk-vranov-2022-regional-registered-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-vranov-nad-toplou-jana-kocisova-kocisova-adviser-2022",
+      "candidateId": "draft-national-presovsky-kraj-vranov-nad-toplou-jana-kocisova",
+      "category": "employment_business",
+      "sourceIds": [
+        "psk-vranov-2022-regional-registered-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-vranov-nad-toplou-city-council-5-7-jencko-primary-teacher-2022",
+      "candidateId": "draft-national-presovsky-kraj-vranov-nad-toplou-city-council-5-7",
+      "category": "employment_business",
+      "sourceIds": [
+        "psk-vranov-2022-regional-registered-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-vranov-nad-toplou-city-council-5-13-lazur-self-employed-2022",
+      "candidateId": "draft-national-presovsky-kraj-vranov-nad-toplou-city-council-5-13",
+      "category": "employment_business",
+      "sourceIds": [
+        "psk-vranov-2022-regional-registered-occupations"
+      ]
+    },
+    {
+      "id": "draft-national-presovsky-kraj-vranov-nad-toplou-city-council-5-18-pribula-veterinarian-2022",
+      "candidateId": "draft-national-presovsky-kraj-vranov-nad-toplou-city-council-5-18",
+      "category": "employment_business",
+      "sourceIds": [
+        "psk-vranov-2022-regional-registered-occupations"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "psk-vranov-2022-regional-registered-occupations",
+      "evidence": "Úradná krajská kandidátka 22.09.2022, obvod 13: strana 2 Kolesár – obsluha čerpacej stanice; Kočišová – samostatná radkyňa; Jenčko – učiteľ základnej školy; strana 3 Lazúr – samostatne zárobkovo činná osoba; Pribula – veterinárny lekár."
+    }
+  ],
+  "identitySources": [
+    "https://www.vranov.sk/download.php?file=s01%2Fsub%2FZoznam+kandid%C3%A1tov+do+MsZ",
+    "https://www.martinbuzas.sk/kandidati_na_poslanca_vranov.pdf"
+  ],
+  "limitations": [
+    "Povolanie je uvedené pri registrácii do krajských volieb v roku 2022; zdroj neurčuje pracovisko, dátum nástupu ani konca a nepotvrdzuje súčasnú činnosť.",
+    "Priame snímky strán PDF neboli pre túto kontrolu vizuálne čítané. Mestský zoznam 2022 je kópiou mestského dokumentu na webe kandidáta.",
+    "Zhoda mena, veku, mesta a prípadného titulu a obvodu je podkladom identifikácie, nie jedinečným identifikátorom."
+  ],
+  "withheld": [
+    "Martin Vardžik sa v tejto dávke neuvádza: skorší žurnál pri volebnej histórii už použil kompatibilné povolanie; krajský zoznam 2022 navyše píše Vardžík."
+  ]
+}
