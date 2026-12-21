@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { getFinanceDuties, reportAvailabilityText, reportDeadline } from '../../src/lib/campaign-finance';
+import { financeSourceIds, getFinanceDuties, reportAvailabilityText, reportDeadline } from '../../src/lib/campaign-finance';
 import { loadGuideData } from '../../src/lib/load-guide-data';
 import { validateDataset } from '../../src/lib/validate-dataset';
 import { makeGuideData } from '../fixtures/guide-data';
@@ -45,6 +45,43 @@ describe('campaign finance legal duties', () => {
 });
 
 describe('finance release data', () => {
+  it('records Jedinák’s reviewed advertising, reporting duties and party reports', async () => {
+    const { data } = await loadElectionContext({ citySlug: 'zilina', year: 2026 });
+    const candidateId = 'za-jan-jedinak';
+    const finance = data.campaignFinance.find((row) => row.candidateId === candidateId)!;
+    expect(finance).toMatchObject({
+      checkedAt: '2026-12-21', ownExpenses: 'unknown', campaignOperator: 'unknown', otherCandidacies: 'exhaustive',
+      headCandidacies: [], account: { status: 'not_listed' },
+      reportNotListedSourceId: 'campaign-reports-candidates-2026',
+      documentedAdvertising: {
+        text: expect.stringContaining('8 622 € s DPH'),
+        sourceIds: ['za-jedinak-joint-statement-2026', 'za-jedinak-ad-transparency-2026'],
+      },
+    });
+    expect(getFinanceDuties(finance)).toEqual({ account: 'not_required', report: 'not_required' });
+    const sourceIds = new Set(data.sources.map((row) => row.id));
+    expect(financeSourceIds(finance).every((id) => sourceIds.has(id))).toBe(true);
+
+    const parties = data.financeParties.filter((row) => finance.partyIds.includes(row.id));
+    expect(parties).toEqual(expect.arrayContaining([
+      expect.objectContaining({ id: 'smer-socialna-demokracia', reportSourceId: 'campaign-report-smer-2026' }),
+      expect.objectContaining({ id: 'hlas-socialna-demokracia', reportSourceId: 'campaign-report-hlas-2026' }),
+      expect.objectContaining({ id: 'slovenska-narodna-strana', reportSourceId: 'campaign-report-sns-2026' }),
+      expect.objectContaining({ id: 'domov-narodna-strana', reportNotListedSourceId: 'campaign-reports-parties-2026' }),
+    ]));
+    const coverage = data.researchCoverage.filter((row) => row.candidateId === candidateId);
+    expect(coverage).toHaveLength(8);
+    for (const category of ['employment_business', 'programme_statements', 'media']) {
+      expect(coverage.find((row) => row.category === category)).toMatchObject({ status: 'found', checkedAt: '2026-12-21' });
+    }
+    expect(data.claims.filter((row) => row.candidateId === candidateId && row.checkedAt === '2026-12-21').map((row) => row.id)).toEqual([
+      'claim-za-jedinak-lilehammer-appointment',
+      'claim-za-jedinak-jme-stav-appointment',
+      'claim-za-jedinak-joint-statement-2026',
+      'claim-za-jedinak-hn-candidate-list-2026',
+    ]);
+  });
+
   it('requires exactly one sourced finance record per published person without adding a ninth research category', async () => {
     const data = await loadGuideData();
     expect(data.campaignFinance).toHaveLength(91);

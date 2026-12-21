@@ -1,0 +1,695 @@
+{
+  "candidateId": "za-jan-jedinak",
+  "checkedAt": "2026-12-21",
+  "electionDate": "2026-10-24",
+  "snapshotChange": {
+    "citySlug": "zilina",
+    "before": "2026-12-13",
+    "after": "2026-12-21",
+    "path": "src/data/elections/2026/zilinsky-kraj/municipalities/zilina/config.json"
+  },
+  "queries": [
+    "Ján Jedinák Žilina 2026 kandidát program",
+    "Ján Jedinák Žilina Obchodný vestník LILEHAMMER JME - STAV",
+    "Ján Jedinák Žilina 2026 Hospodárske noviny a Žilinský večerník"
+  ],
+  "nationalRegisters": [
+    {
+      "sourceId": "finance-national-mayors-2026",
+      "rows": 6560,
+      "sha256": "3720a89a1c188dc7eb9cf9556d585055c49a0c4264f724c32fe3351571e859b4"
+    },
+    {
+      "sourceId": "finance-national-councillors-2026",
+      "rows": 40184,
+      "sha256": "b0ccb2832faa540af739a089ee719794beed8a1fbe449e89e5c09c216275b310"
+    },
+    {
+      "sourceId": "finance-national-chairs-2026",
+      "rows": 56,
+      "sha256": "9f262d60f400ce22b637b33335964c473b3969d9030a2eed3dfce0cebf31cf3e"
+    },
+    {
+      "sourceId": "finance-national-regional-councillors-2026",
+      "rows": 2472,
+      "sha256": "9216341d47d6d1e55a7fdad6464f3fce0f8f8a3be29a27bb076726f71e800bed"
+    }
+  ],
+  "nationalMatch": {
+    "sourceId": "finance-national-councillors-2026",
+    "sheetRow": 18965,
+    "municipality": "Žilina",
+    "district": 1,
+    "ballotNumber": 11,
+    "ageAtElection": 39,
+    "occupation": "podnikateľ"
+  },
+  "originals": [
+    {
+      "sourceId": "za-jedinak-lilehammer-vestnik-2025",
+      "sha256": "299e210f7ea62fc7c69e451bd4fbc2922d1a541cd1401c4a6a95ae1312c97c2c",
+      "companyId": "55472257",
+      "roleStart": "2024-07-11"
+    },
+    {
+      "sourceId": "za-jedinak-jme-stav-vestnik-2025",
+      "sha256": "bba1196715a6081221cfc11591d712b65b3632691e35e14c55a2df147a6c779e",
+      "companyId": "57264899",
+      "roleStart": "2025-11-07"
+    },
+    {
+      "sourceId": "za-jedinak-ad-transparency-2026",
+      "sha256": "afbe5a63929e02e80880f4f9e03958c83ec4bbb3ad946a17128da7a1dcbe1a4d",
+      "pages": [
+        1,
+        2
+      ],
+      "finding": "The publisher names SMER as the sponsor and payer and lists EUR 8,622 including VAT for the advertising order."
+    },
+    {
+      "sourceId": "campaign-report-smer-2026",
+      "sha256": "96a065c0ddd1a55195ee63a78408da37b5b8d3e9f9f6c223c496dedd6d159c7f",
+      "signedAt": "2026-11-16"
+    },
+    {
+      "sourceId": "campaign-report-hlas-2026",
+      "sha256": "8edd0d2673c74086998b86a250988bcbb8baf7c7a5f3e5534bdda12c48889e2a",
+      "signedAt": "2026-11-20"
+    },
+    {
+      "sourceId": "campaign-report-sns-2026",
+      "sha256": "6c58290091778e1a119f30c4bb7b4d95fdb347679401c17ce9c34d85b03fd53d",
+      "signedAt": "2026-11-20"
+    },
+    {
+      "sourceId": "za-jedinak-joint-statement-2026",
+      "finding": "The 21 October PR article identifies Jedinák by name, district and ballot number in the joint statement.",
+      "originalUrl": "https://www.zilinskyvecernik.sk/clanok/nasim-cielom-je-spokojny-zilincan-deklaruju-kandidati-strany-smer-hlas-domov-a-sns/18414/",
+      "originalStatus": 404,
+      "captureUrl": "https://web.archive.org/web/20261021120839/https://www.zilinskyvecernik.sk/clanok/nasim-cielom-je-spokojny-zilincan-deklaruju-kandidati-strany-smer-hlas-domov-a-sns/18414/",
+      "captureStatus": 200,
+      "captureSha256": "ca36c7f59e566da2da7917ec89ddae008c894e801a265e20e05ae70114ce66e2"
+    },
+    {
+      "sourceId": "za-jedinak-hn-list-2026",
+      "finding": "The editorial candidate roundup signed red lists Jedinák in district 1."
+    }
+  ],
+  "registerFindings": [
+    {
+      "sourceId": "campaign-accounts-candidates-2026",
+      "matched": false,
+      "name": "Ján Jedinák"
+    },
+    {
+      "sourceId": "campaign-reports-candidates-2026",
+      "matched": false,
+      "name": "Ján Jedinák"
+    },
+    {
+      "sourceId": "campaign-accounts-parties-2026",
+      "matched": false,
+      "name": "DOMOV národná strana"
+    },
+    {
+      "sourceId": "campaign-reports-parties-2026",
+      "matched": false,
+      "name": "DOMOV národná strana"
+    }
+  ],
+  "limitations": [
+    "Company records match the candidate by name, municipality and age at the election. Historical appointments do not establish current appointments or personal assets.",
+    "The advertising total applies to the whole order. It does not establish a candidate share, personal spending or the operator of the entire campaign.",
+    "The absence of a register entry does not establish that an account does not exist or that a rule was breached.",
+    "Similar names from Čadca and Kežmarok were excluded by age and electoral details. The Žilinak photo credit alone does not establish identity or involvement.",
+    "The Statistical Office CSV timed out. The city commission protocol was readable and independently supports the ballot result, which this update does not edit.",
+    "The party account dates are retained for the original checks. Later report sources carry their own verification date."
+  ],
+  "addedClaimIds": [
+    "claim-za-jedinak-lilehammer-appointment",
+    "claim-za-jedinak-jme-stav-appointment",
+    "claim-za-jedinak-joint-statement-2026",
+    "claim-za-jedinak-hn-candidate-list-2026"
+  ],
+  "addedSourceIds": [
+    "za-jedinak-ad-transparency-2026",
+    "za-jedinak-joint-statement-2026",
+    "za-jedinak-lilehammer-vestnik-2025",
+    "za-jedinak-jme-stav-vestnik-2025",
+    "za-jedinak-hn-list-2026",
+    "campaign-reports-candidates-2026",
+    "campaign-reports-parties-2026",
+    "campaign-report-smer-2026",
+    "campaign-report-hlas-2026",
+    "campaign-report-sns-2026"
+  ],
+  "recordChanges": [
+    {
+      "path": "elections/2026/zilinsky-kraj/campaign-finance.json",
+      "id": "finance-za-jan-jedinak",
+      "before": {
+        "id": "finance-za-jan-jedinak",
+        "candidateId": "za-jan-jedinak",
+        "electionDate": "2026-10-24",
+        "checkedAt": "2026-10-03",
+        "sourceIds": [
+          "za-council-roster-2026",
+          "campaign-accounts-candidates-2026"
+        ],
+        "legalSourceIds": [
+          "campaign-faq-candidates-2026",
+          "campaign-faq-candidate-reports-2026",
+          "campaign-faq-parties-2026"
+        ],
+        "ownExpenses": "unknown",
+        "expenseSourceIds": [],
+        "campaignOperator": "unknown",
+        "operatorSourceIds": [],
+        "otherCandidacies": "not_exhaustive",
+        "candidacySearchNote": "Overené sú kandidátne listiny tohto sprievodcu. Úplný zoznam prípadných ďalších kandidatúr mimo jeho územného rozsahu nebol potvrdený.",
+        "headCandidacies": [],
+        "partyIds": [
+          "smer-socialna-demokracia",
+          "hlas-socialna-demokracia",
+          "domov-narodna-strana",
+          "slovenska-narodna-strana"
+        ],
+        "account": {
+          "status": "not_listed",
+          "sourceIds": [
+            "campaign-accounts-candidates-2026"
+          ]
+        }
+      },
+      "after": {
+        "id": "finance-za-jan-jedinak",
+        "candidateId": "za-jan-jedinak",
+        "electionDate": "2026-10-24",
+        "checkedAt": "2026-12-21",
+        "sourceIds": [
+          "za-council-roster-2026",
+          "campaign-accounts-candidates-2026",
+          "finance-national-mayors-2026",
+          "finance-national-councillors-2026",
+          "finance-national-chairs-2026",
+          "finance-national-regional-councillors-2026"
+        ],
+        "legalSourceIds": [
+          "campaign-faq-candidates-2026",
+          "campaign-faq-candidate-reports-2026",
+          "campaign-faq-parties-2026",
+          "campaign-law-181-2014"
+        ],
+        "ownExpenses": "unknown",
+        "expenseSourceIds": [],
+        "campaignOperator": "unknown",
+        "operatorSourceIds": [],
+        "otherCandidacies": "exhaustive",
+        "candidacySearchNote": "V štyroch celoštátnych zoznamoch zaregistrovaných kandidátov MV SR pre voľby 24. októbra 2026 je Ján Jedinák uvedený iba ako kandidát do Mestského zastupiteľstva mesta Žilina.",
+        "headCandidacies": [],
+        "partyIds": [
+          "smer-socialna-demokracia",
+          "hlas-socialna-demokracia",
+          "domov-narodna-strana",
+          "slovenska-narodna-strana"
+        ],
+        "account": {
+          "status": "not_listed",
+          "sourceIds": [
+            "campaign-accounts-candidates-2026"
+          ]
+        },
+        "documentedAdvertising": {
+          "text": "Oznámenie o transparentnosti k reklame v Žilinskom večerníku, ktorá uvádza Jána Jedináka medzi kandidátmi, označuje stranu SMER – sociálna demokracia za zadávateľa aj platiteľa. Suma 8 622 € s DPH sa vzťahuje na celú reklamnú objednávku. Podiel na propagáciu Jána Jedináka oznámenie neuvádza.",
+          "sourceIds": [
+            "za-jedinak-joint-statement-2026",
+            "za-jedinak-ad-transparency-2026"
+          ]
+        },
+        "reportNotListedSourceId": "campaign-reports-candidates-2026"
+      }
+    },
+    {
+      "path": "elections/2026/zilinsky-kraj/campaign-finance-parties.json",
+      "id": "smer-socialna-demokracia",
+      "before": {
+        "id": "smer-socialna-demokracia",
+        "name": "Smer - sociálna demokracia",
+        "electionDate": "2026-10-24",
+        "checkedAt": "2026-10-03",
+        "sourceIds": [
+          "campaign-accounts-parties-2026",
+          "campaign-faq-parties-2026",
+          "campaign-law-181-2014"
+        ],
+        "account": {
+          "status": "registered",
+          "url": "https://www.transparentneucty.sk/#/ucet/SK1709000000005245573360"
+        }
+      },
+      "after": {
+        "id": "smer-socialna-demokracia",
+        "name": "Smer - sociálna demokracia",
+        "electionDate": "2026-10-24",
+        "checkedAt": "2026-10-03",
+        "sourceIds": [
+          "campaign-accounts-parties-2026",
+          "campaign-faq-parties-2026",
+          "campaign-law-181-2014"
+        ],
+        "account": {
+          "status": "registered",
+          "url": "https://www.transparentneucty.sk/#/ucet/SK1709000000005245573360"
+        },
+        "reportSourceId": "campaign-report-smer-2026"
+      }
+    },
+    {
+      "path": "elections/2026/zilinsky-kraj/campaign-finance-parties.json",
+      "id": "hlas-socialna-demokracia",
+      "before": {
+        "id": "hlas-socialna-demokracia",
+        "name": "Hlas - sociálna demokracia",
+        "electionDate": "2026-10-24",
+        "checkedAt": "2026-10-03",
+        "sourceIds": [
+          "campaign-accounts-parties-2026",
+          "campaign-faq-parties-2026",
+          "campaign-law-181-2014"
+        ],
+        "account": {
+          "status": "registered",
+          "url": "https://www.transparentneucty.sk/#/ucet/SK2509000000005250061503"
+        }
+      },
+      "after": {
+        "id": "hlas-socialna-demokracia",
+        "name": "Hlas - sociálna demokracia",
+        "electionDate": "2026-10-24",
+        "checkedAt": "2026-10-03",
+        "sourceIds": [
+          "campaign-accounts-parties-2026",
+          "campaign-faq-parties-2026",
+          "campaign-law-181-2014"
+        ],
+        "account": {
+          "status": "registered",
+          "url": "https://www.transparentneucty.sk/#/ucet/SK2509000000005250061503"
+        },
+        "reportSourceId": "campaign-report-hlas-2026"
+      }
+    },
+    {
+      "path": "elections/2026/zilinsky-kraj/campaign-finance-parties.json",
+      "id": "slovenska-narodna-strana",
+      "before": {
+        "id": "slovenska-narodna-strana",
+        "name": "Slovenská národná strana",
+        "electionDate": "2026-10-24",
+        "checkedAt": "2026-10-03",
+        "sourceIds": [
+          "campaign-accounts-parties-2026",
+          "campaign-faq-parties-2026",
+          "campaign-law-181-2014"
+        ],
+        "account": {
+          "status": "registered",
+          "url": "https://transparentneucty.sk/#/ucet/SK7809000000005248558019"
+        }
+      },
+      "after": {
+        "id": "slovenska-narodna-strana",
+        "name": "Slovenská národná strana",
+        "electionDate": "2026-10-24",
+        "checkedAt": "2026-10-03",
+        "sourceIds": [
+          "campaign-accounts-parties-2026",
+          "campaign-faq-parties-2026",
+          "campaign-law-181-2014"
+        ],
+        "account": {
+          "status": "registered",
+          "url": "https://transparentneucty.sk/#/ucet/SK7809000000005248558019"
+        },
+        "reportSourceId": "campaign-report-sns-2026"
+      }
+    },
+    {
+      "path": "elections/2026/zilinsky-kraj/campaign-finance-parties.json",
+      "id": "domov-narodna-strana",
+      "before": {
+        "id": "domov-narodna-strana",
+        "name": "Domov národná strana",
+        "electionDate": "2026-10-24",
+        "checkedAt": "2026-10-03",
+        "sourceIds": [
+          "campaign-accounts-parties-2026",
+          "campaign-faq-parties-2026",
+          "campaign-law-181-2014"
+        ],
+        "account": {
+          "status": "not_listed"
+        }
+      },
+      "after": {
+        "id": "domov-narodna-strana",
+        "name": "Domov národná strana",
+        "electionDate": "2026-10-24",
+        "checkedAt": "2026-10-03",
+        "sourceIds": [
+          "campaign-accounts-parties-2026",
+          "campaign-faq-parties-2026",
+          "campaign-law-181-2014"
+        ],
+        "account": {
+          "status": "not_listed"
+        },
+        "reportNotListedSourceId": "campaign-reports-parties-2026"
+      }
+    },
+    {
+      "path": "elections/2026/zilinsky-kraj/research-coverage.json",
+      "id": "coverage-za-jan-jedinak-employment_business",
+      "before": {
+        "id": "coverage-za-jan-jedinak-employment_business",
+        "candidateId": "za-jan-jedinak",
+        "category": "employment_business",
+        "status": "found",
+        "sourceIds": [
+          "za-council-roster-2026"
+        ],
+        "checkedAt": "2026-10-03"
+      },
+      "after": {
+        "id": "coverage-za-jan-jedinak-employment_business",
+        "candidateId": "za-jan-jedinak",
+        "category": "employment_business",
+        "status": "found",
+        "sourceIds": [
+          "za-council-roster-2026",
+          "za-jedinak-lilehammer-vestnik-2025",
+          "za-jedinak-jme-stav-vestnik-2025"
+        ],
+        "checkedAt": "2026-12-21"
+      }
+    },
+    {
+      "path": "elections/2026/zilinsky-kraj/research-coverage.json",
+      "id": "coverage-za-jan-jedinak-programme_statements",
+      "before": {
+        "id": "coverage-za-jan-jedinak-programme_statements",
+        "candidateId": "za-jan-jedinak",
+        "category": "programme_statements",
+        "status": "searched_none",
+        "sourceIds": [],
+        "checkedAt": "2026-10-03"
+      },
+      "after": {
+        "id": "coverage-za-jan-jedinak-programme_statements",
+        "candidateId": "za-jan-jedinak",
+        "category": "programme_statements",
+        "status": "found",
+        "sourceIds": [
+          "za-jedinak-joint-statement-2026",
+          "za-jedinak-ad-transparency-2026"
+        ],
+        "checkedAt": "2026-12-21"
+      }
+    },
+    {
+      "path": "elections/2026/zilinsky-kraj/research-coverage.json",
+      "id": "coverage-za-jan-jedinak-media",
+      "before": {
+        "id": "coverage-za-jan-jedinak-media",
+        "candidateId": "za-jan-jedinak",
+        "category": "media",
+        "status": "searched_none",
+        "sourceIds": [],
+        "checkedAt": "2026-10-03"
+      },
+      "after": {
+        "id": "coverage-za-jan-jedinak-media",
+        "candidateId": "za-jan-jedinak",
+        "category": "media",
+        "status": "found",
+        "sourceIds": [
+          "za-jedinak-hn-list-2026"
+        ],
+        "checkedAt": "2026-12-21"
+      }
+    },
+    {
+      "path": "elections/2026/zilinsky-kraj/claims.json",
+      "id": "claim-za-jedinak-lilehammer-appointment",
+      "beforeIndex": null,
+      "before": null,
+      "after": {
+        "id": "claim-za-jedinak-lilehammer-appointment",
+        "candidateId": "za-jan-jedinak",
+        "category": "employment_business",
+        "kind": "fact",
+        "label": {
+          "sk": "Vznik funkcie konateľa v LILEHAMMER s.r.o."
+        },
+        "text": {
+          "sk": "Obchodný vestník zo 14. októbra 2025 uvádza, že funkcia konateľa Jána Jedináka v spoločnosti LILEHAMMER s.r.o. vznikla 11. júla 2024."
+        },
+        "period": "2024-07-11",
+        "sourceIds": [
+          "za-jedinak-lilehammer-vestnik-2025"
+        ],
+        "checkedAt": "2026-12-21"
+      }
+    },
+    {
+      "path": "elections/2026/zilinsky-kraj/claims.json",
+      "id": "claim-za-jedinak-jme-stav-appointment",
+      "beforeIndex": null,
+      "before": null,
+      "after": {
+        "id": "claim-za-jedinak-jme-stav-appointment",
+        "candidateId": "za-jan-jedinak",
+        "category": "employment_business",
+        "kind": "fact",
+        "label": {
+          "sk": "Vznik funkcie konateľa v JME - STAV s.r.o."
+        },
+        "text": {
+          "sk": "Obchodný vestník z 11. novembra 2025 uvádza, že funkcia konateľa Jána Jedináka v spoločnosti JME - STAV s.r.o. vznikla 7. novembra 2025."
+        },
+        "period": "2025-11-07",
+        "sourceIds": [
+          "za-jedinak-jme-stav-vestnik-2025"
+        ],
+        "checkedAt": "2026-12-21"
+      }
+    },
+    {
+      "path": "elections/2026/zilinsky-kraj/claims.json",
+      "id": "claim-za-jedinak-joint-statement-2026",
+      "beforeIndex": null,
+      "before": null,
+      "after": {
+        "id": "claim-za-jedinak-joint-statement-2026",
+        "candidateId": "za-jan-jedinak",
+        "category": "programme_statements",
+        "kind": "fact",
+        "label": {
+          "sk": "Spoločné vyhlásenie kandidátov"
+        },
+        "text": {
+          "sk": "V spoločnom vyhlásení uverejnenom ako politická reklama v Žilinskom večerníku kandidáti vrátane Jána Jedináka uviedli, že poslanci majú riešiť problémy mestských častí Žiliny."
+        },
+        "period": "2026-10-21",
+        "sourceIds": [
+          "za-jedinak-joint-statement-2026",
+          "za-jedinak-ad-transparency-2026"
+        ],
+        "checkedAt": "2026-12-21"
+      }
+    },
+    {
+      "path": "elections/2026/zilinsky-kraj/claims.json",
+      "id": "claim-za-jedinak-hn-candidate-list-2026",
+      "beforeIndex": null,
+      "before": null,
+      "after": {
+        "id": "claim-za-jedinak-hn-candidate-list-2026",
+        "candidateId": "za-jan-jedinak",
+        "category": "media",
+        "kind": "media_report",
+        "label": {
+          "sk": "Predvolebný prehľad Hospodárskych novín"
+        },
+        "text": {
+          "sk": "Hospodárske noviny uviedli Jána Jedináka v predvolebnom prehľade kandidátov do Mestského zastupiteľstva v Žiline za volebný obvod č. 1."
+        },
+        "period": "2026-10-15",
+        "sourceIds": [
+          "za-jedinak-hn-list-2026"
+        ],
+        "checkedAt": "2026-12-21"
+      }
+    },
+    {
+      "path": "sources.json",
+      "id": "za-jedinak-ad-transparency-2026",
+      "beforeIndex": null,
+      "before": null,
+      "after": {
+        "id": "za-jedinak-ad-transparency-2026",
+        "url": "https://www.zilinskyvecernik.sk/politicka-reklama/2026-smer-01/",
+        "title": "Oznámenie o transparentnosti",
+        "publisher": "Publishing House, a. s.",
+        "checkedAt": "2026-12-21",
+        "language": "sk",
+        "type": "candidate"
+      }
+    },
+    {
+      "path": "sources.json",
+      "id": "za-jedinak-joint-statement-2026",
+      "beforeIndex": null,
+      "before": null,
+      "after": {
+        "id": "za-jedinak-joint-statement-2026",
+        "url": "https://web.archive.org/web/20261021120839/https://www.zilinskyvecernik.sk/clanok/nasim-cielom-je-spokojny-zilincan-deklaruju-kandidati-strany-smer-hlas-domov-a-sns/18414/",
+        "title": "Naším cieľom je spokojný Žilinčan - deklarujú kandidáti strany Smer, Hlas, Domov a SNS",
+        "publisher": "Žilinský večerník",
+        "checkedAt": "2026-12-21",
+        "language": "sk",
+        "type": "candidate",
+        "author": "- r -",
+        "publishedAt": "2026-10-21"
+      }
+    },
+    {
+      "path": "sources.json",
+      "id": "za-jedinak-lilehammer-vestnik-2025",
+      "beforeIndex": null,
+      "before": null,
+      "after": {
+        "id": "za-jedinak-lilehammer-vestnik-2025",
+        "url": "https://obchodnyvestnik.justice.gov.sk/ObchodnyVestnik/Formular/FormularDetail.aspx?IdFormular=4512977",
+        "title": "LILEHAMMER s.r.o. – Zmena zápisov",
+        "publisher": "Obchodný vestník",
+        "checkedAt": "2026-12-21",
+        "language": "sk",
+        "type": "official",
+        "publishedAt": "2025-10-14"
+      }
+    },
+    {
+      "path": "sources.json",
+      "id": "za-jedinak-jme-stav-vestnik-2025",
+      "beforeIndex": null,
+      "before": null,
+      "after": {
+        "id": "za-jedinak-jme-stav-vestnik-2025",
+        "url": "https://obchodnyvestnik.justice.gov.sk/ObchodnyVestnik/Formular/FormularDetail.aspx?IdFormular=4532384",
+        "title": "JME - STAV s.r.o. – Nové zápisy",
+        "publisher": "Obchodný vestník",
+        "checkedAt": "2026-12-21",
+        "language": "sk",
+        "type": "official",
+        "publishedAt": "2025-11-11"
+      }
+    },
+    {
+      "path": "sources.json",
+      "id": "za-jedinak-hn-list-2026",
+      "beforeIndex": null,
+      "before": null,
+      "after": {
+        "id": "za-jedinak-hn-list-2026",
+        "url": "https://hnonline.sk/volby2026/komunalne-volby-2026/96307650-komunalne-volby-2026-zilina-zoznam-kandidatov-primator-a-poslanci",
+        "title": "Komunálne voľby 2026 - Žilina: Kompletný zoznam kandidátov na primátora a poslancov",
+        "publisher": "Hospodárske noviny",
+        "checkedAt": "2026-12-21",
+        "language": "sk",
+        "type": "media",
+        "author": "red",
+        "publishedAt": "2026-10-15"
+      }
+    },
+    {
+      "path": "sources.json",
+      "id": "campaign-reports-candidates-2026",
+      "beforeIndex": null,
+      "before": null,
+      "after": {
+        "id": "campaign-reports-candidates-2026",
+        "url": "https://www.minv.sk/?spravy-o-prostriedkoch-vynalozenych-na-volebnu-kampan-kandidati-1",
+        "title": "Správy o prostriedkoch vynaložených na volebnú kampaň - kandidáti",
+        "publisher": "Ministerstvo vnútra Slovenskej republiky",
+        "checkedAt": "2026-12-21",
+        "language": "sk",
+        "type": "official"
+      }
+    },
+    {
+      "path": "sources.json",
+      "id": "campaign-reports-parties-2026",
+      "beforeIndex": null,
+      "before": null,
+      "after": {
+        "id": "campaign-reports-parties-2026",
+        "url": "https://www.minv.sk/?spravy-o-prostriedkoch-vynalozenych-na-volebnu-kampan-politicke-strany-1",
+        "title": "Správy o prostriedkoch vynaložených na volebnú kampaň - politické strany",
+        "publisher": "Ministerstvo vnútra Slovenskej republiky",
+        "checkedAt": "2026-12-21",
+        "language": "sk",
+        "type": "official"
+      }
+    },
+    {
+      "path": "sources.json",
+      "id": "campaign-report-smer-2026",
+      "beforeIndex": null,
+      "before": null,
+      "after": {
+        "id": "campaign-report-smer-2026",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volebna_kampan/oso_vuc/oso_vuc_2026/politickestrany/119_smer.pdf",
+        "title": "Správa o prostriedkoch vynaložených na volebnú kampaň politickou stranou alebo politickým hnutím pre voľby do orgánov územnej samosprávy, ktoré sa vykonali dňa 24.10.2026 – SMER - sociálna demokracia",
+        "publisher": "Ministerstvo vnútra Slovenskej republiky",
+        "checkedAt": "2026-12-21",
+        "language": "sk",
+        "type": "official"
+      }
+    },
+    {
+      "path": "sources.json",
+      "id": "campaign-report-hlas-2026",
+      "beforeIndex": null,
+      "before": null,
+      "after": {
+        "id": "campaign-report-hlas-2026",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volebna_kampan/oso_vuc/oso_vuc_2026/politickestrany/156_hlas_socialna_demokracia.pdf",
+        "title": "Správa o prostriedkoch vynaložených na volebnú kampaň politickou stranou alebo politickým hnutím pre voľby do orgánov územnej samosprávy, ktoré sa vykonali dňa 24.10.2026 – HLAS - sociálna demokracia",
+        "publisher": "Ministerstvo vnútra Slovenskej republiky",
+        "checkedAt": "2026-12-21",
+        "language": "sk",
+        "type": "official"
+      }
+    },
+    {
+      "path": "sources.json",
+      "id": "campaign-report-sns-2026",
+      "beforeIndex": null,
+      "before": null,
+      "after": {
+        "id": "campaign-report-sns-2026",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volebna_kampan/oso_vuc/oso_vuc_2026/politickestrany/179_sns.pdf",
+        "title": "Správa o prostriedkoch vynaložených na volebnú kampaň politickou stranou alebo politickým hnutím pre voľby do orgánov územnej samosprávy, ktoré sa vykonali dňa 24.10.2026 – Slovenská národná strana",
+        "publisher": "Ministerstvo vnútra Slovenskej republiky",
+        "checkedAt": "2026-12-21",
+        "language": "sk",
+        "type": "official"
+      }
+    }
+  ],
+  "independentReview": {
+    "date": "2026-12-21",
+    "outcome": "The reviewer independently reopened all four national lists and visually checked the advertising notice and party reports. They verified the company links and dates, collective statement, editorial attribution and public wording, then confirmed the archive copy by its HTTP response, content and matching digest."
+  }
+}

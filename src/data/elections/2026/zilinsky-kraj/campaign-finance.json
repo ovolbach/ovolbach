@@ -10105,22 +10105,27 @@
     "id": "finance-za-jan-jedinak",
     "candidateId": "za-jan-jedinak",
     "electionDate": "2026-10-24",
-    "checkedAt": "2026-10-03",
+    "checkedAt": "2026-12-21",
     "sourceIds": [
       "za-council-roster-2026",
-      "campaign-accounts-candidates-2026"
+      "campaign-accounts-candidates-2026",
+      "finance-national-mayors-2026",
+      "finance-national-councillors-2026",
+      "finance-national-chairs-2026",
+      "finance-national-regional-councillors-2026"
     ],
     "legalSourceIds": [
       "campaign-faq-candidates-2026",
       "campaign-faq-candidate-reports-2026",
-      "campaign-faq-parties-2026"
+      "campaign-faq-parties-2026",
+      "campaign-law-181-2014"
     ],
     "ownExpenses": "unknown",
     "expenseSourceIds": [],
     "campaignOperator": "unknown",
     "operatorSourceIds": [],
-    "otherCandidacies": "not_exhaustive",
-    "candidacySearchNote": "Overené sú kandidátne listiny tohto sprievodcu. Úplný zoznam prípadných ďalších kandidatúr mimo jeho územného rozsahu nebol potvrdený.",
+    "otherCandidacies": "exhaustive",
+    "candidacySearchNote": "V štyroch celoštátnych zoznamoch zaregistrovaných kandidátov MV SR pre voľby 24. októbra 2026 je Ján Jedinák uvedený iba ako kandidát do Mestského zastupiteľstva mesta Žilina.",
     "headCandidacies": [],
     "partyIds": [
       "smer-socialna-demokracia",
@@ -10133,7 +10138,15 @@
       "sourceIds": [
         "campaign-accounts-candidates-2026"
       ]
-    }
+    },
+    "documentedAdvertising": {
+      "text": "Oznámenie o transparentnosti k reklame v Žilinskom večerníku, ktorá uvádza Jána Jedináka medzi kandidátmi, označuje stranu SMER – sociálna demokracia za zadávateľa aj platiteľa. Suma 8 622 € s DPH sa vzťahuje na celú reklamnú objednávku. Podiel na propagáciu Jána Jedináka oznámenie neuvádza.",
+      "sourceIds": [
+        "za-jedinak-joint-statement-2026",
+        "za-jedinak-ad-transparency-2026"
+      ]
+    },
+    "reportNotListedSourceId": "campaign-reports-candidates-2026"
   },
   {
     "id": "finance-za-rastislav-johanes",

@@ -22624,9 +22624,11 @@
     "category": "employment_business",
     "status": "found",
     "sourceIds": [
-      "za-council-roster-2026"
+      "za-council-roster-2026",
+      "za-jedinak-lilehammer-vestnik-2025",
+      "za-jedinak-jme-stav-vestnik-2025"
     ],
-    "checkedAt": "2026-10-03"
+    "checkedAt": "2026-12-21"
   },
   {
     "id": "coverage-za-jan-jedinak-public_office",
@@ -22648,9 +22650,12 @@
     "id": "coverage-za-jan-jedinak-programme_statements",
     "candidateId": "za-jan-jedinak",
     "category": "programme_statements",
-    "status": "searched_none",
-    "sourceIds": [],
-    "checkedAt": "2026-10-03"
+    "status": "found",
+    "sourceIds": [
+      "za-jedinak-joint-statement-2026",
+      "za-jedinak-ad-transparency-2026"
+    ],
+    "checkedAt": "2026-12-21"
   },
   {
     "id": "coverage-za-jan-jedinak-asset_declarations",
@@ -22664,9 +22669,11 @@
     "id": "coverage-za-jan-jedinak-media",
     "candidateId": "za-jan-jedinak",
     "category": "media",
-    "status": "searched_none",
-    "sourceIds": [],
-    "checkedAt": "2026-10-03"
+    "status": "found",
+    "sourceIds": [
+      "za-jedinak-hn-list-2026"
+    ],
+    "checkedAt": "2026-12-21"
   },
   {
     "id": "coverage-za-jan-jedinak-controversies",

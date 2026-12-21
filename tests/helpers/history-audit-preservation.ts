@@ -4,12 +4,15 @@ type Row = { id: string; candidateId?: string; [key: string]: unknown };
 export type AuditedChange = { path: string; id: string; beforeIndex: number | null; before: Row | null; after: Row | null };
 const national = JSON.parse(readFileSync(new URL('../../research/2026-national-publication-approvals.json', import.meta.url), 'utf8')).changesToPreviousPublication;
 const audit = JSON.parse(readFileSync(new URL('../../research/four-cities-history-2000-recheck.json', import.meta.url), 'utf8'));
+const jedinakAudit = JSON.parse(readFileSync(new URL('../../research/zilina-jan-jedinak-fact-check-2026-12-21.json', import.meta.url), 'utf8'));
+const jedinakChanges: AuditedChange[] = jedinakAudit.recordChanges
+  .map((change: AuditedChange) => ({ ...change, path: `src/data/${change.path}` }));
 
 export function restoreAuditedRecords<T extends { id: string; candidateId?: string }>(
   path: string, records: T[], changes?: AuditedChange[],
 ): T[] {
   if (changes) return restoreRecords(path, records, changes);
-  const previous = restoreRecords(path, records, national.records);
+  const previous = restoreRecords(path, restoreRecords(path, records, jedinakChanges), national.records);
   return restoreRecords(path, previous, historicChanges);
 }
 
@@ -40,6 +43,12 @@ function restoreRecords<T extends { id: string; candidateId?: string }>(path: st
 }
 
 export function restoreAuditedFile(path: string, raw: string): string {
+  const snapshot = jedinakAudit.snapshotChange;
+  if (path === snapshot.path) {
+    const config = JSON.parse(raw);
+    if (config.snapshotDate !== snapshot.after) throw new Error(`${path}: unaudited snapshot date`);
+    raw = JSON.stringify({ ...config, snapshotDate: snapshot.before }, null, 2) + '\n';
+  }
   const nationalConfig = national.configs.find((row: { path: string }) => row.path === path);
   if (nationalConfig) {
     const config = JSON.parse(raw);
@@ -52,6 +61,6 @@ export function restoreAuditedFile(path: string, raw: string): string {
     if (JSON.stringify(JSON.parse(configChange.beforeRaw)) !== JSON.stringify(configChange.before)) throw new Error(`${path}: inconsistent original bytes`);
     return configChange.beforeRaw;
   }
-  const applicable = [...historicChanges, ...national.records].some((row: AuditedChange) => row.path === path);
+  const applicable = [...historicChanges, ...national.records, ...jedinakChanges].some((row: AuditedChange) => row.path === path);
   return applicable ? JSON.stringify(restoreAuditedRecords(path, JSON.parse(raw)), null, 2) + '\n' : raw;
 }

@@ -51,6 +51,25 @@ test('one person retains three official candidacies and campaign identity', asyn
   await expect(page.locator('[data-finance-report-duty]')).toHaveAttribute('data-finance-report-duty', 'required');
 });
 
+test('Jedinák’s profile links the documented collective advertisement and published reports', async ({ page }) => {
+  await page.goto(candidateProfilePath(context, 'za-jan-jedinak'));
+  const finance = page.locator('[data-campaign-finance]');
+  const advertising = finance.getByText('8 622 € s DPH', { exact: false });
+  await expect(advertising).toContainText('celú reklamnú objednávku');
+  await expect(finance.locator('[data-source-id="za-jedinak-ad-transparency-2026"][data-source-field="title"]').first()).toBeVisible();
+  await expect(finance.locator('[data-finance-account-duty]')).toHaveAttribute('data-finance-account-duty', 'not_required');
+  await expect(finance.locator('[data-finance-report-duty]')).toHaveAttribute('data-finance-report-duty', 'not_required');
+  for (const id of ['smer', 'hlas', 'sns']) {
+    await expect(finance.locator(`[data-source-id="campaign-report-${id}-2026"][data-source-field="title"]`).first()).toBeVisible();
+  }
+  for (const id of ['lilehammer-appointment', 'jme-stav-appointment', 'joint-statement-2026', 'hn-candidate-list-2026']) {
+    await expect(page.locator(`[data-sourced-text="claim-za-jedinak-${id}"]`)).toBeVisible();
+  }
+  await expect(finance.locator('a[data-source-id="za-jedinak-joint-statement-2026"]').first())
+    .toHaveAttribute('href', /^https:\/\/web\.archive\.org\/web\/20261021120839\//);
+  await expect(page.locator('main')).not.toContainText(/bydlisko:|dátum narodenia:|\b\d{1,2}\.\s*\d{1,2}\.\s*19\d{2}\b/i);
+});
+
 test('search and source navigation remain scoped to Žilina', async ({ page }) => {
   await page.goto(BASE);
   await page.getByRole('searchbox').fill('Peter Cibulka');

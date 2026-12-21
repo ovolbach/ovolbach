@@ -36,13 +36,28 @@ const accountAttribution = financeAccountAttribution(record.account, sources);
         )}
       </dd>
     </div>
-    <div><dt>Vedenie a financovanie kampane</dt><dd>{operatorLabels[record.campaignOperator]}</dd></div>
+    <div>
+      <dt>Vedenie a financovanie kampane</dt>
+      <dd>
+        {record.documentedAdvertising && (
+          <>
+            <p>{record.documentedAdvertising.text}</p>
+            <SourceLink recordId={`${record.id}-advertising`} sourceIds={record.documentedAdvertising.sourceIds} sources={sources} />
+          </>
+        )}
+        {record.documentedAdvertising && record.campaignOperator === 'unknown'
+          ? 'Ďalší rozsah financovania nie je z overených zdrojov určený.'
+          : operatorLabels[record.campaignOperator]}
+      </dd>
+    </div>
     <div>
       <dt>Verejná správa kandidáta o výdavkoch</dt>
       <dd data-finance-report-duty={duties.report}>
         {reportText}
         {eligibleHead && duties.report !== 'not_required' && <p>Lehota na zverejnenie na vlastnom webe a doručenie MV SR: {dateSk(deadline)}. Správa zahŕňa výdavky, nie iba pohyby na účte.</p>}
-        {record.reportSourceId ? <SourceLink recordId={`${record.id}-report`} sourceIds={[record.reportSourceId]} sources={sources} /> : eligibleHead && duties.report !== 'not_required' && (
+        {record.reportSourceId ? <SourceLink recordId={`${record.id}-report`} sourceIds={[record.reportSourceId]} sources={sources} /> : record.reportNotListedSourceId ? (
+          <p>V zozname správ kandidátov MV SR sa správa pod týmto menom nenašla. <SourceLink recordId={`${record.id}-report-index`} sourceIds={[record.reportNotListedSourceId]} sources={sources} /></p>
+        ) : eligibleHead && duties.report !== 'not_required' && (
           <p>{reportAvailabilityText(record.checkedAt, deadline)}</p>
         )}
       </dd>
@@ -59,7 +74,9 @@ const accountAttribution = financeAccountAttribution(record.account, sources);
           <li>
             <strong>{party.name}</strong>
             <p>{party.account.status === 'registered' ? <a data-party-account data-party-id={party.id} href={party.account.url} target="_blank" rel="noopener noreferrer">Transparentný účet strany (nové okno)</a> : 'Odkaz na účet sa v registri MV SR nenašiel.'}</p>
-            <p>Správa strany: {party.reportSourceId ? <SourceLink recordId={`${party.id}-report`} sourceIds={[party.reportSourceId]} sources={sources} /> : `Ak strana vedie kampaň, má zverejniť a predložiť vlastnú správu do ${dateSk(reportDeadline(party.electionDate))}. ${reportAvailabilityText(party.checkedAt, reportDeadline(party.electionDate))}`}</p>
+            <p>Správa strany: {party.reportSourceId ? <SourceLink recordId={`${party.id}-report`} sourceIds={[party.reportSourceId]} sources={sources} /> : party.reportNotListedSourceId ? (
+              <>V zozname správ politických strán MV SR sa správa nenašla. <SourceLink recordId={`${party.id}-report-index`} sourceIds={[party.reportNotListedSourceId]} sources={sources} /></>
+            ) : `Ak strana vedie kampaň, má zverejniť a predložiť vlastnú správu do ${dateSk(reportDeadline(party.electionDate))}. ${reportAvailabilityText(party.checkedAt, reportDeadline(party.electionDate))}`}</p>
           </li>
         ))}
       </ul>

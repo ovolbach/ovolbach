@@ -47,7 +47,9 @@ test('finance distinguishes personal and coalition accounts and shows the source
   await expect(finance.locator('[data-finance-report-duty]')).toContainText('K dátumu overenia 2026-10-03 lehota ešte neuplynula; odkaz na správu nebol overený.');
   const partyReports = finance.locator('.campaign-finance__parties li p').filter({ hasText: 'Správa strany:' });
   await expect(partyReports).toHaveCount(3);
-  for (const report of await partyReports.all()) await expect(report).toContainText(/K dátumu overenia \d{4}-\d{2}-\d{2} lehota ešte neuplynula; odkaz na správu nebol overený\./);
+  await expect(partyReports.locator('a[data-source-id="campaign-report-hlas-2026"]')).toBeVisible();
+  await expect(partyReports.locator('a[data-source-id="campaign-report-smer-2026"]')).toBeVisible();
+  await expect(partyReports.filter({ hasText: 'V zozname správ politických strán MV SR sa správa nenašla.' }).locator('a[data-source-id="campaign-reports-parties-2026"]')).toBeVisible();
   await expect(finance).toContainText('181/2014');
   await expect(finance).toContainText('§ 6 ods. 8');
   await expect(finance).toContainText('2026-10-03');

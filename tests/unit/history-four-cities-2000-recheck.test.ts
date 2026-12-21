@@ -84,11 +84,13 @@ describe('four-city historical election recheck since 2000', () => {
     expect(result[0]!.text.sk).toBe('Vo voľbách do zastupiteľstva samosprávneho kraja v roku 2005 v území Žilinský kraj (volebný obvod č. 6) je pri mene Peter Kašuba uvedených 1582 hlasov. Oficiálny výsledok: zvolený.');
     expect(result[0]!.election?.outcome).toBe('elected');
   });
-  it('dates every city view exposing the changed shared profiles to the same public snapshot', async () => {
+  it('retains the historical recheck snapshot or the later Žilina profile update', async () => {
     const cities = ['presov', 'poprad', 'martin', 'dolny-kubin', 'zilina', 'ruzomberok', 'liptovsky-mikulas'];
     const configs = (await listElectionContextConfigs()).filter((row) => cities.includes(row.citySlug));
     expect(configs).toHaveLength(7);
-    expect(configs.map((row) => row.snapshotDate)).toEqual(cities.map(() => '2026-12-13'));
+    for (const config of configs) {
+      expect(config.snapshotDate, config.citySlug).toBe(config.citySlug === 'zilina' ? '2026-12-21' : '2026-12-13');
+    }
   });
   it('preserves the formally withdrawn 2010 Tomič candidacy without counting a participation', async () => {
     const { data } = await loadElectionContext({ citySlug: 'presov', year: 2026 });

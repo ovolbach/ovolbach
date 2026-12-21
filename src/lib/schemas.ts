@@ -328,6 +328,7 @@ export const campaignFinanceSchema = z.object({
   expenseSourceIds: z.array(id),
   campaignOperator: z.enum(['unknown', 'candidate', 'party', 'both', 'none']),
   operatorSourceIds: z.array(id),
+  documentedAdvertising: z.object({ text: requiredString, sourceIds }).strict().optional(),
   otherCandidacies: z.enum(['not_exhaustive', 'exhaustive']),
   candidacySearchNote: requiredString,
   headCandidacies: z.array(z.object({
@@ -344,9 +345,11 @@ export const campaignFinanceSchema = z.object({
   partyIds: z.array(id),
   account: financeAccountSchema,
   reportSourceId: id.optional(),
+  reportNotListedSourceId: id.optional(),
 }).strict().superRefine((record, ctx) => {
   if (record.ownExpenses !== 'unknown' && record.expenseSourceIds.length === 0) ctx.addIssue({ code: 'custom', message: 'Established expenses need evidence' });
   if (record.campaignOperator !== 'unknown' && record.operatorSourceIds.length === 0) ctx.addIssue({ code: 'custom', message: 'Established campaign operator needs evidence' });
+  if (record.reportSourceId && record.reportNotListedSourceId) ctx.addIssue({ code: 'custom', message: 'A report cannot also be marked as not listed' });
   if (record.account.status === 'verified') {
     const account = record.account;
     if (!account.url && !account.iban) ctx.addIssue({ code: 'custom', message: 'Verified account needs a published URL or IBAN' });
@@ -373,6 +376,7 @@ export const financePartySchema = z.object({
     z.object({ status: z.literal('not_listed') }).strict(),
   ]),
   reportSourceId: id.optional(),
-}).strict();
+  reportNotListedSourceId: id.optional(),
+}).strict().refine((party) => !(party.reportSourceId && party.reportNotListedSourceId), 'A report cannot also be marked as not listed');
 export type CampaignFinance = z.infer<typeof campaignFinanceSchema>;
 export type FinanceParty = z.infer<typeof financePartySchema>;

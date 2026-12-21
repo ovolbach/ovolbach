@@ -72,6 +72,7 @@ export function financeDutyText(record: CampaignFinance, hasPartyNomination: boo
 export function financeSourceIds(record: CampaignFinance): string[] {
   return [...new Set([
     ...record.sourceIds, ...record.legalSourceIds, ...record.expenseSourceIds, ...record.operatorSourceIds,
+    ...(record.documentedAdvertising?.sourceIds ?? []),
     ...record.headCandidacies.flatMap((head) => head.sourceIds),
     ...(record.account.status === 'verified'
       ? [...record.account.sourceIds, ...record.account.identity.flatMap((item) => item.sourceIds),
@@ -82,9 +83,10 @@ export function financeSourceIds(record: CampaignFinance): string[] {
         ] : [])]
       : record.account.sourceIds),
     ...(record.reportSourceId ? [record.reportSourceId] : []),
+    ...(record.reportNotListedSourceId ? [record.reportNotListedSourceId] : []),
   ])];
 }
 
 export function partyFinanceSourceIds(party: FinanceParty): string[] {
-  return [...new Set([...party.sourceIds, ...(party.reportSourceId ? [party.reportSourceId] : [])])];
+  return [...new Set([...party.sourceIds, ...[party.reportSourceId, party.reportNotListedSourceId].filter((id) => id !== undefined)])];
 }

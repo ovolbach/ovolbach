@@ -54792,5 +54792,74 @@
     "sourceIds": [
       "zilina-inaugural-oaths-2026"
     ]
+  },
+  {
+    "id": "claim-za-jedinak-lilehammer-appointment",
+    "candidateId": "za-jan-jedinak",
+    "category": "employment_business",
+    "kind": "fact",
+    "label": {
+      "sk": "Vznik funkcie konateľa v LILEHAMMER s.r.o."
+    },
+    "text": {
+      "sk": "Obchodný vestník zo 14. októbra 2025 uvádza, že funkcia konateľa Jána Jedináka v spoločnosti LILEHAMMER s.r.o. vznikla 11. júla 2024."
+    },
+    "period": "2024-07-11",
+    "sourceIds": [
+      "za-jedinak-lilehammer-vestnik-2025"
+    ],
+    "checkedAt": "2026-12-21"
+  },
+  {
+    "id": "claim-za-jedinak-jme-stav-appointment",
+    "candidateId": "za-jan-jedinak",
+    "category": "employment_business",
+    "kind": "fact",
+    "label": {
+      "sk": "Vznik funkcie konateľa v JME - STAV s.r.o."
+    },
+    "text": {
+      "sk": "Obchodný vestník z 11. novembra 2025 uvádza, že funkcia konateľa Jána Jedináka v spoločnosti JME - STAV s.r.o. vznikla 7. novembra 2025."
+    },
+    "period": "2025-11-07",
+    "sourceIds": [
+      "za-jedinak-jme-stav-vestnik-2025"
+    ],
+    "checkedAt": "2026-12-21"
+  },
+  {
+    "id": "claim-za-jedinak-joint-statement-2026",
+    "candidateId": "za-jan-jedinak",
+    "category": "programme_statements",
+    "kind": "fact",
+    "label": {
+      "sk": "Spoločné vyhlásenie kandidátov"
+    },
+    "text": {
+      "sk": "V spoločnom vyhlásení uverejnenom ako politická reklama v Žilinskom večerníku kandidáti vrátane Jána Jedináka uviedli, že poslanci majú riešiť problémy mestských častí Žiliny."
+    },
+    "period": "2026-10-21",
+    "sourceIds": [
+      "za-jedinak-joint-statement-2026",
+      "za-jedinak-ad-transparency-2026"
+    ],
+    "checkedAt": "2026-12-21"
+  },
+  {
+    "id": "claim-za-jedinak-hn-candidate-list-2026",
+    "candidateId": "za-jan-jedinak",
+    "category": "media",
+    "kind": "media_report",
+    "label": {
+      "sk": "Predvolebný prehľad Hospodárskych novín"
+    },
+    "text": {
+      "sk": "Hospodárske noviny uviedli Jána Jedináka v predvolebnom prehľade kandidátov do Mestského zastupiteľstva v Žiline za volebný obvod č. 1."
+    },
+    "period": "2026-10-15",
+    "sourceIds": [
+      "za-jedinak-hn-list-2026"
+    ],
+    "checkedAt": "2026-12-21"
   }
 ]
